@@ -1,0 +1,79 @@
+{
+  "_comment": "Словарь перевода для translate_catalog.py. Правь значения справа, ключи (английский текст) должны совпадать с исходником до символа.",
+
+  "names": {
+    "Jikishinkage-ryu Master": "Мастер школы Дзикисинкагэ-рю",
+    "Jikishinkage-ryu Footwork": "Передвижение школы Дзикисинкагэ-рю",
+    "Western Fencing Master": "Мастер западного фехтования",
+    "Western Fencing Footwork": "Передвижение западного фехтования",
+    "Yakumaru Jigen-ryu Master": "Мастер школы Якумару Дзигэн-рю",
+    "Yakumaru Jigen-ryu Footwork": "Передвижение школы Якумару Дзигэн-рю",
+    "Sword Chain Master": "Мастер цепи клинков",
+    "Sword Chain Footwork": "Передвижение цепи клинков",
+    "Sword Chain": "Цепь клинков",
+    "Taisha-ryu Master": "Мастер школы Тайся-рю",
+    "Taisha-ryu Footwork": "Передвижение школы Тайся-рю",
+    "Sword Discipline": "Дисциплина меча",
+    "Unyo Iaido": "Иайдо Уньё",
+    "Unseen Cut": "Невидимый разрез",
+    "Thunder Step": "Громовой шаг",
+    "Threefold Sword Dance": "Тройной танец мечей",
+    "Swallow Return": "Возврат ласточки",
+    "Sheathed Readiness": "Готовность в ножнах",
+    "Rose through the Guard": "Роза сквозь защиту",
+    "Returning Twin Cuts": "Возвратные двойные удары",
+    "Returning Crescent": "Возвратный полумесяц",
+    "Reading the Blade": "Чтение клинка",
+    "Parry and Riposte": "Парирование и ответный удар",
+    "Nerve Thrust": "Выпад в нерв",
+    "Leaping Cut": "Прыгающий удар",
+    "Hasso Guard": "Защита хассо",
+    "First Great Cut": "Первый великий удар",
+    "Fencing Lunge": "Фехтовальный выпад",
+    "Breaking Cut": "Ломающий удар",
+    "Bear Sword Combination": "Комбинация медвежьего меча",
+    "Aun Breath": "Дыхание Аун"
+  },
+
+  "sentences": {
+    "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks.": "С рабочим ближним мечом и пустой левой рукой: владение мечом, базовые двуручные атаки за 4 ОД или одноручные за 3 ОД.",
+    "The first paid sword hit each round restores 6 fatigue.": "Первый оплаченный удар мечом за раунд восстанавливает 6 усталости.",
+    "Once per round, shared with advancing attacks.": "Раз в раунд, общий с атаками при продвижении.",
+    "Move up to 3 tiles along a legal path.": "Перемещение до 3 клеток по допустимому пути.",
+    "Ignore leaving attacks of opportunity; entering spearwalls still apply.": "Игнорирует атаки при отступлении; вход в стену копий всё равно действует.",
+    "Unavailable while rooted.": "Недоступно, если персонаж закреплён на месте.",
+    "A personal sword stance or breathing technique.": "Личная стойка с мечом или дыхательная техника.",
+    "Sword mastery reduces fatigue.": "Владение мечом снижает усталость.",
+    "Additional conditions and effects are shown below.": "Дополнительные условия и эффекты указаны ниже.",
+    "First damaging paid hostile attack each round deals 25% less damage.": "Первая наносящая урон оплаченная атака врага за раунд наносит на 25% меньше урона.",
+    "After moving: +10 melee and ranged defense.": "После перемещения: +10 к защите от ближнего и дальнего боя.",
+    "While armed: +12 melee defense, +3 fatigue recovery.": "С оружием в руках: +12 к защите от ближнего боя, +3 восстановления усталости.",
+    "While armed: +10 melee defense, +5 fatigue recovery; the first damaging paid hostile attack each round deals 40% less damage.": "С оружием в руках: +10 к защите от ближнего боя, +5 восстановления усталости; первая наносящая урон оплаченная атака врага за раунд наносит на 40% меньше урона.",
+    "While armed: +10 melee defense, +3 fatigue recovery.": "С оружием в руках: +10 к защите от ближнего боя, +3 восстановления усталости.",
+    "While armed: +10 melee defense, +3 fatigue recovery, and +10 defense against the observed enemy.": "С оружием в руках: +10 к защите от ближнего боя, +3 восстановления усталости и +10 защиты от наблюдаемого врага.",
+    "While armed: +10 melee defense, +15 initiative, +3 fatigue recovery.": "С оружием в руках: +10 к защите от ближнего боя, +15 к инициативе, +3 восстановления усталости.",
+    "Sword damage gains +0.15x against a target adjacent to another ally.": "Урон мечом увеличивается на +0.15× против цели, стоящей рядом с другим союзником.",
+    "Different techniques build chains even on a miss; switching targets retains one stack.": "Разные техники накапливают цепь даже при промахе; смена цели сохраняет один заряд.",
+    "First paid single-target sword attack each round gains +0.35x damage, consumed on a miss.": "Первая оплаченная одноцелевая атака мечом за раунд получает +0.35× урона; расходуется при промахе.",
+    "Breath adds +6 defense; Hasso adds +12 and protects adjacent allies.": "Дыхание добавляет +6 к защите; хассо добавляет +12 и защищает соседних союзников."
+  },
+
+  "patterns": [
+    {
+      "pattern": "(\\d+) AP, (\\d+) fatigue, cooldown (\\d+) rounds\\.",
+      "replace": "\\1 ОД, \\2 усталости, перезарядка \\3 р."
+    },
+    {
+      "pattern": "(\\d+) AP, (\\d+) fatigue\\.",
+      "replace": "\\1 ОД, \\2 усталости."
+    },
+    {
+      "pattern": "Range (\\d+), ([\\d.]+)x sword damage, extra ([\\d.]+)x armor multiplier, \\+(\\d+) accuracy, \\+(\\d+) percentage points penetration; halves shield and shieldwall defense\\.",
+      "replace": "Дальность \\1, урон мечом ×\\2, доп. множитель брони ×\\3, +\\4 к точности, +\\5 % пробития; вдвое снижает защиту щита и стены щитов."
+    },
+    {
+      "pattern": "Range (\\d+), ([\\d.]+)x sword damage, extra ([\\d.]+)x armor multiplier, \\+(\\d+) accuracy, \\+(\\d+) percentage points penetration\\.",
+      "replace": "Дальность \\1, урон мечом ×\\2, доп. множитель брони ×\\3, +\\4 к точности, +\\5 % пробития."
+    }
+  ]
+}

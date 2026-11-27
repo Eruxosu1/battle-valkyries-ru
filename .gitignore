@@ -1,0 +1,10 @@
+# результаты инструментов (большие, в репозиторий не нужны)
+strings_report.txt
+strings_report.json
+ru_report.txt
+ru_changed/
+# бэкапы
+*.bak
+# дерево файлов мода
+tree_*.txt
+__pycache__/
