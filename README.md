@@ -7,6 +7,7 @@
 - `dict/` - словари «английский → русский».
   - `catalog_skills.json` - названия и описания навыков Tenka Goken.
   - `ru_dict_batch1.json` - имена персонажей и предыстории (партия 1).
+  - `ru_dict_batch2.json` - навыки и черты (партия 2).
 - `tools/` - скрипты.
   - `scan_strings.py` - собирает английские строки из мода (для переводчика).
   - `translate_catalog.py` - переводит `Name`/`Description` в каталоге навыков.
@@ -18,7 +19,7 @@
 1. Сделай резервную копию папки мода.
 2. Из корня мода выполни:
    ```
-   py <путь>\tools\apply_dict.py --dict <путь>\dict\ru_dict_batch1.json --dict <путь>\dict\catalog_skills.json
+   py <путь>\tools\apply_dict.py --dict <путь>\dict\ru_dict_batch1.json --dict <путь>\dict\ru_dict_batch2.json --dict <путь>\dict\catalog_skills.json
    ```
 3. Открой `ru_report.txt`: раздел «ОШИБКИ» должен быть пустым.
 4. Скопируй `ru_changed/` поверх мода: `robocopy ru_changed <мод> /E`.
