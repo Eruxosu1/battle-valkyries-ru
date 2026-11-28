@@ -1,0 +1,625 @@
+{
+ "chunk": "01f",
+ "_comment": "Часть 6 куска chunk_01 (строки 650–799). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "All allies recover 20 Fatigue.": "Все союзники восстанавливают 20 усталости.",
+  "All allies within 4 tiles of Morgan, including herself, deal 20% more direct attack damage for 2 complete normal turns each. Reapplication refreshes duration, without stacking.": "Все союзники в пределах 4 клеток от Морган, включая её саму, наносят на 20% больше урона прямыми атаками на 2 полных обычных хода каждый. Повторное наложение обновляет длительность без накопления.",
+  "All attacks ignore armor.": "Все атаки игнорируют броню.",
+  "All available Valkyries have already joined your company.": "Все доступные валькирии уже вошли в ваш отряд.",
+  "All combat resources, equipment, ammunition, skill uses, cooldowns, and turn state are preserved when control begins and ends.": "Все боевые ресурсы, снаряжение, боеприпасы, использования навыков, перезарядки и состояние хода сохраняются при начале и окончании контроля.",
+  "All direct attacks gain +10% chance to hit.": "Все прямые атаки получают +10% шанса попадания.",
+  "All direct attacks gain +15 chance to hit, including ripostes and attacks of opportunity.": "Все прямые атаки получают +15 к шансу попадания, включая ответные удары и атаки при отступлении.",
+  "All direct enemy attacks deal no Hitpoint or armor damage and apply no on-hit effects to this character, including multi-hit and area attacks. Being hit does not consume protection.": "Все прямые атаки врагов не наносят урона здоровью или броне и не накладывают эффекты при попадании на этого персонажа, включая многократные и областные атаки. Попадание не расходует защиту.",
+  "All direct melee attacks ignore defense granted by shields.": "Все прямые атаки ближним боем игнорируют защиту, которую даёт щит.",
+  "All enemies within 2 tiles additionally lose 60 Hitpoints; goblins lose 100. Allies are never harmed.": "Все враги в пределах 2 клеток дополнительно теряют 60 здоровья; гоблины — 100. Союзники никогда не страдают.",
+  "All enemies within 2 tiles: +25 to hit, 130% weapon damage, 150% armor damage, +15 penetration points; on a surviving hit, deal 15 fixed Hitpoint damage. Ignores distance and shields; never harms allies.": "Все враги в пределах 2 клеток: +25 к шансу попадания, 130% урона оружием, 150% урона по броне, +15 очков пробития; при попадании, оставившем цель живой, наносится 15 фиксированного урона здоровью. Игнорирует расстояние и щиты; союзники не страдают.",
+  "All entity summons for this normal turn have been used.": "Все призывы существ в этом обычном ходу уже использованы.",
+  "All five seals. May we finally see those blades?": "Все пять печатей. Наконец-то мы увидим эти клинки?",
+  "All five stages are complete. Olga has sworn to become the captain's faithful disciple.": "Все пять стадий пройдены. Ольга поклялась стать верным учеником капитана.",
+  "All four returned to the campfire. Keep the Grail until ready; only one wish can be confirmed.": "Все четверо вернулись к костру. Храните Грааль, пока не будете готовы; подтвердить можно только одно желание.",
+  "All foxfire uses Melee Skill and Resolve, avoiding dual accuracy investment. Free retreat requires a finisher kill; resource, marks and legal destinations remain necessary.": "Весь лисий огонь использует ближний бой и решимость, избегая двойных вложений в точность. Бесплатное отступление требует добивающего убийства; ресурсы, метки и допустимые места назначения по-прежнему нужны.",
+  "All melee weapon attacks, counterattacks and attacks of opportunity ignore shield defense.": "Все атаки оружием ближнего боя, контратаки и атаки при отступлении игнорируют защиту щита.",
+  "All new enemies": "Все новые враги",
+  "All ranged attacks deal 15% more damage.": "Все атаки дальним боем наносят на 15% больше урона.",
+  "All regular damage dealt is reduced by 20%.": "Весь наносимый обычный урон снижен на 20%.",
+  "All required chapter companions must participate and survive the battle.": "Все обязательные спутники главы должны участвовать в бою и выжить в нём.",
+  "All requirements met. Promotion is ready.": "Все требования выполнены. Повышение готово.",
+  "All right, Master. Let's get the rescued people back to the tree, then gather what we need. We have Qingming back. We can finish the repair properly.": "Хорошо, Мастер. Отведём спасённых к дереву, затем соберём всё нужное. Цинмин у нас. Теперь можно нормально закончить ремонт.",
+  "All right, Master. The captain has the bell. We'll keep to the plan.": "Хорошо, Мастер. У капитана колокол. Будем придерживаться плана.",
+  "All right. I'll take your advice this time.": "Хорошо. На этот раз я последую твоему совету.",
+  "All right. This time I will listen.": "Хорошо. На этот раз я буду слушать.",
+  "All right. You sleep first tonight. I'll take the early watch.": "Хорошо. Ты спи первым сегодня. Я возьму ранний дозор.",
+  "All roles": "Все роли",
+  "All seven attacks use Melee Skill, gain +30 chance to hit, ignore distance penalties and shield defense.": "Все семь атак используют ближний бой, получают +30 к шансу попадания, игнорируют штрафы за расстояние и защиту щита.",
+  "All six slots are full": "Все шесть слотов заняты",
+  "All three accounts share the same pauses. You record their timing on the map.": "Все три отчёта содержат одни и те же паузы. Вы отмечаете их время на карте.",
+  "All twenty-six spirits purified": "Все двадцать шесть духов очищены",
+  "Allied attacks against this target gain Kickback even when they miss.": "Атаки союзников по этой цели получают Откат, даже если промахиваются.",
+  "Allied attacks build kickbacks; Cipher's weapon hits deal the extra HP damage. AP and teleport refreshes need her own kill, so accuracy and finishing access matter.": "Атаки союзников накапливают откаты; попадания оружием Шифра наносят дополнительный урон здоровью. Восстановление ОД и телепортации требует её собственного убийства, поэтому важны точность и доступ к добиванию.",
+  "Allied damage charges weapon-based follow-ups.": "Урон союзников заряжает продолжения на основе оружия.",
+  "Allied direct attacks gain +15 chance to hit this target.": "Прямые атаки союзников получают +15 к шансу попадания по этой цели.",
+  "Allies inside gain bonus damage against Seed bearers equal to half the shared Resolve as a percentage, up to +10%.": "Союзники внутри получают бонусный урон против носителей Семени, равный половине общей решимости в процентах, до +10%.",
+  "Allies inside the aura recover": "Союзники внутри ауры восстанавливают",
+  "Ally protection": "Защита союзников",
+  "Ally-triggered follow-ups and multi-hit armor removal.": "Продолжения от союзников и снятие брони многократными ударами.",
+  "Along the Old Waterway": "Вдоль старого водного пути",
+  "Along the water channel we find three conduits beneath the moss. Restoring the old grounding stakes will discharge the ward into stone and buy the front rank a few steps.": "Вдоль водного канала под мхом мы находим три проводника. Восстановление старых заземляющих колов выведет оберег в камень и даст первой шеренге несколько шагов.",
+  "Already acquired; duplicates are not allowed": "Уже получено; дубликаты не допускаются",
+  "Already deployed this battle.": "Уже развёрнуто в этом бою.",
+  "Already owned": "Уже принадлежит",
+  "Already sent. Eat something. We leave in the morning.": "Уже отправлено. Поешь что-нибудь. Выходим утром.",
+  "Already unleashed this battle.": "Уже высвобождено в этом бою.",
+  "Already used during Jinhsi's current turn; it becomes available when her next turn starts.": "Уже использовано в текущем ходу Цзиньси; станет доступно, когда начнётся её следующий ход.",
+  "Already used in this battle.": "Уже использовано в этом бою.",
+  "Already used this battle, or Jeanne Alter has no melee weapon equipped.": "Уже использовано в этом бою, или у Жанны Альтер не экипировано оружие ближнего боя.",
+  "Already used this battle.": "Уже использовано в этом бою.",
+  "Already used this round.": "Уже использовано в этом раунде.",
+  "Already used this turn.": "Уже использовано в этом ходу.",
+  "Already used this turn. Killing Cipher's Old Patron refreshes it.": "Уже использовано в этом ходу. Убийство старого покровителя Шифра обновляет это.",
+  "Also applies Seam Stitch to adjacent enemies.": "Также накладывает Стежок шва на соседних врагов.",
+  "Altar of Broken Banners": "Алтарь разбитых знамён",
+  "Alternate between Digital Ghost and Voyage Mech, weaving Syntony and Fusion into a voyage among the stars.": "Чередуйтесь между Цифровым призраком и Мехом-вояжем, вплетая Синтонию и Слияние в путешествие среди звёзд.",
+  "Alucard Black Satin Ribbons": "Чёрные атласные ленты Алукард",
+  "Alucard Crimson Night Dress": "Багровое ночное платье Алукард",
+  "Ambushers hold a missing standard-bearer. She asks for your rescue plan and carries the roster herself.": "Засадники удерживают пропавшего знаменосца. Она просит ваш план спасения и сама несёт список состава.",
+  "Ambushers hold the road used by the wounded. Holding her scabbard across her hands, she asks for an order that will keep the route safe.": "Засадники захватили дорогу, по которой ходят раненые. Держа ножны поперёк ладоней, она просит приказа, который сохранит маршрут безопасным.",
+  "Ambushers threaten the patrol's retreat. She asks to lead the shield guard and turn fear into dependable cover.": "Засадники угрожают отступлению патруля. Она просит возглавить щитовую стражу и превратить страх в надёжное прикрытие.",
+  "Ammunition and charges initialize at the start of the next battle.": "Боеприпасы и заряды восстанавливаются в начале следующего боя.",
+  "An Answer Kept for You": "Ответ, сохранённый для тебя",
+  "An Answer from the Far Side": "Ответ с дальнего берега",
+  "An Answer in Her Absence": "Ответ в её отсутствие",
+  "An Empty Letter with a Seal": "Пустое письмо с печатью",
+  "An Encore for You": "Бис для тебя",
+  "An Encore for the Silent City": "Бис для Безмолвного города",
+  "An Encore has already been given this round.": "Бис уже дан в этом раунде.",
+  "An Exit for a Third Person": "Выход для третьего",
+  "An Extra Cup of Tea": "Лишняя чашка чая",
+  "An Oath in the Storm": "Клятва в буре",
+  "An Oath with You: gain 1 more starting Mana and refund 1 Mana after Excalibur resolves.": "Клятва с тобой: +1 начальная Мана и возврат 1 Маны после разрешения Экскалибура.",
+  "An Order at No Charge": "Приказ без платы",
+  "An able, visible Argente within 2 tiles takes 35% of remaining HP damage. Shared cap: 2 hostile actions per round and 35 HP per action.": "Способная видимая Аргентэ в пределах 2 клеток получает 35% оставшегося урона по здоровью. Общий предел: 2 вражеских действия за раунд и 35 здоровья за действие.",
+  "An acknowledgment from Fortress Three is tucked into the ledger. Its shrine keeps the church's sealed oaths. Kaguya may still hold a copy no one has amended.": "Подтверждение из Крепости Третьей вложено в книгу учёта. Её святилище хранит запечатанные клятвы церкви. Кагуя, возможно, всё ещё хранит копию, которую никто не исправил.",
+  "An adult master of the great axe, captured after a reckless advance, learns to govern her strength in the workshop and on the battlefield.": "Взрослая мастерица большой секиры, взятая в плен после безрассудного наступления, учится управлять своей силой в мастерской и на поле боя.",
+  "An afterimage ready to nullify one direct attack.": "Послеобраз, готовый нейтрализовать одну прямую атаку.",
+  "An amber contract core bound into an ancient staff. Every pulse is answered by the companions on the other side of the pact. Only the Summoner can equip it.": "Янтарное ядро контракта, связанное с древним посохом. Каждый импульс отзывается у спутников по другую сторону договора. Экипировать может только призыватель.",
+  "An amber seal sits within a dark eclipse ring. It shields the mind that holds many contracts, without hiding the voices of its companions. Only the Summoner can equip it.": "Янтарная печать в тёмном кольце затмения. Она защищает разум, который держит множество контрактов, не скрывая голоса его спутников. Экипировать может только призыватель.",
+  "An ancient armory occupied by barbarians still holds a layer of star-silver light as silk.": "Древний арсенал, занятый варварами, всё ещё хранит слой звёздно-серебряного света, словно шёлк.",
+  "An ancient army holds the white oath steps. She asks to clear them and end an allegiance bound only to a city.": "Древнее войско удерживает ступени белой клятвы. Она просит их очистить и разорвать верность, связанную только с городом.",
+  "An ancient formation holds the ceremonial grounds. She asks to break it with you so the banner can symbolize a choice made by the living.": "Древний строй удерживает церемониальную площадь. Она просит разрушить его вместе с вами, чтобы знамя стало символом выбора живых.",
+  "An ancient fragment gathers war-spirit echoes. Break the armored raiders’ line.": "Древний осколок собирает отголоски духов войны. Разбейте строй бронированных налётчиков.",
+  "An ancient legion reforms within the closed-loop echo, with a conqueror standing at its center. The objective remains highlighted until the company destroys it.": "Древний легион восстанавливается внутри замкнутого эха, а в центре стоит завоеватель. Цель остаётся отмеченной, пока отряд её не уничтожит.",
+  "An armistice copy from a neutral abbey confirmed the date. Hermann’s diverted grain manifests explained why Grey Falcon had been reported destroyed.": "Копия перемирия из нейтрального аббатства подтвердила дату. Накладные на перенаправленное зерно Германа объяснили, почему о гибели Серого сокола сообщили ложно.",
+  "An armored force threatens the protected road. She offers her cleansing rites and commands entirely to your plan.": "Бронированный отряд угрожает защищённой дороге. Она предлагает свои очистительные обряды и полностью подчиняется вашему плану.",
+  "An armored raiding force approaches the rebuilding settlement. She asks to lead the assault without abandoning your formation for pride.": "Бронированный отряд налётчиков приближается к восстанавливаемому поселению. Она просит возглавить штурм, не бросая ваш строй ради гордости.",
+  "An armory camp hoards replacement hafts. She asks you to lead and promises not to break formation to strike first.": "Лагерь арсенала копит запасные древки. Она просит вас вести и обещает не нарушать строй ради первого удара.",
+  "An armory camp holds the city's builders. She will use her armor-breaking training to bring them back.": "Лагерь арсенала удерживает строителей города. Она использует свою подготовку по пробитию брони, чтобы вернуть их.",
+  "An awakening transformation has already been used this battle.": "Превращение пробуждения уже использовано в этом бою.",
+  "An early healing defender and reserve granary with little gear investment.": "Ранний защитник-целитель и запасной амбар с малыми вложениями в снаряжение.",
+  "An elven priestess held by the company preserves her convictions through healing and finds a new spiritual anchor during repeated rescues.": "Эльфийская жрица, удерживаемая отрядом, сохраняет свои убеждения через исцеление и находит новую духовную опору во время повторных спасений.",
+  "An empty slot leaves Lily with fewer than eight active skills in battle.": "Пустой слот оставляет Лили меньше восьми активных навыков в бою.",
+  "An enemy from the Disaster Wheel. Strength was locked when the warning began.": "Враг из Колеса бедствий. Сила зафиксирована в момент начала предупреждения.",
+  "An enemy stronghold marked by a Valkyrie bounty. Elite defenders receive no reinforcements after acceptance.": "Вражеский оплот, отмеченный наградой за валькирию. Элитные защитники не получают подкреплений после принятия заказа.",
+  "An enforcer of the Time-Space Administration Bureau. She brings golden lightning and her device Bardiche to this battlefield, choosing to use her strength to protect others.": "Исполнительница Бюро администрирования пространства-времени. Она приносит на это поле боя золотую молнию и своё устройство «Бардиш», решая использовать силу, чтобы защищать других.",
+  "An execution loop built around rapid redeployment. A cut-in sustains two turns of sword rain, while her first personal kill fully restores her and makes the active rain fall again.": "Петля казни, построенная на быстрой перегруппировке. Врезание поддерживает два хода мечевого дождя, а её первое личное убийство полностью восстанавливает её и заставляет активный дождь пойти снова.",
+  "An expert swordswoman. Character abilities require her identity; equipping her blade does not confer it.": "Опытная мечница. Способности персонажа требуют её личности; экипировка её клинка их не даёт.",
+  "An illusion clone is waiting on the battlefield without occupying its tile. Detonates when an enemy enters an adjacent tile, or at the caster's next normal turn start at the latest. Radius 1, up to 3 enemies. Placing another clone replaces the old one.": "Иллюзорный двойник ждёт на поле боя, не занимая свою клетку. Взрывается, когда враг входит в соседнюю клетку, или самое позднее в начале следующего обычного хода заклинателя. Радиус 1, до 3 врагов. Размещение другого двойника заменяет старого.",
+  "An immortal from another world. She grants power to a partner who must bear the consequences of their choices.": "Бессмертная из другого мира. Она дарует силу спутнику, который должен нести последствия своего выбора.",
+  "An old Glamoth signal pulses in ruins guarded by ancient dead. The objective remains permanently highlighted until Liuying recovers the SAM Activation Core.": "Древний сигнал Гламота пульсирует в руинах, которые охраняют древние мёртвые. Цель остаётся постоянно отмеченной, пока Люйин не вернёт ядро активации SAM.",
+  "An old casket that answers Ye Shunguang. While sealed, its swordlight fights in her stead. The Yunki journey awakens Qingming within. One crooked repair has been carefully preserved.": "Старая шкатулка, которая отзывается на Е Шуньгуана. Пока она запечатана, её световой меч сражается вместо неё. Путешествие Юнки пробуждает внутри Цинмин. Одна кривая починка была бережно сохранена.",
+  "An old guard detachment is taking food from refugees. She insists on confronting the familiar insignia herself.": "Старый отряд стражи отбирает еду у беженцев. Она настаивает, чтобы сама встретилась с знакомыми знаками различия.",
+  "An old watch, a needle, and a wooden horse find their owners. Names become people again.": "Старые часы, игла и деревянная лошадка находят хозяев. Имена снова становятся людьми.",
+  "An orbal archer of House Reinford who suppresses enemies with blazing arrows and sustains her companions with restorative blessings.": "Орбальная лучница из дома Рейнфорд, подавляющая врагов пылающими стрелами и поддерживающая спутников восстанавливающими благословениями.",
+  "An orbal bow that needs no physical arrows and can fire while engaged. Enables Alisa's innate arrow skills.": "Орбальный лук, которому не нужны физические стрелы и который может стрелять в ближнем бою. Открывает врождённые навыки стрел Алисы.",
+  "An orc warlord has turned the shattered circular ruins into a bloody proving ground. The objective remains highlighted until the company destroys it.": "Вождь орков превратил разрушенные круглые руины в кровавое место испытаний. Цель остаётся отмеченной, пока отряд её не уничтожит.",
+  "An order that never allows its soldiers home has lost its claim to obedience.": "Орден, который никогда не отпускает своих солдат домой, утратил право на повиновение.",
+  "An otherworldly Alter Ego who turns ballet and steel blades into a single art. Cool and proud, she refuses to abandon a stage she has chosen. She slips through the battle line, weakens powerful enemies with Melt Virus, and ends her solo with Sarasvati Meltout.": "Потусторонний альтер эго, превращающее балет и стальные клинки в единое искусство. Холодная и гордая, она не бросает выбранную ею сцену. Она проскальзывает сквозь строй, ослабляет сильных врагов «Вирусом плавления» и завершает своё соло «Таянием Сарасвати».",
+  "An oversized pink bow and white cape capture Hanasaka Warabi's agile and proud presence.": "Огромный розовый бант и белый плащ передают ловкое и гордое присутствие Ханасаки Вараби.",
+  "An ukiyo-e painter in a red and black floral kimono.": "Художница укиё-э в красно-чёрном цветочном кимоно.",
+  "An undead host occupies the hall of old oaths. She asks to clear it and affirm the path she will guard.": "Нежить занимает зал старых клятв. Она просит очистить его и подтвердить путь, который будет охранять.",
+  "An unfamiliar frequency": "Незнакомая частота",
+  "An unsigned contract usually charges someone else. We inspect its conduits first.": "Неподписанный контракт обычно взыскивает с кого-то другого. Сначала мы проверим его проводники.",
+  "Ancient Chaser Crowns": "Древние короны Преследователей",
+  "Ancient Dead": "Древняя нежить",
+  "Ancient Legion": "Древний легион",
+  "Ancient Starfall": "Древнее звездопадение",
+  "Ancient Starfall Spear": "Копьё древнего звездопадения",
+  "Ancient Starfall has already been used this battle.": "Древнее звездопадение уже использовано в этом бою.",
+  "Ancient Tomb": "Древняя гробница",
+  "Ancient War Spirit": "Древний дух войны",
+  "Ancient War-Spirit Weave": "Плетение древнего духа войны",
+  "Ancient Yunki Tree": "Древнее дерево Юнки",
+  "Ancient dead guard an echo demanding the saint sacrifice herself alone once more; only those who share her banner can silence it.": "Древняя нежить охраняет эхо, требующее, чтобы святая снова пожертвовала собой в одиночку; заглушить его могут только те, кто разделяет её знамя.",
+  "Ancient dead guard the final oath chart, which shines only for those who pass together.": "Древняя нежить охраняет карту последней клятвы, которая светится только для тех, кто проходит вместе.",
+  "Ancient dead occupy the solar altar. She asks to perform the final purification and leave her former limits behind.": "Древняя нежить занимает солнечный алтарь. Она просит провести последнее очищение и оставить прежние границы позади.",
+  "Ancient guardians maintain the stellar seal. Open the path to the final awakening together.": "Древние стражи поддерживают звёздную печать. Откройте путь к последнему пробуждению вместе.",
+  "Ancient undead guard the final pact ruins. Win this camp battle to complete the Neo awakening, with no other special requirements. The objective remains highlighted.": "Древняя нежить охраняет руины последнего договора. Победите в этом бою лагеря, чтобы завершить пробуждение Нео, без других особых требований. Цель остаётся отмеченной.",
+  "And Mr. Weiss is auctioning the debts tomorrow evening. Our employer brought two blank invitations.": "И господин Вайс завтра вечером продаёт долги с аукциона. Наш наниматель принёс два пустых приглашения.",
+  "And afterward? Will you record what you find, or merely pronounce us guilty?": "А потом? Вы запишете, что найдёте, или просто объявите нас виновными?",
+  "And an avenger needs no automatic execution list. I have questions for that empty shell.": "И мстительнице не нужен список автоматических казней. У меня есть вопросы к этой пустой оболочке.",
+  "And our pay?": "А наша плата?",
+  "And the tea.": "И чай.",
+  "Angel Uniform": "Форма ангела",
+  "Ankle Blade: Whip Dance": "Клинок на лодыжке: Танец кнута",
+  "Annihilation Mark": "Метка уничтожения",
+  "Annihilation Mark:": "Метка уничтожения:",
+  "Annihilation Scythe": "Коса уничтожения",
+  "Another convoy has arrived. Keep the granary safe, and this fresh rice will reach everyone's bowls.": "Прибыл ещё один обоз. Берегите амбар, и этот свежий рис попадёт в миски каждому.",
+  "Answer Foreordained": "Предначертанный ответ",
+  "Any living Valkyrie also satisfies this personnel requirement.": "Любая живая валькирия также удовлетворяет это требование к персоналу.",
+  "Any properly armed wielder may use it. After Mary's hit, her next paid single-target sword attack against that target gains +8 accuracy this round, consumed on attempt.": "Любой должным образом вооружённый владелец может его использовать. После попадания Мэри её следующая оплаченная одноцелевая атака мечом по этой цели получает +8 к точности в этом раунде; расходуется при попытке.",
+  "Any properly armed wielder may use it. Rin gains +5 percentage points penetration and may consume Aun Breath.": "Любой должным образом вооружённый владелец может его использовать. Рин получает +5 процентных пунктов пробития и может расходовать Дыхание Аун.",
+  "Anyone may learn their techniques. The understanding between us and our old swords is something you will see on the battlefield.": "Любой может освоить их приёмы. Понимание между нами и нашими старыми мечами вы увидите на поле боя.",
+  "Anywhere will do. We will paint the next stroke when we get there.": "Подойдёт любое место. Следующий мазок нарисуем, когда доберёмся.",
+  "Apostle Transformation": "Превращение апостола",
+  "Applause gathers slowly, leaving room for those who listen quietly. Mia first asks whether the performers have strength for more.": "Аплодисменты собираются медленно, оставляя место тем, кто слушает тихо. Мия сначала спрашивает, есть ли у исполнителей силы на большее."
+ },
+ "ctx": {
+  "All allies recover 20 Fatigue.": [
+   "text"
+  ],
+  "All allies within 4 tiles of Morgan, including herself, deal 20% more direct attack damage for 2 complete normal turns each. Reapplication refreshes duration, without stacking.": [
+   "text"
+  ],
+  "All attacks ignore armor.": [
+   "Text"
+  ],
+  "All available Valkyries have already joined your company.": [],
+  "All combat resources, equipment, ammunition, skill uses, cooldowns, and turn state are preserved when control begins and ends.": [
+   "text"
+  ],
+  "All direct attacks gain +10% chance to hit.": [
+   "Text",
+   "text"
+  ],
+  "All direct attacks gain +15 chance to hit, including ripostes and attacks of opportunity.": [
+   "text"
+  ],
+  "All direct enemy attacks deal no Hitpoint or armor damage and apply no on-hit effects to this character, including multi-hit and area attacks. Being hit does not consume protection.": [
+   "text"
+  ],
+  "All direct melee attacks ignore defense granted by shields.": [
+   "text"
+  ],
+  "All enemies within 2 tiles additionally lose 60 Hitpoints; goblins lose 100. Allies are never harmed.": [
+   "Text",
+   "text"
+  ],
+  "All enemies within 2 tiles: +25 to hit, 130% weapon damage, 150% armor damage, +15 penetration points; on a surviving hit, deal 15 fixed Hitpoint damage. Ignores distance and shields; never harms allies.": [
+   "Text",
+   "text"
+  ],
+  "All entity summons for this normal turn have been used.": [],
+  "All five seals. May we finally see those blades?": [
+   "Text"
+  ],
+  "All five stages are complete. Olga has sworn to become the captain's faithful disciple.": [
+   "bondAllComplete"
+  ],
+  "All four returned to the campfire. Keep the Grail until ready; only one wish can be confirmed.": [
+   "Ending"
+  ],
+  "All foxfire uses Melee Skill and Resolve, avoiding dual accuracy investment. Free retreat requires a finisher kill; resource, marks and legal destinations remain necessary.": [
+   "Analysis"
+  ],
+  "All melee weapon attacks, counterattacks and attacks of opportunity ignore shield defense.": [
+   "Text",
+   "text"
+  ],
+  "All new enemies": [
+   "Label"
+  ],
+  "All ranged attacks deal 15% more damage.": [
+   "Text"
+  ],
+  "All regular damage dealt is reduced by 20%.": [
+   "text"
+  ],
+  "All required chapter companions must participate and survive the battle.": [
+   "battle"
+  ],
+  "All requirements met. Promotion is ready.": [
+   "researchReady"
+  ],
+  "All right, Master. Let's get the rescued people back to the tree, then gather what we need. We have Qingming back. We can finish the repair properly.": [
+   "Text"
+  ],
+  "All right, Master. The captain has the bell. We'll keep to the plan.": [
+   "Text"
+  ],
+  "All right. I'll take your advice this time.": [
+   "Text"
+  ],
+  "All right. This time I will listen.": [
+   "RevealOption"
+  ],
+  "All right. You sleep first tonight. I'll take the early watch.": [
+   "Text"
+  ],
+  "All roles": [
+   "all"
+  ],
+  "All seven attacks use Melee Skill, gain +30 chance to hit, ignore distance penalties and shield defense.": [
+   "text"
+  ],
+  "All six slots are full": [
+   "spiritsFull"
+  ],
+  "All three accounts share the same pauses. You record their timing on the map.": [
+   "Text"
+  ],
+  "All twenty-six spirits purified": [
+   "spiritsComplete"
+  ],
+  "Allied attacks against this target gain Kickback even when they miss.": [
+   "text"
+  ],
+  "Allied attacks build kickbacks; Cipher's weapon hits deal the extra HP damage. AP and teleport refreshes need her own kill, so accuracy and finishing access matter.": [
+   "Analysis"
+  ],
+  "Allied damage charges weapon-based follow-ups.": [
+   "Summary"
+  ],
+  "Allied direct attacks gain +15 chance to hit this target.": [
+   "text"
+  ],
+  "Allies inside gain bonus damage against Seed bearers equal to half the shared Resolve as a percentage, up to +10%.": [
+   "text"
+  ],
+  "Allies inside the aura recover": [
+   "text"
+  ],
+  "Ally protection": [
+   "protection"
+  ],
+  "Ally-triggered follow-ups and multi-hit armor removal.": [
+   "Summary"
+  ],
+  "Along the Old Waterway": [
+   "Name",
+   "Title"
+  ],
+  "Along the water channel we find three conduits beneath the moss. Restoring the old grounding stakes will discharge the ward into stone and buy the front rank a few steps.": [
+   "Text"
+  ],
+  "Already acquired; duplicates are not allowed": [],
+  "Already deployed this battle.": [
+   "text"
+  ],
+  "Already owned": [
+   "owned"
+  ],
+  "Already sent. Eat something. We leave in the morning.": [
+   "Text"
+  ],
+  "Already unleashed this battle.": [],
+  "Already used during Jinhsi's current turn; it becomes available when her next turn starts.": [
+   "text"
+  ],
+  "Already used in this battle.": [
+   "text"
+  ],
+  "Already used this battle, or Jeanne Alter has no melee weapon equipped.": [
+   "text"
+  ],
+  "Already used this battle.": [
+   "Text",
+   "text"
+  ],
+  "Already used this round.": [],
+  "Already used this turn.": [
+   "text"
+  ],
+  "Already used this turn. Killing Cipher's Old Patron refreshes it.": [
+   "Text",
+   "text"
+  ],
+  "Also applies Seam Stitch to adjacent enemies.": [
+   "Text",
+   "text"
+  ],
+  "Altar of Broken Banners": [],
+  "Alternate between Digital Ghost and Voyage Mech, weaving Syntony and Fusion into a voyage among the stars.": [
+   "Summary",
+   "TraitDescription"
+  ],
+  "Alucard Black Satin Ribbons": [
+   "Name"
+  ],
+  "Alucard Crimson Night Dress": [
+   "Name"
+  ],
+  "Ambushers hold a missing standard-bearer. She asks for your rescue plan and carries the roster herself.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Ambushers hold the road used by the wounded. Holding her scabbard across her hands, she asks for an order that will keep the route safe.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Ambushers threaten the patrol's retreat. She asks to lead the shield guard and turn fear into dependable cover.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Ammunition and charges initialize at the start of the next battle.": [],
+  "An Answer Kept for You": [
+   "Name"
+  ],
+  "An Answer from the Far Side": [],
+  "An Answer in Her Absence": [
+   "Name"
+  ],
+  "An Empty Letter with a Seal": [
+   "Title"
+  ],
+  "An Encore for You": [
+   "Name"
+  ],
+  "An Encore for the Silent City": [
+   "Name",
+   "Title"
+  ],
+  "An Encore has already been given this round.": [
+   "text"
+  ],
+  "An Exit for a Third Person": [
+   "Name",
+   "Title"
+  ],
+  "An Extra Cup of Tea": [
+   "Name"
+  ],
+  "An Oath in the Storm": [
+   "Name",
+   "Title"
+  ],
+  "An Oath with You: gain 1 more starting Mana and refund 1 Mana after Excalibur resolves.": [
+   "text"
+  ],
+  "An Order at No Charge": [
+   "Name",
+   "Title"
+  ],
+  "An able, visible Argente within 2 tiles takes 35% of remaining HP damage. Shared cap: 2 hostile actions per round and 35 HP per action.": [
+   "guard"
+  ],
+  "An acknowledgment from Fortress Three is tucked into the ledger. Its shrine keeps the church's sealed oaths. Kaguya may still hold a copy no one has amended.": [
+   "Text"
+  ],
+  "An adult master of the great axe, captured after a reckless advance, learns to govern her strength in the workshop and on the battlefield.": [
+   "BackgroundDescription"
+  ],
+  "An afterimage ready to nullify one direct attack.": [
+   "Description"
+  ],
+  "An amber contract core bound into an ancient staff. Every pulse is answered by the companions on the other side of the pact. Only the Summoner can equip it.": [
+   "Description"
+  ],
+  "An amber seal sits within a dark eclipse ring. It shields the mind that holds many contracts, without hiding the voices of its companions. Only the Summoner can equip it.": [
+   "Description"
+  ],
+  "An ancient armory occupied by barbarians still holds a layer of star-silver light as silk.": [],
+  "An ancient army holds the white oath steps. She asks to clear them and end an allegiance bound only to a city.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An ancient formation holds the ceremonial grounds. She asks to break it with you so the banner can symbolize a choice made by the living.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An ancient fragment gathers war-spirit echoes. Break the armored raiders’ line.": [
+   "Description"
+  ],
+  "An ancient legion reforms within the closed-loop echo, with a conqueror standing at its center. The objective remains highlighted until the company destroys it.": [],
+  "An armistice copy from a neutral abbey confirmed the date. Hermann’s diverted grain manifests explained why Grey Falcon had been reported destroyed.": [
+   "Text"
+  ],
+  "An armored force threatens the protected road. She offers her cleansing rites and commands entirely to your plan.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An armored raiding force approaches the rebuilding settlement. She asks to lead the assault without abandoning your formation for pride.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An armory camp hoards replacement hafts. She asks you to lead and promises not to break formation to strike first.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An armory camp holds the city's builders. She will use her armor-breaking training to bring them back.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An awakening transformation has already been used this battle.": [],
+  "An early healing defender and reserve granary with little gear investment.": [
+   "Summary"
+  ],
+  "An elven priestess held by the company preserves her convictions through healing and finds a new spiritual anchor during repeated rescues.": [
+   "BackgroundDescription"
+  ],
+  "An empty slot leaves Lily with fewer than eight active skills in battle.": [
+   "spiritsEmptyWarning"
+  ],
+  "An enemy from the Disaster Wheel. Strength was locked when the warning began.": [
+   "Description"
+  ],
+  "An enemy stronghold marked by a Valkyrie bounty. Elite defenders receive no reinforcements after acceptance.": [],
+  "An enforcer of the Time-Space Administration Bureau. She brings golden lightning and her device Bardiche to this battlefield, choosing to use her strength to protect others.": [
+   "BackgroundDescription"
+  ],
+  "An execution loop built around rapid redeployment. A cut-in sustains two turns of sword rain, while her first personal kill fully restores her and makes the active rain fall again.": [
+   "Description"
+  ],
+  "An expert swordswoman. Character abilities require her identity; equipping her blade does not confer it.": [
+   "TraitDescription"
+  ],
+  "An illusion clone is waiting on the battlefield without occupying its tile. Detonates when an enemy enters an adjacent tile, or at the caster's next normal turn start at the latest. Radius 1, up to 3 enemies. Placing another clone replaces the old one.": [
+   "text"
+  ],
+  "An immortal from another world. She grants power to a partner who must bear the consequences of their choices.": [
+   "BackgroundDescription"
+  ],
+  "An old Glamoth signal pulses in ruins guarded by ancient dead. The objective remains permanently highlighted until Liuying recovers the SAM Activation Core.": [],
+  "An old casket that answers Ye Shunguang. While sealed, its swordlight fights in her stead. The Yunki journey awakens Qingming within. One crooked repair has been carefully preserved.": [
+   "Description"
+  ],
+  "An old guard detachment is taking food from refugees. She insists on confronting the familiar insignia herself.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An old watch, a needle, and a wooden horse find their owners. Names become people again.": [
+   "Text"
+  ],
+  "An orbal archer of House Reinford who suppresses enemies with blazing arrows and sustains her companions with restorative blessings.": [
+   "BackgroundDescription",
+   "Description",
+   "Summary",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "An orbal bow that needs no physical arrows and can fire while engaged. Enables Alisa's innate arrow skills.": [
+   "Description"
+  ],
+  "An orc warlord has turned the shattered circular ruins into a bloody proving ground. The objective remains highlighted until the company destroys it.": [],
+  "An order that never allows its soldiers home has lost its claim to obedience.": [
+   "Text"
+  ],
+  "An otherworldly Alter Ego who turns ballet and steel blades into a single art. Cool and proud, she refuses to abandon a stage she has chosen. She slips through the battle line, weakens powerful enemies with Melt Virus, and ends her solo with Sarasvati Meltout.": [
+   "BackgroundDescription"
+  ],
+  "An oversized pink bow and white cape capture Hanasaka Warabi's agile and proud presence.": [
+   "Description"
+  ],
+  "An ukiyo-e painter in a red and black floral kimono.": [
+   "Description"
+  ],
+  "An undead host occupies the hall of old oaths. She asks to clear it and affirm the path she will guard.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "An unfamiliar frequency": [
+   "Name",
+   "Title"
+  ],
+  "An unsigned contract usually charges someone else. We inspect its conduits first.": [
+   "Text"
+  ],
+  "Ancient Chaser Crowns": [],
+  "Ancient Dead": [
+   "Label"
+  ],
+  "Ancient Legion": [
+   "Name"
+  ],
+  "Ancient Starfall": [
+   "Name"
+  ],
+  "Ancient Starfall Spear": [],
+  "Ancient Starfall has already been used this battle.": [],
+  "Ancient Tomb": [],
+  "Ancient War Spirit": [
+   "Name"
+  ],
+  "Ancient War-Spirit Weave": [],
+  "Ancient Yunki Tree": [
+   "Name"
+  ],
+  "Ancient dead guard an echo demanding the saint sacrifice herself alone once more; only those who share her banner can silence it.": [],
+  "Ancient dead guard the final oath chart, which shines only for those who pass together.": [],
+  "Ancient dead occupy the solar altar. She asks to perform the final purification and leave her former limits behind.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Ancient guardians maintain the stellar seal. Open the path to the final awakening together.": [
+   "Description"
+  ],
+  "Ancient undead guard the final pact ruins. Win this camp battle to complete the Neo awakening, with no other special requirements. The objective remains highlighted.": [
+   "Description"
+  ],
+  "And Mr. Weiss is auctioning the debts tomorrow evening. Our employer brought two blank invitations.": [
+   "Text"
+  ],
+  "And afterward? Will you record what you find, or merely pronounce us guilty?": [
+   "Text"
+  ],
+  "And an avenger needs no automatic execution list. I have questions for that empty shell.": [
+   "Text"
+  ],
+  "And our pay?": [
+   "Text"
+  ],
+  "And the tea.": [
+   "Text"
+  ],
+  "Angel Uniform": [
+   "Name",
+   "uniform_armor"
+  ],
+  "Ankle Blade: Whip Dance": [
+   "Name"
+  ],
+  "Annihilation Mark": [
+   "Name"
+  ],
+  "Annihilation Mark:": [
+   "text"
+  ],
+  "Annihilation Scythe": [
+   "Name"
+  ],
+  "Another convoy has arrived. Keep the granary safe, and this fresh rice will reach everyone's bowls.": [
+   "Text"
+  ],
+  "Answer Foreordained": [],
+  "Any living Valkyrie also satisfies this personnel requirement.": [],
+  "Any properly armed wielder may use it. After Mary's hit, her next paid single-target sword attack against that target gains +8 accuracy this round, consumed on attempt.": [
+   "kikakujo_mary_weapon"
+  ],
+  "Any properly armed wielder may use it. Rin gains +5 percentage points penetration and may consume Aun Breath.": [
+   "onigawara_rin_weapon"
+  ],
+  "Anyone may learn their techniques. The understanding between us and our old swords is something you will see on the battlefield.": [
+   "Text"
+  ],
+  "Anywhere will do. We will paint the next stroke when we get there.": [
+   "Text"
+  ],
+  "Apostle Transformation": [
+   "Name"
+  ],
+  "Applause gathers slowly, leaving room for those who listen quietly. Mia first asks whether the performers have strength for more.": [
+   "Text"
+  ]
+ }
+}
