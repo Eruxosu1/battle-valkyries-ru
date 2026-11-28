@@ -1,6 +1,6 @@
 {
  "chunk": "08b",
- "_comment": "Часть 2 из 4 куска chunk_08 (строки 214–427). Заполнить ru.",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
  "apply_to_keys": [
   "Analysis",
   "BackgroundDescription",
@@ -34,222 +34,805 @@
   "text"
  ],
  "entries": {
-  "Unmade beneath All Schemes to Know": "",
-  "Unopened Slot": "",
-  "Unrelenting Downpour": "",
-  "Unrevealed page": "",
-  "Unsaved draft": "",
-  "Unseeing Mind's Eye": "",
-  "Unsent Letter Den": "",
-  "Unsent Thanks": "",
-  "Unsent pages and glowing armor shards lie scattered around a beast-infested cave. The objective remains permanently highlighted until the company takes the challenge.": "",
-  "Unshaped Memory Keepsake": "",
-  "Unsupported Kanade equipment schema": "",
-  "Until her first personal kill, incoming Hitpoint and armor damage is reduced by 25%.": "",
-  "Updating formation…": "",
-  "Upgrade one": "",
-  "Usable once per battle. Once formally started, it consumes all Smile. Carnival attacks cannot trigger Audience Gifts.": "",
-  "Usable resin has set beside an old wound in the tree. It is enough to seal the cracks without harming the roots.": "",
-  "Use Pulse to build CC, Flame against groups, Frost to hinder movement and Elixir to save allies. Companion synthesis is a separate camp investment.": "",
-  "Use This Equipment": "",
-  "Use the bell to cleanse the recovered Qingming sword heart, check the return ward and complete the repair.": "",
-  "Use the captured watch schedule to inspect the culvert and drawbridge winch. Opening the rusted gate consumes 10 tools.": "",
-  "Use the first ration delivery for soup and submit 10 tools to repair the stove and stretchers.": "",
-  "Use the true register to confirm the evacuation and backup lamps, then hear all four decisions. Submit to receive the final growth rewards before approaching the Grail core.": "",
-  "Use this species’ bite or feather attack. Multihead attacks resolve in separate hits, stopping if either combatant dies.": "",
-  "Use your stash stock or recover the reserve at this site. Local supplies are reserved for this stage and do not enter the stash.": "",
-  "Uses Melee Skill and may attack enemies 1–10 tiles away.": "",
-  "Uses Melee Skill with +20 chance to hit, no distance penalty, and ignores shield defense.": "",
-  "Uses Melee Skill. The primary target gains +30 chance to hit; nearby targets gain +20. Ignores shield defense.": "",
-  "Uses independent alchemical combat skills. Synthesize companions through her personal details on the world map.": "",
-  "Uses left: %d → %d after casting": "",
-  "Uses remaining this battle:": "",
-  "Uses remaining:": "",
-  "Uses this battle": "",
-  "VALKYRIE DOSSIER": "",
-  "Valkyrie Bounty": "",
-  "Valkyrie Legends perk profile definition is unavailable:": "",
-  "Valkyrie Legends perk profile is incomplete:": "",
-  "Valkyrie Legends perk profile is unavailable:": "",
-  "Valkyrie Legends perk tree is unavailable:": "",
-  "Valkyrie Skin": "",
-  "Valkyrie Test Panel": "",
-  "Valkyrie Voice Volume (%)": "",
-  "Valkyrie progression": "",
-  "Valkyrie-A Banner in a Foreign Land": "",
-  "Valkyrie-I Am the Banner": "",
-  "Valkyries and special heroes are not ordinary brothers and cannot be inscribed here.": "",
-  "Valley of Giants": "",
-  "Vanguard Griffin": "",
-  "Vanilla champions: use normal champion and Named-equipment rules.": "",
-  "Venomfeather Hunter [T4]": "",
-  "Venomweb Woods": "",
-  "Verboten Champion": "",
-  "Verdict Slash": "",
-  "Verified missing-person register": "",
-  "Verify Fortress Two's appropriation receipt": "",
-  "Verify Prim's appropriation receipt and mark the granary and civilian evacuation route.": "",
-  "Verify the quartermaster's accounts and sluice plan, then repair the bridge mechanism. Claudia coordinates the defenses of Six and Seven.": "",
-  "Vial of First Light": "",
-  "Vial of Tenacious Life": "",
-  "Vial of the Fearless Oath": "",
-  "Vial of the Unending March": "",
-  "Victorious battles and gifts increase corruption. Every 20 points opens a personal event and camp challenge; the owner must participate and survive victory to unlock a stage. Maximum value does not skip unfinished challenges.": "",
-  "Victory Rush": "",
-  "Victory grants 3 rank I and 0 rank II quartz plus 10 dust. Allocate between the two quartz types before first entering battle.": "",
-  "Victory grants 3 rank I and 1 rank II quartz plus 20 dust. Allocate between the two quartz types before first entering battle.": "",
-  "Victory grants 4 rank I and 2 rank II quartz plus 35 dust. Allocate between the two quartz types before first entering battle.": "",
-  "Victory recorded; reward pending": "",
-  "Video unavailable; showing still image": "",
-  "View Full Effects": "",
-  "View Kill Record": "",
-  "View assessment": "",
-  "View details": "",
-  "View recipe & deficits": "",
-  "Vine Lash": "",
-  "Violet-black hair, a silver crescent crown and the dark queen’s ceremonial armor.": "",
-  "Visible rice paddies cover Shu's tile and its 6 neighbors and move with her. Allies in the field recover 6 + 4% of maximum health at their turn start and take 15% less attack damage. At Shu's turn start she additionally heals the lowest health-ratio ally at or below 50% in her field for 18 + 8% maximum health, including herself. Each heal occurs at most once per global round.": "",
-  "Visit An unfamiliar frequency, inspect the records, then submit this stage.": "",
-  "Visit Before the restart, inspect the records, then submit this stage.": "",
-  "Visit Memories of another world, inspect the records, then submit this stage.": "",
-  "Visit Seven circuits, inspect the records, then submit this stage.": "",
-  "Visit the Echo Ruins and give tonight some quiet.": "",
-  "Visit the abandoned waystation and trace the supply route from wagon tracks and duty records.": "",
-  "Visit the waystation; deliver a sack of grain and 10 medical supplies.": "",
-  "Volume of custom Valkyrie skill effects, independent of voice volume. Set to 0 to mute. Currently covers Saber, Silver Wolf and Jeanne.": "",
-  "Voyage Mech only. Add 5 base weapon damage per Fusion stack present at action start, up to 30, on the first damaging strike against each target per action. Armor and damage reduction apply. The ultimate and reactions do not trigger this.": "",
-  "Voyage Mech; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike a visible enemy and up to two adjacent enemies, all within 3 tiles, for 90% weapon damage and 2 Fusion each. A target damaged by the first strike that had Syntony before casting loses 1 Syntony and receives one independent 90% follow-up. Up to 3 Fusion per target including Voyage Together. No friendly fire.": "",
-  "Voyage Mech; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Project a thrust at one visible enemy within 3 tiles for 100% weapon damage and 1 Syntony, plus 1 Fusion from Voyage Together. Then return in place to Digital Ghost and gain 1 Resonance, even on a miss. Does not move Aemeath.": "",
-  "Voyage Together": "",
-  "Wait a moment. Does your hand hurt, or does this part bring something back?": "",
-  "Wait for movement to finish.": "",
-  "Wait for the current movement to finish.": "",
-  "Wait, Xiaoguang. Look at the mist under the wagon. The wind isn't moving it. Whoever's in there may already be affected.": "",
-  "Wait. Let me check you first.": "",
-  "Waiting for the Moon Bell": "",
-  "Wangsheng Ceremonial Coat": "",
-  "Wangsheng Thrust": "",
-  "War Banner of Law": "",
-  "War Maiden Lamos": "",
-  "War Spirit Combo": "",
-  "War against the Seven Shields: Part I": "",
-  "War against the Seven Shields: Part II": "",
-  "War-Spirit Star Clasps": "",
-  "War-Spirit Weave": "",
-  "War-soul Cerberus": "",
-  "Warabi Hanasaka": "",
-  "Warabi Hanasaka's signature blade. Grants an equipment technique, with additional resonance for its owner.": "",
-  "Warabi Hanasaka, one of the Supreme Five Swords, practices Taisha-ryu. Her swordsmanship combines footwork, defense and decisive attacks.": "",
-  "Warabi sheathes her blade beside the platform; even her bear quietly shares the celebration.": "",
-  "Warabi’s trial seal": "",
-  "Waraxe has already been used this round.": "",
-  "Warband Sword Marshal [T5]": "",
-  "Ward Tower": "",
-  "Wardog (any armor)": "",
-  "Wards, evacuation routes, spare lamps: all checked. No one offers herself as payment tonight.": "",
-  "Warhound (any armor)": "",
-  "Warmth in the Workshop": "",
-  "Warriors block a mountain pass under the guise of duels. Alicia chooses the company's formation over risking lives for personal fame.": "",
-  "Warriors hold the bridgehead, trapping fugitives on a narrow bank. She requests the front line and promises to trust the formation.": "",
-  "Warriors hold the bridgehead. She asks to weave her seal formation into your plan so every charm protects someone specific.": "",
-  "Watch my hand. Just as we rehearsed.": "",
-  "Watch the point of my blade. It may not return along the line you expect.": "",
-  "Watch the ranged units. Their front is solid, but they cannot cover both flanks.": "",
-  "Water Fan": "",
-  "Watering, dressings and visitors are recorded together. Those staying take the key and promise to tend the new shoots.": "",
-  "Waves on Paper": "",
-  "Waystation Smithy": "",
-  "We Are Both Going Back": "",
-  "We Are Trailblaze": "",
-  "We accept. When we hear the festival drums again, we shall return.": "",
-  "We are checking the water line. Your people still need to drink.": "",
-  "We are ready. Not to sing until we collapse, but to know someone will take the next phrase.": "",
-  "We can put a leafy plant here. Rest whenever you are tired; you need not wait for flowers.": "",
-  "We cannot afford to lose companions. We have learned steadiness.": "",
-  "We clear the fallen trees from the path and reserve ten medicine. Once the clan leaves, the gate holds only the guard and that heavy axe.": "",
-  "We cut the supply road. We can extinguish the lamps. How do we reach them?": "",
-  "We find the courier and verify the armistice. Getting everyone out requires facts, and a road they can use.": "",
-  "We go up first. Bring them food, and find out who is still waiting beneath that flag.": "",
-  "We have petitioned three times. Your gate stayed shut each time.": "",
-  "We inspect the side galleries and old furnace vents, stocking medicine and tools. The final battle must breach the outer court and inner guard before the original accounts burn.": "",
-  "We need the whole route. Blocking this end would leave the next mining shift at risk.": "",
-  "We only meant to pass through. What are you celebrating?": "",
-  "We secure the camp tonight. The ritual can wait.": "",
-  "We'll cover each other. While someone reaches the captives, we keep it occupied. The three lamps shield it from damage. Break them when you can; don't waste every strike on its body.": "",
-  "We'll move when everyone's ready. The soul array surrounds the altar and drives both the dead and the phantoms. Break it before taking the core. Don't reach for anything offered from the mist.": "",
-  "We're still here. As long as you don't send me against a castle tomorrow, I'm willing to try again.": "",
-  "Weapon attacks apply erosion over time.": "",
-  "Weapon attacks deal 15% more damage against enemies below half hitpoints.": "",
-  "Weapon attacks deal 20% more armor damage.": "",
-  "Weapon attacks ignore an additional 10 percentage points of armor, capped at 100%; for example, 30% becomes 40%.": "",
-  "Weapon hits add capped HP damage.": "",
-  "Weapon hits apply erosion and the area active is once per battle. Ongoing effects need time and susceptible enemies; appropriate ranged gear is essential.": "",
-  "Weapon hits build Moonlight and kills at full stacks return 4 AP. A free finisher aids chains, but armor and misses can break them; weapon quality matters.": "",
-  "Weapon hits root targets; erosion feeds area attacks. Transformation reduces HP to half, so protection and gear must precede the final heal.": "",
-  "Weapon roots and a powerful but risky transformation.": "",
-  "Weapon techniques do not grant character identity. Unequipping, breakage and disarm disable them; swapping does not reset cooldowns. Every attack rechecks life and target eligibility.": "",
-  "Weapon-based curse hunting with one area finisher.": "",
-  "Weapon-free attacks connect marked enemies.": "",
-  "Weapon-free blade skills start with excellent melee stats.": "",
-  "Weapon-free blades with limited evasion.": "",
-  "Weapon-free breath with a capped area echo.": "",
-  "Weapon-free foxfire uses only melee accuracy.": "",
-  "Weapon-free lances and repeatable area burst.": "",
-  "Weapon-free magic benefits from alternating ally attack types.": "",
-  "Weapon-free magic with defense and AP debuffs.": "",
-  "Weapon-free rewrites solve early accuracy problems.": "",
-  "Weapon-free souls and limited prayers support early fights.": "",
-  "Weapon-free talismans and defensive barriers.": "",
-  "Weapon-hit stacks sustain a stance cycle.": "",
-  "Wedding keepsake": "",
-  "Weiss falls in the cargo yard. His final offer to bribe the witnesses is trampled into mud. The deeds return to their owners; copies circulate among the buyers.": "",
-  "Weiss, Keeper of Contracts": "",
-  "Western Fencing Master": "",
-  "Western Merchant": "",
-  "Wet Ink Puppet": "",
-  "Wet fodder remains in the abandoned waystation. Three broken bolts lie in a corner, but the door was never forced. Its defenders withdrew in good order.": "",
-  "What about you, Master? You were awfully close when you stopped that last strike.": "",
-  "What can it do with the core?": "",
-  "What do you think, Xiaoguang?": "",
-  "What frightened you about that little phrase?": "",
-  "What happened to my cousin's soldiers?": "",
-  "What new answer will you bring next time?": "",
-  "What the Lady Left Unsaid": "",
-  "What to do next": "",
-  "When Aglaea attacks an enemy without Seam Stitch, she applies Seam Stitch. There is no target limit, and Seam Stitch is not removed by attacking it.": "",
-  "When Cipher attacks the Old Patron, each Kickback adds 15 fixed hitpoint damage that ignores armor. This does not consume Kickback.": "",
-  "When a player-roster unit actively hits the Live Guest, Sparkle sends one gift after that action fully resolves and gains Smile. Smile increases direct weapon attack damage for the roster and further empowers Sparkle's signature attacks.": "",
-  "When an allied character attacks the Old Patron, hit or miss, the Old Patron gains 1 Kickback, up to 3.": "",
-  "When an ally damages an enemy bearing a Seed of Skandha, strike every marked enemy in that network.": "",
-  "When an offensive spell deals HP or armor damage, surviving enemies lose 10 Melee Defense, Ranged Defense and Resolve for their next 2 normal turns. Reapplication refreshes duration without stacking.": "",
-  "When did you last receive supplies? Take your time. Keep your hands under the blanket.": "",
-  "When enabled, Valkyrie detail pages only select the guaranteed target. New Valkyries are recruited from the summon page's gacha pull button.": "",
-  "When hit by Hysilens, takes 20 extra fixed hitpoint damage. When hit by another ally, takes 10 extra fixed hitpoint damage.": "",
-  "When the Formless Nightmare falls, the mist finally clears. Yixuan rings the bell, and the people slumped against the wall begin to look up. You check every name on the list. This time, everyone is accounted for.": "",
-  "When the bearer returns, she greets him by name. Reliance on you becomes responsibility toward the whole company.": "",
-  "When the ceasefire sounds, she sits on an overturned army chest, her sword hand trembling. The quartermaster has fled by the rear gate. Empty sacks fill the pay cabinet.": "",
-  "When the false gate fades, Hu Tao relights the lamp pointing to camp. Together you use the ritual's remaining embers to restore her equipment. She has not forgotten home; now there are people here waiting for her too.": "",
-  "When the joke ends, Silver Wolf tightens her grip on the route sheet. Her timing nearly left Rutt behind the door.": "",
-  "When the line shifted right, you changed the accompaniment.": "",
-  "When the piece ends, the square rests in silence. Nobody hurries Noel or demands applause.": "",
-  "When we next visit, let us look at them together.": "",
-  "When we stop the pipe, the little scratching inside stops too.": "",
-  "When you changed opponents, I guessed the next cut wrong. A formation can change forms too.": "",
-  "When you set out tomorrow, remember to eat well.": "",
-  "Whenever a companion takes the next trailblazing step, Himeko's orbital fire follows.": "",
-  "Where the Furnace Belongs": "",
-  "Where the Wagon Tracks Lead": "",
-  "Where the White City Belongs": "",
-  "While armor remains, each adaptive strike targets the more armored part for 30% weapon damage, 250% armor damage, and 0% penetration.": "",
-  "While inside the domain, gain shared Resolve and deal more damage to Seed bearers. Leaving temporarily suspends the bonuses.": "",
-  "While inside the realm with an able caster: paid direct attack damage +20%, ordinary damage received -20%.": "",
-  "While wielding a one-handed melee weapon and a shield, your next active weapon attack costs %d less AP and %d less fatigue (minimum 1 AP and 0 fatigue). Each strike gains %d percentage points of weapon damage. Consumed even on a miss; expires at the end of this round.": "",
-  "Whip Dance: 3 AP, 10 Fatigue, range 1. One melee attack for 55–75 base damage, 100% armor damage and 35% armor penetration. Normal shield and accuracy rules apply. No cooldown.": "",
-  "White City Fall": "",
-  "White City account reconciliation": "",
-  "White Direwolf Rider": ""
+  "Unmade beneath All Schemes to Know": "Неразгаданный среди всех замыслов",
+  "Unopened Slot": "Неоткрытая ячейка",
+  "Unrelenting Downpour": "Неослабевающий ливень",
+  "Unrevealed page": "Нераскрытая страница",
+  "Unsaved draft": "Несохранённый черновик",
+  "Unseeing Mind's Eye": "Незрячее око разума",
+  "Unsent Letter Den": "Логово Неотправленного письма",
+  "Unsent Thanks": "Неотправленная благодарность",
+  "Unsent pages and glowing armor shards lie scattered around a beast-infested cave. The objective remains permanently highlighted until the company takes the challenge.": "Неотправленные страницы и светящиеся осколки брони разбросаны по пещере, кишащей зверями. Цель остаётся постоянно подсвеченной, пока отряд не примет испытание.",
+  "Unshaped Memory Keepsake": "Неоформленная памятная вещь",
+  "Unsupported Kanade equipment schema": "Неподдерживаемая схема снаряжения Канаде",
+  "Until her first personal kill, incoming Hitpoint and armor damage is reduced by 25%.": "До её первого личного убийства входящий урон здоровью и броне снижен на 25%.",
+  "Updating formation…": "Обновление построения…",
+  "Upgrade one": "Улучшить один",
+  "Usable once per battle. Once formally started, it consumes all Smile. Carnival attacks cannot trigger Audience Gifts.": "Можно использовать один раз за бой. После официального начала расходует всю Улыбку. Атаки карнавала не могут запускать Дары зрителей.",
+  "Usable resin has set beside an old wound in the tree. It is enough to seal the cracks without harming the roots.": "Пригодная смола застыла у старой раны на дереве. Её хватит, чтобы залепить трещины, не повредив корни.",
+  "Use Pulse to build CC, Flame against groups, Frost to hinder movement and Elixir to save allies. Companion synthesis is a separate camp investment.": "Используйте Импульс для накопления КК, Пламя против групп, Мороз для замедления движения и Эликсир для спасения союзников. Синтез спутников — отдельное вложение в лагерь.",
+  "Use This Equipment": "Использовать это снаряжение",
+  "Use the bell to cleanse the recovered Qingming sword heart, check the return ward and complete the repair.": "Используйте колокол, чтобы очистить найденное сердце меча Цинмин, проверьте возвратный оберег и завершите ремонт.",
+  "Use the captured watch schedule to inspect the culvert and drawbridge winch. Opening the rusted gate consumes 10 tools.": "Используйте захваченное расписание караулов, чтобы осмотреть водосток и лебёдку подъёмного моста. Открытие ржавых ворот расходует 10 инструментов.",
+  "Use the first ration delivery for soup and submit 10 tools to repair the stove and stretchers.": "Используйте первую партию пайков на суп и сдайте 10 инструментов для починки печи и носилок.",
+  "Use the true register to confirm the evacuation and backup lamps, then hear all four decisions. Submit to receive the final growth rewards before approaching the Grail core.": "Используйте подлинный реестр, чтобы подтвердить эвакуацию и запасные лампы, затем выслушайте все четыре решения. Сдайте, чтобы получить последние награды за рост перед приближением к ядру Грааля.",
+  "Use this species’ bite or feather attack. Multihead attacks resolve in separate hits, stopping if either combatant dies.": "Используйте укус или атаку пером этого вида. Атаки многоголовых существ разрешаются отдельными ударами и прекращаются, если один из бойцов погибает.",
+  "Use your stash stock or recover the reserve at this site. Local supplies are reserved for this stage and do not enter the stash.": "Используйте запас со склада или заберите резерв на этом месте. Местные припасы закреплены за этой стадией и не попадают на склад.",
+  "Uses Melee Skill and may attack enemies 1–10 tiles away.": "Использует ближний бой и может атаковать врагов на расстоянии 1–10 клеток.",
+  "Uses Melee Skill with +20 chance to hit, no distance penalty, and ignores shield defense.": "Использует ближний бой с +20 к шансу попадания, без штрафа за расстояние; игнорирует защиту щита.",
+  "Uses Melee Skill. The primary target gains +30 chance to hit; nearby targets gain +20. Ignores shield defense.": "Использует ближний бой. Основная цель получает +30 к шансу попадания; ближайшие цели получают +20. Игнорирует защиту щита.",
+  "Uses independent alchemical combat skills. Synthesize companions through her personal details on the world map.": "Использует независимые алхимические боевые навыки. Синтезируйте спутников через её личную страницу на карте мира.",
+  "Uses left: %d → %d after casting": "Осталось применений: %d → %d после применения",
+  "Uses remaining this battle:": "Осталось применений в этом бою:",
+  "Uses remaining:": "Осталось применений:",
+  "Uses this battle": "Применений за этот бой",
+  "VALKYRIE DOSSIER": "ДОСЬЕ ВАЛЬКИРИИ",
+  "Valkyrie Bounty": "Охота на Валькирию",
+  "Valkyrie Legends perk profile definition is unavailable:": "Определение профиля перков Legends для Валькирии недоступно:",
+  "Valkyrie Legends perk profile is incomplete:": "Профиль перков Legends для Валькирии неполон:",
+  "Valkyrie Legends perk profile is unavailable:": "Профиль перков Legends для Валькирии недоступен:",
+  "Valkyrie Legends perk tree is unavailable:": "Дерево перков Legends для Валькирии недоступно:",
+  "Valkyrie Skin": "Облик Валькирии",
+  "Valkyrie Test Panel": "Тестовая панель Валькирий",
+  "Valkyrie Voice Volume (%)": "Громкость голоса Валькирий (%)",
+  "Valkyrie progression": "Прогресс Валькирии",
+  "Valkyrie-A Banner in a Foreign Land": "Валькирия — знамя в чужой земле",
+  "Valkyrie-I Am the Banner": "Валькирия — я есть знамя",
+  "Valkyries and special heroes are not ordinary brothers and cannot be inscribed here.": "Валькирии и особые герои не являются обычными братьями, и надпись на них здесь наносить нельзя.",
+  "Valley of Giants": "Долина великанов",
+  "Vanguard Griffin": "Гриф-авангард",
+  "Vanilla champions: use normal champion and Named-equipment rules.": "Обычные чемпионы: действуют обычные правила чемпионов и именного снаряжения.",
+  "Venomfeather Hunter [T4]": "Ядопёрый охотник [T4]",
+  "Venomweb Woods": "Леса Ядопаутины",
+  "Verboten Champion": "Запретный чемпион",
+  "Verdict Slash": "Разрез приговора",
+  "Verified missing-person register": "Проверенный реестр пропавших",
+  "Verify Fortress Two's appropriation receipt": "Проверить расписку об ассигнованиях второй крепости",
+  "Verify Prim's appropriation receipt and mark the granary and civilian evacuation route.": "Проверьте расписку Прим об ассигнованиях и отметьте амбар и маршрут эвакуации гражданских.",
+  "Verify the quartermaster's accounts and sluice plan, then repair the bridge mechanism. Claudia coordinates the defenses of Six and Seven.": "Проверьте счета интенданта и план шлюза, затем починьте механизм моста. Клаудия координирует оборону шестой и седьмой крепостей.",
+  "Vial of First Light": "Флакон первого света",
+  "Vial of Tenacious Life": "Флакон цепкой жизни",
+  "Vial of the Fearless Oath": "Флакон бесстрашной клятвы",
+  "Vial of the Unending March": "Флакон бесконечного марша",
+  "Victorious battles and gifts increase corruption. Every 20 points opens a personal event and camp challenge; the owner must participate and survive victory to unlock a stage. Maximum value does not skip unfinished challenges.": "Победные бои и подарки повышают порчу. Каждые 20 очков открывают личное событие и испытание в лагере; владелица должна участвовать и пережить победу, чтобы открыть стадию. Максимальное значение не пропускает незавершённые испытания.",
+  "Victory Rush": "Рывок победы",
+  "Victory grants 3 rank I and 0 rank II quartz plus 10 dust. Allocate between the two quartz types before first entering battle.": "Победа даёт 3 кварца ранга I и 0 кварцев ранга II плюс 10 пыли. Распределите между двумя типами кварца до первого входа в бой.",
+  "Victory grants 3 rank I and 1 rank II quartz plus 20 dust. Allocate between the two quartz types before first entering battle.": "Победа даёт 3 кварца ранга I и 1 кварц ранга II плюс 20 пыли. Распределите между двумя типами кварца до первого входа в бой.",
+  "Victory grants 4 rank I and 2 rank II quartz plus 35 dust. Allocate between the two quartz types before first entering battle.": "Победа даёт 4 кварца ранга I и 2 кварца ранга II плюс 35 пыли. Распределите между двумя типами кварца до первого входа в бой.",
+  "Victory recorded; reward pending": "Победа записана; награда ожидается",
+  "Video unavailable; showing still image": "Видео недоступно; показано статичное изображение",
+  "View Full Effects": "Показать все эффекты",
+  "View Kill Record": "Показать запись убийств",
+  "View assessment": "Посмотреть оценку",
+  "View details": "Подробнее",
+  "View recipe & deficits": "Показать рецепт и недостачи",
+  "Vine Lash": "Удар лозой",
+  "Violet-black hair, a silver crescent crown and the dark queen’s ceremonial armor.": "Фиолетово-чёрные волосы, серебряная корона-полумесяц и церемониальные доспехи тёмной королевы.",
+  "Visible rice paddies cover Shu's tile and its 6 neighbors and move with her. Allies in the field recover 6 + 4% of maximum health at their turn start and take 15% less attack damage. At Shu's turn start she additionally heals the lowest health-ratio ally at or below 50% in her field for 18 + 8% maximum health, including herself. Each heal occurs at most once per global round.": "Видимые рисовые поля покрывают клетку Шу и 6 соседних и перемещаются вместе с ней. Союзники на поле в начале своего хода восстанавливают 6 + 4% максимального здоровья и получают на 15% меньше урона от атак. В начале хода Шу она дополнительно лечит союзника с наименьшей долей здоровья, не выше 50%, на её поле на 18 + 8% максимального здоровья, включая себя. Каждое лечение происходит не чаще раза за общий раунд.",
+  "Visit An unfamiliar frequency, inspect the records, then submit this stage.": "Посетите Незнакомую частоту, изучите записи, затем сдайте эту стадию.",
+  "Visit Before the restart, inspect the records, then submit this stage.": "Посетите Перед перезапуском, изучите записи, затем сдайте эту стадию.",
+  "Visit Memories of another world, inspect the records, then submit this stage.": "Посетите Воспоминания другого мира, изучите записи, затем сдайте эту стадию.",
+  "Visit Seven circuits, inspect the records, then submit this stage.": "Посетите Семь контуров, изучите записи, затем сдайте эту стадию.",
+  "Visit the Echo Ruins and give tonight some quiet.": "Посетите Руины эха и подарите этой ночи немного тишины.",
+  "Visit the abandoned waystation and trace the supply route from wagon tracks and duty records.": "Посетите заброшенную станцию и проследите маршрут снабжения по следам повозок и журналам дежурств.",
+  "Visit the waystation; deliver a sack of grain and 10 medical supplies.": "Посетите станцию; доставьте мешок зерна и 10 медикаментов.",
+  "Volume of custom Valkyrie skill effects, independent of voice volume. Set to 0 to mute. Currently covers Saber, Silver Wolf and Jeanne.": "Громкость эффектов особых навыков Валькирий, независимо от громкости голоса. Установите 0, чтобы отключить. Сейчас охватывает Сэйбер, Серебряного волка и Жанну.",
+  "Voyage Mech only. Add 5 base weapon damage per Fusion stack present at action start, up to 30, on the first damaging strike against each target per action. Armor and damage reduction apply. The ultimate and reactions do not trigger this.": "Только Мех-вояжа. Добавляет 5 базового урона оружия за каждый стак Слияния на начало действия, до 30, при первом наносящем урон ударе по каждой цели за действие. Броня и снижение урона действуют. Ульта и реакции этого не запускают.",
+  "Voyage Mech; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike a visible enemy and up to two adjacent enemies, all within 3 tiles, for 90% weapon damage and 2 Fusion each. A target damaged by the first strike that had Syntony before casting loses 1 Syntony and receives one independent 90% follow-up. Up to 3 Fusion per target including Voyage Together. No friendly fire.": "Мех-вояжа; оружие ближнего боя; 6 ОД, 18 усталости, 1 синхронизация. Удар по видимому врагу и до двух соседних врагов, все в пределах 3 клеток, на 90% урона оружия и 2 слияния каждому. Цель, получившая урон от первого удара и имевшая Синтонию до применения, теряет 1 Синтонию и получает одно независимое добивание на 90%. До 3 слияния на цель, включая Совместный вояж. Огня по своим нет.",
+  "Voyage Mech; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Project a thrust at one visible enemy within 3 tiles for 100% weapon damage and 1 Syntony, plus 1 Fusion from Voyage Together. Then return in place to Digital Ghost and gain 1 Resonance, even on a miss. Does not move Aemeath.": "Мех-вояжа; оружие ближнего боя; 6 ОД, 18 усталости, 2 синхронизации. Направляет выпад в одного видимого врага в пределах 3 клеток на 100% урона оружия и 1 Синтонию, плюс 1 слияние от Совместного вояжа. Затем на месте возвращается в Цифрового призрака и получает 1 резонанс, даже при промахе. Эмит не перемещается.",
+  "Voyage Together": "Совместный вояж",
+  "Wait a moment. Does your hand hurt, or does this part bring something back?": "Подожди минуту. У тебя болит рука, или эта часть что-то возвращает?",
+  "Wait for movement to finish.": "Дождитесь окончания движения.",
+  "Wait for the current movement to finish.": "Дождитесь окончания текущего движения.",
+  "Wait, Xiaoguang. Look at the mist under the wagon. The wind isn't moving it. Whoever's in there may already be affected.": "Подожди, Сяогуан. Посмотри на туман под повозкой. Ветер его не двигает. Тот, кто внутри, может быть уже поражён.",
+  "Wait. Let me check you first.": "Подожди. Сначала осмотрю тебя.",
+  "Waiting for the Moon Bell": "В ожидании Лунного колокола",
+  "Wangsheng Ceremonial Coat": "Церемониальное пальто Ванша",
+  "Wangsheng Thrust": "Выпад Ванша",
+  "War Banner of Law": "Боевое знамя закона",
+  "War Maiden Lamos": "Дева войны Ламос",
+  "War Spirit Combo": "Комбо духа войны",
+  "War against the Seven Shields: Part I": "Война против Семи Щитов: часть I",
+  "War against the Seven Shields: Part II": "Война против Семи Щитов: часть II",
+  "War-Spirit Star Clasps": "Звёздные застёжки духа войны",
+  "War-Spirit Weave": "Плетение духа войны",
+  "War-soul Cerberus": "Душа войны Цербер",
+  "Warabi Hanasaka": "Вараби Ханасака",
+  "Warabi Hanasaka's signature blade. Grants an equipment technique, with additional resonance for its owner.": "Фирменный клинок Вараби Ханасаки. Даёт технику снаряжения с дополнительным резонансом для владелицы.",
+  "Warabi Hanasaka, one of the Supreme Five Swords, practices Taisha-ryu. Her swordsmanship combines footwork, defense and decisive attacks.": "Вараби Ханасака, одна из Пяти высших мечей, практикует Тайся-рю. Её фехтование сочетает работу ног, защиту и решающие атаки.",
+  "Warabi sheathes her blade beside the platform; even her bear quietly shares the celebration.": "Вараби вкладывает клинок в ножны у платформы; даже её медведь тихо делит торжество.",
+  "Warabi’s trial seal": "Печать испытания Вараби",
+  "Waraxe has already been used this round.": "Боевой топор уже использован в этом раунде.",
+  "Warband Sword Marshal [T5]": "Маршал меча отряда [T5]",
+  "Ward Tower": "Башня оберега",
+  "Wardog (any armor)": "Сторожевой пёс (любая броня)",
+  "Wards, evacuation routes, spare lamps: all checked. No one offers herself as payment tonight.": "Обереги, пути эвакуации, запасные лампы: всё проверено. Сегодня ночью никто не предлагает себя в уплату.",
+  "Warhound (any armor)": "Гончая (любая броня)",
+  "Warmth in the Workshop": "Тепло в мастерской",
+  "Warriors block a mountain pass under the guise of duels. Alicia chooses the company's formation over risking lives for personal fame.": "Воины перекрывают горный перевал под видом поединков. Алисия выбирает строй отряда вместо риска жизнями ради личной славы.",
+  "Warriors hold the bridgehead, trapping fugitives on a narrow bank. She requests the front line and promises to trust the formation.": "Воины удерживают плацдарм, прижав беглецов на узком берегу. Она просит передовую и обещает довериться строю.",
+  "Warriors hold the bridgehead. She asks to weave her seal formation into your plan so every charm protects someone specific.": "Воины удерживают плацдарм. Она просит вплести её печатный строй в ваш план, чтобы каждый оберег защищал кого-то определённого.",
+  "Watch my hand. Just as we rehearsed.": "Следи за моей рукой. Точно как на репетиции.",
+  "Watch the point of my blade. It may not return along the line you expect.": "Следи за остриём моего клинка. Он может вернуться не по той линии, которой ты ждёшь.",
+  "Watch the ranged units. Their front is solid, but they cannot cover both flanks.": "Следите за стрелками. Их фронт плотный, но оба фланга они прикрыть не могут.",
+  "Water Fan": "Водяной веер",
+  "Watering, dressings and visitors are recorded together. Those staying take the key and promise to tend the new shoots.": "Полив, перевязки и посетители записаны вместе. Остающиеся берут ключ и обещают ухаживать за новыми ростками.",
+  "Waves on Paper": "Волны на бумаге",
+  "Waystation Smithy": "Кузница станции",
+  "We Are Both Going Back": "Мы обе возвращаемся",
+  "We Are Trailblaze": "Мы — Первопроходцы",
+  "We accept. When we hear the festival drums again, we shall return.": "Мы согласны. Когда снова услышим праздничные барабаны, вернёмся.",
+  "We are checking the water line. Your people still need to drink.": "Мы проверяем линию воды. Вашим людям ещё нужно пить.",
+  "We are ready. Not to sing until we collapse, but to know someone will take the next phrase.": "Мы готовы. Не петь до изнеможения, а знать, что кто-то подхватит следующую фразу.",
+  "We can put a leafy plant here. Rest whenever you are tired; you need not wait for flowers.": "Сюда можно поставить лиственное растение. Отдыхай, когда устанешь; ждать цветов не нужно.",
+  "We cannot afford to lose companions. We have learned steadiness.": "Мы не можем позволить себе терять товарищей. Мы научились устойчивости.",
+  "We clear the fallen trees from the path and reserve ten medicine. Once the clan leaves, the gate holds only the guard and that heavy axe.": "Мы расчищаем тропу от упавших деревьев и откладываем десять лекарств. Когда клан уйдёт, у ворот останутся лишь страж и этот тяжёлый топор.",
+  "We cut the supply road. We can extinguish the lamps. How do we reach them?": "Мы перерезали дорогу снабжения. Лампы можно погасить. Как до них добраться?",
+  "We find the courier and verify the armistice. Getting everyone out requires facts, and a road they can use.": "Мы находим гонца и проверяем перемирие. Чтобы вывести всех, нужны факты и дорога, по которой они смогут пройти.",
+  "We go up first. Bring them food, and find out who is still waiting beneath that flag.": "Мы поднимаемся первыми. Принесите им еды и узнайте, кто всё ещё ждёт под тем флагом.",
+  "We have petitioned three times. Your gate stayed shut each time.": "Мы трижды подавали прошение. Ваши ворота каждый раз оставались закрытыми.",
+  "We inspect the side galleries and old furnace vents, stocking medicine and tools. The final battle must breach the outer court and inner guard before the original accounts burn.": "Мы осматриваем боковые галереи и старые вентиляционные ходы печей, пополняя лекарства и инструменты. Последний бой должен прорвать внешний двор и внутреннюю стражу, пока не сгорели подлинные счета.",
+  "We need the whole route. Blocking this end would leave the next mining shift at risk.": "Нам нужен весь маршрут. Если перекрыть этот конец, следующая смена шахтёров окажется под угрозой.",
+  "We only meant to pass through. What are you celebrating?": "Мы лишь хотели пройти мимо. Что вы празднуете?",
+  "We secure the camp tonight. The ritual can wait.": "Сегодня ночью мы охраняем лагерь. Ритуал подождёт.",
+  "We'll cover each other. While someone reaches the captives, we keep it occupied. The three lamps shield it from damage. Break them when you can; don't waste every strike on its body.": "Мы прикроем друг друга. Пока кто-то добирается до пленников, мы держим его занятым. Три лампы защищают его от урона. Разбивайте их, когда можете; не тратьте каждый удар на его тело.",
+  "We'll move when everyone's ready. The soul array surrounds the altar and drives both the dead and the phantoms. Break it before taking the core. Don't reach for anything offered from the mist.": "Двинемся, когда все будут готовы. Массив душ окружает алтарь и движет и мёртвыми, и призраками. Разбейте его, прежде чем брать ядро. Не тянитесь ни к чему, что предлагает туман.",
+  "We're still here. As long as you don't send me against a castle tomorrow, I'm willing to try again.": "Мы всё ещё здесь. Пока ты не пошлёшь меня завтра на замок, я готова попробовать снова.",
+  "Weapon attacks apply erosion over time.": "Атаки оружием накладывают эрозию со временем.",
+  "Weapon attacks deal 15% more damage against enemies below half hitpoints.": "Атаки оружием наносят на 15% больше урона врагам со здоровьем ниже половины.",
+  "Weapon attacks deal 20% more armor damage.": "Атаки оружием наносят на 20% больше урона броне.",
+  "Weapon attacks ignore an additional 10 percentage points of armor, capped at 100%; for example, 30% becomes 40%.": "Атаки оружием игнорируют дополнительные 10 процентных пунктов брони, максимум 100%; например, 30% становится 40%.",
+  "Weapon hits add capped HP damage.": "Попадания оружием добавляют ограниченный урон здоровью.",
+  "Weapon hits apply erosion and the area active is once per battle. Ongoing effects need time and susceptible enemies; appropriate ranged gear is essential.": "Попадания оружием накладывают эрозию, а активный навык по области применяется раз за бой. Длящимся эффектам нужно время и уязвимые враги; подходящее дальнобойное снаряжение необходимо.",
+  "Weapon hits build Moonlight and kills at full stacks return 4 AP. A free finisher aids chains, but armor and misses can break them; weapon quality matters.": "Попадания оружием копят Лунный свет, а убийства при полных стаках возвращают 4 ОД. Бесплатное добивание помогает цепочкам, но броня и промахи могут их прервать; качество оружия важно.",
+  "Weapon hits root targets; erosion feeds area attacks. Transformation reduces HP to half, so protection and gear must precede the final heal.": "Попадания оружием закрепляют цели; эрозия питает атаки по области. Превращение снижает здоровье вдвое, поэтому защита и снаряжение должны быть готовы до финального лечения.",
+  "Weapon roots and a powerful but risky transformation.": "Закрепление оружием и мощное, но рискованное превращение.",
+  "Weapon techniques do not grant character identity. Unequipping, breakage and disarm disable them; swapping does not reset cooldowns. Every attack rechecks life and target eligibility.": "Оружейные приёмы не дают персонажу личность. Снятие, поломка и разоружение их отключают; смена оружия не сбрасывает перезарядки. Каждая атака заново проверяет жизнь и допустимость цели.",
+  "Weapon-based curse hunting with one area finisher.": "Охота на проклятия оружием с одним завершающим ударом по области.",
+  "Weapon-free attacks connect marked enemies.": "Атаки без оружия связывают отмеченных врагов.",
+  "Weapon-free blade skills start with excellent melee stats.": "Клинковые навыки без оружия стартуют с отличными характеристиками ближнего боя.",
+  "Weapon-free blades with limited evasion.": "Клинки без оружия с ограниченным уклонением.",
+  "Weapon-free breath with a capped area echo.": "Дыхание без оружия с ограниченным эхом по области.",
+  "Weapon-free foxfire uses only melee accuracy.": "Лисий огонь без оружия использует только точность ближнего боя.",
+  "Weapon-free lances and repeatable area burst.": "Копья без оружия и повторяемый взрыв по области.",
+  "Weapon-free magic benefits from alternating ally attack types.": "Магия без оружия выигрывает от чередования типов атак союзников.",
+  "Weapon-free magic with defense and AP debuffs.": "Магия без оружия с ослаблением защиты и ОД.",
+  "Weapon-free rewrites solve early accuracy problems.": "Переписывания без оружия решают ранние проблемы с точностью.",
+  "Weapon-free souls and limited prayers support early fights.": "Души без оружия и ограниченные молитвы помогают в ранних боях.",
+  "Weapon-free talismans and defensive barriers.": "Талисманы без оружия и защитные барьеры.",
+  "Weapon-hit stacks sustain a stance cycle.": "Стаки попаданий оружием поддерживают цикл стоек.",
+  "Wedding keepsake": "Свадебная памятная вещь",
+  "Weiss falls in the cargo yard. His final offer to bribe the witnesses is trampled into mud. The deeds return to their owners; copies circulate among the buyers.": "Вайс падает во дворе грузов. Его последнее предложение подкупить свидетелей втоптано в грязь. Документы возвращаются владельцам; копии ходят среди покупателей.",
+  "Weiss, Keeper of Contracts": "Вайс, хранитель контрактов",
+  "Western Fencing Master": "Западный мастер фехтования",
+  "Western Merchant": "Западный купец",
+  "Wet Ink Puppet": "Кукла из мокрых чернил",
+  "Wet fodder remains in the abandoned waystation. Three broken bolts lie in a corner, but the door was never forced. Its defenders withdrew in good order.": "В заброшенной станции осталась мокрая солома. В углу лежат три сломанных засова, но дверь никто не выламывал. Её защитники ушли в полном порядке.",
+  "What about you, Master? You were awfully close when you stopped that last strike.": "А ты, Мастер? Ты был очень близко, когда остановил тот последний удар.",
+  "What can it do with the core?": "Что оно может сделать с ядром?",
+  "What do you think, Xiaoguang?": "Что думаешь, Сяогуан?",
+  "What frightened you about that little phrase?": "Что тебя испугало в этой короткой фразе?",
+  "What happened to my cousin's soldiers?": "Что случилось с солдатами моего кузена?",
+  "What new answer will you bring next time?": "Какой новый ответ ты принесёшь в следующий раз?",
+  "What the Lady Left Unsaid": "Что леди оставила несказанным",
+  "What to do next": "Что делать дальше",
+  "When Aglaea attacks an enemy without Seam Stitch, she applies Seam Stitch. There is no target limit, and Seam Stitch is not removed by attacking it.": "Когда Аглая атакует врага без Стежка шва, она накладывает Стежок шва. Предела целей нет, и Стежок шва не снимается атакой по нему.",
+  "When Cipher attacks the Old Patron, each Kickback adds 15 fixed hitpoint damage that ignores armor. This does not consume Kickback.": "Когда Шифр атакует Старого покровителя, каждый Откат добавляет 15 фиксированного урона здоровью, игнорирующего броню. Откат при этом не расходуется.",
+  "When a player-roster unit actively hits the Live Guest, Sparkle sends one gift after that action fully resolves and gains Smile. Smile increases direct weapon attack damage for the roster and further empowers Sparkle's signature attacks.": "Когда юнит из состава игрока активно попадает по Живому гостю, Искра отправляет один подарок после полного разрешения этого действия и получает Улыбку. Улыбка повышает прямой урон оружием для состава и дополнительно усиливает фирменные атаки Искры.",
+  "When an allied character attacks the Old Patron, hit or miss, the Old Patron gains 1 Kickback, up to 3.": "Когда союзный персонаж атакует Старого покровителя, попал или промахнулся, Старый покровитель получает 1 Откат, максимум 3.",
+  "When an ally damages an enemy bearing a Seed of Skandha, strike every marked enemy in that network.": "Когда союзник наносит урон врагу с Семенем скандх, бейте всех отмеченных врагов в этой сети.",
+  "When an offensive spell deals HP or armor damage, surviving enemies lose 10 Melee Defense, Ranged Defense and Resolve for their next 2 normal turns. Reapplication refreshes duration without stacking.": "Когда атакующее заклинание наносит урон здоровью или броне, выжившие враги теряют 10 защиты от ближнего боя, защиты от дальнего боя и решимости на свои следующие 2 обычных хода. Повторное наложение обновляет длительность без суммирования.",
+  "When did you last receive supplies? Take your time. Keep your hands under the blanket.": "Когда ты в последний раз получал припасы? Не спеши. Держи руки под одеялом.",
+  "When enabled, Valkyrie detail pages only select the guaranteed target. New Valkyries are recruited from the summon page's gacha pull button.": "Если включено, страницы подробностей Валькирий выбирают только гарантированную цель. Новые Валькирии нанимаются кнопкой гача-призыва на странице призыва.",
+  "When hit by Hysilens, takes 20 extra fixed hitpoint damage. When hit by another ally, takes 10 extra fixed hitpoint damage.": "При попадании Хисилинс получает 20 дополнительного фиксированного урона здоровью. При попадании другого союзника получает 10 дополнительного фиксированного урона здоровью.",
+  "When the Formless Nightmare falls, the mist finally clears. Yixuan rings the bell, and the people slumped against the wall begin to look up. You check every name on the list. This time, everyone is accounted for.": "Когда Бесформенный кошмар падает, туман наконец рассеивается. Ицюань звонит в колокол, и люди, осевшие у стены, начинают поднимать глаза. Вы проверяете каждое имя в списке. На этот раз все учтены.",
+  "When the bearer returns, she greets him by name. Reliance on you becomes responsibility toward the whole company.": "Когда владелец возвращается, она приветствует его по имени. Опора на вас становится ответственностью перед всем отрядом.",
+  "When the ceasefire sounds, she sits on an overturned army chest, her sword hand trembling. The quartermaster has fled by the rear gate. Empty sacks fill the pay cabinet.": "Когда звучит сигнал перемирия, она садится на перевёрнутый армейский сундук, рука с мечом дрожит. Интендант сбежал через задние ворота. Пустые мешки наполняют кассовый шкаф.",
+  "When the false gate fades, Hu Tao relights the lamp pointing to camp. Together you use the ritual's remaining embers to restore her equipment. She has not forgotten home; now there are people here waiting for her too.": "Когда ложные ворота гаснут, Ху Тао вновь зажигает лампу, указывающую путь к лагерю. Вместе вы используете оставшиеся угли ритуала, чтобы восстановить её снаряжение. Она не забыла дом; теперь и здесь есть люди, что ждут её.",
+  "When the joke ends, Silver Wolf tightens her grip on the route sheet. Her timing nearly left Rutt behind the door.": "Когда шутка заканчивается, Серебряный волк сильнее сжимает лист маршрута. Её тайминг едва не оставил Рутта за дверью.",
+  "When the line shifted right, you changed the accompaniment.": "Когда линия сместилась вправо, ты изменил аккомпанемент.",
+  "When the piece ends, the square rests in silence. Nobody hurries Noel or demands applause.": "Когда пьеса заканчивается, площадь замирает в тишине. Никто не торопит Ноэль и не требует аплодисментов.",
+  "When we next visit, let us look at them together.": "Когда мы навестим их в следующий раз, давай посмотрим на них вместе.",
+  "When we stop the pipe, the little scratching inside stops too.": "Когда мы остановим трубу, маленький скрежет внутри тоже прекратится.",
+  "When you changed opponents, I guessed the next cut wrong. A formation can change forms too.": "Когда ты сменил противника, я неверно угадала следующий удар. Строй тоже может менять формы.",
+  "When you set out tomorrow, remember to eat well.": "Когда отправишься завтра, не забудь хорошо поесть.",
+  "Whenever a companion takes the next trailblazing step, Himeko's orbital fire follows.": "Всякий раз, когда спутник делает следующий шаг первопроходца, следует орбитальный огонь Химэко.",
+  "Where the Furnace Belongs": "Где место печи",
+  "Where the Wagon Tracks Lead": "Куда ведут следы повозок",
+  "Where the White City Belongs": "Где место Белого города",
+  "While armor remains, each adaptive strike targets the more armored part for 30% weapon damage, 250% armor damage, and 0% penetration.": "Пока броня остаётся, каждый адаптивный удар бьёт по более бронированной части, нанося 30% урона оружия, 250% урона броне и 0% пробития.",
+  "While inside the domain, gain shared Resolve and deal more damage to Seed bearers. Leaving temporarily suspends the bonuses.": "Находясь в области, получайте общую решимость и наносите больше урона носителям Семени. Выход временно приостанавливает бонусы.",
+  "While inside the realm with an able caster: paid direct attack damage +20%, ordinary damage received -20%.": "Пока в сфере находится дееспособный заклинатель: урон оплаченных прямых атак +20%, получаемый обычный урон -20%.",
+  "While wielding a one-handed melee weapon and a shield, your next active weapon attack costs %d less AP and %d less fatigue (minimum 1 AP and 0 fatigue). Each strike gains %d percentage points of weapon damage. Consumed even on a miss; expires at the end of this round.": "При экипированном одноручном оружии ближнего боя и щите ваша следующая активная атака оружием стоит на %d ОД меньше и на %d усталости меньше (минимум 1 ОД и 0 усталости). Каждый удар получает %d процентных пунктов урона оружия. Расходуется даже при промахе; заканчивается в конце этого раунда.",
+  "Whip Dance: 3 AP, 10 Fatigue, range 1. One melee attack for 55–75 base damage, 100% armor damage and 35% armor penetration. Normal shield and accuracy rules apply. No cooldown.": "Танец кнута: 3 ОД, 10 усталости, дальность 1. Одна атака ближнего боя на 55–75 базового урона, 100% урона броне и 35% пробития брони. Действуют обычные правила щита и точности. Без перезарядки.",
+  "White City Fall": "Падение Белого города",
+  "White City account reconciliation": "Сверка счетов Белого города",
+  "White Direwolf Rider": "Всадник белого лютоволка"
  },
  "ctx": {
+  "Throwing penetration plus a separate melee entry.": [
+   "Summary"
+  ],
+  "Thrown weapon attacks gain 25 percentage points of armor penetration. This stacks with Duelist.": [
+   "Text",
+   "text"
+  ],
+  "Thrown weapons, martial arts, and weightless footwork flow together, letting her change between ranged and close combat at a moment's notice.": [
+   "TraitDescription"
+  ],
+  "Thrust with Gungnir at range 1–2, with +20 accuracy. 3 AP, 12 fatigue. The first normal use each global round bypasses the hit roll and respects attack immunity. Re-equipping, transfer and extra turns do not refresh it.": [
+   "Description"
+  ],
+  "Thunder Doppelganger Step": [
+   "Name"
+  ],
+  "Thunder Flash": [
+   "thunder_flash"
+  ],
+  "Thunder Parry": [
+   "parry",
+   "thunder_parry"
+  ],
+  "Thunder Rescue": [
+   "thunder_rescue"
+  ],
+  "Thunder Swordsmanship": [
+   "Name"
+  ],
+  "Thunder for This Place": [
+   "Name",
+   "Title"
+  ],
+  "Thunderhunt uses Melee Skill, gains +20 chance to hit, deals 60% weapon damage and 100% armor damage.": [
+   "text"
+  ],
+  "Thunderous Wheel": [
+   "thunder_round"
+  ],
+  "Tidal Erosion reduces both defenses by 10, increases damage received by 15%, and deals 5 fixed hitpoint damage at turn end.": [
+   "Text",
+   "text"
+  ],
+  "Tide Beyond the Tent": [
+   "Title"
+  ],
+  "Tide-Oath Guard": [
+   "Name"
+  ],
+  "Tier upgrade": [
+   "upgrade"
+  ],
+  "Tiger Roar and Nen Wave can restore %d more Nen through active hits this normal turn.": [],
+  "Tiles voluntarily moved this turn:": [],
+  "Tilixibiesi Skin": [
+   "Name"
+  ],
+  "Tilixibiesi carries a blue coordinate book said to map the shore between life and the far bank. On the battlefield she reads those sacred coordinates aloud, folding distance itself to place ally or enemy exactly where fate opens.": [
+   "BackgroundDescription"
+  ],
+  "Tilixibiesi locks on to any living combatant, then folds the battlefield to move that target to any legal empty tile.": [
+   "Description"
+  ],
+  "Tilixibiesi marks the battlefield with underworld coordinates, acting before the line can settle.": [
+   "Description"
+  ],
+  "Tilixibiesi's Underworld Coordinates grant Initiative +40.": [
+   "TraitDescription"
+  ],
+  "Time Delay": [
+   "slow"
+  ],
+  "Time Stopped": [
+   "stop"
+  ],
+  "Timesand II": [
+   "Name"
+  ],
+  "Tiny Lobelia": [
+   "Name"
+  ],
+  "Tio construction failed": [],
+  "Tio lays seven crystals on the table. Threads of light awaken inside the metal frame.": [
+   "Text"
+  ],
+  "Tio skill initialization pending": [],
+  "Tio starter equipment pending": [],
+  "Tio’s prototype staff. Fires short-range orbal pulses without ammunition.": [
+   "Description"
+  ],
+  "To Where Light Shines": [
+   "Name"
+  ],
+  "Today it belongs to whoever can stop the fighting. The terms for what comes next go in the surrender.": [
+   "Text"
+  ],
+  "Togawa Sakiko only. The first successful tone switch each battle costs 1 less AP. Fatigue, once-per-round switching and Fever rules are unchanged. Cost previews do not consume it; rebuilding skills does not reset it.": [],
+  "Together they mark the cutoff and route back. The next objective is clear; no further supplies are needed to settle the order.": [
+   "Text"
+  ],
+  "Together with the one who carries it.": [
+   "Text"
+  ],
+  "Together, you brought the last wagon out of the ambush.": [
+   "Caption"
+  ],
+  "Tolls mark fixed tiles one normal round ahead: the keeper deals 28 HP damage, other casters 18. Move away or kill the caster to avoid them. Each living outer clock reduces the keeper's damage taken by 15%, up to 45%. The observer takes 35% less damage within 2 tiles of the gatekeeper.": [
+   "Description"
+  ],
+  "Tomb Court Phalanx": [
+   "Name"
+  ],
+  "Tomb Linebreaker [T4]": [
+   "Name"
+  ],
+  "Too many members to disable expansion safely. First reduce your company to this capacity or fewer:": [],
+  "Tools and medicine use company resources; other supplies consume whole items from the stash.": [
+   "Source"
+  ],
+  "Tools and supplies": [
+   "Name",
+   "tools"
+  ],
+  "Tools for opening the gate; supplies were recovered from the convoy.": [
+   "Source"
+  ],
+  "Tools for repairing winches and siege mechanisms. Consumed when preparations are completed; available at settlements.": [
+   "Source"
+  ],
+  "Tools repair the damaged road, and the stretcher teams follow the authorized route. The commander spreads out two deployment maps and finds different names beside the final defensive line.": [
+   "Text"
+  ],
+  "Tools secure the loose stage supports, and chalk marks the vibrating floorboards. The investigation can finally proceed under guard.": [
+   "Text"
+  ],
+  "Top up every Ryza alchemy material to 100 and basic wardogs, warhounds, wolves and falcons to 20 each for pet synthesis, upgrades and human transmutation tests. Existing stock counts toward these totals; expand the stash as needed and replenish again after use. Use the test panel's money button for crafting crowns.": [],
+  "Top up physical items, medicine and tools to the current total requirements of every chapter, including materials obtainable at chapter sites. Existing stock counts toward the total; expand the stash if needed and respect company resource limits. Evidence and investigations must still be completed in their chapters.": [],
+  "Torrential Sword Rain": [
+   "Name"
+  ],
+  "Touch of the Qliphoth": [
+   "Name"
+  ],
+  "Toward the Same Tomorrow": [
+   "Title"
+  ],
+  "Town Watch Captain [T5]": [
+   "Name"
+  ],
+  "Trace an orbal distress signal and repair the mine with Tio. Complete the chapter to recruit her and recover a finite set of orbments.": [
+   "Description"
+  ],
+  "Trace the circuit shared by homes and the palace, plan independent lighting, and submit 15 tools for the conversion.": [
+   "Brief"
+  ],
+  "Trace the grain wagons": [
+   "Name"
+  ],
+  "Trace the power conduits": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Trace the shrine conduits and restore the grounding stakes before confronting Kaguya.": [
+   "Brief",
+   "Source"
+  ],
+  "Trace the ward conduits along the channel": [
+   "Action",
+   "Name"
+  ],
+  "Trace the ward feeds and passage": [
+   "Name"
+  ],
+  "Track direwolves and hyenas for pelts, fur and adrenaline glands.": [
+   "Brief"
+  ],
+  "Tracks the bond Liuying builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Liuying dies and is summoned again, the bond starts over.": [
+   "Description"
+  ],
+  "Tracks the bond Xilian builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Xilian dies and is summoned again, the bond starts over.": [
+   "Description"
+  ],
+  "Trade League Iron Guard [T4]": [
+   "Name"
+  ],
+  "Trailblazer Body Plating": [
+   "Name"
+  ],
+  "Trailblazer Hangar": [],
+  "Trailblazer Head Plating": [
+   "Name"
+  ],
+  "Trailblazer Summoner": [
+   "Name"
+  ],
+  "Trailblazer extends a wing-blade along its astral rail, delivering a physical melee cleave across the battlefield.": [
+   "Description"
+  ],
+  "Trailblazer has 600 Hitpoints.": [
+   "text"
+  ],
+  "Trailblazer has already been deployed this battle.": [
+   "text"
+  ],
+  "Trailblazer: 600 Hitpoints, 800 head and body armor, and 100 in all four attack and defense skills.": [
+   "text"
+  ],
+  "Train Precision": [],
+  "Train Vitality": [],
+  "Training is full or the focus differs. Reset to change focus.": [],
+  "Trait Transmutation": [
+   "augment"
+  ],
+  "Trait transmutation complete:": [],
+  "Transformation active: +%d melee accuracy, %d%% less damage received. Dragon Fang and Sky Assault each cost 2 less Fatigue. %d normal turns remain, including the current turn. Expires at the next normal turn start after the last protected turn; waiting and extra activations do not shorten it.": [],
+  "Travel to the marked location first.": [
+   "far"
+  ],
+  "Travel with Artoria to The Counterfeit Holy Forge.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Gilded Counting House.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Last Dealer.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Stolen Provision Wagon.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Unlit Private Lounge.": [
+   "ChallengeOption"
+  ],
+  "Traveler's Restored Page": [
+   "Name"
+  ],
+  "Treat the wounded before entering the court; medicine was recovered in earlier battles.": [
+   "Source"
+  ],
+  "Tri-Karma Purification": [
+   "Name"
+  ],
+  "Trial of Aun": [
+   "Name",
+   "Title"
+  ],
+  "Trial of Changing Forms": [
+   "Name",
+   "Title"
+  ],
+  "Trial of the Dancing Blossom": [
+   "Name",
+   "Title"
+  ],
+  "Trial of the Rose": [
+   "Name",
+   "Title"
+  ],
+  "Tribe Defender": [
+   "Name"
+  ],
+  "Triggered this round. Only further strikes of the attack that triggered it retain the reduction; subsequent attacks are not reduced. Refreshes next round for 50% damage reduction against one direct attack.": [],
+  "Trinity Breach": [
+   "Name"
+  ],
+  "Triple Cleaver": [
+   "Name"
+  ],
+  "Triple bite: 6 AP, three hits against one target, each dealing 40% normal damage; stops immediately on death.": [
+   "Description"
+  ],
+  "Triskelion Orbment": [
+   "Name"
+  ],
+  "Trouble on the Mountain Road": [
+   "Title"
+  ],
+  "True Name Discernment — Divine Judgment": [
+   "Name"
+  ],
+  "True Sight has already triggered this turn.": [
+   "text"
+  ],
+  "True Sight: Enflamement": [
+   "Name"
+  ],
+  "True morning falls over the ruins and the tea table. The residents remember yesterday and begin to discuss tomorrow.": [
+   "Text"
+  ],
+  "Trust the choice she made herself.": [
+   "RevealOption"
+  ],
+  "Trust those who travel beside you. Yixuan gains +20 maximum hitpoints and +10 resolve.": [
+   "Description"
+  ],
+  "Try again.": [
+   "Text"
+  ],
+  "Tsukuyo Inaba": [
+   "Name"
+  ],
+  "Tsukuyo Inaba's signature blade. Grants an equipment technique, with additional resonance for its owner.": [
+   "Description"
+  ],
+  "Tsukuyo Inaba, one of the Supreme Five Swords, practices Yakumaru Jigen-ryu. Her swordsmanship combines footwork, defense and decisive attacks.": [
+   "BackgroundDescription"
+  ],
+  "Tsukuyo presents the blades while the other four witness their departure from the academy.": [
+   "Caption"
+  ],
+  "Tsukuyo’s trial seal": [
+   "Name"
+  ],
+  "Turn Stance spent in this Enlightened State into a sweeping sword light, then end the state.": [
+   "Description"
+  ],
+  "Twelve Years at the Window": [
+   "Name",
+   "Title"
+  ],
+  "Twin Blades": [
+   "fate_blade"
+  ],
+  "Twin Guardian": [
+   "Name"
+  ],
+  "Twin Star Thrust": [
+   "Name"
+  ],
+  "Twin Stars on the Ridge": [
+   "Name"
+  ],
+  "Twin-Anchor Diagram": [
+   "Name"
+  ],
+  "Twinwing Orbment": [
+   "Name"
+  ],
+  "Two Extra Place Settings": [
+   "Name",
+   "Title"
+  ],
+  "Two Handed Flail": [
+   "Label"
+  ],
+  "Two Handed Hammer": [
+   "Label"
+  ],
+  "Two Handed Mace": [
+   "Label"
+  ],
+  "Two Handed Scimitar": [
+   "Label"
+  ],
+  "Two Handed Spiked Mace": [
+   "Label"
+  ],
+  "Two People's Judgment": [
+   "Title"
+  ],
+  "Two blade strikes; apply Burn after both strikes resolve.": [
+   "Description"
+  ],
+  "Two commemorative skins and the ending gallery": [
+   "Special"
+  ],
+  "Two pieces: +10 melee and ranged defense. Four pieces: if worn at battle start and still equipped, survive one enemy direct lethal attack per battle at 35% maximum HP; halve subsequent enemy direct attack damage until the next normal turn.": [
+   "Description"
+  ],
+  "Two plans become one, with a relief assigned for everyone.": [
+   "Caption"
+  ],
+  "Two sacred layers deflect attacks and blunt the first wound.": [
+   "Description"
+  ],
+  "Two shots; any hit restores 1 Time, at most twice per round.": [
+   "Description"
+  ],
+  "Two strikes at 0.80x damage each. Satori gains +10 extra accuracy on the second strike. The whole technique builds only one chain stack.": [
+   "tamaba_satori_weapon"
+  ],
+  "Two-Handed Battle Spear": [
+   "Categories"
+  ],
+  "Two-Handed Carrier Bow": [
+   "Categories"
+  ],
+  "Two-Handed Contract Staff": [
+   "Categories"
+  ],
+  "Two-Handed Scythe": [
+   "Categories"
+  ],
+  "Two-Handed Sword": [
+   "Categories"
+  ],
+  "Two-handed Firearm": [
+   "Categories"
+  ],
+  "Two-handed Nen Gloves": [
+   "Categories"
+  ],
+  "Type: Slasher “Charged Gawain”": [],
+  "Type: Slasher “Normal Gawain”": [],
+  "Umbral Knight": [
+   "Name"
+  ],
+  "Unable to act until the end of the next normal turn.": [
+   "stun"
+  ],
+  "Unable to act, or outside a valid combat turn.": [],
+  "Unable to process this action. Refresh and try again.": [
+   "Message",
+   "unavailable"
+  ],
+  "Unavailable in the current form.": [],
+  "Unceasing Heart": [
+   "Name"
+  ],
+  "Uncrowned Consul": [
+   "Boss",
+   "Name"
+  ],
+  "Uncrowned Legend": [
+   "Title"
+  ],
+  "Undead Heater Shield": [
+   "Label"
+  ],
+  "Undead Kite Shield": [
+   "Label"
+  ],
+  "Undead Tide": [
+   "Name"
+  ],
+  "Under a lamp, Kanade crosses out a sentence and writes it again. When you return the repaired silver box, she asks whether there is someone you have not seen for a long time. She speaks about Otonashi, the life she received, and the thanks she already expressed at graduation. You brighten the lamp. Beside her folded letter she leaves a new blank note.": [
+   "Text"
+  ],
+  "Under the Parasol": [
+   "Name"
+  ],
+  "Under the lamp, two charts became a single route. Steam rose from the cup; the end of the bandage still rested in Cerydra’s palm.": [
+   "Caption",
+   "Text"
+  ],
+  "Under the old tree, you pass resin and tools to Ye Shunguang. She holds the casket closed while Yixuan redraws its broken seals. Together you secure the clasps until light stops leaking from the cracks.": [
+   "Text"
+  ],
+  "Underground Bindery": [
+   "Name"
+  ],
+  "Understood, Master. And don't spend all your strength protecting us. Call me to switch places if you need to.": [
+   "Text"
+  ],
+  "Understood, Master. I'll find something to support his leg.": [
+   "Text"
+  ],
+  "Understood. Afterward, I will return.": [
+   "Text"
+  ],
+  "Understood. I will leave room for you, and name the next relief.": [
+   "Text"
+  ],
+  "Understood. We brought the skills that keep us alive on the road.": [
+   "Text"
+  ],
+  "Undo formation change": [
+   "undo"
+  ],
+  "Undying Command": [
+   "Name"
+  ],
+  "Undying Standard": [
+   "Name"
+  ],
+  "Unending Inquiry": [],
+  "Unequip into the stash first": [],
+  "Unexpected Grail equipment:": [],
+  "Unexpected Ryza material item:": [],
+  "Unexpected Tenka Goken weapon:": [],
+  "Unexpected orbment gem:": [],
+  "Unfinished Calculation: the first Starlit Query hit each normal turn restores 3 fatigue. After the stage-40 challenge, False Premise costs 15 base fatigue instead of 20. After stage 20, recovery increases to 5.": [],
+  "Unfinished Tea": [],
+  "Unfinished Tea: first damaging active lightning grants 10 extra Heat.": [
+   "Special"
+  ],
+  "Unhold Bones": [
+   "Name"
+  ],
+  "Unhold Den": [],
+  "Unhold Heart": [
+   "Name"
+  ],
+  "Unhold Hide": [
+   "Name"
+  ],
+  "Unified Thought": [
+   "Name"
+  ],
+  "Unknown Black Beast recruit:": [],
+  "Unknown Origin": [],
+  "Unknown orbment form": [],
+  "Unknown test action.": [],
+  "Unleash a rose cross on one enemy within 1–4 tiles. Always hits for 1200 damage, increasing to 1600 at bond stage III and 2400 at stage V. 150% armor damage and 40% armor penetration. Once per battle.": [
+   "Description"
+  ],
+  "Unleash a wide barrage in the chosen direction, then recover 2 Wind. Useful when there is no time to prepare rods.": [
+   "Description"
+  ],
+  "Unlock Dawn Tea and Homeward Watch outfits.": [
+   "Special"
+  ],
+  "Unlock Wind and Azure Promise.": [
+   "Special"
+  ],
+  "Unlock all four disaster relics at rank III with mastery, without spending cores. Keeps the currently enabled relic and works with the wheel disabled. Test origin only; unavailable during combat.": [],
+  "Unlock both chapter skins and the encore CG; skin delivery waits if the stash is full.": [
+   "Special"
+  ],
+  "Unlock this chapter’s character CG in the Gallery.": [
+   "Special"
+  ],
+  "Unlock: Hear Your Breath and Begin on This Beat.": [
+   "Special"
+  ],
+  "Unlocked A Banner for Two: aura Fatigue recovery increases to 8.": [
+   "text"
+  ],
+  "Unlocked Ashes Still Have Voices: each aura ally receives one morale rescue per battle on their first low-morale normal turn.": [
+   "text"
+  ],
+  "Unlocked The Name Beyond the Saint: the first Divine Judgment hit each normal turn refunds 1 Revelation.": [
+   "text"
+  ],
+  "Unlocked This Banner Stands With You: Luminosite retains 1 Revelation and each Blessing heal restores 15 Hitpoints.": [
+   "text"
+  ],
+  "Unlocked after stage:": [
+   "Caption"
+  ],
+  "Unlocked all %d disaster relics at rank III with mastery.": [],
+  "Unlocked at stage 1. Automatically hits the body for 60 + 0.5 × current Resolve; armor damage 100%, penetration 50%. Ordinary enemies lose all AP and are stunned for 1 normal turn. Special or multi-tile enemies instead lose 4 AP (minimum 0) and are dazed for 1 normal turn. Costs 4 AP and 22 Fatigue; range 1–8.": [
+   "Description"
+  ],
+  "Unlocked at stage 2. Hits enemies only within 1 tile of a visible center, automatically dealing 110 + 0.6 × current Resolve to the body; armor damage 110%, penetration 50%. Costs 6 AP and 28 Fatigue; range 2–7.": [
+   "Description"
+  ],
+  "Unlocked at stage 3. Automatically hits one enemy’s body for 240 + 0.8 × current Resolve; armor damage 200%, penetration 80%. Once per round. Costs 6 AP and 32 Fatigue; range 1–7.": [
+   "Description"
+  ],
+  "Unlocked at stage 5. Automatically hits enemies within 2 tiles of a visible center for 220 + current Resolve body damage; armor damage 200%, penetration 75%. Survivors receive Queen’s Curse and webs, respecting root immunity. Cooldown: 3 rounds. Costs 8 AP and 45 Fatigue; range 2–8.": [
+   "Description"
+  ],
+  "Unlocked by Neo awakening. Dash to a reachable empty tile within2 tiles and attack up to3 adjacent enemies. This move avoids opportunity attacks and may pass allies, but not walls or invalid height transitions.": [
+   "Description"
+  ],
+  "Unlocked by Neo awakening. Twin dragons converge on up to5 enemies within1 tile of the target. Listed damage is the3-packet total. Armor multiplier2.0, armor penetration55%.": [
+   "Description"
+  ],
+  "Unlocked by completing the workshop. Seven districts and three depths share a 72-hour cooldown after victory.": [
+   "Description"
+  ],
+  "Unlocked by first awakening. Attack up to7 enemies within1 tile of the target in3 blossom packets; listed damage is the total per target. Armor multiplier1.6, armor penetration40%.": [
+   "Description"
+  ],
+  "Unlocked by rank two. The first two distinct direct martial skills that hit in a round grant one extra Chaser, once per round. A Meteor Assault hit reduces the next Full Swing that turn by one AP, once per round.": [
+   "Description",
+   "text"
+  ],
+  "Unlocked by second awakening. Attack up to7 enemies within2 tiles of the caster in3 packets; listed damage is the total. Armor multiplier1.8, armor penetration45%.": [
+   "Description"
+  ],
+  "Unlocked by the first awakening. 6 AP, 30 fatigue, range 1–2. Three separate strikes, each dealing 50% skill base damage; the last successful hit adds a 60% sweep. Three-round cooldown. Rechecks life each strike; at most one generation and follow-up for the whole action.": [
+   "Description"
+  ],
+  "Unlocked the final bond skill We Are Trailblaze, replacing Victory Rush.": [
+   "text"
+  ],
+  "Unlocks after Seven Shields Part I.": [],
+  "Unlocks after The Fall of the Black City.": [],
+  "Unlocks after the corresponding stage event.": [],
+  "Unlocks when Olga reaches Stage V.": [],
   "Unmade beneath All Schemes to Know": [
    "KilledString"
   ],
@@ -858,6 +1441,956 @@
   ],
   "White Direwolf Rider": [
    "Name"
+  ],
+  "White Feather Homecoming Dress": [],
+  "White Flower in Rain": [
+   "Title"
+  ],
+  "White Flowers off the Manifest": [
+   "Name",
+   "Title"
+  ],
+  "White Oath Executioner [T5]": [
+   "Name"
+  ],
+  "White Priestess Lily": [
+   "Name"
+  ],
+  "White Tide Ancient Crossbowman": [
+   "Name"
+  ],
+  "White Tide Ancient Spearman": [],
+  "White Tide Muster Courtyard": [
+   "Name"
+  ],
+  "White Tide Ruins": [
+   "Name"
+  ],
+  "White Tide Seawall": [
+   "Name"
+  ],
+  "White Wing Battle Dress": [],
+  "White flowers have spread from the drains into the courtyard, while the listed seeds remain sealed. Lya moves the new patients away from the flowers.": [
+   "Text"
+  ],
+  "White, crimson, and gold armor Himeko redesigned for a shared journey. Star-silver layers fold heavy protection into a silhouette nearly as light as formal wear.": [
+   "Description"
+  ],
+  "White-and-blue armor manifested by Armament Fusion; a temporary combat appearance.": [
+   "Description"
+  ],
+  "Whiteflower Waystation": [
+   "Name"
+  ],
+  "Who Decides Who Is Worthy?": [
+   "Name",
+   "Title"
+  ],
+  "Who asked you to keep both?": [
+   "Text"
+  ],
+  "Who the Fire Fights For": [
+   "Title"
+  ],
+  "Who will raise this banner?": [
+   "choose"
+  ],
+  "Whoever chooses to answer will be a new companion. Once you know whom you wish to invite, let this light guide her.": [
+   "Text"
+  ],
+  "Why did the last company fail to return?": [
+   "Text"
+  ],
+  "Wielder of Question and Answer": [
+   "Name"
+  ],
+  "Wild Hunt": [
+   "Name"
+  ],
+  "Wild Wolf Den": [],
+  "Wildland Hunting Grounds": [
+   "Name"
+  ],
+  "Will a calming talisman help? I'll get things ready.": [
+   "Text"
+  ],
+  "Will that disturb the original entry?": [
+   "Text"
+  ],
+  "Will there be another tomorrow?": [
+   "Text"
+  ],
+  "Will wear off in": [],
+  "Will you still defend that contract?": [
+   "Text"
+  ],
+  "Will you take this city as the money you are owed?": [
+   "Text"
+  ],
+  "Will your employer agree?": [
+   "Text"
+  ],
+  "Win Final Trial of Unyo": [
+   "Name"
+  ],
+  "Win Trial of Aun": [
+   "Name"
+  ],
+  "Win Trial of Changing Forms": [
+   "Name"
+  ],
+  "Win Trial of the Dancing Blossom": [
+   "Name"
+  ],
+  "Win Trial of the Rose": [
+   "Name"
+  ],
+  "Win and submit the corresponding trial.": [
+   "Source"
+  ],
+  "Win the camp battle to claim rewards; fleeing enemies do not need to be killed": [],
+  "Wind Blade": [
+   "Name"
+  ],
+  "Wind and Azure Promise": [],
+  "Wind and Heat": [
+   "Name"
+  ],
+  "Wind arrow: range 5, effective against lightly armored targets; accuracy penalty in melee.": [
+   "Description"
+  ],
+  "Wind recovery each turn 1→2; fatigue recovery +5; Iris fatigue 12→10.": [
+   "RewardText"
+  ],
+  "Windarrow Hawk": [
+   "Name"
+  ],
+  "Wing Shield": [
+   "Label"
+  ],
+  "Wings Held by Another": [],
+  "Wings at Rest": [
+   "Title"
+  ],
+  "Winter Brushstroke": [
+   "si_brush"
+  ],
+  "Wish Executor": [
+   "Name"
+  ],
+  "Wishforged Guard": [
+   "Name"
+  ],
+  "Witch Trial": [
+   "Name",
+   "trial"
+  ],
+  "With Kitsune Thunder this has +40 total chance to hit and deals 30 fixed Hitpoint damage if the target survives. A miss still spends its once-per-battle use.": [
+   "Text"
+  ],
+  "With a legal banner or polearm, Jeanne maintains a permanent command aura and gathers renewable Revelation at the start of normal turns.": [
+   "Description"
+  ],
+  "With peace restored, she leaves the place of honor for you. Shared promises now guide the interpretation of her old rules.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the bridgehead secured, her shield remains between you and the arrows. She admits the company's commands have become an order she can rely on.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the builders safe, she offers her hammer for inspection. Accepting guidance now means saving lives rather than surrendering dignity.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the court lost, the defeated queen and her guard sit below the steps. A new contract awaits them.": [
+   "Caption"
+  ],
+  "With the courtyard roots cut, an old register emerges beneath a lifted slab. You match remains to names and mark burial places.": [
+   "Text"
+  ],
+  "With the evidence beyond the pass, the pursuers cannot burn every trace in one battle.": [
+   "Text"
+  ],
+  "With the pass open, she says she can finally hear both her blade and your commands. She wants to perfect that accord, not leave.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the patrol defeated, the register stops turning its pages. Crossed-out names bear numbers from the old chapel.": [
+   "Text"
+  ],
+  "With the patrol safe she quietly takes your watch beside the fire. Relying on command no longer feels like cowardice.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the portable keyboard repaired, Sakiko verifies that the room is disconnected. The captain guards the door for a brief rehearsal.": [
+   "Text"
+  ],
+  "With the refuge safe, her evening prayer becomes a blessing for the company. Your promises become the measure by which she understands faith.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the road open she rests the axe on her shoulder instead of seeking another opponent. You may decide when her strength is released.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the road safe, she pledges allegiance in a noble salute. The standing she wants is now that of a bearer trusted by her captain.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the wagons recovered she heals through the night. She admits her reliance on you has outgrown a temporary alliance.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the wards broken and her guard defeated, Olga orders a ceasefire beneath her throne.": [
+   "Caption"
+  ],
+  "Withered Crown Hexe [T5]": [
+   "Name"
+  ],
+  "Withered by Cocoon Drain": [
+   "KilledString"
+  ],
+  "Within 2 tiles of Kanade. Visible enemies only; no elevation limit or friendly fire.": [
+   "Range"
+  ],
+  "Wiš'adel Skin": [
+   "Name"
+  ],
+  "Wiš'adel fires an overloaded round into the enemy line, engulfing the target and its surroundings in a blast like dawn breaking over Kazdel.": [
+   "Description"
+  ],
+  "Wiš'adel judges explosives, trajectories, and dangerous distances almost by instinct. The more chaotic the battlefield becomes, the more comfortably she fights.": [
+   "TraitDescription"
+  ],
+  "Wiš'adel treats every shot as a souvenir left for the enemy, tearing open the line with heavier fire and upsetting their footing with the first blast.": [
+   "Description"
+  ],
+  "Wolf Fang Bash": [
+   "Name"
+  ],
+  "Wolf Helmet": [
+   "Label"
+  ],
+  "Wolf Pelt": [
+   "Name"
+  ],
+  "Words on paper will not bring back the dead.": [
+   "Text"
+  ],
+  "Worldly Form": [
+   "Name"
+  ],
+  "Wounded Traveler": [
+   "wounded"
+  ],
+  "Write Down What Remains": [
+   "Name",
+   "Title"
+  ],
+  "Write the Return into the Order": [
+   "Title"
+  ],
+  "Wyrmshed Canyon": [
+   "Name"
+  ],
+  "XHET 1.0.16 Dig target validation repair installed": [],
+  "XHET Dig repair not applied to unaudited version": [],
+  "Xiaoguang, show me your hand.": [
+   "Text"
+  ],
+  "Xilian Skin": [
+   "Name"
+  ],
+  "Xilian erases the ending of every enemy on the current battlefield. This skill is exclusive to the test origin.": [
+   "Description"
+  ],
+  "Xilian helps one ally within 5 tiles step beyond the current loop, restoring AP, hitpoints, and armor to maximum, and removing all temporary and permanent injuries.": [
+   "Description"
+  ],
+  "Xilian is a central figure of the Amphoreus tale, once accompanying the Trailblazer as the memosprite Mem and preserving the world's memories through countless cycles. Gentle yet unbreakable, she turns love and remembrance into the force that can break a closed loop.": [
+   "BackgroundDescription"
+  ],
+  "Xilian shelters herself in preserved memories, steadying both melee and ranged defenses.": [
+   "Description"
+  ],
+  "Xilian surveys the entire battlefield, lifting the fog of war as if releasing a falcon. This skill is exclusive to the test origin.": [
+   "Description"
+  ],
+  "Xilian writes a new beginning for one ally or herself within 6 tiles, restoring AP, hitpoints, and armor to maximum, removing injuries, and granting Tomorrow Anchor for 3 turns.": [],
+  "Xilian's watch over memory grants Resolve +20, Hitpoints +10, Ranged Defense +10, and Initiative +10.": [
+   "TraitDescription"
+  ],
+  "Yae Miko": [
+   "Name"
+  ],
+  "Yae Miko Skin": [
+   "Name"
+  ],
+  "Yae Miko calls down a focused lightning strike against one enemy 2 to 6 tiles away.": [
+   "Description"
+  ],
+  "Yae Miko empowers every direct attack with piercing kitsune thunder.": [
+   "Description"
+  ],
+  "Yae Miko is the Guuji of the Grand Narukami Shrine, familiar of the Electro Archon, and editor-in-chief of Yae Publishing House. Clever, playful, and fond of schemes, she hides a kitsune's thousand-year insight behind teasing smiles.": [
+   "BackgroundDescription"
+  ],
+  "Yae Miko's kitsune wit grants Ranged Skill +5, Initiative +20, Resolve +10, and Ranged Defense +5.": [
+   "TraitDescription"
+  ],
+  "Yakumaru Jigen-ryu Master": [
+   "Name"
+  ],
+  "Ye Shunguang": [
+   "Name"
+  ],
+  "Ye Shunguang Enlightened Mind": [
+   "Name"
+  ],
+  "Ye Shunguang Skin": [
+   "Name"
+  ],
+  "Ye Shunguang is a disciple of Yunkui Summit and Ye Shiyuan's younger sister, bearer of the Qingming Sword that can sever filth at the cost of memory. After the battle with the Creator, she was named Void Hunter, carrying a gentle face and a will strong enough to forget herself for family.": [
+   "BackgroundDescription"
+  ],
+  "Ye Shunguang pulls the casket from beneath a broken plank. The familiar notch remains, but the clasp has been chiseled open. She wipes it with her sleeve and rests a hand on it. A brief metallic note answers from inside.": [
+   "Text"
+  ],
+  "Ye Shunguang sets her feet and lifts the casket. This time, the light travels the length of its channels instead of scattering at the cracks. She exhales and secures it on her back.": [
+   "Text"
+  ],
+  "Ye Shunguang smiles, fastens her bracer and gets up to serve the meal. She gives Yixuan the first bowl, then brings another portion to the injured driver.": [
+   "Text"
+  ],
+  "Ye Shunguang steadies the bell with wooden tongs. Yixuan washes away the grime and applies freshly drawn talismans. The final rinse reveals the bronze beneath.": [
+   "Text"
+  ],
+  "Ye Shunguang tests the blade and sheathes it with her usual sure movement. You lay out the scouts' report: three dark lamps stand inside the deepest chamber, with the captives trapped behind them.": [
+   "Text"
+  ],
+  "Ye Shunguang's Qingming sword discipline grants Melee Skill +15, Melee Defense +15, Resolve +20, and Initiative +15.": [
+   "TraitDescription"
+  ],
+  "Ye Shunguang: A Heart at Home": [
+   "Title"
+  ],
+  "Ye Shunguang: A Knot in Red": [
+   "Title"
+  ],
+  "Ye Shunguang: A Promise for Tomorrow": [
+   "Title"
+  ],
+  "Ye Shunguang: Leave a Light": [
+   "Title"
+  ],
+  "Ye Shunguang: Through Wind and Snow": [
+   "Title"
+  ],
+  "Yes, Caesar. And tonight, I will stay until we finish the chart.": [
+   "Text"
+  ],
+  "Yes, Master. I'll watch the flank, you watch our rear, and the captain can support us from the middle.": [
+   "Text"
+  ],
+  "Yes. And I see the openings my companions leave for one another.": [
+   "Text"
+  ],
+  "Yes. Have the merchant write down everyone's name and how many were on the wagons. We'll need to account for them. The sword isn't all we're looking for.": [
+   "Text"
+  ],
+  "Yes. It's a Formless Nightmare. It uses familiar voices and faces to control people. The bandits delivered captives to it, along with Qingming's core.": [
+   "Text"
+  ],
+  "Yes. Move all wounded into the side galleries.": [
+   "Text"
+  ],
+  "Yes. Until we have the core, another split could damage the blade inside. There's shelter beneath that old tree ahead. We'll stop there.": [
+   "Text"
+  ],
+  "Yes. We are rehearsing this time.": [
+   "Text"
+  ],
+  "Yes. Write when things are hard, and save us a little time in the window seats.": [
+   "Text"
+  ],
+  "Yixuan - Inkform Shadow": [
+   "Name"
+  ],
+  "Yixuan Skin": [
+   "Name"
+  ],
+  "Yixuan agrees and passes her the empty bowl. On the back of the cargo list, you record the recovered people and goods. Only after the wounded are settled does the camp finally grow quiet.": [
+   "Text"
+  ],
+  "Yixuan converts her own maximum vitality into armor-ignoring Life Piercing damage and gathers Technique Points through successful followups.": [
+   "Description"
+  ],
+  "Yixuan gathers arcane momentum for Endless Talisman Suppression.": [
+   "Description"
+  ],
+  "Yixuan glances at the driver and fastens the waterskin without hurrying her. The repaired casket now holds steady under Ye Shunguang's grip. The path behind you has been marked for those bringing up the rear.": [
+   "Text"
+  ],
+  "Yixuan locates the binding mist while Ye Shunguang hears breathing beneath the wagon. Once the ritual supplies are ready, the driver can be freed.": [
+   "Text"
+  ],
+  "Yixuan pauses briefly, then loosens the wounded man's collar and asks you to support him.": [
+   "Text"
+  ],
+  "Yixuan pins the wavering talisman with two fingers. The final channel lights up, and this time the light holds. Ye Shunguang takes the hilt and slowly draws the complete Qingming blade.": [
+   "Text"
+  ],
+  "Yixuan shares out the remaining warm water. The rescued driver can now sit against the tree. He asks after his companions by name and only accepts a bowl once he hears that some of them are safe.": [
+   "Text"
+  ],
+  "Yixuan spends all 3 Technique Points before raining talismans upon a distant enemy and every enemy adjacent to it.": [
+   "Description"
+  ],
+  "Yixuan takes the bell and rings it gently. A worker who has been clutching his coat looks up and finally recognizes his companion. Until that moment, he says, he thought he was sitting outside his own home.": [
+   "Text"
+  ],
+  "Yixuan uses the bell to identify the remaining nightmare taint. Ye Shunguang holds the return ward as the sword's clear note rises above the noise.": [
+   "Text"
+  ],
+  "Yixuan wraps the bronze bell in cloth. Fresh chisel marks score its rim, and a scrap of rotten sealing paper is caught beneath it. She lays the scrap beside the excavation notes found in the shrine.": [
+   "Text"
+  ],
+  "Yixuan's mastery of Yunkui Mountain grants Hitpoints +25, Melee Skill +10, Melee Defense +10, and Resolve +15.": [
+   "TraitDescription"
+  ],
+  "You already have this Valkyrie.": [
+   "Message",
+   "already_owned"
+  ],
+  "You already own this Valkyrie. The stale pending reward has been cleared.": [],
+  "You are getting wet too.": [
+   "Text"
+  ],
+  "You are taking that now?": [
+   "Text"
+  ],
+  "You can also open your stash and right-click the Guiding Pact to recruit one eligible Valkyrie of your choice for free.": [],
+  "You can keep her portrait. You cannot fill her yesterday with other people's tomorrows.": [
+   "Text"
+  ],
+  "You can still fight with it enclosed. Avoid taking heavy blows on it, especially along this edge.": [
+   "Text"
+  ],
+  "You cannot choose a commander now, or this campaign already has one.": [],
+  "You carry spoils and force an armed company onto an Alliance road. I cannot let this army pass my walls.": [
+   "Text"
+  ],
+  "You check off the newly rescued people. A few are still missing, taken into the deepest burial chamber. Mist continues to flow from its stone doorway. The Formless Nightmare is still there.": [
+   "Text"
+  ],
+  "You choose the company's defensive positions. Shu may support the fighters or stay behind to manage the grain. Defeating this band is all the battle requires.": [
+   "Text"
+  ],
+  "You could have let go a while ago. Didn't you hear me ask for fresh water?": [
+   "Text"
+  ],
+  "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek.": [
+   "RawDescription"
+  ],
+  "You deliver grain and medicine and mark the unsafe ground. Lya recognizes the sign for the old watermill.": [
+   "Text"
+  ],
+  "You demand that she prove leadership by protecting comrades. She accepts the hard assignment as temporary cooperation. Responsibilities beyond a city wall will change her judgment.": [
+   "Reveal"
+  ],
+  "You did not play it wrong. Something underground was listening. We must investigate it.": [
+   "Text"
+  ],
+  "You do not have to prove you are brave. Wait for our news.": [
+   "Text"
+  ],
+  "You don’t have to like them. Follow them under fire. We can argue in camp.": [
+   "Text"
+  ],
+  "You draw your weapon. Chloe moves to the side door, where the corridor leads the wounded out. This time, she does not raise her shield against you.": [
+   "Text"
+  ],
+  "You follow the tracks to an old lime kiln. The wagons entering the city carried heavy grain sacks. Those returning were light, their rims stained with violet ash.": [
+   "Text"
+  ],
+  "You have inspected that route?": [
+   "Text"
+  ],
+  "You have left such a large empty space here.": [
+   "Text"
+  ],
+  "You have not said who remains inside the tower at the end.": [
+   "Text"
+  ],
+  "You have overcome three schools. A festival is no reason to take the last two lightly.": [
+   "Text"
+  ],
+  "You heard her. She said no. Stop pretending you cannot understand.": [
+   "Text"
+  ],
+  "You intend to enter with a traitor's help?": [
+   "Text"
+  ],
+  "You keep that promise. Discovering mercy within military orders, she first speaks your name in her evening prayer.": [
+   "Description",
+   "VictoryText"
+  ],
+  "You mark damaged signs and the tools needed. The escape route will open when preparation supplies are submitted.": [
+   "Text"
+  ],
+  "You may switch before the first battle. Entry locks this expedition. Retreat preserves enemy losses and grants no reward.": [
+   "SelectedName"
+  ],
+  "You mean they didn't resist? They just went with them?": [
+   "Text"
+  ],
+  "You need %d free roster slots to recruit the missing Black Beast characters. Make room first.": [],
+  "You need not keep them forever. Boil the water when we return.": [
+   "Text"
+  ],
+  "You order her to protect the comrades beside her rather than forget her old sovereign. She calls this a temporary truce. Her instincts as a guard will gradually change what those words mean.": [
+   "Reveal"
+  ],
+  "You permit her knightly customs but demand that results give her oath meaning. She joins the company temporarily, still intending to challenge you after a victory.": [
+   "Reveal"
+  ],
+  "You read the names together as the belongings are returned. Hu Tao says she has already been paid: someone remembers them, and someone chose to walk beside her.": [
+   "VictoryText"
+  ],
+  "You remembered after one match?": [
+   "Text"
+  ],
+  "You reverse a captured signpost at the fork. Crossbowmen take the low wall; the horses are led out of the wind. Tonight you wait for wagons, not a queen.": [
+   "Text"
+  ],
+  "You secure the bell at your waist and wait until the company is ready before opening the burial chamber. Ye Shunguang and Yixuan enter on either side of you. Qingming's light reaches the last of the missing drivers.": [
+   "Text"
+  ],
+  "You send the cores back to the bridge with the military map. The way into the city is open. The way out remains secure.": [
+   "Text"
+  ],
+  "You slide over the new roster. Chloe checks the daily wage, then Olga’s name. Only after finding both on the same page does she take the pen.": [
+   "Text"
+  ],
+  "You take half a step back and put your shieldmen at the exit. The bridge is narrow enough for her to block you, and narrow enough that she cannot flank you.": [
+   "Text"
+  ],
+  "You take me away and think the city becomes yours?": [
+   "Text"
+  ],
+  "You take the list and lead the company along the wagon tracks. At a fork, half a wheel emerges from the mist. A faint scratching comes from beneath the wagon, nearly drowned out by a distant bell.": [
+   "Text"
+  ],
+  "You think a hired contract gives you the right to decide the fate of my city?": [
+   "Text"
+  ],
+  "You took the lantern and helped her turn the key toward home. Hokusai added a stroke to the threshold. Real waves sounded beyond the paper.": [
+   "Text"
+  ],
+  "You were waiting for me.": [
+   "Text"
+  ],
+  "Your Majesty, the ward is broken. There is no second supply road.": [
+   "Text"
+  ],
+  "Your Turn": [
+   "Name",
+   "Text"
+  ],
+  "Your Turn and Listen to Me share one directive use each round.": [
+   "Text"
+  ],
+  "Your Turn and Listen to Me share one use each round. Extra turns and replacing or losing the target do not refresh it.": [
+   "Text",
+   "text"
+  ],
+  "Your ammunition is finite too. Leave that position to me.": [
+   "Text"
+  ],
+  "Your banner, your surrender, and your order for the remaining troops to lay down their arms.": [
+   "Text"
+  ],
+  "Your bear coordinates better than some of our recruits.": [
+   "Text"
+  ],
+  "Your casket is reserved. Free one stash slot, then refresh to collect it.": [
+   "pending"
+  ],
+  "Your chosen wish:": [],
+  "Your company is unavailable. Return to the world map and try again.": [],
+  "Your estimate missed two wounded people. Next time, include those who cannot walk.": [
+   "Text"
+  ],
+  "Your fate is chosen. Your journey with three brothers begins.": [],
+  "Your fencing is harder to face than the rumors suggested.": [
+   "Text"
+  ],
+  "Your first-contract story is unlocked. Replay Names on the Banner below, or return to the world map to take contracts, recruit companions, and build your company.": [],
+  "Your gate was open while he forged the accounts. Only now does he become a traitor?": [
+   "Text"
+  ],
+  "Your next Sarasvati Meltout has a 450% base multiplier, consumed on casting. Expires at the end of your next turn after casting Melt Virus.": [
+   "Description"
+  ],
+  "Your old company's banner falls among the trees. Someone shouts that the commander is dead; footsteps fade into the forest. The last wagon is stuck in the mud, carrying two wounded men who cannot walk.": [
+   "Text"
+  ],
+  "Your own direct attack damage reduction is currently %d%%; activating Shieldwall does not increase it.": [],
+  "Your place is waiting. Come back for supper.": [],
+  "Your road lies beyond the mist. May every drawn blade return safely to its sheath.": [
+   "Text"
+  ],
+  "Your roster is full.": [],
+  "Your roster is full. Make room before claiming this recruit.": [],
+  "Your signature weapons grant their fighting styles only while equipped in your main hand.": [
+   "Description"
+  ],
+  "Your stash is full.": [],
+  "Your stash is full. Free some space first.": [
+   "stash"
+  ],
+  "Your stash is full. Make room to collect items in batches; remaining rewards are retained.": [],
+  "Your story awaits its first word": [
+   "preview"
+  ],
+  "Your two old companions shoulder their packs. You put away the Guiding Pact and check the provisions and road for your new company. Morning wind unfolds the banner as the four of you pass through the gates.": [
+   "Text"
+  ],
+  "Your victory is recorded. Return to the bond menu to collect the improvement.": [],
+  "Yud Bet: Replay": [
+   "Name"
+  ],
+  "Yukari Yakumo": [
+   "Name"
+  ],
+  "Yukari Yakumo joins the company with her unique battlefield abilities.": [
+   "BackgroundDescription"
+  ],
+  "Yunki Oath": [
+   "Name"
+  ],
+  "Yuno Skin": [
+   "Name"
+  ],
+  "Yuno has already foreseen this enemy's death. The next allied attack will test the prophecy.": [
+   "Description"
+  ],
+  "Yuno is the priestess of the Tetragon Temple in Septimont, charged with delivering prophecies to the people. Elegant and mysterious, she seems able to see endings others have not yet reached through the mist of fate.": [
+   "BackgroundDescription"
+  ],
+  "Yuno plans each action through prophecy, gaining +3 maximum Action Points, +15 Resolve, +15 Initiative, and +10 Ranged Defense.": [
+   "TraitDescription"
+  ],
+  "Zayin: Time Stop": [
+   "Name"
+  ],
+  "Zero Field": [
+   "Name",
+   "zero"
+  ],
+  "[DeathFix] Applied custom skin death brush": [],
+  "[DeathFix] Cleared valkyrie custom death appearance for": [],
+  "[DeathFix] Deferred-removal death recovery": [],
+  "[DeathFix] Failed safe death fallback for": [],
+  "[DeathFix] Failed to apply valkyrie death brush:": [],
+  "[DeathFix] Failed to force valkyrie death state for": [],
+  "[DeathFix] Failed to prepare valkyrie death appearance:": [],
+  "[DeathFix] Failed to queue final valkyrie death decal:": [],
+  "[DeathFix] Failed to schedule final valkyrie death decal for": [],
+  "[DeathFix] Failed to spawn final valkyrie death decal": [],
+  "[DeathFix] Failed to spawn valkyrie death decal:": [],
+  "[DeathFix] Final death decal has no corpse tile for": [],
+  "[DeathFix] Forced death could not materialize a corpse for": [],
+  "[DeathFix] Forced valkyrie death state for": [],
+  "[DeathFix] Original corpse pipeline completed for": [],
+  "[DeathFix] Prepared custom skin death brush": [],
+  "[DeathFix] Queued final skin death decal": [],
+  "[DeathFix] Rendering decapitated valkyrie death as custom corpse for": [],
+  "[DeathFix] Scheduled final skin death decal": [],
+  "[DeathFix] Skipped death broadcast for unplaced valkyrie victim": [],
+  "[DeathFix] Spawned final skin death decal": [],
+  "[DeathFix] spawnDetail returned null for": [],
+  "[WorldParty] failed to apply world party brush": [],
+  "add additional traits": [
+   "step"
+  ],
+  "add background": [
+   "step"
+  ],
+  "add skin trait": [
+   "step"
+  ],
+  "add trait": [
+   "step"
+  ],
+  "added runtime rollback did not detach the object": [],
+  "and gains 1 at each normal turn start, up to 4.": [],
+  "and gains 1 at each normal turn start.": [],
+  "and removed": [],
+  "applies False Premise to %d enemies: -30 Initiative and maximum AP reduced by 2 (minimum 6).": [],
+  "apply appearance": [
+   "step"
+  ],
+  "apply base attributes": [
+   "step"
+  ],
+  "apply identity metadata": [
+   "step"
+  ],
+  "apply talents": [
+   "step"
+  ],
+  "armor-ignoring fixed hitpoint damage to each surviving hit target; costs 5 AP and 25 Fatigue.": [],
+  "as a skin trait. This is visual only and the item is consumed.": [],
+  "as the next guaranteed Valkyrie.": [],
+  "as the world-map leader.": [],
+  "awakening delivery": [],
+  "awakening delivery pending": [],
+  "awakening equipment pending": [],
+  "battle-valkyries-memory-detail biography-page": [],
+  "calendar did not advance": [],
+  "calendar target not reached": [],
+  "complete stage": [],
+  "configure background perk tree": [
+   "step"
+  ],
+  "contains unknown catalog key": [],
+  "could not spawn": [],
+  "create background": [
+   "step"
+  ],
+  "create player": [
+   "step"
+  ],
+  "create trait": [
+   "step"
+  ],
+  "damage to armor.": [],
+  "death broadcast skipped: victim already unplaced": [],
+  "death morale skipped: no valid death position": [],
+  "definition must be a table": [],
+  "entries must be a non-empty string": [],
+  "entries must be non-empty strings": [],
+  "entries must start with": [],
+  "equip Battle Mage starting set": [
+   "step"
+  ],
+  "equip Enterprise bow and arrows": [
+   "step"
+  ],
+  "equip Es Murakumo": [
+   "step"
+  ],
+  "equip Herta starting set": [
+   "step"
+  ],
+  "equip Kanade starting arm blades": [
+   "step"
+  ],
+  "equip M4A1 signature rifle": [
+   "step"
+  ],
+  "equip Mei starting sword": [
+   "step"
+  ],
+  "equip Nen Master starting set": [
+   "step"
+  ],
+  "equip Ninti signature dagger": [
+   "step"
+  ],
+  "equip Rachel starting set": [
+   "step"
+  ],
+  "equip Shu starter shield and spear": [
+   "step"
+  ],
+  "equip Summoner starting set": [
+   "step"
+  ],
+  "equip Supreme Five ordinary starting sword": [
+   "step"
+  ],
+  "equip Trails starter equipment": [
+   "step"
+  ],
+  "equip signature firearm": [
+   "step"
+  ],
+  "equipment transfer verification failed": [],
+  "field is not allowed": [],
+  "field is required": [],
+  "game hours": [],
+  "gear detach failed": [],
+  "gear return failed": [],
+  "has called reserves arriving in rounds 3 and 6, at most two waves.": [],
+  "head and body armor.": [],
+  "healing triggers remain.": [],
+  "hire character": [
+   "step"
+  ],
+  "host rejected test contract": [],
+  "ingredient disappeared": [],
+  "initialize background": [
+   "step"
+  ],
+  "input change keyup": [],
+  "is charging an attack, marking:": [],
+  "key must be a non-empty string": [],
+  "legacy loot delivery": [],
+  "level-up did not advance": [],
+  "loadedmetadata.bvMainMenu loadeddata.bvMainMenu": [],
+  "marks the next toll. Leave the marked tiles to avoid it.": [],
+  "missing Cerydra": [],
+  "missing Cipher": [],
+  "missing Hysilens": [],
+  "mousedown mouseup click wheel": [],
+  "movement reaction cancelled: navigator timeout": [],
+  "movement reaction failed:": [],
+  "must be 0 through 3": [],
+  "must be a bool": [],
+  "must be a non-empty array": [],
+  "must be a string": [],
+  "must be a string, optionally empty": [],
+  "must be a table": [],
+  "must be a two-value array": [],
+  "must be active or passive": [],
+  "must be an array": [],
+  "must be an integer": [],
+  "must be an integer of at least 1": [],
+  "must be lowercase snake_case and start with a letter": [],
+  "must be persistent or transient": [],
+  "must equal 1": [],
+  "must equal table key": [],
+  "must not be empty": [],
+  "must start with": [],
+  "must use MAJOR.MINOR.PATCH": [],
+  "next charge in {days} days": [
+   "researchQuotaDays"
+  ],
+  "no calendar frame delta": [],
+  "no spawn tile for": [],
+  "no world frame delta; retry preparation": [],
+  "not enough available Valkyrie templates": [],
+  "notification cancelled: movement timeout": [],
+  "on this character. It grants no combat bonuses.": [],
+  "output stash full": [],
+  "pack is already registered": [],
+  "party is in combat": [],
+  "pay summon cost": [
+   "step"
+  ],
+  "persistent runtime add did not retain the prepared object": [],
+  "persistent runtime removal did not detach the object": [],
+  "personal turn start(s) remaining.": [],
+  "portions of Shu rice": [],
+  "portions. Daily budget including marching reserves:": [],
+  "quota full": [
+   "researchQuotaReady"
+  ],
+  "refresh character": [
+   "step"
+  ],
+  "refresh strength": [
+   "step"
+  ],
+  "registration is closed:": [],
+  "resource balance changed": [],
+  "reward pending": [],
+  "roster removal verification failed": [],
+  "runtime binding verification failed": [],
+  "runtime script returned null": [],
+  "set character": [
+   "step"
+  ],
+  "set formation": [
+   "step"
+  ],
+  "set identity": [
+   "step"
+  ],
+  "set level": [
+   "step"
+  ],
+  "setting rejected": [],
+  "settles after battle": [
+   "huntPending"
+  ],
+  "skill sync": [],
+  "skill sync:": [],
+  "skin item to your stash.": [],
+  "start stage": [],
+  "summon skill attach failed:": [],
+  "swap observation cancelled: navigator timeout": [],
+  "swap verification rejected:": [],
+  "sync managed skills": [
+   "step"
+  ],
+  "template is missing": [],
+  "temporary control state was not committed": [],
+  "tiles gain +10 Resolve, Melee and Ranged Skill, and Melee and Ranged Defense. A true banner extends the radius to 5.": [],
+  "tiles gain Resolve +10, Melee Skill +5, Ranged Skill +5, Melee Defense +5, and Ranged Defense +5. A banner or polearm extends the aura by 1 tile.": [],
+  "tiles, or 5 with a true banner. Recipients are snapshotted on use.": [],
+  "trait attach failed": [],
+  "transient add rollback did not detach the object": [],
+  "transient owner rollback did not detach the object": [],
+  "transient runtime add did not retain the prepared object": [],
+  "transient runtime removal did not detach the object": [],
+  "transient skills cannot be learnable": [],
+  "unknown Pack skin": [],
+  "unknown host troop cost": [],
+  "unknown or nonpersistent skill": [],
+  "unknown requirement key": [],
+  "unknown skill": [],
+  "unknown valkyrie combat action event:": [],
+  "use strict": [],
+  "valkyrie combat action dispatch depth underflow": [],
+  "valkyrie combat action reducer requires a state table": [],
+  "valkyrie combat action reducer requires an event type": [],
+  "valkyrie summon": [],
+  "values must be numeric": [],
+  "was cleared, but its reward could not be granted:": [],
+  "wheel mousewheel DOMMouseScroll": [],
+  "world calendar did not advance": [],
+  "world calendar did not reach target": [],
+  "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}": [
+   "RawDescription"
+  ],
+  "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}": [
+   "RawDescription"
+  ],
+  "{alias}. As the waiter addresses them, Kafka takes a jam pastry from the silver tray and folds it into a napkin.": [
+   "Text"
+  ],
+  "{alias}: lot refunded. Shipping excluded.": [
+   "Text"
+  ],
+  "{cost} disaster marks": [
+   "price"
+  ],
+  "{name} joined the company as {background}. He was level {level} when he departed after {company_days} days of service. On day {archive_day}, Cyrene preserved this mortal journey in the sea of memory under the title {rank}.": [
+   "MemoryBiographyTemplate"
+  ],
+  "| Natural rounds remaining": [],
+  "| One recipe per stage": [],
+  "— Selected in another ingredient slot": [],
+  "“Since the clock stopped, we count the days by what is left in the pot.” The soldier clutched a sweat-soaked appeal for help.": [
+   "Text"
+  ],
+  "“That makes it different from before,” Noel murmurs.": [
+   "Text"
+  ],
+  "“Wounded first. Two walking men to each stretcher. Cover teams relieve on signal.” Asked about the pass, Ronne replied, “Our watch is over. Bring them down.”": [
+   "Text"
+  ],
+  "‹  Back to gallery": [],
+  "‹  Previous image": [],
+  "↑ Enemy direction ↑": [
+   "enemy"
+  ],
+  "−10 melee and ranged defense through the next natural turn. Identical marks do not stack.": [
+   "Description"
   ]
  }
 }
