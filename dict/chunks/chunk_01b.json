@@ -1,0 +1,633 @@
+{
+ "chunk": "01b",
+ "_comment": "Часть 2 куска chunk_01 (строки 50–199). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "+20 Resolve, +10 Fatigue, +10 Ranged Defense. Hands are locked; damage comes from Spirit Power.": "+20 к решимости, +10 к усталости, +10 к защите от дальнего боя. Руки заблокированы; урон идёт от духовной силы.",
+  "+20 Resolve, +10 Ranged Skill, +10 Ranged Defense, and +10 Initiative.": "+20 к решимости, +10 к дальнему бою, +10 к защите от дальнего боя и +10 к инициативе.",
+  "+20 Resolve, +15 Melee Skill, +10 Melee Defense, +10 Ranged Defense, and +15 maximum Fatigue. Mental fear checks gain another +25 Resolve.": "+20 к решимости, +15 к ближнему бою, +10 к защите от ближнего боя, +10 к защите от дальнего боя и +15 к максимальной усталости. Проверки ментального страха дают ещё +25 к решимости.",
+  "+20 Resolve, +20 Maximum Fatigue, +20 Initiative and +10 Ranged Defense. Recover 5 additional Fatigue at the start of each normal turn, once per round; extra turns do not trigger this.": "+20 к решимости, +20 к максимальной усталости, +20 к инициативе и +10 к защите от дальнего боя. В начале каждого обычного хода восстанавливается 5 дополнительной усталости, один раз за раунд; дополнительные ходы это не запускают.",
+  "+20 melee defense. Remaining single-target melee evasions: %d. The defense bonus remains after all evasions are spent. Lasts until the next normal turn; attacking does not end it and the extra dash does not refresh it.": "+20 к защите от ближнего боя. Оставшиеся уклонения от одноцелевых атак ближнего боя: %d. Бонус защиты сохраняется после израсходования всех уклонений. Действует до следующего обычного хода; атака не отменяет его, а дополнительный рывок его не обновляет.",
+  "+20% Tri-Karma damage and increases the party trigger cap from 2 to 3 per round.": "+20% урона «Трёх карм» и увеличивает лимит срабатываний группы с 2 до 3 за раунд.",
+  "+20% armor damage for direct attacks.": "+20% урона по броне для прямых атак.",
+  "+20% damage for the entire next direct attack action. Follow-ups and counters do not consume it.": "+20% урона на весь следующий прямой атакующий ход. Продолжения и контратаки его не расходуют.",
+  "+25 melee and ranged defense, +20 melee skill, +30 resolve; %d%% resistance to ailments for %d more turns.": "+25 к защите от ближнего и дальнего боя, +20 к ближнему бою, +30 к решимости; %d%% сопротивления недугам на %d дополнительных ходов.",
+  "+25% melee damage and +20 initiative. After the first round, recover 8 extra fatigue at the first normal turn each round, increased to 12 after completing 'Say Who You Want to Protect'. Completing 'Save Her a Warm Meal', 'Every Voice of Mine' and 'A Seat for Tomorrow' each grants +1 maximum AP.": "+25% урона в ближнем бою и +20 к инициативе. После первого раунда в первом обычном ходу каждого раунда восстанавливается 8 дополнительной усталости, а после выполнения «Скажи, кого хочешь защитить» — 12. Выполнение «Сохрани ей тёплый ужин», «Каждый мой голос» и «Место для завтрашнего дня» даёт каждое +1 к максимуму ОД.",
+  "+3 maximum Action Points, +15 Ranged Skill, +20 Initiative, and +10 Resolve.": "+3 к максимуму очков действий, +15 к дальнему бою, +20 к инициативе и +10 к решимости.",
+  "+3 maximum Action Points, +20 Resolve, +15 Initiative, +15 Ranged Defense, and +50% Fatigue recovery efficiency; morale checks cannot lower her morale.": "+3 к максимуму очков действий, +20 к решимости, +15 к инициативе, +15 к защите от дальнего боя и +50% эффективности восстановления усталости; проверки морали не могут снизить её мораль.",
+  "+30 Melee Defense.": "+30 к защите от ближнего боя.",
+  "+35 hit chance, 260% weapon damage, 240% armor damage, +30% armor penetration.": "+35 к шансу попадания, 260% урона оружием, 240% урона по броне, +30% пробития брони.",
+  "+40 Melee and Ranged Defense. Direct attacks deal 30% less damage to hitpoints and armor. Immune to forced movement.": "+40 к защите от ближнего и дальнего боя. Прямые атаки наносят на 30% меньше урона здоровью и броне. Иммунитет к принудительному перемещению.",
+  "+5 melee defense.": "+5 к защите от ближнего боя.",
+  "+5 ranged defense.": "+5 к защите от дальнего боя.",
+  "+8 melee and ranged skill.": "+8 к ближнему и дальнему бою.",
+  "+8% direct attack damage.": "+8% урона прямых атак.",
+  "-10 Melee Defense and -10 Ranged Defense for two subsequent normal turns. Does not stack or directly damage armor. Qliphoth Rhizome can exploit and consume this mark.": "-10 к защите от ближнего боя и -10 к защите от дальнего боя на два последующих обычных хода. Не суммируется и не наносит прямой урон броне. Корневище Клипота может использовать и поглотить эту метку.",
+  "-10 Melee Defense, Ranged Defense and Resolve. Reapplying refreshes duration without stacking.": "-10 к защите от ближнего и дальнего боя и к решимости. Повторное наложение обновляет длительность без накопления.",
+  "-10 Melee Skill and -10 Ranged Skill.": "-10 к ближнему бою и -10 к дальнему бою.",
+  "-10 melee defense for two normal turns. Reapplications refresh.": "-10 к защите от ближнего боя на два обычных хода. Повторные наложения обновляют длительность.",
+  "-15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, -20 Resolve and -20% direct attack damage. Reapplying refreshes duration without stacking.": "-15 к ближнему бою, дальнему бою, защите от ближнего и дальнего боя, -20 к решимости и -20% урона прямых атак. Повторное наложение обновляет длительность без накопления.",
+  "-20% direct attack damage through two subsequent normal turns. Remove up to 2 AP once after AP restoration on the next normal turn, without reducing it below 6 by this effect alone. Explicit immunity prevents the corresponding component.": "-20% урона прямых атак на два последующих обычных хода. Снимает до 2 ОД один раз после восстановления ОД в следующем обычном ходу, но не опускает их ниже 6 только этим эффектом. Явный иммунитет блокирует соответствующий компонент.",
+  "-25 defenses and 50% more armor damage received. III: -30 defenses, double armor damage received and +25 attacker penetration points. Permanent for this battle at V.": "-25 к защитам и на 50% больше получаемого урона по броне. III: -30 к защитам, вдвое больше получаемого урона по броне и +25 к пробитию атакующего. На V эффект постоянен для этого боя.",
+  "0 AP, 0 Fatigue; twice per battle. Requires no target, weapon or existing Mana. Using at full Mana still spends a charge. Does not reset Excalibur uses.": "0 ОД, 0 усталости; дважды за бой. Не требует цели, оружия или имеющейся Маны. Использование при полной Мане всё равно тратит заряд. Не сбрасывает использования «Экскалибура».",
+  "0 AP. Sets current health to 50% of maximum if higher, then manifests Fleurdelys once this battle. Manifestation lasts 4 of her turns, then automatically releases Blade of the Howling Squall.": "0 ОД. Устанавливает текущее здоровье на 50% от максимума, если оно выше, затем проявляет Флёрдэлис один раз за бой. Проявление длится 4 её хода, после чего автоматически высвобождает «Клинок воющего шквала».",
+  "1 AP, 15 fatigue. Magically move to a visible empty tile within 3 tiles and one elevation level without attacks of opportunity. Once per normal turn; does not automatically attack.": "1 ОД, 15 усталости. Магически перемещается на видимую свободную клетку в пределах 3 клеток и одного уровня высоты без атак при отступлении. Раз в обычный ход; автоматически не атакует.",
+  "1 Normal, 2 Hard, 3 Calamity, 4 Extinction. Applies to assaults not yet warned. Never reads roster size, levels or equipment.": "1 Обычный, 2 Трудный, 3 Бедствие, 4 Вымирание. Применяется к штурмам, о которых ещё не предупреждали. Никогда не учитывает размер отряда, уровни и снаряжение.",
+  "100 Melee Skill, 35 defense and fixed-base attacks lower startup costs. AP and shield rewards need her own finisher kill; resource and movement limits still apply.": "100 к ближнему бою, 35 к защите и атаки с фиксированной базой снижают стартовые затраты. Награды ОД и щита требуют её собственного добивающего убийства; ограничения ресурсов и перемещения всё равно действуют.",
+  "12 defenders. Accuracy disruption.": "12 защитников. Нарушение точности.",
+  "12 defenders. Armored guards.": "12 защитников. Бронированная охрана.",
+  "12 defenders. Fast flankers.": "12 защитников. Быстрые фланговщики.",
+  "12 defenders. Healing support.": "12 защитников. Поддержка лечением.",
+  "12 defenders. Initiative disruption.": "12 защитников. Нарушение инициативы.",
+  "12 defenders. Ranged sentries.": "12 защитников. Дальние часовые.",
+  "12 defenders. Telegraphed blasts.": "12 защитников. Предупреждаемые взрывы.",
+  "16 defenders. Accuracy disruption.": "16 защитников. Нарушение точности.",
+  "16 defenders. Armored guards.": "16 защитников. Бронированная охрана.",
+  "16 defenders. Fast flankers.": "16 защитников. Быстрые фланговщики.",
+  "16 defenders. Healing support.": "16 защитников. Поддержка лечением.",
+  "16 defenders. Initiative disruption.": "16 защитников. Нарушение инициативы.",
+  "16 defenders. Ranged sentries.": "16 защитников. Дальние часовые.",
+  "16 defenders. Telegraphed blasts.": "16 защитников. Предупреждаемые взрывы.",
+  "2 AP, 10 fatigue, once per battle. Fill Inspiration to 4; unavailable at full Inspiration. Does not reset ultimate benefits or grant an attack or action points.": "2 ОД, 10 усталости, один раз за бой. Заполняет Вдохновение до 4; недоступно при полном Вдохновении. Не сбрасывает преимущества ультимативного навыка и не даёт атаку или очки действий.",
+  "2 AP, 12 Fatigue, cooldown 3 global rounds. Gain 2 Inspiration outside the attack-income cap and +25 to both defenses until your next normal turn starts. Does not remove control effects or guarantee evasion.": "2 ОД, 12 усталости, перезарядка 3 глобальных раунда. Получает 2 Вдохновения сверх лимита дохода от атак и +25 к обеим защитам до начала вашего следующего обычного хода. Не снимает эффекты контроля и не гарантирует уклонение.",
+  "2 AP, 12 fatigue, 1-round cooldown. Move up to two tiles along a legal empty path and gain +6 melee and ranged defense until your next normal turn. Warabi moves up to three tiles and gains +10 instead, without stacking her movement defense. Shares sword movement limits; roots, occupancy, elevation and spearwalls apply.": "2 ОД, 12 усталости, перезарядка 1 раунд. Перемещается до двух клеток по допустимому пустому пути и получает +6 к защите от ближнего и дальнего боя до вашего следующего обычного хода. Вараби перемещается до трёх клеток и получает +10 вместо этого, без суммирования защиты от перемещения. Делит ограничения перемещения мечом; корни, занятость клеток, высота и стены копий действуют.",
+  "2 AP, 12 fatigue, 2 natural rounds cooldown. Range 1–3. Teleport to a visible empty standable tile within one elevation, without disengagement attacks. Gain +10 melee defense until the end of your next normal turn. Cannot be used while rooted.": "2 ОД, 12 усталости, перезарядка 2 естественных раунда. Дистанция 1–3. Телепортируется на видимую свободную проходимую клетку в пределах одного уровня высоты без атак при отходе. Получает +10 к защите от ближнего боя до конца вашего следующего обычного хода. Не может использоваться в закреплённом состоянии.",
+  "2 AP, 12 fatigue, 2-round cooldown. Gain +10 melee defense until your next normal turn and reduce the first paid single-target melee hit by 20%. Rin gains +14 defense. Overlapping stances and first-hit protection use the stronger benefit.": "2 ОД, 12 усталости, перезарядка 2 раунда. Получает +10 к защите от ближнего боя до вашего следующего обычного хода и снижает первый оплаченный одноцелевой удар ближним боем на 20%. Рин получает +14 к защите. При наложении стоек и защиты от первого удара действует более сильный бонус.",
+  "2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.": "2 ОД, 12 усталости. Раз в раунд, общий с атаками при продвижении. Перемещается до 3 клеток по допустимому пути. Игнорирует атаки при отступлении; вход в стену копий всё равно действует. Недоступно в закреплённом состоянии.",
+  "2 AP, 20 fatigue, 2-round cooldown. Approach an enemy 2–3 tiles away along a legal path and strike for 100% weapon damage with +10 accuracy. Mary deals 120% and recovers 4 accumulated fatigue on hit. Shares the once-per-round sword movement budget.": "2 ОД, 20 усталости, перезарядка 2 раунда. Подходит к врагу на расстояние 2–3 клетки по допустимому пути и наносит удар 100% урона оружием с +10 к точности. Мэри наносит 120% и восстанавливает 4 накопленной усталости при попадании. Использует общий бюджет перемещения мечом, доступный раз в раунд.",
+  "2 AP, no fatigue. Absorb all living clones, recovering 8 fatigue each, increased to 12 after completing 'The Unsent Letter'. Does not restore HP or reset skill cooldowns.": "2 ОД, без усталости. Поглощает всех живых клонов, восстанавливая по 8 усталости каждому; после выполнения «Неотправленного письма» — по 12. Не восстанавливает здоровье и не сбрасывает перезарядку навыков.",
+  "2 lindwurms (each with a head and tail)": "2 линдвурма (у каждого голова и хвост)",
+  "2-3 layers - Broken Bud: range 1, +25 hit chance, 200% weapon damage, 200% armor damage, +20% armor penetration, applies Dazed.": "2–3 слоя — «Сломанный бутон»: дистанция 1, +25 к шансу попадания, 200% урона оружием, 200% урона по броне, +20% пробития брони, накладывает Ошеломление.",
+  "20 distinct companions, 68 pet recipes and 17 permanent traits. Choose a recipe, then review pets, brothers and materials. Exact costs and results are shown before confirmation.": "20 уникальных спутников, 68 рецептов питомцев и 17 постоянных черт. Выберите рецепт, затем просмотрите питомцев, братьев и материалы. Точная стоимость и результат показываются до подтверждения.",
+  "20% less damage and -20 initiative for one normal turn.": "На 20% меньше урона и −20 к инициативе на один обычный ход.",
+  "20% of damage ignores armor.": "20% урона игнорирует броню.",
+  "200% armor damage; 50% penetration.": "200% урона по броне; 50% пробития.",
+  "3 AP, 10 Fatigue, range 1-4. Ranged Skill +15 accuracy. Base damage is floor(55 + 0.35 x current Resolve), 100% armor damage and 25% armor penetration. Shields apply. Deals damage before adding ink.": "3 ОД, 10 усталости, дистанция 1–4. +15 к точности дальнего боя. Базовый урон: floor(55 + 0.35 × текущей решимости), 100% урона по броне и 25% пробития брони. Учитываются щиты. Наносит урон до добавления чернил.",
+  "3 AP, 10 fatigue, range 1–2. Melee hit with +10 accuracy; deals 100% skill base damage. Can generate a Chaser and trigger a follow-up. With an intact signature spear equipped, also makes adjacent opportunity attacks. Free attacks neither generate nor spend Chasers and trigger no Chaser follow-up or combo.": "3 ОД, 10 усталости, дистанция 1–2. Удар ближним боем с +10 к точности; наносит 100% базового урона навыка. Может создать Преследователя и запустить продолжение. Если экипировано неповреждённое фирменное копьё, также делает атаки возможности по соседям. Бесплатные атаки не создают и не тратят Преследователей и не запускают их продолжение или комбо.",
+  "3 AP, 10 fatigue. Adjacent attack: 130% weapon damage, +15 accuracy, 130% armor damage, 35% penetration.": "3 ОД, 10 усталости. Атака по соседней клетке: 130% урона оружием, +15 к точности, 130% урона по броне, 35% пробития.",
+  "3 AP, 12 Fatigue; range 1–5. Ranged accuracy +15. Deals 70–90 base damage, 100% armor damage and 30% penetration. A hit paints the enemy; repeated hits refresh the mark, and a fourth replaces the oldest. Uses independent skill damage, not weapon base damage.": "3 ОД, 12 усталости; дистанция 1–5. +15 к точности дальнего боя. Наносит 70–90 базового урона, 100% урона по броне и 30% пробития. Попадание метит врага; повторные попадания обновляют метку, четвёртое заменяет самое старое. Использует независимый урон навыка, а не базовый урон оружия.",
+  "3 AP, 12 fatigue, adjacent enemy. Deals 80% skill base damage. On hit, reduces Initiative by 20 until the end of the target's next normal turn; does not stack.": "3 ОД, 12 усталости, соседний враг. Наносит 80% базового урона навыка. При попадании снижает инициативу цели на 20 до конца её следующего обычного хода; не суммируется.",
+  "3 AP, 15 fatigue. Shifts to a visible empty tile within two tiles without attacks of opportunity. Three-round cooldown. Unavailable while rooted; the visual doll does not occupy a tile.": "3 ОД, 15 усталости. Смещается на видимую свободную клетку в пределах двух клеток без атак при отступлении. Перезарядка три раунда. Недоступно в закреплённом состоянии; визуальная кукла не занимает клетку.",
+  "3 AP, 15 fatigue. Unleash the equipped companion onto an adjacent empty tile. It acts automatically. Once per item per battle; unavailable during injury recovery.": "3 ОД, 15 усталости. Выпускает экипированного спутника на соседнюю свободную клетку. Он действует автоматически. Один раз на предмет за бой; недоступно во время восстановления после ранения.",
+  "3 AP, 16 fatigue, 1-round cooldown. Deal 90% weapon damage with +15 accuracy and halve shield defense. On Satori’s hit, her next different paid sword technique against that target gains +10 accuracy; consumed on attempt and expires after her next normal turn.": "3 ОД, 16 усталости, перезарядка 1 раунд. Наносит 90% урона оружием с +15 к точности и вдвое снижает защиту щита. При попадании Сатори её следующий другой оплаченный мечевой приём против этой цели получает +10 к точности; расходуется при попытке и истекает после её следующего обычного хода.",
+  "3 AP, 18 Fatigue, 2 Ink; range 0–4, cooldown 3 rounds. Target and adjacent roster allies gain a 40-point barrier against post-armor HP damage; armor is not protected. While the barrier remains, gain +10 melee and ranged defense until Si’s second subsequent normal turn. Defense ends immediately when depleted. Reapplication refreshes without stacking. Shared fixed HP damage bypasses barriers.": "3 ОД, 18 усталости, 2 Чернил; дистанция 0–4, перезарядка 3 раунда. Цель и соседние союзники из состава получают барьер на 40 очков против урона здоровью после брони; броня не защищается. Пока барьер держится, получают +10 к защите от ближнего и дальнего боя до второго последующего обычного хода Си. Защита заканчивается сразу при истощении. Повторное наложение обновляет без накопления. Общий фиксированный урон здоровью обходит барьеры.",
+  "3 AP, 18 fatigue, 2-round cooldown. Strike an adjacent target for 100% weapon damage with +10 accuracy and +10 percentage points of armor penetration. Tsukuyo gains +15 percentage points instead.": "3 ОД, 18 усталости, перезарядка 2 раунда. Наносит удар по соседней цели: 100% урона оружием с +10 к точности и +10 процентных пунктов пробития брони. Цукуё получает вместо этого +15 процентных пунктов.",
+  "3 ordinary unholds": "3 обычных анхолда",
+  "30–40 independent damage, +10 accuracy; 70% armor damage, 20% penetration. Cooldown: 1 rounds.": "30–40 независимого урона, +10 к точности; 70% урона по броне, 20% пробития. Перезарядка: 1 раунд.",
+  "35% of damage ignores armor.": "35% урона игнорирует броню.",
+  "4 AP, 10 fatigue, range 1–3. 30–45 damage, 80% armor damage, 20% penetration. First hit each round restores 1 CC.": "4 ОД, 10 усталости, дистанция 1–3. 30–45 урона, 80% урона по броне, 20% пробития. Первое попадание за раунд восстанавливает 1 CC.",
+  "4 AP, 12 Fatigue, range 1–4. A single-target spell with +20 Ranged Skill. Base damage: floor(55 + 0.4 × Resolve), 100% armor damage and 35% armor penetration. Hits grant a Gate Key, at most once per round. No cooldown.": "4 ОД, 12 усталости, дистанция 1–4. Одноцелевое заклинание с +20 к дальнему бою. Базовый урон: floor(55 + 0.4 × решимость), 100% урона по броне и 35% пробития брони. Попадания дают Ключ врат не чаще раза за раунд. Без перезарядки.",
+  "4 AP, 12 fatigue. Attack one visible enemy within 1–6 tiles for 130% staff damage with 40% armor penetration. Normal ranged rules, no ammunition or distance penalty; -10 accuracy at adjacent range. Counts as an ordinary weapon attack.": "4 ОД, 12 усталости. Атака по одной видимой цели в пределах 1–6 клеток: 130% урона посохом с 40% пробития брони. Обычные правила дальнего боя, без боеприпасов и штрафа за расстояние; −10 к точности вплотную. Считается обычной атакой оружием.",
+  "4 AP, 14 Fatigue, no cooldown. Strike an adjacent enemy for 140% weapon damage with +15 accuracy. After a successful Thunder Flash arrival this turn, instead make two independently rolled cuts for 85% weapon damage each. Stop if the target dies. The empowered attack is consumed on use even if it misses.": "4 ОД, 14 усталости, без перезарядки. Удар по соседнему врагу: 140% урона оружием с +15 к точности. Если в этом ходу успешно сработало «Прибытие Громовой вспышки», вместо этого наносятся два независимо бросаемых удара по 85% урона оружием каждый. Прекращается, если цель погибает. Усиленная атака расходуется при использовании, даже если промахнулась.",
+  "4 AP, 15 fatigue, 2 CC, range 0–3. Restore 35 HP to self or an allied mercenary; remove one poison effect, otherwise one bleeding effect. No armor repair, revival or permanent-injury cure. Cooldown: 2 natural turns.": "4 ОД, 15 усталости, 2 CC, дистанция 0–3. Восстанавливает 35 здоровья себе или союзному наёмнику; снимает один эффект яда, иначе один эффект кровотечения. Не ремонтирует броню, не воскрешает и не лечит постоянные ранения. Перезарядка: 2 естественных хода.",
+  "4 AP, 15 fatigue, 2 CC, range 1–4. 40–55 damage, 80% armor damage, 20% penetration. On hit, +1 movement AP and −30 initiative until the end of the target’s next natural turn. Cooldown: 2 natural turns.": "4 ОД, 15 усталости, 2 CC, дистанция 1–4. 40–55 урона, 80% урона по броне, 20% пробития. При попадании +1 ОД на перемещение и −30 к инициативе до конца следующего естественного хода цели. Перезарядка: 2 естественных хода.",
+  "4 AP, 15 fatigue. Leap to a legal empty tile 2–3 tiles away. Cooldown: 2 rounds. Unavailable while rooted; landing reactions apply.": "4 ОД, 15 усталости. Прыжок на допустимую свободную клетку на расстоянии 2–3 клетки. Перезарядка: 2 раунда. Недоступно в закреплённом состоянии; действуют реакции приземления.",
+  "4 AP, 16 fatigue, 0 natural rounds cooldown. Range 1–4. Ranged orbal attack; applies a mark on hit. Damage 45–60 + 0.35 × max(current melee, ranged skill); armor multiplier 0.8, penetration 30%.": "4 ОД, 16 усталости, перезарядка 0 естественных раундов. Дистанция 1–4. Дальняя орбальная атака; при попадании накладывает метку. Урон 45–60 + 0.35 × max(текущий ближний или дальний бой); множитель брони 0.8, пробитие 30%.",
+  "4 AP, 16 fatigue, adjacent enemy. Deals 100% skill base damage and attempts a one-tile knockback. Two-round cooldown. Damage still resolves if displacement is blocked or resisted.": "4 ОД, 16 усталости, соседний враг. Наносит 100% базового урона навыка и пытается отбросить на одну клетку. Перезарядка два раунда. Урон всё равно наносится, если смещение заблокировано или сопротивляется.",
+  "4 AP, 18 fatigue, 0 natural rounds cooldown. Range 1–2. Melee scythe attack; detonates marks on hit. Killing a target bearing your marks restores 10 fatigue. Damage 60–80 + 0.4 × max(current melee, ranged skill); armor multiplier 1.2, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "4 ОД, 18 усталости, перезарядка 0 естественных раундов. Дистанция 1–2. Атака косой ближнего боя; при попадании взрывает метки. Убийство цели с вашими метками восстанавливает 10 усталости. Урон 60–80 + 0.4 × max(текущий ближний или дальний бой); множитель брони 1.2, пробитие 30%. Требуется неповреждённое фирменное оружие. Урон заменяет базовые значения оружия; применимые перки и бонусы орбментов остаются.",
+  "4 AP, 18 fatigue, 2 CC, range 2–4. Separate hit rolls against enemies within one tile: 45–65 damage, 110% armor damage, 20% penetration. Once per round; no burning terrain.": "4 ОД, 18 усталости, 2 CC, дистанция 2–4. Отдельные броски попадания по врагам в пределах одной клетки: 45–65 урона, 110% урона по броне, 20% пробития. Раз в раунд; горящей местности нет.",
+  "4 AP, 18 fatigue. Strike enemies in a three-hex adjacent arc for 90% weapon damage, +5 accuracy, 130% armor damage and 35% penetration. Allies are excluded.": "4 ОД, 18 усталости. Удар по врагам в дуге из трёх соседних гексов: 90% урона оружием, +5 к точности, 130% урона по броне и 35% пробития. Союзники не задеваются.",
+  "4 AP, 18 fatigue. Sweeps up to three adjacent enemies in a fan for 110% skill base damage each, with separate hit rolls. Two-round cooldown. The whole action generates at most one Chaser and one follow-up against the primary target.": "4 ОД, 18 усталости. Веером поражает до трёх соседних врагов: по 110% базового урона навыка каждому, с отдельными бросками попадания. Перезарядка два раунда. Всё действие создаёт не больше одного Преследователя и одно продолжение против основной цели.",
+  "4 AP, 20 Fatigue, 1 Ink; range 1–5, cooldown 2 rounds. Replace the painting with the target and up to two adjacent enemies, prioritizing higher remaining HP. Root the primary target until its next normal action ends; it can still attack or cast. No damage or accuracy roll. Root immunity does not prevent painting.": "4 ОД, 20 усталости, 1 Чернила; дистанция 1–5, перезарядка 2 раунда. Заменяет картину: цель и до двух соседних врагов, в приоритете с большим оставшимся здоровьем. Корни на основной цели до конца её следующего естественного действия; она может атаковать или колдовать. Без урона и броска точности. Иммунитет к корням не мешает нарисовать картину.",
+  "4 AP, 20 Fatigue. Hit +15; 100% weapon and 125% armor damage in a one-tile target area. Can be used once per own turn.": "4 ОД, 20 усталости. Попадание +15; 100% урона оружием и 125% урона по броне в области одной клетки. Можно использовать один раз за собственный ход.",
+  "4 AP, 20 fatigue, range 1–3. Consumes 2–4 Chasers, up to 6 after the second awakening. Each adds 30–40 base damage; adjacent enemies take half. Three-round cooldown. Does not generate Chasers or trigger follow-ups.": "4 ОД, 20 усталости, дистанция 1–3. Расходует 2–4 Преследователей, до 6 после второго пробуждения. Каждый добавляет 30–40 базового урона; соседние враги получают половину. Перезарядка три раунда. Не создаёт Преследователей и не запускает продолжения.",
+  "4 AP, 20 fatigue. Strike one enemy within 1–2 tiles for 100% greatsword damage, against melee defense and shields. Adds your full effective ranged skill to melee accuracy.": "4 ОД, 20 усталости. Удар по одному врагу в пределах 1–2 клеток: 100% урона большим мечом против защиты от ближнего боя и щитов. Добавляет полную эффективную дальнюю меткость к точности ближнего боя.",
+  "4 AP, 24 fatigue, 2 natural rounds cooldown. Range 1–4. Restore 25 HP and 18 fatigue to another ally and remove one bleed or poison effect, prioritizing bleeding. Cannot revive. Radiance requires actual recovery or cleansing.": "4 ОД, 24 усталости, 2 естественных раунда перезарядки. Дистанция 1–4. Восстанавливает 25 здоровья и 18 усталости другому союзнику и снимает один эффект кровотечения или яда, в приоритете кровотечение. Не воскрешает. «Сияние» требует фактического восстановления или очищения.",
+  "4 AP, 25 fatigue, 3-round cooldown (2 with Unsent Thanks equipped). Roll melee accuracy +20 against visible enemies within 2 hexes to stun for one turn. Stun-immune targets instead lose 20% damage and 20 initiative for one turn. Has no effect on enemies immune to sound or negative status effects.": "4 ОД, 25 усталости, перезарядка 3 раунда (2 с экипированным «Непринятым спасибо»). Бросок точности ближнего боя +20 по видимым врагам в пределах 2 гексов, оглушая на один ход. Цели с иммунитетом к оглушению вместо этого теряют 20% урона и 20 инициативы на один ход. Не действует на врагов с иммунитетом к звуку или негативным статусам.",
+  "4 AP, 28 fatigue. Sweep the three adjacent tiles facing your target. Each enemy receives a separate melee attack for 90% greatsword damage; allies are spared. Full ranged-skill accuracy applies to each hit; Inspiration remains limited to once per normal turn.": "4 ОД, 28 усталости. Метёт три соседние клетки перед целью. Каждый враг получает отдельную атаку ближнего боя на 90% урона большим мечом; союзники щадятся. Полная меткость дальнего боя применяется к каждому попаданию; Вдохновение остаётся ограниченным одним разом за обычный ход.",
+  "4 AP, 5 fatigue. Restore 40 HP to an adjacent wounded mission unit.": "4 ОД, 5 усталости. Восстанавливает 40 здоровья соседнему раненому юниту миссии.",
+  "4-5 layers - Moon Crossing: range 99, +30 hit chance, 230% weapon damage, 200% armor damage, +25% armor penetration, kill restores 3 AP.": "4–5 слоёв — «Лунный переход»: дистанция 99, +30 к шансу попадания, 230% урона оружием, 200% урона по броне, +25% пробития брони; убийство восстанавливает 3 ОД.",
+  "40–55 independent damage to enemies on the target and adjacent tiles; 70% armor damage, 30% penetration. Cooldown: 3 rounds.": "40–55 независимого урона по врагам на цели и соседних клетках; 70% урона по броне, 30% пробития. Перезарядка: 3 раунда.",
+  "40–55 independent damage; 70% armor damage, 30% penetration. Cooldown: 1 rounds.": "40–55 независимого урона; 70% урона по броне, 30% пробития. Перезарядка: 1 раунд.",
+  "45–60 independent damage; 100% armor damage, 20% penetration. Cooldown: 2 rounds.": "45–60 независимого урона; 100% урона по броне, 20% пробития. Перезарядка: 2 раунда.",
+  "5 AP, 25 fatigue, enemy 2–4 tiles away. Rushes along a valid path to an adjacent tile and deals 150% skill base damage. Three-round cooldown; requires a clear path and destination.": "5 ОД, 25 усталости, враг на расстоянии 2–4 клетки. Устремляется по допустимому пути на соседнюю клетку и наносит 150% базового урона навыка. Перезарядка три раунда; нужен свободный путь и место назначения.",
+  "5 AP, 26 Fatigue, 2 normal-turn cooldown. Strike all visible enemies within 1 tile for 100% weapon damage each, rolling independently and sparing allies. Hitting at least two enemies restores 10 Fatigue once per use. A successful Thunder Rescue grants the next Wheel this turn +15 accuracy.": "5 ОД, 26 усталости, перезарядка 2 обычных хода. Наносит по 100% урона оружием всем видимым врагам в пределах 1 клетки; броски независимы, союзники щадятся. Попадание минимум по двум врагам восстанавливает 10 усталости один раз за использование. Успешное «Громовое спасение» даёт следующему Колесу в этом ходу +15 к точности.",
+  "5 AP, 32 fatigue, 3 natural rounds cooldown. Range 1–4. Bless the target and adjacent allies, excluding Alisa. At the start of their next 2 normal turns, restore 10 HP and 6 fatigue. Gain +8 melee and ranged defense until the second turn ends. Reapplication refreshes the duration.": "5 ОД, 32 усталости, 3 естественных раунда перезарядки. Дистанция 1–4. Благословляет цель и соседних союзников, кроме Алисы. В начале их следующих 2 обычных ходов восстанавливает 10 здоровья и 6 усталости. Получают +8 к защите от ближнего и дальнего боя до конца второго хода. Повторное наложение обновляет длительность.",
+  "50% chance to resist stun. Use the higher existing stun-resistance chance, without extra rolls.": "50% шанса сопротивляться оглушению. Используется более высокий существующий шанс сопротивления оглушению без дополнительных бросков.",
+  "50% mitigation and one AP, HP and armor reset lower frontline risk. No signature weapon is granted; armor and an ordinary weapon still need to be supplied.": "50% смягчения и один сброс ОД, здоровья и брони снижают риск на передовой. Фирменное оружие не выдаётся; броню и обычное оружие всё равно нужно предоставить.",
+  "6 AP and 18 fatigue; range 2–5 tiles. On hit, deals 55–75 spell damage with 25% penetration and 100% armor damage. Engage the caster in melee to suppress casting.": "6 ОД и 18 усталости; дистанция 2–5 клеток. При попадании наносит 55–75 урона заклинанием с 25% пробития и 100% урона по броне. Вступите с колдуном в ближний бой, чтобы подавить каст.",
+  "6 AP, 20 Fatigue, 2 sortie points, range 2–7. Strike one visible enemy for 55–70 base damage, 150% armor damage, 25% armor penetration and +15 accuracy.": "6 ОД, 20 усталости, 2 очка вылазки, дистанция 2–7. Ударяет одного видимого врага: 55–70 базового урона, 150% урона по броне, 25% пробития брони и +15 к точности.",
+  "6 AP, 24 Fatigue, 2 sortie points. Select a starting tile 2–7 tiles away; attack visible enemies along the three highlighted tiles extending away from Enterprise. Allies are safe. Off-map tiles and tiles farther than 7 are excluded. Each target takes 35–45 base damage, 100% armor damage, 20% armor penetration, with +10 accuracy. Roll Lucky E once for the entire action.": "6 ОД, 24 усталости, 2 очка вылазки. Выберите стартовую клетку на расстоянии 2–7 клеток; атакуйте видимых врагов вдоль трёх подсвеченных клеток, уходящих от Enterprise. Союзники в безопасности. Клетки за пределами карты и дальше 7 исключаются. Каждая цель получает 35–45 базового урона, 100% урона по броне, 20% пробития брони и +10 к точности. Бросок «Везучий E» один раз на всё действие.",
+  "6 AP, 28 fatigue, 2 natural rounds cooldown. Range 2–5. Attack enemies on and adjacent to the selected tile, applying the same burn as Flame Arrow on hit. Does not harm allies. Damage 40–55 + 0.3 × current ranged skill; armor multiplier 1.2, penetration 20%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "6 ОД, 28 усталости, 2 естественных раунда перезарядки. Дистанция 2–5. Атакует врагов на выбранной клетке и соседних, накладывая при попадании такое же горение, как «Огненная стрела». Не вредит союзникам. Урон 40–55 + 0.3 × текущая дальняя меткость; множитель брони 1.2, пробитие 20%. Требуется неповреждённое фирменное оружие. Урон заменяет базовые значения оружия; применимые перки и бонусы орбментов остаются.",
+  "6 AP, 30 Fatigue. Hit +30 and ignores shields; clears all Aero Erosion, restores 50% maximum health, and ends manifestation.": "6 ОД, 30 усталости. Попадание +30 и игнорирует щиты; снимает всю «Аэро-эрозию», восстанавливает 50% максимального здоровья и завершает проявление.",
+  "6 AP, 30 fatigue, 2 natural rounds cooldown. Range 0–0. Strike all adjacent enemies, with independent hit rolls and mark detonations. Does not harm allies. Damage 55–75 + 0.35 × max(current melee, ranged skill); armor multiplier 1.2, penetration 25%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "6 ОД, 30 усталости, 2 естественных раунда перезарядки. Дистанция 0–0. Бьёт всех соседних врагов с отдельными бросками попадания и взрывом меток. Не вредит союзникам. Урон 55–75 + 0.35 × max(текущий ближний или дальний бой); множитель брони 1.2, пробитие 25%. Требуется неповреждённое фирменное оружие. Урон заменяет базовые значения оружия; применимые перки и бонусы орбментов остаются.",
+  "6 direwolves and 4 hyenas": "6 лютых волков и 4 гиены",
+  "6 layers - Flower Burial: range 99, hits the primary target and four forward tiles, +20 hit chance, 165% weapon damage, 165% armor damage, +15% armor penetration, applies Staggered.": "6 слоёв — «Цветочное погребение»: дистанция 99, поражает основную цель и четыре клетки вперёд, +20 к шансу попадания, 165% урона оружием, 165% урона по броне, +15% пробития брони; накладывает Пошатывание.",
+  "7 AP, 30 fatigue, 6 CC, range 2–4. Separate hit rolls against enemies within one tile: 90–120 damage, 150% armor damage, 30% penetration. Cooldown: 3 natural turns.": "7 ОД, 30 усталости, 6 CC, дистанция 2–4. Отдельные броски попадания по врагам в пределах одной клетки: 90–120 урона, 150% урона по броне, 30% пробития. Перезарядка: 3 естественных хода.",
+  "7 AP, 35 Fatigue, 3 sortie points, once per battle, range 2–7. Strike a visible enemy and visible enemies on adjacent tiles, sparing allies and excluding targets farther than 7. Base damage is 60–80 at the center and 30–40 around it; 150% armor damage, 25% armor penetration and +15 accuracy. Each enemy is struck once; roll Lucky E once for the entire action.": "7 ОД, 35 усталости, 3 очка вылазки, один раз за бой, дистанция 2–7. Ударяет видимого врага и видимых врагов на соседних клетках, щадя союзников и исключая цели дальше 7. Базовый урон 60–80 в центре и 30–40 вокруг; 150% урона по броне, 25% пробития брони и +15 к точности. Каждый враг поражается один раз; бросок «Везучий E» один раз на всё действие.",
+  "78 Melee Skill, Mind's Eye and shield bypass help early fights, but a melee weapon is needed. Advanced judgments require Goblin hunt points, making late catch-up slower.": "78 к ближнему бою, «Глаз разума» и обход щитов помогают в ранних боях, но нужно оружие ближнего боя. Продвинутые решения требуют очков охоты на гоблинов, поэтому догонять позже медленнее.",
+  "8 AP, 45 fatigue, 4 natural rounds cooldown. Range 1–2. Strike an enemy and all adjacent enemies. Each detonated mark adds 25% damage. Damage 110–145 + 0.7 × max(current melee, ranged skill); armor multiplier 1.5, penetration 40%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "8 ОД, 45 усталости, 4 естественных раунда перезарядки. Дистанция 1–2. Ударяет врага и всех соседних врагов. Каждая взорванная метка добавляет 25% урона. Урон 110–145 + 0.7 × max(текущий ближний или дальний бой); множитель брони 1.5, пробитие 40%. Требуется неповреждённое фирменное оружие. Урон заменяет базовые значения оружия; применимые перки и бонусы орбментов остаются.",
+  "8 AP, 55 Fatigue, 3 normal-turn cooldown. Strike one visible enemy 1-2 tiles away for 400% current melee weapon damage with +30 accuracy, ignoring shield defense. Applies Herrscher penetration and overflow damage. Normal hit caps and target damage reduction remain. A miss still pays the full cost; kills do not reset it.": "8 ОД, 55 усталости, перезарядка 3 обычных хода. Ударяет одного видимого врага на расстоянии 1–2 клеток: 400% текущего урона ближним оружием с +30 к точности, игнорируя защиту щита. Применяет пробитие и избыточный урон Владычицы грома. Обычные лимиты попаданий и снижение урона цели остаются. Промах всё равно стоит полной цены; убийство не сбрасывает перезарядку.",
+  "8 brigand raiders and 2 brigand marksmen": "8 бандитов-налётчиков и 2 бандита-стрелка",
+  "8 defenders. Accuracy disruption.": "8 защитников. Нарушение точности.",
+  "8 defenders. Armored guards.": "8 защитников. Бронированная охрана.",
+  "8 defenders. Fast flankers.": "8 защитников. Быстрые фланговщики.",
+  "8 defenders. Healing support.": "8 защитников. Поддержка лечением.",
+  "8 defenders. Initiative disruption.": "8 защитников. Нарушение инициативы.",
+  "8 defenders. Ranged sentries.": "8 защитников. Дальние часовые.",
+  "8 defenders. Telegraphed blasts.": "8 защитников. Предупреждаемые взрывы.",
+  "85 Ranged Skill, a supplied gun and double shots lower startup costs without adjacency lockout. Magazine actions cost AP; armor is still needed and finisher overkill does not transfer.": "85 к дальнему бою, выданное ружьё и двойные выстрелы снижают стартовые затраты без блокировки по соседству. Действия магазина стоят ОД; броня всё равно нужна, а избыток урона от добивания не переходит.",
+  "88 Melee Skill helps, but a real melee weapon is needed. Parry applies only against one marked enemy, and entry does not prevent opportunity attacks.": "88 к ближнему бою помогает, но нужно настоящее оружие ближнего боя. Парирование действует только против одного помеченного врага, а вход в бой не отменяет атаки возможности.",
+  "88 Ranged Skill, a supplied gun and 3 AP double shots are reliable. Cooling recovers fatigue, but heat, adjacent enemies and cone positioning limit sustained fire.": "88 к дальнему бою, выданное ружьё и двойные выстрелы за 3 ОД надёжны. Охлаждение восстанавливает усталость, но перегрев, соседние враги и положение конусом ограничивают стрельбу.",
+  "90 Ranged Skill, fixed-base spells and 70-point shields lower startup costs. The train needs charge and cooldown; gaps respect range, visibility and roots.": "90 к дальнему бою, заклинания с фиксированной базой и щиты на 70 очков снижают стартовые затраты. Поезду нужны заряд и перезарядка; промежутки учитывают дистанцию, видимость и корни.",
+  "95 Ranged Skill and fixed-base ice attacks combine damage and control. Chill must land; freeze has a resistance window, while immune targets take an ice burst instead.": "95 к дальнему бою и атаки льдом с фиксированной базой совмещают урон и контроль. Охлаждение должно попасть; заморозка имеет окно сопротивления, а иммунные цели вместо этого получают ледяной взрыв.",
+  "95 Ranged Skill and fixed-base spells require no purchased weapon or inventory gem. Energy recovery is constrained; double formulas and resonance need research progression.": "95 к дальнему бою и заклинания с фиксированной базой не требуют купленного оружия или камня инвентаря. Восстановление энергии ограничено; двойные формулы и резонанс требуют прогресса исследований.",
+  "95 Ranged Skill and fixed-base volleys reduce costs; time bullets control AP. Time Stop and Replay require engraving progression and are excluded from starting strength.": "95 к дальнему бою и залпы с фиксированной базой снижают затраты; «временные пули» контролируют ОД. «Остановка времени» и «Повтор» требуют прогресса гравировки и исключены из стартовой силы.",
+  ": rounds fired": ": выпущено раундов",
+  "; Return to Dust scales from this amount.": "; «Возвращение к праху» масштабируется от этого значения.",
+  "; hits (including diverted hits)": "; попаданий (включая перенаправленные)",
+  "; missed or blocked": "; промахов или блоков",
+  "; payload discarded and contract will be cancelled safely.": "; полезная нагрузка сброшена, контракт будет безопасно отменён.",
+  "A 2 AP no-hit-roll active stuns the center and staggers nearby enemies. Its 30 fatigue and immunity rules prevent unlimited control; offensive bonuses need weapon attacks.": "Активный навык за 2 ОД без броска попадания оглушает центр и шатает ближайших врагов. Его 30 усталости и правила иммунитета не дают бесконечного контроля; наступательные бонусы требуют атак оружием.",
+  "A 3 AP Resolve-scaled breath saves gear and triggers an echo. Scales and Prestige are separate; the finisher needs setup and the echo is capped per round.": "Дыхание за 3 ОД, масштабируемое от решимости, экономит снаряжение и запускает эхо. Масштаб и Престиж разделены; добивание требует подготовки, а эхо ограничено раз за раунд.",
+  "A 3 AP defense rewrite removes 100 defense without a hit roll; attack debuffs also protect the team. Only one persistent rewrite and one use per own turn; stun immunity still applies.": "Переписывание защиты за 3 ОД снимает 100 защиты без броска попадания; дебаффы атаки также защищают команду. Только одно постоянное переписывание и одно использование за собственный ход; иммунитет к оглушению всё равно действует.",
+  "A 3 AP fixed-base blade saves weapon costs; Virus sets up the finisher. Ballet blocks only two single-target attacks, while area damage and reduced defense remain risks.": "Клинок с фиксированной базой за 3 ОД экономит затраты оружия; «Вирус» готовит добивание. «Балет» блокирует только две одноцелевые атаки, а урон по области и сниженная защита остаются рисками.",
+  "A 4 AP spell has a hit bonus and Resolve scaling, saving early weapon costs. The finisher needs keys; mental control respects immunities.": "Заклинание за 4 ОД получает бонус попадания и масштабирование от решимости, экономя ранние затраты оружия. Добивание требует ключей; ментальный контроль учитывает иммунитеты.",
+  "A Banner Raised Together": "Знамя поднято вместе",
+  "A Banner for Two": "Знамя на двоих",
+  "A Barricade of Their Own": "Собственная баррикада",
+  "A Beat Left for You": "Один такт оставлен для тебя",
+  "A Broken-Loop Orc Camp appears near the company. Defeat it to gain 800 crowns, 1 perk point, and one random red-rarity Named item.": "Рядом с отрядом появляется лагерь орков с разорванной петлёй. Победите его, чтобы получить 800 крон, 1 очко перка и один случайный именной предмет красной редкости.",
+  "A Captive's New Journey": "Новый путь пленницы",
+  "A Cart of Seeds": "Повозка с семенами",
+  "A Chorus of One Heart": "Хор одного сердца",
+  "A Closed-Loop Echo Camp appears near the company. Defeat it to give Xilian 2 perk points and unlock her final skill upgrade.": "Рядом с отрядом появляется лагерь эха с замкнутой петлёй. Победите его, чтобы дать Силянь 2 очка перков и открыть её финальное улучшение навыка.",
+  "A Companion in Captivity": "Спутник в плену"
+ },
+ "ctx": {
+  "+20 Resolve, +10 Fatigue, +10 Ranged Defense. Hands are locked; damage comes from Spirit Power.": [
+   "TraitTooltip"
+  ],
+  "+20 Resolve, +10 Ranged Skill, +10 Ranged Defense, and +10 Initiative.": [
+   "TraitTooltip"
+  ],
+  "+20 Resolve, +15 Melee Skill, +10 Melee Defense, +10 Ranged Defense, and +15 maximum Fatigue. Mental fear checks gain another +25 Resolve.": [
+   "TraitTooltip"
+  ],
+  "+20 Resolve, +20 Maximum Fatigue, +20 Initiative and +10 Ranged Defense. Recover 5 additional Fatigue at the start of each normal turn, once per round; extra turns do not trigger this.": [
+   "TraitTooltip"
+  ],
+  "+20 melee defense. Remaining single-target melee evasions: %d. The defense bonus remains after all evasions are spent. Lasts until the next normal turn; attacking does not end it and the extra dash does not refresh it.": [],
+  "+20% Tri-Karma damage and increases the party trigger cap from 2 to 3 per round.": [
+   "text"
+  ],
+  "+20% armor damage for direct attacks.": [
+   "Description"
+  ],
+  "+20% damage for the entire next direct attack action. Follow-ups and counters do not consume it.": [
+   "echo"
+  ],
+  "+25 melee and ranged defense, +20 melee skill, +30 resolve; %d%% resistance to ailments for %d more turns.": [],
+  "+25% melee damage and +20 initiative. After the first round, recover 8 extra fatigue at the first normal turn each round, increased to 12 after completing 'Say Who You Want to Protect'. Completing 'Save Her a Warm Meal', 'Every Voice of Mine' and 'A Seat for Tomorrow' each grants +1 maximum AP.": [
+   "Description"
+  ],
+  "+3 maximum Action Points, +15 Ranged Skill, +20 Initiative, and +10 Resolve.": [
+   "TraitTooltip"
+  ],
+  "+3 maximum Action Points, +20 Resolve, +15 Initiative, +15 Ranged Defense, and +50% Fatigue recovery efficiency; morale checks cannot lower her morale.": [
+   "TraitTooltip"
+  ],
+  "+30 Melee Defense.": [],
+  "+35 hit chance, 260% weapon damage, 240% armor damage, +30% armor penetration.": [
+   "text"
+  ],
+  "+40 Melee and Ranged Defense. Direct attacks deal 30% less damage to hitpoints and armor. Immune to forced movement.": [],
+  "+5 melee defense.": [
+   "Description"
+  ],
+  "+5 ranged defense.": [
+   "Description"
+  ],
+  "+8 melee and ranged skill.": [
+   "Description"
+  ],
+  "+8% direct attack damage.": [
+   "Description"
+  ],
+  "-10 Melee Defense and -10 Ranged Defense for two subsequent normal turns. Does not stack or directly damage armor. Qliphoth Rhizome can exploit and consume this mark.": [
+   "erosion"
+  ],
+  "-10 Melee Defense, Ranged Defense and Resolve. Reapplying refreshes duration without stacking.": [
+   "erosion"
+  ],
+  "-10 Melee Skill and -10 Ranged Skill.": [
+   "text"
+  ],
+  "-10 melee defense for two normal turns. Reapplications refresh.": [
+   "exposed"
+  ],
+  "-15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, -20 Resolve and -20% direct attack damage. Reapplying refreshes duration without stacking.": [
+   "curse"
+  ],
+  "-20% direct attack damage through two subsequent normal turns. Remove up to 2 AP once after AP restoration on the next normal turn, without reducing it below 6 by this effect alone. Explicit immunity prevents the corresponding component.": [
+   "trial"
+  ],
+  "-25 defenses and 50% more armor damage received. III: -30 defenses, double armor damage received and +25 attacker penetration points. Permanent for this battle at V.": [
+   "shatter"
+  ],
+  "0 AP, 0 Fatigue; twice per battle. Requires no target, weapon or existing Mana. Using at full Mana still spends a charge. Does not reset Excalibur uses.": [
+   "text"
+  ],
+  "0 AP. Sets current health to 50% of maximum if higher, then manifests Fleurdelys once this battle. Manifestation lasts 4 of her turns, then automatically releases Blade of the Howling Squall.": [
+   "Text",
+   "text"
+  ],
+  "1 AP, 15 fatigue. Magically move to a visible empty tile within 3 tiles and one elevation level without attacks of opportunity. Once per normal turn; does not automatically attack.": [
+   "Description"
+  ],
+  "1 Normal, 2 Hard, 3 Calamity, 4 Extinction. Applies to assaults not yet warned. Never reads roster size, levels or equipment.": [],
+  "100 Melee Skill, 35 defense and fixed-base attacks lower startup costs. AP and shield rewards need her own finisher kill; resource and movement limits still apply.": [
+   "Analysis"
+  ],
+  "12 defenders. Accuracy disruption.": [
+   "EnemyText"
+  ],
+  "12 defenders. Armored guards.": [
+   "EnemyText"
+  ],
+  "12 defenders. Fast flankers.": [
+   "EnemyText"
+  ],
+  "12 defenders. Healing support.": [
+   "EnemyText"
+  ],
+  "12 defenders. Initiative disruption.": [
+   "EnemyText"
+  ],
+  "12 defenders. Ranged sentries.": [
+   "EnemyText"
+  ],
+  "12 defenders. Telegraphed blasts.": [
+   "EnemyText"
+  ],
+  "16 defenders. Accuracy disruption.": [
+   "EnemyText"
+  ],
+  "16 defenders. Armored guards.": [
+   "EnemyText"
+  ],
+  "16 defenders. Fast flankers.": [
+   "EnemyText"
+  ],
+  "16 defenders. Healing support.": [
+   "EnemyText"
+  ],
+  "16 defenders. Initiative disruption.": [
+   "EnemyText"
+  ],
+  "16 defenders. Ranged sentries.": [
+   "EnemyText"
+  ],
+  "16 defenders. Telegraphed blasts.": [
+   "EnemyText"
+  ],
+  "2 AP, 10 fatigue, once per battle. Fill Inspiration to 4; unavailable at full Inspiration. Does not reset ultimate benefits or grant an attack or action points.": [
+   "Description"
+  ],
+  "2 AP, 12 Fatigue, cooldown 3 global rounds. Gain 2 Inspiration outside the attack-income cap and +25 to both defenses until your next normal turn starts. Does not remove control effects or guarantee evasion.": [
+   "Description"
+  ],
+  "2 AP, 12 fatigue, 1-round cooldown. Move up to two tiles along a legal empty path and gain +6 melee and ranged defense until your next normal turn. Warabi moves up to three tiles and gains +10 instead, without stacking her movement defense. Shares sword movement limits; roots, occupancy, elevation and spearwalls apply.": [
+   "Description"
+  ],
+  "2 AP, 12 fatigue, 2 natural rounds cooldown. Range 1–3. Teleport to a visible empty standable tile within one elevation, without disengagement attacks. Gain +10 melee defense until the end of your next normal turn. Cannot be used while rooted.": [
+   "Description"
+  ],
+  "2 AP, 12 fatigue, 2-round cooldown. Gain +10 melee defense until your next normal turn and reduce the first paid single-target melee hit by 20%. Rin gains +14 defense. Overlapping stances and first-hit protection use the stronger benefit.": [
+   "Description"
+  ],
+  "2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.": [
+   "hanasaka_warabi_step",
+   "inaba_tsukuyo_step",
+   "kikakujo_mary_step",
+   "onigawara_rin_step",
+   "tamaba_satori_step"
+  ],
+  "2 AP, 20 fatigue, 2-round cooldown. Approach an enemy 2–3 tiles away along a legal path and strike for 100% weapon damage with +10 accuracy. Mary deals 120% and recovers 4 accumulated fatigue on hit. Shares the once-per-round sword movement budget.": [
+   "Description"
+  ],
+  "2 AP, no fatigue. Absorb all living clones, recovering 8 fatigue each, increased to 12 after completing 'The Unsent Letter'. Does not restore HP or reset skill cooldowns.": [
+   "absorb"
+  ],
+  "2 lindwurms (each with a head and tail)": [
+   "EnemyText"
+  ],
+  "2-3 layers - Broken Bud: range 1, +25 hit chance, 200% weapon damage, 200% armor damage, +20% armor penetration, applies Dazed.": [
+   "Text",
+   "text"
+  ],
+  "20 distinct companions, 68 pet recipes and 17 permanent traits. Choose a recipe, then review pets, brothers and materials. Exact costs and results are shown before confirmation.": [
+   "Description"
+  ],
+  "20% less damage and -20 initiative for one normal turn.": [
+   "Description"
+  ],
+  "20% of damage ignores armor.": [
+   "text"
+  ],
+  "200% armor damage; 50% penetration.": [
+   "Description"
+  ],
+  "3 AP, 10 Fatigue, range 1-4. Ranged Skill +15 accuracy. Base damage is floor(55 + 0.35 x current Resolve), 100% armor damage and 25% armor penetration. Shields apply. Deals damage before adding ink.": [
+   "Description"
+  ],
+  "3 AP, 10 fatigue, range 1–2. Melee hit with +10 accuracy; deals 100% skill base damage. Can generate a Chaser and trigger a follow-up. With an intact signature spear equipped, also makes adjacent opportunity attacks. Free attacks neither generate nor spend Chasers and trigger no Chaser follow-up or combo.": [
+   "Description"
+  ],
+  "3 AP, 10 fatigue. Adjacent attack: 130% weapon damage, +15 accuracy, 130% armor damage, 35% penetration.": [
+   "hand_sonic_slash"
+  ],
+  "3 AP, 12 Fatigue; range 1–5. Ranged accuracy +15. Deals 70–90 base damage, 100% armor damage and 30% penetration. A hit paints the enemy; repeated hits refresh the mark, and a fourth replaces the oldest. Uses independent skill damage, not weapon base damage.": [
+   "si_brush"
+  ],
+  "3 AP, 12 fatigue, adjacent enemy. Deals 80% skill base damage. On hit, reduces Initiative by 20 until the end of the target's next normal turn; does not stack.": [
+   "Description"
+  ],
+  "3 AP, 15 fatigue. Shifts to a visible empty tile within two tiles without attacks of opportunity. Three-round cooldown. Unavailable while rooted; the visual doll does not occupy a tile.": [
+   "Description"
+  ],
+  "3 AP, 15 fatigue. Unleash the equipped companion onto an adjacent empty tile. It acts automatically. Once per item per battle; unavailable during injury recovery.": [
+   "Description"
+  ],
+  "3 AP, 16 fatigue, 1-round cooldown. Deal 90% weapon damage with +15 accuracy and halve shield defense. On Satori’s hit, her next different paid sword technique against that target gains +10 accuracy; consumed on attempt and expires after her next normal turn.": [
+   "Description"
+  ],
+  "3 AP, 18 Fatigue, 2 Ink; range 0–4, cooldown 3 rounds. Target and adjacent roster allies gain a 40-point barrier against post-armor HP damage; armor is not protected. While the barrier remains, gain +10 melee and ranged defense until Si’s second subsequent normal turn. Defense ends immediately when depleted. Reapplication refreshes without stacking. Shared fixed HP damage bypasses barriers.": [
+   "si_sanctuary"
+  ],
+  "3 AP, 18 fatigue, 2-round cooldown. Strike an adjacent target for 100% weapon damage with +10 accuracy and +10 percentage points of armor penetration. Tsukuyo gains +15 percentage points instead.": [
+   "Description"
+  ],
+  "3 ordinary unholds": [
+   "EnemyText"
+  ],
+  "30–40 independent damage, +10 accuracy; 70% armor damage, 20% penetration. Cooldown: 1 rounds.": [
+   "Description"
+  ],
+  "35% of damage ignores armor.": [
+   "text"
+  ],
+  "4 AP, 10 fatigue, range 1–3. 30–45 damage, 80% armor damage, 20% penetration. First hit each round restores 1 CC.": [
+   "Description"
+  ],
+  "4 AP, 12 Fatigue, range 1–4. A single-target spell with +20 Ranged Skill. Base damage: floor(55 + 0.4 × Resolve), 100% armor damage and 35% armor penetration. Hits grant a Gate Key, at most once per round. No cooldown.": [
+   "Description"
+  ],
+  "4 AP, 12 fatigue. Attack one visible enemy within 1–6 tiles for 130% staff damage with 40% armor penetration. Normal ranged rules, no ammunition or distance penalty; -10 accuracy at adjacent range. Counts as an ordinary weapon attack.": [
+   "Description"
+  ],
+  "4 AP, 14 Fatigue, no cooldown. Strike an adjacent enemy for 140% weapon damage with +15 accuracy. After a successful Thunder Flash arrival this turn, instead make two independently rolled cuts for 85% weapon damage each. Stop if the target dies. The empowered attack is consumed on use even if it misses.": [
+   "condemning_draw"
+  ],
+  "4 AP, 15 fatigue, 2 CC, range 0–3. Restore 35 HP to self or an allied mercenary; remove one poison effect, otherwise one bleeding effect. No armor repair, revival or permanent-injury cure. Cooldown: 2 natural turns.": [
+   "Description"
+  ],
+  "4 AP, 15 fatigue, 2 CC, range 1–4. 40–55 damage, 80% armor damage, 20% penetration. On hit, +1 movement AP and −30 initiative until the end of the target’s next natural turn. Cooldown: 2 natural turns.": [
+   "Description"
+  ],
+  "4 AP, 15 fatigue. Leap to a legal empty tile 2–3 tiles away. Cooldown: 2 rounds. Unavailable while rooted; landing reactions apply.": [
+   "Description"
+  ],
+  "4 AP, 16 fatigue, 0 natural rounds cooldown. Range 1–4. Ranged orbal attack; applies a mark on hit. Damage 45–60 + 0.35 × max(current melee, ranged skill); armor multiplier 0.8, penetration 30%.": [
+   "Description"
+  ],
+  "4 AP, 16 fatigue, adjacent enemy. Deals 100% skill base damage and attempts a one-tile knockback. Two-round cooldown. Damage still resolves if displacement is blocked or resisted.": [
+   "Description"
+  ],
+  "4 AP, 18 fatigue, 0 natural rounds cooldown. Range 1–2. Melee scythe attack; detonates marks on hit. Killing a target bearing your marks restores 10 fatigue. Damage 60–80 + 0.4 × max(current melee, ranged skill); armor multiplier 1.2, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "4 AP, 18 fatigue, 2 CC, range 2–4. Separate hit rolls against enemies within one tile: 45–65 damage, 110% armor damage, 20% penetration. Once per round; no burning terrain.": [
+   "Description"
+  ],
+  "4 AP, 18 fatigue. Strike enemies in a three-hex adjacent arc for 90% weapon damage, +5 accuracy, 130% armor damage and 35% penetration. Allies are excluded.": [
+   "hand_sonic_sweep"
+  ],
+  "4 AP, 18 fatigue. Sweeps up to three adjacent enemies in a fan for 110% skill base damage each, with separate hit rolls. Two-round cooldown. The whole action generates at most one Chaser and one follow-up against the primary target.": [
+   "Description"
+  ],
+  "4 AP, 20 Fatigue, 1 Ink; range 1–5, cooldown 2 rounds. Replace the painting with the target and up to two adjacent enemies, prioritizing higher remaining HP. Root the primary target until its next normal action ends; it can still attack or cast. No damage or accuracy roll. Root immunity does not prevent painting.": [
+   "si_landscape"
+  ],
+  "4 AP, 20 Fatigue. Hit +15; 100% weapon and 125% armor damage in a one-tile target area. Can be used once per own turn.": [
+   "Text",
+   "text"
+  ],
+  "4 AP, 20 fatigue, range 1–3. Consumes 2–4 Chasers, up to 6 after the second awakening. Each adds 30–40 base damage; adjacent enemies take half. Three-round cooldown. Does not generate Chasers or trigger follow-ups.": [
+   "Description"
+  ],
+  "4 AP, 20 fatigue. Strike one enemy within 1–2 tiles for 100% greatsword damage, against melee defense and shields. Adds your full effective ranged skill to melee accuracy.": [
+   "Description"
+  ],
+  "4 AP, 24 fatigue, 2 natural rounds cooldown. Range 1–4. Restore 25 HP and 18 fatigue to another ally and remove one bleed or poison effect, prioritizing bleeding. Cannot revive. Radiance requires actual recovery or cleansing.": [
+   "Description"
+  ],
+  "4 AP, 25 fatigue, 3-round cooldown (2 with Unsent Thanks equipped). Roll melee accuracy +20 against visible enemies within 2 hexes to stun for one turn. Stun-immune targets instead lose 20% damage and 20 initiative for one turn. Has no effect on enemies immune to sound or negative status effects.": [
+   "howling"
+  ],
+  "4 AP, 28 fatigue. Sweep the three adjacent tiles facing your target. Each enemy receives a separate melee attack for 90% greatsword damage; allies are spared. Full ranged-skill accuracy applies to each hit; Inspiration remains limited to once per normal turn.": [
+   "Description"
+  ],
+  "4 AP, 5 fatigue. Restore 40 HP to an adjacent wounded mission unit.": [
+   "Description"
+  ],
+  "4-5 layers - Moon Crossing: range 99, +30 hit chance, 230% weapon damage, 200% armor damage, +25% armor penetration, kill restores 3 AP.": [
+   "Text",
+   "text"
+  ],
+  "40–55 independent damage to enemies on the target and adjacent tiles; 70% armor damage, 30% penetration. Cooldown: 3 rounds.": [
+   "Description"
+  ],
+  "40–55 independent damage; 70% armor damage, 30% penetration. Cooldown: 1 rounds.": [
+   "Description"
+  ],
+  "45–60 independent damage; 100% armor damage, 20% penetration. Cooldown: 2 rounds.": [
+   "Description"
+  ],
+  "5 AP, 25 fatigue, enemy 2–4 tiles away. Rushes along a valid path to an adjacent tile and deals 150% skill base damage. Three-round cooldown; requires a clear path and destination.": [
+   "Description"
+  ],
+  "5 AP, 26 Fatigue, 2 normal-turn cooldown. Strike all visible enemies within 1 tile for 100% weapon damage each, rolling independently and sparing allies. Hitting at least two enemies restores 10 Fatigue once per use. A successful Thunder Rescue grants the next Wheel this turn +15 accuracy.": [
+   "thunder_round"
+  ],
+  "5 AP, 32 fatigue, 3 natural rounds cooldown. Range 1–4. Bless the target and adjacent allies, excluding Alisa. At the start of their next 2 normal turns, restore 10 HP and 6 fatigue. Gain +8 melee and ranged defense until the second turn ends. Reapplication refreshes the duration.": [
+   "Description"
+  ],
+  "50% chance to resist stun. Use the higher existing stun-resistance chance, without extra rolls.": [
+   "Description"
+  ],
+  "50% mitigation and one AP, HP and armor reset lower frontline risk. No signature weapon is granted; armor and an ordinary weapon still need to be supplied.": [
+   "Analysis"
+  ],
+  "6 AP and 18 fatigue; range 2–5 tiles. On hit, deals 55–75 spell damage with 25% penetration and 100% armor damage. Engage the caster in melee to suppress casting.": [
+   "Description"
+  ],
+  "6 AP, 20 Fatigue, 2 sortie points, range 2–7. Strike one visible enemy for 55–70 base damage, 150% armor damage, 25% armor penetration and +15 accuracy.": [
+   "Description"
+  ],
+  "6 AP, 24 Fatigue, 2 sortie points. Select a starting tile 2–7 tiles away; attack visible enemies along the three highlighted tiles extending away from Enterprise. Allies are safe. Off-map tiles and tiles farther than 7 are excluded. Each target takes 35–45 base damage, 100% armor damage, 20% armor penetration, with +10 accuracy. Roll Lucky E once for the entire action.": [
+   "Description"
+  ],
+  "6 AP, 28 fatigue, 2 natural rounds cooldown. Range 2–5. Attack enemies on and adjacent to the selected tile, applying the same burn as Flame Arrow on hit. Does not harm allies. Damage 40–55 + 0.3 × current ranged skill; armor multiplier 1.2, penetration 20%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "6 AP, 30 Fatigue. Hit +30 and ignores shields; clears all Aero Erosion, restores 50% maximum health, and ends manifestation.": [
+   "Text",
+   "text"
+  ],
+  "6 AP, 30 fatigue, 2 natural rounds cooldown. Range 0–0. Strike all adjacent enemies, with independent hit rolls and mark detonations. Does not harm allies. Damage 55–75 + 0.35 × max(current melee, ranged skill); armor multiplier 1.2, penetration 25%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "6 direwolves and 4 hyenas": [
+   "EnemyText"
+  ],
+  "6 layers - Flower Burial: range 99, hits the primary target and four forward tiles, +20 hit chance, 165% weapon damage, 165% armor damage, +15% armor penetration, applies Staggered.": [
+   "Text",
+   "text"
+  ],
+  "7 AP, 30 fatigue, 6 CC, range 2–4. Separate hit rolls against enemies within one tile: 90–120 damage, 150% armor damage, 30% penetration. Cooldown: 3 natural turns.": [
+   "Description"
+  ],
+  "7 AP, 35 Fatigue, 3 sortie points, once per battle, range 2–7. Strike a visible enemy and visible enemies on adjacent tiles, sparing allies and excluding targets farther than 7. Base damage is 60–80 at the center and 30–40 around it; 150% armor damage, 25% armor penetration and +15 accuracy. Each enemy is struck once; roll Lucky E once for the entire action.": [
+   "Description"
+  ],
+  "78 Melee Skill, Mind's Eye and shield bypass help early fights, but a melee weapon is needed. Advanced judgments require Goblin hunt points, making late catch-up slower.": [
+   "Analysis"
+  ],
+  "8 AP, 45 fatigue, 4 natural rounds cooldown. Range 1–2. Strike an enemy and all adjacent enemies. Each detonated mark adds 25% damage. Damage 110–145 + 0.7 × max(current melee, ranged skill); armor multiplier 1.5, penetration 40%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "8 AP, 55 Fatigue, 3 normal-turn cooldown. Strike one visible enemy 1-2 tiles away for 400% current melee weapon damage with +30 accuracy, ignoring shield defense. Applies Herrscher penetration and overflow damage. Normal hit caps and target damage reduction remain. A miss still pays the full cost; kills do not reset it.": [
+   "heavenly_cleave"
+  ],
+  "8 brigand raiders and 2 brigand marksmen": [
+   "EnemyText"
+  ],
+  "8 defenders. Accuracy disruption.": [
+   "EnemyText"
+  ],
+  "8 defenders. Armored guards.": [
+   "EnemyText"
+  ],
+  "8 defenders. Fast flankers.": [
+   "EnemyText"
+  ],
+  "8 defenders. Healing support.": [
+   "EnemyText"
+  ],
+  "8 defenders. Initiative disruption.": [
+   "EnemyText"
+  ],
+  "8 defenders. Ranged sentries.": [
+   "EnemyText"
+  ],
+  "8 defenders. Telegraphed blasts.": [
+   "EnemyText"
+  ],
+  "85 Ranged Skill, a supplied gun and double shots lower startup costs without adjacency lockout. Magazine actions cost AP; armor is still needed and finisher overkill does not transfer.": [
+   "Analysis"
+  ],
+  "88 Melee Skill helps, but a real melee weapon is needed. Parry applies only against one marked enemy, and entry does not prevent opportunity attacks.": [
+   "Analysis"
+  ],
+  "88 Ranged Skill, a supplied gun and 3 AP double shots are reliable. Cooling recovers fatigue, but heat, adjacent enemies and cone positioning limit sustained fire.": [
+   "Analysis"
+  ],
+  "90 Ranged Skill, fixed-base spells and 70-point shields lower startup costs. The train needs charge and cooldown; gaps respect range, visibility and roots.": [
+   "Analysis"
+  ],
+  "95 Ranged Skill and fixed-base ice attacks combine damage and control. Chill must land; freeze has a resistance window, while immune targets take an ice burst instead.": [
+   "Analysis"
+  ],
+  "95 Ranged Skill and fixed-base spells require no purchased weapon or inventory gem. Energy recovery is constrained; double formulas and resonance need research progression.": [
+   "Analysis"
+  ],
+  "95 Ranged Skill and fixed-base volleys reduce costs; time bullets control AP. Time Stop and Replay require engraving progression and are excluded from starting strength.": [
+   "Analysis"
+  ],
+  ": rounds fired": [],
+  "; Return to Dust scales from this amount.": [],
+  "; hits (including diverted hits)": [],
+  "; missed or blocked": [],
+  "; payload discarded and contract will be cancelled safely.": [],
+  "A 2 AP no-hit-roll active stuns the center and staggers nearby enemies. Its 30 fatigue and immunity rules prevent unlimited control; offensive bonuses need weapon attacks.": [
+   "Analysis"
+  ],
+  "A 3 AP Resolve-scaled breath saves gear and triggers an echo. Scales and Prestige are separate; the finisher needs setup and the echo is capped per round.": [
+   "Analysis"
+  ],
+  "A 3 AP defense rewrite removes 100 defense without a hit roll; attack debuffs also protect the team. Only one persistent rewrite and one use per own turn; stun immunity still applies.": [
+   "Analysis"
+  ],
+  "A 3 AP fixed-base blade saves weapon costs; Virus sets up the finisher. Ballet blocks only two single-target attacks, while area damage and reduced defense remain risks.": [
+   "Analysis"
+  ],
+  "A 4 AP spell has a hit bonus and Resolve scaling, saving early weapon costs. The finisher needs keys; mental control respects immunities.": [
+   "Analysis"
+  ],
+  "A Banner Raised Together": [
+   "SceneTitle",
+   "Title"
+  ],
+  "A Banner for Two": [
+   "Title"
+  ],
+  "A Barricade of Their Own": [
+   "Name",
+   "Title"
+  ],
+  "A Beat Left for You": [
+   "Name",
+   "Title"
+  ],
+  "A Broken-Loop Orc Camp appears near the company. Defeat it to gain 800 crowns, 1 perk point, and one random red-rarity Named item.": [
+   "ChallengeText"
+  ],
+  "A Captive's New Journey": [
+   "Title"
+  ],
+  "A Cart of Seeds": [
+   "Title"
+  ],
+  "A Chorus of One Heart": [
+   "Name"
+  ],
+  "A Closed-Loop Echo Camp appears near the company. Defeat it to give Xilian 2 perk points and unlock her final skill upgrade.": [
+   "ChallengeText"
+  ],
+  "A Companion in Captivity": [
+   "Name"
+  ]
+ }
+}
