@@ -43,6 +43,11 @@ def main():
     entries, keys = {}, set()
     for d in args.dict:
         data = json.loads(Path(d).read_text(encoding="utf-8"))
+        if "entries" not in data:
+            print(f"Файл '{d}' не подходит для apply_dict.py: нет ключа 'entries'.")
+            print("Для него используй ru_dict_batch1.json и ru_dict_batch2.json.")
+            print("catalog_skills.json нужен только для translate_catalog.py.")
+            sys.exit(1)
         for en, ru in data["entries"].items():
             if en in entries and entries[en] != ru:
                 print(f"Конфликт в словаре: '{en}' -> '{entries[en]}' и '{ru}'")
