@@ -1,0 +1,198 @@
+{
+ "chunk": "01a",
+ "_comment": "Часть 1 куска chunk_01 (строки 0–49). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "% vs armor": "% против брони",
+  "% weapon damage and 125% armor damage.": "% урона оружием и 125% урона по броне.",
+  "% | Overflow damage bonus": "% | Бонус избыточного урона",
+  "%; Sparkle signature attacks +": "%; фирменные атаки Искры +",
+  "%SPEECH_ON%I remember many people, and now I am beginning to remember this place too. You will not become only an ending.%SPEECH_OFF%Sparks rise between the memory petals in her hand. For the first time, she is not a distant witness, but a companion sitting beside you.": "%SPEECH_ON%Я помню многих людей, и теперь начинаю помнить и это место. Ты не станешь просто концовкой.%SPEECH_OFF%Искры поднимаются между лепестками памяти у неё в ладони. Впервые она не далёкий свидетель, а спутница, которая сидит рядом с тобой.",
+  "%SPEECH_ON%Memory is not only a chain. It can also be a shelter. On some nights, if one person remains awake, everyone else can sleep more peacefully.%SPEECH_OFF%She looks back at you, gentle but resolute.%SPEECH_ON%This time, I want to keep watch until dawn.%SPEECH_OFF%": "%SPEECH_ON%Память — не только цепь. Она может быть и убежищем. Иногда, если кто-то один остаётся бодрствовать, все остальные могут спать спокойнее.%SPEECH_OFF%Она оглядывается на тебя, мягко, но решительно.%SPEECH_ON%На этот раз я хочу дежурить до рассвета.%SPEECH_OFF%",
+  "%SPEECH_ON%This time, I want to choose tomorrow with my own hands. If I ever begin to forget, call my name first.%SPEECH_OFF%The reflections recede and morning light enters through the break in the stone circle. You speak her name and promise she will not cross beyond the loop alone.": "%SPEECH_ON%На этот раз я хочу сама выбрать завтрашний день. Если я когда-нибудь начну забывать, позови меня по имени первой.%SPEECH_OFF%Отражения отступают, и утренний свет входит через брешь в каменном кругу. Ты произносишь её имя и обещаешь, что она не выйдет за пределы круга одна.",
+  "%SPEECH_ON%Tomorrow will not remember today for us. If I ever forget, remind me.%SPEECH_OFF%Xilian places the coin in your palm. Its light is faint, yet it feels like a marker that can never be extinguished.": "%SPEECH_ON%Завтра не запомнит сегодняшний день за нас. Если я когда-нибудь забуду, напомни мне.%SPEECH_OFF%Ксилиан кладёт монету тебе на ладонь. Её свет слабый, но ощущается как метка, которую никогда не погасить.",
+  "%d Heat to go": "%d до перегрева",
+  "%d normal turns left": "%d обычных ходов осталось",
+  "%d turns remain.": "Осталось ходов: %d.",
+  "%name% guarded the rear of your old company. During the retreat, he rationed his final bolts until Enterprise took over the covering fire. He remembers your promise to bring the wounded out, and chooses to stay beneath your new banner.": "%name% прикрывал тыл вашего старого отряда. Во время отступления он экономил последние болты, пока Enterprise не взял на себя прикрывающий огонь. Он помнит ваше обещание вынести раненых и решает остаться под вашим новым знаменем.",
+  "%name% survived the fall of your old company. During the ambush, he stayed beside the wagon carrying the wounded. He saw you return to the fighting, Jeanne hold her banner, and Enterprise cover the retreat. He is willing to follow you once more.": "%name% пережил падение вашего старого отряда. Во время засады он остался рядом с повозкой с ранеными. Он видел, как вы вернулись в бой, как Жанна держала знамя, а Enterprise прикрывал отступление. Он готов идти за вами ещё раз.",
+  "%s (%d normal turns remaining)": "%s (осталось обычных ходов: %d)",
+  "%s (Released This Turn)": "%s (освобождён в этом ходу)",
+  "%s (Triggered This Battle)": "%s (сработало в этом бою)",
+  "%s now has maximum bond (corruption for Black Beast characters), all growth stages and rewards completed, and synchronized skills.": "У %s теперь максимальная связь (порча для персонажей Чёрного зверя), пройдены все стадии роста и награды, синхронизированы навыки.",
+  "%s: Complete Bond": "%s: полная связь",
+  "' is already bound to Valkyrie '": "' уже связан с валькирией '",
+  "(including the current normal turn if this buff has started counting it). Expires at the end of the last turn. Extra, command, restored turns and onResumeTurn do not count; Jeanne's turn start does not end it early.": "(включая текущий обычный ход, если бонус уже начал его учитывать). Истекает в конце последнего хода. Дополнительные, командные и восстановленные ходы и onResumeTurn не учитываются; начало хода Жанны не завершает его досрочно.",
+  "+%d Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, +%d Resolve and +%d Initiative. Recover an extra %d fatigue at the start of your first normal turn each round. Current direct attack damage bonus: %d%%.": "+%d к ближнему и дальнему бою, к защите от ближнего и дальнего боя, +%d к решимости и +%d к инициативе. В начале первого обычного хода каждого раунда восстанавливается дополнительно %d усталости. Текущий бонус урона прямых атак: %d%%.",
+  "+%d Melee Skill, Ranged Skill, Melee Defense and Ranged Defense; +%d Resolve and Initiative. Recasting refreshes duration without stacking.": "+%d к ближнему и дальнему бою, к защите от ближнего и дальнего боя; +%d к решимости и инициативе. Повторное применение обновляет длительность без накопления.",
+  "+%d Melee and Ranged Defense. Take %d%% less damage from direct attacks to both hitpoints and armor; bleeding, poison and other ongoing damage are unaffected.": "+%d к защите от ближнего и дальнего боя. Получает на %d%% меньше урона от прямых атак по здоровью и броне; кровотечение, яд и другой периодический урон не меняются.",
+  "+1 AP; Blood Blossom HP scaling 6%→8%; hat upgraded; vitality cap 50.": "+1 ОД; масштабирование здоровья «Кровавого цвета» 6%→8%; шляпа улучшена; предел жизненной силы 50.",
+  "+1 AP; enhanced dash fatigue 8→6; vitality cap 30.": "+1 ОД; усиленный рывок: усталость 8→6; предел жизненной силы 30.",
+  "+1 AP; lethal safeguard resets Spirit Soother cooldown and restores 15 fatigue; unlock the Plum Lantern Homecoming dress.": "+1 ОД; смертельная защита сбрасывает перезарядку «Успокоителя духа» и восстанавливает 15 усталости; открывает наряд «Возвращение под сливовым фонарём».",
+  "+1 maximum AP (stacks with equipment bonuses)": "+1 к максимуму ОД (суммируется с бонусами снаряжения)",
+  "+1 maximum AP; Sonic Rotation; White Feather dress.": "+1 к максимуму ОД; «Звуковое вращение»; наряд «Белое перо».",
+  "+1 maximum AP; receive Angel Uniform; Campfire outfit.": "+1 к максимуму ОД; получить форму Ангела; наряд «У костра».",
+  "+1 maximum AP; receive Quiet Feather; 6-step dash; Distortion grants the caster +20 melee defense and 25% less damage received; Azure Harmonics outfit.": "+1 к максимуму ОД; получить «Тихое перо»; рывок на 6 шагов; «Искажение» даёт кастеру +20 к защите от ближнего боя и на 25% меньше получаемого урона; наряд «Лазурные гармоники».",
+  "+1 maximum Action Point, +15 Melee Skill, +10 Melee Defense, and +25 Initiative. Unique active skills require a melee weapon.": "+1 к максимуму очков действий, +15 к ближнему бою, +10 к защите от ближнего боя и +25 к инициативе. Уникальные активные навыки требуют оружие ближнего боя.",
+  "+10 Melee Defense and +10 Ranged Defense.": "+10 к защите от ближнего боя и +10 к защите от дальнего боя.",
+  "+10 Ranged Skill, range 1–6 tiles.": "+10 к дальнему бою, дистанция 1–6 клеток.",
+  "+10 Resolve, Melee and Ranged Skill, and Melee and Ranged Defense while in range.": "+10 к решимости, ближнему и дальнему бою и к защите от ближнего и дальнего боя, пока в радиусе действия.",
+  "+10 melee and ranged defense until the end of the next normal turn. Cooldown: 2 rounds.": "+10 к защите от ближнего и дальнего боя до конца следующего обычного хода. Перезарядка: 2 раунда.",
+  "+10 melee defense, ranged defense and resolve until the guardian’s next natural turn. Ends if it dies. Does not stack.": "+10 к защите от ближнего и дальнего боя и к решимости до следующего обычного хода стража. Заканчивается, если он погибает. Не суммируется.",
+  "+10 ranged skill and defense; analysis is shared with allies.": "+10 к дальнему бою и защите; анализ разделяется с союзниками.",
+  "+10% armor damage received per stack, up to 6. Lasts until consumed or combat ends.": "+10% получаемого урона по броне за каждый заряд, до 6. Действует, пока не будет израсходовано или пока не закончится бой.",
+  "+15 Ranged Skill, +20 Resolve, +15 Initiative, and +10 Ranged Defense. Reimu's spell attacks are independent of weapons, ammunition, and durability.": "+15 к дальнему бою, +20 к решимости, +15 к инициативе и +10 к защите от дальнего боя. Заклинания Рэйму не зависят от оружия, боеприпасов и прочности.",
+  "+15 defenses, 25% mitigation and a 3 AP weapon-free attack stabilize startup. Shield transfer has range, count and damage budgets and still requires armor.": "+15 к защитам, 25% снижения урона и атака за 3 ОД без оружия стабилизируют старт. Передача щита ограничена дистанцией, количеством и бюджетом урона, и всё равно требует брони.",
+  "+15 maximum hitpoints.": "+15 к максимальному здоровью.",
+  "+15 percentage points of direct attack penetration; excess over 100% becomes damage.": "+15 процентных пунктов пробития прямых атак; избыток сверх 100% превращается в урон.",
+  "+15 resolve and +10 maximum fatigue.": "+15 к решимости и +10 к максимальной усталости.",
+  "+2 maximum Action Points and no nighttime accuracy penalty. Melee attacks ignore shield defense. Against goblins, gain +15 chance to hit and deal 25% more total damage.": "+2 к максимуму очков действий и без штрафа точности ночью. Атаки ближнего боя игнорируют защиту щита. Против гоблинов: +15 к шансу попадания и на 25% больше общего урона.",
+  "+20 Melee Defense and +20 Ranged Defense.": "+20 к защите от ближнего боя и +20 к защите от дальнего боя.",
+  "+20 Melee Defense and Ranged Defense, 25% direct attack damage reduction, and one counter against an eligible missed melee attack. Lasts until the next normal turn.": "+20 к защите от ближнего и дальнего боя, снижение урона прямых атак на 25% и один ответный удар по подходящей промахнувшейся атаке ближнего боя. Действует до следующего обычного хода.",
+  "+20 Melee Skill, +20 Resolve, +15 Initiative and +5 AP. See Voyage Together for Synchronization and Resonance.": "+20 к ближнему бою, +20 к решимости, +15 к инициативе и +5 ОД. Синхронизацию и резонанс см. в «Совместном путешествии».",
+  "+20 Melee Skill, +25% weapon and armor damage, and +25 percentage points armor penetration.": "+20 к ближнему бою, +25% урона оружием и по броне, +25 процентных пунктов пробития брони.",
+  "+20 Ranged Skill, +30 Initiative, +15 Fatigue, and +1 Vision.": "+20 к дальнему бою, +30 к инициативе, +15 к усталости и +1 к обзору.",
+  "+20 Ranged Skill, range 2–6 tiles, with no distance penalty.": "+20 к дальнему бою, дистанция 2–6 клеток, без штрафа за расстояние."
+ },
+ "ctx": {
+  "% vs armor": [],
+  "% weapon damage and 125% armor damage.": [],
+  "% | Overflow damage bonus": [],
+  "%; Sparkle signature attacks +": [],
+  "%SPEECH_ON%I remember many people, and now I am beginning to remember this place too. You will not become only an ending.%SPEECH_OFF%Sparks rise between the memory petals in her hand. For the first time, she is not a distant witness, but a companion sitting beside you.": [
+   "RevealText"
+  ],
+  "%SPEECH_ON%Memory is not only a chain. It can also be a shelter. On some nights, if one person remains awake, everyone else can sleep more peacefully.%SPEECH_OFF%She looks back at you, gentle but resolute.%SPEECH_ON%This time, I want to keep watch until dawn.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "%SPEECH_ON%This time, I want to choose tomorrow with my own hands. If I ever begin to forget, call my name first.%SPEECH_OFF%The reflections recede and morning light enters through the break in the stone circle. You speak her name and promise she will not cross beyond the loop alone.": [
+   "RevealText"
+  ],
+  "%SPEECH_ON%Tomorrow will not remember today for us. If I ever forget, remind me.%SPEECH_OFF%Xilian places the coin in your palm. Its light is faint, yet it feels like a marker that can never be extinguished.": [
+   "RevealText"
+  ],
+  "%d Heat to go": [],
+  "%d normal turns left": [],
+  "%d turns remain.": [],
+  "%name% guarded the rear of your old company. During the retreat, he rationed his final bolts until Enterprise took over the covering fire. He remembers your promise to bring the wounded out, and chooses to stay beneath your new banner.": [],
+  "%name% survived the fall of your old company. During the ambush, he stayed beside the wagon carrying the wounded. He saw you return to the fighting, Jeanne hold her banner, and Enterprise cover the retreat. He is willing to follow you once more.": [],
+  "%s (%d normal turns remaining)": [],
+  "%s (Released This Turn)": [],
+  "%s (Triggered This Battle)": [],
+  "%s now has maximum bond (corruption for Black Beast characters), all growth stages and rewards completed, and synchronized skills.": [],
+  "%s: Complete Bond": [],
+  "' is already bound to Valkyrie '": [],
+  "(including the current normal turn if this buff has started counting it). Expires at the end of the last turn. Extra, command, restored turns and onResumeTurn do not count; Jeanne's turn start does not end it early.": [],
+  "+%d Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, +%d Resolve and +%d Initiative. Recover an extra %d fatigue at the start of your first normal turn each round. Current direct attack damage bonus: %d%%.": [],
+  "+%d Melee Skill, Ranged Skill, Melee Defense and Ranged Defense; +%d Resolve and Initiative. Recasting refreshes duration without stacking.": [],
+  "+%d Melee and Ranged Defense. Take %d%% less damage from direct attacks to both hitpoints and armor; bleeding, poison and other ongoing damage are unaffected.": [],
+  "+1 AP; Blood Blossom HP scaling 6%→8%; hat upgraded; vitality cap 50.": [
+   "RewardText"
+  ],
+  "+1 AP; enhanced dash fatigue 8→6; vitality cap 30.": [
+   "RewardText"
+  ],
+  "+1 AP; lethal safeguard resets Spirit Soother cooldown and restores 15 fatigue; unlock the Plum Lantern Homecoming dress.": [
+   "RewardText"
+  ],
+  "+1 maximum AP (stacks with equipment bonuses)": [
+   "text"
+  ],
+  "+1 maximum AP; Sonic Rotation; White Feather dress.": [
+   "RewardText"
+  ],
+  "+1 maximum AP; receive Angel Uniform; Campfire outfit.": [
+   "RewardText"
+  ],
+  "+1 maximum AP; receive Quiet Feather; 6-step dash; Distortion grants the caster +20 melee defense and 25% less damage received; Azure Harmonics outfit.": [
+   "RewardText"
+  ],
+  "+1 maximum Action Point, +15 Melee Skill, +10 Melee Defense, and +25 Initiative. Unique active skills require a melee weapon.": [
+   "TraitTooltip"
+  ],
+  "+10 Melee Defense and +10 Ranged Defense.": [
+   "text"
+  ],
+  "+10 Ranged Skill, range 1–6 tiles.": [
+   "text"
+  ],
+  "+10 Resolve, Melee and Ranged Skill, and Melee and Ranged Defense while in range.": [
+   "text"
+  ],
+  "+10 melee and ranged defense until the end of the next normal turn. Cooldown: 2 rounds.": [
+   "Description"
+  ],
+  "+10 melee defense, ranged defense and resolve until the guardian’s next natural turn. Ends if it dies. Does not stack.": [
+   "Description"
+  ],
+  "+10 ranged skill and defense; analysis is shared with allies.": [
+   "Description"
+  ],
+  "+10% armor damage received per stack, up to 6. Lasts until consumed or combat ends.": [],
+  "+15 Ranged Skill, +20 Resolve, +15 Initiative, and +10 Ranged Defense. Reimu's spell attacks are independent of weapons, ammunition, and durability.": [
+   "TraitTooltip"
+  ],
+  "+15 defenses, 25% mitigation and a 3 AP weapon-free attack stabilize startup. Shield transfer has range, count and damage budgets and still requires armor.": [
+   "Analysis"
+  ],
+  "+15 maximum hitpoints.": [
+   "Description"
+  ],
+  "+15 percentage points of direct attack penetration; excess over 100% becomes damage.": [
+   "Description"
+  ],
+  "+15 resolve and +10 maximum fatigue.": [
+   "Description"
+  ],
+  "+2 maximum Action Points and no nighttime accuracy penalty. Melee attacks ignore shield defense. Against goblins, gain +15 chance to hit and deal 25% more total damage.": [
+   "TraitDescription"
+  ],
+  "+20 Melee Defense and +20 Ranged Defense.": [
+   "text"
+  ],
+  "+20 Melee Defense and Ranged Defense, 25% direct attack damage reduction, and one counter against an eligible missed melee attack. Lasts until the next normal turn.": [],
+  "+20 Melee Skill, +20 Resolve, +15 Initiative and +5 AP. See Voyage Together for Synchronization and Resonance.": [
+   "TraitTooltip"
+  ],
+  "+20 Melee Skill, +25% weapon and armor damage, and +25 percentage points armor penetration.": [
+   "text"
+  ],
+  "+20 Ranged Skill, +30 Initiative, +15 Fatigue, and +1 Vision.": [
+   "TraitTooltip"
+  ],
+  "+20 Ranged Skill, range 2–6 tiles, with no distance penalty.": [
+   "text"
+  ]
+ }
+}
