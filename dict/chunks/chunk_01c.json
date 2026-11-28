@@ -1,0 +1,644 @@
+{
+ "chunk": "01c",
+ "_comment": "Часть 3 куска chunk_01 (строки 200–349). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "A Door Only for Home": "Дверь только для дома",
+  "A Faith Freely Chosen": "Вера, выбранная свободно",
+  "A Figure on the Map": "Фигура на карте",
+  "A Garrison on Contract": "Гарнизон по контракту",
+  "A Gate Beyond, a Lamp Homeward": "Врата впереди, фонарь домой",
+  "A Guardian Without a Gate": "Страж без врат",
+  "A Hakurei amulet disrupts the target's attacks and primes it for Fantasy Seal.": "Амулет Хакурэй нарушает атаки цели и готовит её к «Печати фантазии».",
+  "A Heart at Home: A Heart at Home. Ye Shunguang must participate and survive a victory here to earn this bond reward.": "«Сердце в доме»: «Сердце в доме». Е Шуньгуан должен участвовать и выжить в победе здесь, чтобы получить эту награду связи.",
+  "A Heart at Home: A Knot in Red. Ye Shunguang must participate and survive a victory here to earn this bond reward.": "«Сердце в доме»: «Узел в красном». Е Шуньгуан должен участвовать и выжить в победе здесь, чтобы получить эту награду связи.",
+  "A Heart at Home: A Promise for Tomorrow. Ye Shunguang must participate and survive a victory here to earn this bond reward.": "«Сердце в доме»: «Обещание на завтра». Е Шуньгуан должен участвовать и выжить в победе здесь, чтобы получить эту награду связи.",
+  "A Heart at Home: Leave a Light. Ye Shunguang must participate and survive a victory here to earn this bond reward.": "«Сердце в доме»: «Оставь свет». Е Шуньгуан должен участвовать и выжить в победе здесь, чтобы получить эту награду связи.",
+  "A Heart at Home: Through Wind and Snow. Ye Shunguang must participate and survive a victory here to earn this bond reward.": "«Сердце в доме»: «Сквозь ветер и снег». Е Шуньгуан должен участвовать и выжить в победе здесь, чтобы получить эту награду связи.",
+  "A Human Brushstroke": "Мазок живой кисти",
+  "A Knot in Red": "Узел в красном",
+  "A Leap Among Petals": "Прыжок среди лепестков",
+  "A Letter Twenty Years Late": "Письмо, опоздавшее на двадцать лет",
+  "A Little Green by the Window": "Маленький зелёный у окна",
+  "A Live Guest can receive up to 3 gifts per broadcast. One attack action can trigger only once, regardless of hit count.": "Живой гость может получить до 3 подарков за трансляцию. Одно атакующее действие срабатывает только один раз, независимо от числа попаданий.",
+  "A Living for Tomorrow": "Жизнь ради завтрашнего дня",
+  "A Masked Fool from beyond this tavern world. She treats every mercenary clash as a carefully staged broadcast, and as long as the audience keeps screaming, she can keep the absurd script rolling.": "Маска-шут из-за пределов этого трактирного мира. Она превращает каждую стычку наёмников в тщательно поставленную трансляцию, и пока публика кричит, может продолжать нелепый сценарий.",
+  "A Memory Rain Camp appears near the company. Defeat it to give Xilian 1 perk point, +5 to all attributes, and her unique bow.": "Лагерь «Дождь памяти» появляется рядом с отрядом. Победите его, чтобы дать Силянь 1 очко перка, +5 ко всем характеристикам и её уникальный лук.",
+  "A Morning Star at the Spearpoint": "Утренняя звезда на острие копья",
+  "A Myriad Tones, a Starry Fugue": "Мелодия мириад тонов, звёздная фуга",
+  "A New Oath": "Новая клятва",
+  "A New Silver Oath": "Новая серебряная клятва",
+  "A Night That Will Not Repeat": "Ночь, которая не повторится",
+  "A Night Without Revelation": "Ночь без откровения",
+  "A Pact with the Moon Devourer": "Договор с Пожирателем луны",
+  "A Place Beside the Lamp": "Место у фонаря",
+  "A Place Beside the Stove": "Место у печки",
+  "A Prayer After the Fire": "Молитва после пожара",
+  "A Promise Before the Furnace": "Обещание перед горном",
+  "A Promise for Tomorrow": "Обещание на завтра",
+  "A Promise in the Fields": "Обещание на полях",
+  "A Question in the Scabbard": "Вопрос в ножнах",
+  "A Rewritten Talisman": "Переписанный талисман",
+  "A Rhythm on the Mountain Road": "Ритм горной дороги",
+  "A Ring in Morning Light": "Кольцо в утреннем свете",
+  "A Road for Tomorrow": "Дорога на завтра",
+  "A Royal Order That Hears the Tide": "Королевский приказ, который слышит прилив",
+  "A Sarkaz mercenary from Kazdel, she crosses battlefields under the name W and a dangerous smile. Her mastery of explosives and ranged firepower turns even the most chaotic position into her favored ground.": "Наёмница-сарказ из Каздела, она пересекает поля боя под именем W и с опасной улыбкой. Её мастерство со взрывчаткой и дальним огнём превращает даже самую хаотичную позицию в её любимое место.",
+  "A Seat for Tomorrow": "Место для завтрашнего дня",
+  "A Shardlight Raider Camp appears near the company. Defeat it to gain 300 crowns, 1 perk point, and one random red-rarity Named item.": "Лагерь налётчиков «Осколочный свет» появляется рядом с отрядом. Победите его, чтобы получить 300 крон, 1 очко перка и один случайный именной предмет красной редкости.",
+  "A Sound in the Casket": "Звук в шкатулке",
+  "A Space for Tomorrow": "Пространство для завтрашнего дня",
+  "A Special Invitation Tonight": "Особое приглашение сегодня вечером",
+  "A Spring Evening": "Весенний вечер",
+  "A Stage in the Wind": "Сцена на ветру",
+  "A Steadying Note": "Успокаивающая нота",
+  "A Summoner from Pandemonium, carrying a ledger of pacts. Her own fatigue sustains the creatures; shared victories deepen her Awakening Bond.": "Призывательница из Пандемониума, с книгой договоров. Её собственная усталость поддерживает существ, а общие победы углубляют её Пробуждающую связь.",
+  "A Supper Kept Warm": "Ужин, оставленный тёплым",
+  "A Table for Tomorrow": "Стол для завтрашнего дня",
+  "A Temporary Assistant": "Временный помощник",
+  "A Thornfire Goblin Camp appears near the company. Defeat it to gain 500 crowns, 1 perk point, and one random red-rarity Named item.": "Лагерь гоблинов «Терновый огонь» появляется рядом с отрядом. Победите его, чтобы получить 500 крон, 1 очко перка и один случайный именной предмет красной редкости.",
+  "A Trial Without Applause": "Испытание без аплодисментов",
+  "A Valkyrie from 鸣潮. At each normal turn start, heal up to 3 injured roster allies within 3 tiles (including self), lowest HP ratio first, for 8 + 4% of current Resolve HP. Resolve scaling is capped at 150 current Resolve.": "Валькирия из «鸣潮». В начале каждого обычного хода лечит до 3 раненых союзников из состава в пределах 3 клеток (включая себя), сначала тех, у кого меньше здоровья, на 8 + 4% текущей решимости в здоровье. Масштабирование от решимости ограничено 150 текущей решимостью.",
+  "A Voice in the Ashes": "Голос в пепле",
+  "A Way Home by Lamplight": "Путь домой при свете фонаря",
+  "A backstage transfer slip lies beneath the tools, bearing the invitation’s seal. Mia’s old thread remains wound around a broken awl.": "Под инструментами лежит записка с бэкстейджа, с печатью приглашения. Старая нить Миа всё ещё намотана на сломанное шило.",
+  "A banner support with repeatable team protection.": "Знамя с повторяемой защитой команды.",
+  "A battle site in %s. %s must fight together and survive the victory. Submit the objective on the chapter page afterwards.": "Поле боя в %s. %s должны сражаться вместе и выжить в победе. Потом отправьте цель на странице главы.",
+  "A black curved dagger prepared for Ninti. A crimson groove follows its blade, while the fine edge slips into gaps in armor. Only Ninti may equip it.": "Чёрный изогнутый кинжал, приготовленный для Нинти. Багровая канавка идёт вдоль лезвия, а тонкая кромка проскальзывает в щели брони. Только Нинти может его экипировать.",
+  "A blade has a direction even before it leaves its sheath. Can you hear it?": "Клинок имеет направление ещё до того, как покидает ножны. Слышишь его?",
+  "A blind high priestess and sword saint who judges evil with a balance-shaped blade. She survived the darkness of a goblin nest; now every hunt is written into her sacred codex, strengthening an already formidable executioner into the doom of goblinkind.": "Слепая верховная жрица и святой меча, который судит зло клинком в форме весов. Она пережила тьму гоблинского гнезда; теперь каждая охота вписана в её священный кодекс, превращая и без того грозную палачиху в гибель гоблинов.",
+  "A blocked mountain route demands a precise extraction. She will test her new trust by placing the gate within your breakthrough plan.": "Заблокированный горный маршрут требует точного вывода. Она проверит своё новое доверие, поставив врата в ваш план прорыва.",
+  "A bound bandit comes to by the door, insisting that he remembers nothing. Ye Shunguang looks at him, then at the cut ropes from the back room.": "Связанный бандит приходит в себя у двери и уверяет, что ничего не помнит. Е Шуньгуан смотрит на него, потом на перерезанные верёвки из задней комнаты.",
+  "A bowl, a chair and time to rest belong to a comrade too.": "Миска, стул и время на отдых тоже принадлежат товарищу.",
+  "A bright song strengthens offense, defense, Resolve, and Fatigue efficiency.": "Яркая песня усиливает атаку, защиту, решимость и эффективность усталости.",
+  "A brilliant violet-haired wielder of orbal arts and a great scythe. She marks enemies with magic before closing in for a decisive sweep.": "Фиолетововолосая мастерица орбальных искусств и большой косы. Она помечает врагов магией, прежде чем подойти вплотную для решающего удара.",
+  "A butterfly flame blooms into a crimson plum blossom upon the wound. Burns health at the end of each turn, ignoring armor; another application renews its duration. Fades if Hu Tao falls or leaves the battlefield.": "Огонёк-бабочка расцветает багровым цветком сливы на ране. В конце каждого хода сжигает здоровье, игнорируя броню; повторное наложение обновляет длительность. Гаснет, если Ху Тао падает или покидает поле боя.",
+  "A captured knight tests her vows against exacting sword training and the decisions made beside her new comrades.": "Пленённая рыцарь проверяет свои клятвы на строгой тренировке мечом и на решениях, принятых рядом с новыми товарищами.",
+  "A captured shrine priestess holds to old rites until seal training and distant campaigns reshape her understanding of order and faith.": "Пленённая жрица святилища держится старых обрядов, пока обучение печатям и дальние походы не переформируют её понимание порядка и веры.",
+  "A caravan has vanished, and its cargo list describes the missing Qingming casket. Join Yixuan and Ye Shunguang to rescue the travelers, recover the sword core and uncover the source of the mist.": "Караван пропал, а его список грузов описывает пропавшую шкатулку «Цинмин». Присоединитесь к Иксуаню и Е Шуньгуану, чтобы спасти путников, вернуть сердце меча и выяснить источник тумана.",
+  "A chapter investigation site. Approach, open the chapter, and select the local objective to investigate or place a ward.": "Место расследования главы. Подойдите, откройте главу и выберите местную цель, чтобы исследовать её или установить оберег.",
+  "A commemorative waystation outfit. Appearance only.": "Памятный наряд станции в пути. Только внешний вид.",
+  "A compact control core rebuilt from Glamoth armor fragments. Only Liuying can stabilize it long enough to call SAM into battle.": "Компактное управляющее ядро, собранное из обломков брони Гламота. Только Люйин может стабилизировать его достаточно долго, чтобы призвать SAM в бой.",
+  "A companion can finish an answer one person cannot find.": "Компаньон может закончить ответ, который один человек не может найти.",
+  "A companion does not match the recipe or is recovering.": "Компаньон не подходит под рецепт или восстанавливается.",
+  "A contract support Valkyrie. Identity skills grant her abilities; skins only change appearance.": "Валькирия контракта-поддержки. Навыки личности дают ей способности; скины меняют только внешний вид.",
+  "A controlled target is already active.": "Цель под контролем уже активна.",
+  "A core trait is already present": "Основная черта уже присутствует",
+  "A crown-like war helm that steels its wearer against mighty foes. +20 resolve, no vision penalty. One of four pieces in the Grail Court set (helmet).": "Шлем, похожий на корону, который закаляет носителя против могучих врагов. +20 к решимости, без штрафа обзора. Одна из четырёх частей набора Двора Грааля (шлем).",
+  "A crushed pastry still divides in two. The board holds a way out.": "Раздавленная выпечка всё ещё делится на две части. На доске есть путь к выходу.",
+  "A crystal of resonant memories. Grants ordinary Valkyries 20 bond, or Olga and the other Black Beast women 20 corruption. It is not consumed at the cap of 100.": "Кристалл резонирующих воспоминаний. Даёт обычным валькириям 20 связи или Ольге и другим женщинам Чёрного зверя 20 порчи. Не расходуется при пределе в 100.",
+  "A dangerous escort guarding a Valkyrie bounty trail.": "Опасный эскорт, охраняющий тропу охоты на валькирий.",
+  "A dark elf queen bearing a crescent staff. She weakens enemies with curses and commands the battlefield with black flame and eclipses.": "Тёмная эльфийская королева с посохом в форме полумесяца. Она ослабляет врагов проклятиями и командует полем боя чёрным пламенем и затмениями.",
+  "A dead man signs, the living pay. That is a profitable exploit.": "Мёртвый подписывает, живые платят. Это выгодная лазейка.",
+  "A debt signed after its issuer died leads Silver Wolf and Kafka to an auction of living people. A false name buys entry; a way out must include everyone.": "Долг, подписанный после смерти должника, ведёт Серебряного волка и Кафку к аукциону живых людей. Ложное имя открывает вход; выход должен включать всех.",
+  "A deep answer rises from the cavern. They pack their instruments and do not pursue it underground.": "Из пещеры поднимается глубокий ответ. Они упаковывают инструменты и не преследуют его под землёй.",
+  "A digital ghost from Startorch Academy, bringing starlight and the power of her Voyage Mech to this battlefield.": "Цифровой призрак из Академии Стартотч, принёсший звёздный свет и силу своего Мех-вояжа на это поле боя.",
+  "A direct attack or damage-over-time tick from a roster member against a Seed bearer triggers the network. Attacks of opportunity, counters, and follow-ups cannot trigger it.": "Прямая атака или тик урона со временем от члена состава против носителя Семени запускает сеть. Атаки возможности, контратаки и продолжения не могут её запустить.",
+  "A disaster host pursuing the company. Strength depends only on the world day at warning, selected difficulty and assault stage.": "Орда бедствия преследует отряд. Сила зависит только от игрового дня предупреждения, выбранной сложности и стадии штурма.",
+  "A discarded duty roster confirms it. At dusk, the outer garrison collects supplies; the palace guard handles only the final stretch.": "Обрывок забытого списка дежурств подтверждает: на закате внешний гарнизон собирает припасы, а дворцовая стража берёт только последний отрезок.",
+  "A faint blue light repeats a distress signal inside the abandoned workshop.": "Слабый синий свет повторяет сигнал бедствия внутри заброшенной мастерской.",
+  "A fallen or dying brother cannot be inscribed.": "Брат, который упал или умирает, не может быть вырезан.",
+  "A false medium promises reunions while trapping spirits in an old house. Hu Tao refuses to comfort villagers with a lie. The company agrees to release three bindings and meet outside, returning the right to say goodbye to the living.": "Лживая медиумка обещает встречи, заманивая духов в старый дом. Ху Тао отказывается утешать жителей ложью. Отряд соглашается освободить три связывания и встретиться снаружи, вернув живым право попрощаться.",
+  "A fire report lay behind the canvas. Evan had lost his daughter and bought pigments that should not exist. That was when the Curator in his painting learned to demand more.": "За холстом лежал отчёт о пожаре. Эван потерял дочь и купил пигменты, которых не должно существовать. Тогда Куратор на его картине научился требовать большего.",
+  "A fortified test camp occupied by five notorious brigand champions. It has been placed near the starting company for immediate combat testing.": "Укреплённый испытательный лагерь, занятый пятью печально известными чемпионами бандитов. Его разместили рядом с начальным отрядом для немедленной боевой проверки.",
+  "A free emergency reset protects an established carry.": "Бесплатный экстренный сброс защищает уже сложившийся основной навык.",
+  "A free stance marks enemies; hits return 2 AP and add fixed HP damage, favoring cheap weapon attacks. Misses and enemy armor still constrain the cycle.": "Свободная стойка помечает врагов; попадания возвращают 2 ОД и добавляют фиксированный урон здоровью, что выгодно дешёвым атакам оружием. Промахи и броня врага всё равно ограничивают цикл.",
+  "A free step left by Ulv after a kill. Move to a valid adjacent empty tile without triggering attacks of opportunity.": "Свободный шаг, оставленный Ульвом после убийства. Переместитесь на допустимую соседнюю свободную клетку без запуска атак при отступлении.",
+  "A fresh watch took its post outside. Firelight warmed their resting shoulders as the first letter home finally began.": "Свежая стража заняла пост снаружи. Свет костра согревал уставшие плечи, когда наконец началось первое письмо домой.",
+  "A funeral procession carries an empty coffin. Pages rustle inside. At its sight, the tea seller forgets her name.": "Похоронная процессия несёт пустой гроб. Внутри шуршат страницы. Увидев его, торговка чаем забывает своё имя.",
+  "A gentle, resolute swordswoman who turns a measured parry into a decisive counterattack. Three-star Melee Skill and Melee Defense talents grow with her levels.": "Нежная и решительная мечница, которая превращает выверенную парировку в решающую контратаку. Таланты трёх звёзд в ближнем бою и защите от ближнего боя растут с её уровнями.",
+  "A girl from mist-shrouded Salem, carrying a cherished doll. Her prayers comfort her companions, while her silver key opens a gate beyond the stars.": "Девочка из Салема, окутанного туманом, с любимой куклой. Её молитвы утешают спутников, а серебряный ключ открывает врата за пределами звёзд.",
+  "A goblin shaman rings stolen bells to forge revelations and lure those seeking help into an ambush.": "Шаман гоблинов звонит в украденные колокола, чтобы выковать откровения и заманить ищущих помощи в засаду.",
+  "A grumbling black-cat parasol. A legendary item. Rachel gains Nago’s Care: +20 Melee Defense, +30 Ranged Defense and 3 additional Fatigue recovery each turn, and can use Under the Parasol while it is equipped. Grants no ordinary weapon attack; Rachel’s own moves remain available without it.": "Ворчливый зонтик с чёрной кошкой. Легендарный предмет. Рэйчел получает «Заботу Наго»: +20 к защите от ближнего боя, +30 к защите от дальнего боя и 3 дополнительного восстановления усталости каждый ход, а пока он экипирован, может использовать «Под зонтом». Обычной атаки оружием не даёт; собственные приёмы Рэйчел остаются доступны и без него.",
+  "A half-health manifestation lasting 4 of her turns before automatically releasing the finale.": "Полуздоровая форма проявления, длящаяся 4 её хода, после чего автоматически высвобождает финал.",
+  "A half-worn Alliance seal marks the page. The same authority announced payment complete and barred the creditors from returning.": "Наполовину стёртая печать Альянса отмечает страницу. Та же власть объявила оплату завершённой и запретила кредиторам возвращаться.",
+  "A hammer knight taken after the white city's defenses fell learns to rebuild responsibility alongside the walls she once trusted.": "Рыцарь-молотобоец, взятый в плен после падения обороны белого города, учится восстанавливать ответственность рядом со стенами, которым когда-то доверяла.",
+  "A harvest is available. All three difficulties share a three-day interval.": "Урожай доступен. Все три сложности имеют общий трёхдневный интервал.",
+  "A healer takes the wounded. The employer deducts the lost cargo and sets the remaining payment on the table. The last account of your old company is settled.": "Целительница забирает раненых. Работодатель вычитает пропавший груз и кладёт на стол остаток оплаты. Последний счёт вашего старого отряда закрыт.",
+  "A healing defender and farmer. Shu protects the front line with healing based on target maximum health and supplies daily provisions even in reserve.": "Целительная защитница и фермер. Шу защищает передовую лечением, основанным на максимальном здоровье цели, и каждый день обеспечивает припасами даже в резерве.",
+  "A high elf crowned with laurel, serene and dignified.": "Высокий эльф в лавровом венке, безмятежный и величавый.",
+  "A hit from an active melee weapon attack gains 1 point, up to 2 points each round. Counterattacks and follow-ups cannot gain it.": "Попадание атакой оружием ближнего боя даёт 1 очко, до 2 за раунд. Контратаки и продолжения его не дают.",
+  "A hit resolves the original attack, then 20 fixed hitpoint damage, then Yuno's automatic 100% main-hand weapon damage. A survivor loses 4 AP, becomes Dazed, and gains Destined Hunt.": "Попадание разрешает исходную атаку, затем 20 фиксированного урона здоровью и автоматическую атаку Юно 100% урона основным оружием. Выживший теряет 4 ОД, получает Ошеломление и «Предначертанную охоту».",
+  "A hit restores 2 Gem Energy, at most twice per global round.": "Попадание восстанавливает 2 Энергии самоцвета, не чаще двух раз за глобальный раунд.",
+  "A horn from the wall drowns out her answer. Alicia comes onto the gate bridge herself. The knights align their shields, leaving narrow gaps for the crossbows.": "Рог со стены заглушает её ответ. Алисия сама выходит на мост у врат. Рыцари выстраивают щиты, оставляя узкие просветы для арбалетов.",
+  "A hostile camp holds medicine wagons. She asks for your plan and offers her light to support every command.": "Враждебный лагерь держит фуры с лекарствами. Она просит ваш план и предлагает свой свет, чтобы поддерживать каждый приказ.",
+  "A keepsake of the company's memories. Grants bond to ordinary Valkyries or corruption to Black Beast women. It is not consumed at the cap.": "Память об общих воспоминаниях отряда. Даёт связь обычным валькириям или порчу женщинам Чёрного зверя. Не расходуется при пределе.",
+  "A kill during any omen stage refunds 4 AP to the attacker and 4 AP to Yuno, once per omen.": "Убийство на любой стадии предзнаменования возвращает атакующему 4 ОД, а Юно — 4 ОД, один раз за предзнаменование.",
+  "A king is not a wall without a gate.": "Король без врат — не стена.",
+  "A kunoichi of Shiranui-ryu, renowned for folding-fan techniques, martial arts, and movement as swift as flame. Among the company, Mai opens armor with thrown weapons before seizing a gap, closing to melee, and ending the fight in one flowing blaze.": "Куноити школы Сираноуи-рю, известная техникой складного веера, боевыми искусствами и движением быстрым, как пламя. Среди отряда Май вскрывает броню метательным оружием, прежде чем захватить брешь, сблизиться в ближнем бою и закончить схватку одним плавным всполохом.",
+  "A legal weapon enables a 4-tile holy-banner aura, or 5 with a true banner. Other roster allies gain +10 to all four combat skills and Resolve, plus 5 Fatigue recovery each round.": "Законное оружие открывает ауру священного знамени на 4 клетки, или на 5 с истинным знаменем. Другие союзники из состава получают +10 ко всем четырём боевым навыкам и решимости, плюс 5 восстановления усталости каждый раунд.",
+  "A light battle circlet of white plate, crimson guards, and golden constellation rails. It does not choose a direction for its wearer; it keeps her homeward star visible through the fiercest storm.": "Лёгкий боевой обруч из белых пластин, алых наплечников и золотых перил созвездий. Он не выбирает направление для носительницы; он держит её домашнюю звезду видимой даже в самой жестокой буре.",
+  "A light protective circlet shaped after Es's gold hair ornaments. A blue crystal and padded inner band protect her head without obstructing her sight. Awarded after completing the 60-bond challenge.": "Лёгкий защитный обруч по образцу золотых украшений волос Эс. Синий кристалл и мягкая внутренняя лента защищают голову, не мешая зрению. Выдаётся после выполнения испытания связи на 60.",
+  "A light that remembers time spent together. It strengthens a Valkyrie bond or deepens Olga's Corruption.": "Свет, который помнит проведённое вместе время. Усиливает связь с валькирией или углубляет Порчу Ольги.",
+  "A lightning swordswoman from Honkai Impact 3rd. She channels thunder through her blade to pierce heavy armor and rushes to the aid of her companions.": "Молния-мечница из Honkai Impact 3rd. Она направляет гром через клинок, чтобы пронзать тяжёлую броню, и бросается на помощь товарищам.",
+  "A little farther left. That's it. You can let go. Does your wrist still hurt?": "Чуть левее. Вот так. Можно отпустить. Запястье ещё болит?",
+  "A little tight, Caesar.": "Немного туго, Цезарь.",
+  "A little. I've been looking for so long. Now it's back, I don't quite know what to say.": "Немного. Я так долго искала. Теперь оно вернулось, и я даже не знаю, что сказать.",
+  "A live connection has already been opened this round.": "Живая связь уже открыта в этом раунде.",
+  "A living Ryza in the company unlocks all routes, including from reserve; she need not fight. Choose one expedition per cycle. Victory starts a shared 72-game-hour cooldown, with no stored charges. Ingredients are fixed completion rewards, with no additional random alchemy-material drops.": "Живая Райза в отряде открывает все маршруты, включая из резерва; ей не нужно сражаться. Выбирайте одну экспедицию за цикл. Победа запускает общую перезарядку 72 игровых часа без накопленных зарядов. Ингредиенты — фиксированные награды за завершение, без дополнительных случайных материалов алхимии.",
+  "A living Shu in the roster unlocks every difficulty, including while in reserve. A real victory starts a shared 72-game-hour cooldown. The reward is locked at the first battle using whole-roster food consumption. Claim it here; delivered rice lasts ten days.": "Живой Шу в составе открывает все сложности, даже в резерве. Настоящая победа запускает общую перезарядку 72 игровых часа. Награда фиксируется в первом бою по потреблению еды всем составом. Получайте её здесь; доставленный рис хватает на десять дней.",
+  "A living target hit gains True Name Discernment for one complete turn: -20% regular damage, -10 to both defenses, -3 current AP, and an attempted 1-turn Dazed effect. Repeated hits only refresh it.": "Живая цель, получившая попадание, получает «Распознавание истинного имени» на один полный ход: −20% обычного урона, −10 к обеим защитам, −3 текущих ОД и попытка Ошеломления на 1 ход. Повторные попадания его только обновляют.",
+  "A locked item cannot be promoted.": "Заблокированный предмет нельзя повысить.",
+  "A low-cost single-target assassin, recruited with a legendary dagger and immediate access to Blink and high-penetration combinations.": "Недорогой одноцелевой убийца, нанятый с легендарным кинжалом и мгновенным доступом к Рывку и комбинациям высокого пробития.",
+  "A melee clock-blade attack subject to armor and defense.": "Ближняя атака часовым клинком, зависящая от брони и защиты.",
+  "A melee specialist with expert swordsmanship and efficient engagement.": "Специалист ближнего боя с отличным владением мечом и эффективным вступлением в бой.",
+  "A member of the Supreme Five Swords. Sword abilities are managed by the skill system.": "Член Высших пяти мечей. Способности меча управляются системой навыков.",
+  "A memory from beyond the mine": "Воспоминание из-за пределов шахты",
+  "A merchant brings a yellowed letter: take those still awake before the thirteenth toll. He insists he left the clock city yesterday.": "Торговец приносит пожелтевшее письмо: забрать тех, кто ещё не спит, до тринадцатого удара колокола. Он уверяет, что вчера покинул город часов.",
+  "A merchant comes to the company with a rain-soaked cargo list. His wagons have vanished in the mountains. Ye Shunguang takes one look at the list and points to a drawing of a sword casket.": "Торговец приходит в отряд с промокшим списком грузов. Его фуры исчезли в горах. Е Шуньгуан бросает взгляд на список и указывает на рисунок шкатулки с мечом.",
+  "A miner warns that collapsing this tunnel would damage the foundations of the houses above.": "Шахтёр предупреждает, что обрушение этого туннеля повредит фундамент домов над ним.",
+  "A mobile burst fighter who turns vitality into power. +25% maximum HP and stronger fire damage at half health. Enhanced dashes grant one 90% direct-hit reduction; Lingering Fragrance prevents one lethal hit per battle.": "Подвижный боец взрывного типа, который превращает жизненную силу в мощь. +25% максимального здоровья и более сильный огненный урон при половине здоровья. Усиленные рывки дают одно снижение прямого попадания на 90%; «Затихающий аромат» предотвращает одно смертельное попадание за бой.",
+  "A mobile frontline fighter who builds Chasers through martial attacks and grows through three awakenings into an armor-breaking area damage dealer.": "Подвижный боец переднего края, который создаёт Преследователей боевыми атаками и через три пробуждения становится разрушителем брони с уроном по области.",
+  "A mobile mage who builds lightning through movement and fights with close slashes and ranged lances.": "Подвижный маг, который накапливает молнию движением и сражается короткими рубящими ударами и дальними копьями.",
+  "A mobile melee protector who arrives with Hand Sonic and earns her other signature equipment through companion bonds.": "Подвижная защитница ближнего боя, которая приходит с «Ручным звуковым» и получает свой второй фирменный снаряжение через связи со спутниками.",
+  "A mobile swordswoman whose every art leaves a crest. Stronger arts bring stronger delayed bursts.": "Подвижная мечница, каждое искусство которой оставляет гербовую метку. Сильнейшие искусства дают более сильные отложенные взрывы.",
+  "A mountain ambush camp disrupts ritual timing. She asks you to lead the test of her revised seals.": "Засадный лагерь в горах нарушает время ритуалов. Она просит вас возглавить проверку её пересмотренных печатей."
+ },
+ "ctx": {
+  "A Door Only for Home": [
+   "Name",
+   "Title"
+  ],
+  "A Faith Freely Chosen": [
+   "Name"
+  ],
+  "A Figure on the Map": [
+   "Name"
+  ],
+  "A Garrison on Contract": [
+   "Name",
+   "Title"
+  ],
+  "A Gate Beyond, a Lamp Homeward": [
+   "Name",
+   "Title"
+  ],
+  "A Guardian Without a Gate": [
+   "Name",
+   "Title"
+  ],
+  "A Hakurei amulet disrupts the target's attacks and primes it for Fantasy Seal.": [
+   "Description"
+  ],
+  "A Heart at Home: A Heart at Home. Ye Shunguang must participate and survive a victory here to earn this bond reward.": [
+   "LocationDescription"
+  ],
+  "A Heart at Home: A Knot in Red. Ye Shunguang must participate and survive a victory here to earn this bond reward.": [
+   "LocationDescription"
+  ],
+  "A Heart at Home: A Promise for Tomorrow. Ye Shunguang must participate and survive a victory here to earn this bond reward.": [
+   "LocationDescription"
+  ],
+  "A Heart at Home: Leave a Light. Ye Shunguang must participate and survive a victory here to earn this bond reward.": [
+   "LocationDescription"
+  ],
+  "A Heart at Home: Through Wind and Snow. Ye Shunguang must participate and survive a victory here to earn this bond reward.": [
+   "LocationDescription"
+  ],
+  "A Human Brushstroke": [],
+  "A Knot in Red": [
+   "Name"
+  ],
+  "A Leap Among Petals": [
+   "Title"
+  ],
+  "A Letter Twenty Years Late": [
+   "Title"
+  ],
+  "A Little Green by the Window": [
+   "Name",
+   "Title"
+  ],
+  "A Live Guest can receive up to 3 gifts per broadcast. One attack action can trigger only once, regardless of hit count.": [
+   "Text",
+   "text"
+  ],
+  "A Living for Tomorrow": [
+   "SceneTitle",
+   "Title"
+  ],
+  "A Masked Fool from beyond this tavern world. She treats every mercenary clash as a carefully staged broadcast, and as long as the audience keeps screaming, she can keep the absurd script rolling.": [
+   "BackgroundDescription"
+  ],
+  "A Memory Rain Camp appears near the company. Defeat it to give Xilian 1 perk point, +5 to all attributes, and her unique bow.": [
+   "ChallengeText"
+  ],
+  "A Morning Star at the Spearpoint": [
+   "Title"
+  ],
+  "A Myriad Tones, a Starry Fugue": [
+   "Name"
+  ],
+  "A New Oath": [
+   "Title"
+  ],
+  "A New Silver Oath": [
+   "Name"
+  ],
+  "A Night That Will Not Repeat": [
+   "Title"
+  ],
+  "A Night Without Revelation": [
+   "Title"
+  ],
+  "A Pact with the Moon Devourer": [],
+  "A Place Beside the Lamp": [
+   "Name",
+   "Title"
+  ],
+  "A Place Beside the Stove": [
+   "Title"
+  ],
+  "A Prayer After the Fire": [
+   "Title"
+  ],
+  "A Promise Before the Furnace": [
+   "Name"
+  ],
+  "A Promise for Tomorrow": [
+   "Name"
+  ],
+  "A Promise in the Fields": [
+   "Title"
+  ],
+  "A Question in the Scabbard": [
+   "Name"
+  ],
+  "A Rewritten Talisman": [
+   "Name"
+  ],
+  "A Rhythm on the Mountain Road": [
+   "Name"
+  ],
+  "A Ring in Morning Light": [
+   "Title"
+  ],
+  "A Road for Tomorrow": [
+   "Name",
+   "Title"
+  ],
+  "A Royal Order That Hears the Tide": [],
+  "A Sarkaz mercenary from Kazdel, she crosses battlefields under the name W and a dangerous smile. Her mastery of explosives and ranged firepower turns even the most chaotic position into her favored ground.": [
+   "BackgroundDescription"
+  ],
+  "A Seat for Tomorrow": [
+   "Name",
+   "Title"
+  ],
+  "A Shardlight Raider Camp appears near the company. Defeat it to gain 300 crowns, 1 perk point, and one random red-rarity Named item.": [
+   "ChallengeText"
+  ],
+  "A Sound in the Casket": [
+   "Name",
+   "Title"
+  ],
+  "A Space for Tomorrow": [
+   "Name",
+   "Title"
+  ],
+  "A Special Invitation Tonight": [
+   "Name",
+   "Title"
+  ],
+  "A Spring Evening": [
+   "Title"
+  ],
+  "A Stage in the Wind": [
+   "Name",
+   "Title"
+  ],
+  "A Steadying Note": [
+   "Name",
+   "Title"
+  ],
+  "A Summoner from Pandemonium, carrying a ledger of pacts. Her own fatigue sustains the creatures; shared victories deepen her Awakening Bond.": [],
+  "A Supper Kept Warm": [
+   "Name",
+   "Title"
+  ],
+  "A Table for Tomorrow": [
+   "Name",
+   "Title"
+  ],
+  "A Temporary Assistant": [
+   "Name"
+  ],
+  "A Thornfire Goblin Camp appears near the company. Defeat it to gain 500 crowns, 1 perk point, and one random red-rarity Named item.": [
+   "ChallengeText"
+  ],
+  "A Trial Without Applause": [
+   "Name",
+   "Title"
+  ],
+  "A Valkyrie from 鸣潮. At each normal turn start, heal up to 3 injured roster allies within 3 tiles (including self), lowest HP ratio first, for 8 + 4% of current Resolve HP. Resolve scaling is capped at 150 current Resolve.": [
+   "BackgroundDescription"
+  ],
+  "A Voice in the Ashes": [
+   "Name"
+  ],
+  "A Way Home by Lamplight": [
+   "Title"
+  ],
+  "A backstage transfer slip lies beneath the tools, bearing the invitation’s seal. Mia’s old thread remains wound around a broken awl.": [
+   "Text"
+  ],
+  "A banner support with repeatable team protection.": [
+   "Summary"
+  ],
+  "A battle site in %s. %s must fight together and survive the victory. Submit the objective on the chapter page afterwards.": [],
+  "A black curved dagger prepared for Ninti. A crimson groove follows its blade, while the fine edge slips into gaps in armor. Only Ninti may equip it.": [
+   "Description"
+  ],
+  "A blade has a direction even before it leaves its sheath. Can you hear it?": [
+   "Text"
+  ],
+  "A blind high priestess and sword saint who judges evil with a balance-shaped blade. She survived the darkness of a goblin nest; now every hunt is written into her sacred codex, strengthening an already formidable executioner into the doom of goblinkind.": [
+   "BackgroundDescription"
+  ],
+  "A blocked mountain route demands a precise extraction. She will test her new trust by placing the gate within your breakthrough plan.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "A bound bandit comes to by the door, insisting that he remembers nothing. Ye Shunguang looks at him, then at the cut ropes from the back room.": [
+   "Text"
+  ],
+  "A bowl, a chair and time to rest belong to a comrade too.": [
+   "Caption"
+  ],
+  "A bright song strengthens offense, defense, Resolve, and Fatigue efficiency.": [
+   "Description"
+  ],
+  "A brilliant violet-haired wielder of orbal arts and a great scythe. She marks enemies with magic before closing in for a decisive sweep.": [
+   "BackgroundDescription",
+   "Description",
+   "Summary",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "A butterfly flame blooms into a crimson plum blossom upon the wound. Burns health at the end of each turn, ignoring armor; another application renews its duration. Fades if Hu Tao falls or leaves the battlefield.": [
+   "Description"
+  ],
+  "A captured knight tests her vows against exacting sword training and the decisions made beside her new comrades.": [
+   "BackgroundDescription"
+  ],
+  "A captured shrine priestess holds to old rites until seal training and distant campaigns reshape her understanding of order and faith.": [
+   "BackgroundDescription"
+  ],
+  "A caravan has vanished, and its cargo list describes the missing Qingming casket. Join Yixuan and Ye Shunguang to rescue the travelers, recover the sword core and uncover the source of the mist.": [
+   "Description"
+  ],
+  "A chapter investigation site. Approach, open the chapter, and select the local objective to investigate or place a ward.": [],
+  "A commemorative waystation outfit. Appearance only.": [
+   "Description"
+  ],
+  "A compact control core rebuilt from Glamoth armor fragments. Only Liuying can stabilize it long enough to call SAM into battle.": [
+   "Description"
+  ],
+  "A companion can finish an answer one person cannot find.": [
+   "Text"
+  ],
+  "A companion does not match the recipe or is recovering.": [],
+  "A contract support Valkyrie. Identity skills grant her abilities; skins only change appearance.": [
+   "TraitTooltip"
+  ],
+  "A controlled target is already active.": [],
+  "A core trait is already present": [],
+  "A crown-like war helm that steels its wearer against mighty foes. +20 resolve, no vision penalty. One of four pieces in the Grail Court set (helmet).": [
+   "Description"
+  ],
+  "A crushed pastry still divides in two. The board holds a way out.": [
+   "Caption"
+  ],
+  "A crystal of resonant memories. Grants ordinary Valkyries 20 bond, or Olga and the other Black Beast women 20 corruption. It is not consumed at the cap of 100.": [
+   "Description"
+  ],
+  "A dangerous escort guarding a Valkyrie bounty trail.": [],
+  "A dark elf queen bearing a crescent staff. She weakens enemies with curses and commands the battlefield with black flame and eclipses.": [
+   "BackgroundDescription"
+  ],
+  "A dead man signs, the living pay. That is a profitable exploit.": [
+   "Text"
+  ],
+  "A debt signed after its issuer died leads Silver Wolf and Kafka to an auction of living people. A false name buys entry; a way out must include everyone.": [
+   "Description"
+  ],
+  "A deep answer rises from the cavern. They pack their instruments and do not pursue it underground.": [
+   "Text"
+  ],
+  "A digital ghost from Startorch Academy, bringing starlight and the power of her Voyage Mech to this battlefield.": [
+   "BackgroundDescription"
+  ],
+  "A direct attack or damage-over-time tick from a roster member against a Seed bearer triggers the network. Attacks of opportunity, counters, and follow-ups cannot trigger it.": [
+   "Text",
+   "text"
+  ],
+  "A disaster host pursuing the company. Strength depends only on the world day at warning, selected difficulty and assault stage.": [],
+  "A discarded duty roster confirms it. At dusk, the outer garrison collects supplies; the palace guard handles only the final stretch.": [
+   "Text"
+  ],
+  "A faint blue light repeats a distress signal inside the abandoned workshop.": [
+   "Text"
+  ],
+  "A fallen or dying brother cannot be inscribed.": [
+   "dead"
+  ],
+  "A false medium promises reunions while trapping spirits in an old house. Hu Tao refuses to comfort villagers with a lie. The company agrees to release three bindings and meet outside, returning the right to say goodbye to the living.": [
+   "RevealText"
+  ],
+  "A fire report lay behind the canvas. Evan had lost his daughter and bought pigments that should not exist. That was when the Curator in his painting learned to demand more.": [
+   "Text"
+  ],
+  "A fortified test camp occupied by five notorious brigand champions. It has been placed near the starting company for immediate combat testing.": [
+   "Description"
+  ],
+  "A free emergency reset protects an established carry.": [
+   "Summary"
+  ],
+  "A free stance marks enemies; hits return 2 AP and add fixed HP damage, favoring cheap weapon attacks. Misses and enemy armor still constrain the cycle.": [
+   "Analysis"
+  ],
+  "A free step left by Ulv after a kill. Move to a valid adjacent empty tile without triggering attacks of opportunity.": [
+   "Description"
+  ],
+  "A fresh watch took its post outside. Firelight warmed their resting shoulders as the first letter home finally began.": [
+   "Text"
+  ],
+  "A funeral procession carries an empty coffin. Pages rustle inside. At its sight, the tea seller forgets her name.": [
+   "Text"
+  ],
+  "A gentle, resolute swordswoman who turns a measured parry into a decisive counterattack. Three-star Melee Skill and Melee Defense talents grow with her levels.": [
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "A girl from mist-shrouded Salem, carrying a cherished doll. Her prayers comfort her companions, while her silver key opens a gate beyond the stars.": [
+   "BackgroundDescription"
+  ],
+  "A goblin shaman rings stolen bells to forge revelations and lure those seeking help into an ambush.": [],
+  "A grumbling black-cat parasol. A legendary item. Rachel gains Nago’s Care: +20 Melee Defense, +30 Ranged Defense and 3 additional Fatigue recovery each turn, and can use Under the Parasol while it is equipped. Grants no ordinary weapon attack; Rachel’s own moves remain available without it.": [
+   "Description"
+  ],
+  "A half-health manifestation lasting 4 of her turns before automatically releasing the finale.": [
+   "Description"
+  ],
+  "A half-worn Alliance seal marks the page. The same authority announced payment complete and barred the creditors from returning.": [
+   "Text"
+  ],
+  "A hammer knight taken after the white city's defenses fell learns to rebuild responsibility alongside the walls she once trusted.": [
+   "BackgroundDescription"
+  ],
+  "A harvest is available. All three difficulties share a three-day interval.": [],
+  "A healer takes the wounded. The employer deducts the lost cargo and sets the remaining payment on the table. The last account of your old company is settled.": [
+   "Text"
+  ],
+  "A healing defender and farmer. Shu protects the front line with healing based on target maximum health and supplies daily provisions even in reserve.": [
+   "TraitDescription"
+  ],
+  "A high elf crowned with laurel, serene and dignified.": [
+   "Description"
+  ],
+  "A hit from an active melee weapon attack gains 1 point, up to 2 points each round. Counterattacks and follow-ups cannot gain it.": [
+   "Text",
+   "text"
+  ],
+  "A hit resolves the original attack, then 20 fixed hitpoint damage, then Yuno's automatic 100% main-hand weapon damage. A survivor loses 4 AP, becomes Dazed, and gains Destined Hunt.": [
+   "text"
+  ],
+  "A hit restores 2 Gem Energy, at most twice per global round.": [
+   "Description"
+  ],
+  "A horn from the wall drowns out her answer. Alicia comes onto the gate bridge herself. The knights align their shields, leaving narrow gaps for the crossbows.": [
+   "Text"
+  ],
+  "A hostile camp holds medicine wagons. She asks for your plan and offers her light to support every command.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "A keepsake of the company's memories. Grants bond to ordinary Valkyries or corruption to Black Beast women. It is not consumed at the cap.": [
+   "Description"
+  ],
+  "A kill during any omen stage refunds 4 AP to the attacker and 4 AP to Yuno, once per omen.": [
+   "text"
+  ],
+  "A king is not a wall without a gate.": [
+   "Text"
+  ],
+  "A kunoichi of Shiranui-ryu, renowned for folding-fan techniques, martial arts, and movement as swift as flame. Among the company, Mai opens armor with thrown weapons before seizing a gap, closing to melee, and ending the fight in one flowing blaze.": [
+   "BackgroundDescription"
+  ],
+  "A legal weapon enables a 4-tile holy-banner aura, or 5 with a true banner. Other roster allies gain +10 to all four combat skills and Resolve, plus 5 Fatigue recovery each round.": [
+   "Text"
+  ],
+  "A light battle circlet of white plate, crimson guards, and golden constellation rails. It does not choose a direction for its wearer; it keeps her homeward star visible through the fiercest storm.": [
+   "Description"
+  ],
+  "A light protective circlet shaped after Es's gold hair ornaments. A blue crystal and padded inner band protect her head without obstructing her sight. Awarded after completing the 60-bond challenge.": [
+   "Description"
+  ],
+  "A light that remembers time spent together. It strengthens a Valkyrie bond or deepens Olga's Corruption.": [
+   "Description"
+  ],
+  "A lightning swordswoman from Honkai Impact 3rd. She channels thunder through her blade to pierce heavy armor and rushes to the aid of her companions.": [
+   "BackgroundDescription"
+  ],
+  "A little farther left. That's it. You can let go. Does your wrist still hurt?": [
+   "Text"
+  ],
+  "A little tight, Caesar.": [
+   "Text"
+  ],
+  "A little. I've been looking for so long. Now it's back, I don't quite know what to say.": [
+   "Text"
+  ],
+  "A live connection has already been opened this round.": [
+   "text"
+  ],
+  "A living Ryza in the company unlocks all routes, including from reserve; she need not fight. Choose one expedition per cycle. Victory starts a shared 72-game-hour cooldown, with no stored charges. Ingredients are fixed completion rewards, with no additional random alchemy-material drops.": [
+   "Brief"
+  ],
+  "A living Shu in the roster unlocks every difficulty, including while in reserve. A real victory starts a shared 72-game-hour cooldown. The reward is locked at the first battle using whole-roster food consumption. Claim it here; delivered rice lasts ten days.": [
+   "Brief"
+  ],
+  "A living target hit gains True Name Discernment for one complete turn: -20% regular damage, -10 to both defenses, -3 current AP, and an attempted 1-turn Dazed effect. Repeated hits only refresh it.": [
+   "Text",
+   "text"
+  ],
+  "A locked item cannot be promoted.": [
+   "locked"
+  ],
+  "A low-cost single-target assassin, recruited with a legendary dagger and immediate access to Blink and high-penetration combinations.": [
+   "Summary"
+  ],
+  "A melee clock-blade attack subject to armor and defense.": [
+   "Description"
+  ],
+  "A melee specialist with expert swordsmanship and efficient engagement.": [
+   "Summary"
+  ],
+  "A member of the Supreme Five Swords. Sword abilities are managed by the skill system.": [
+   "TraitTooltip"
+  ],
+  "A memory from beyond the mine": [
+   "Caption"
+  ],
+  "A merchant brings a yellowed letter: take those still awake before the thirteenth toll. He insists he left the clock city yesterday.": [
+   "Text"
+  ],
+  "A merchant comes to the company with a rain-soaked cargo list. His wagons have vanished in the mountains. Ye Shunguang takes one look at the list and points to a drawing of a sword casket.": [
+   "Text"
+  ],
+  "A miner warns that collapsing this tunnel would damage the foundations of the houses above.": [
+   "Text"
+  ],
+  "A mobile burst fighter who turns vitality into power. +25% maximum HP and stronger fire damage at half health. Enhanced dashes grant one 90% direct-hit reduction; Lingering Fragrance prevents one lethal hit per battle.": [
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "A mobile frontline fighter who builds Chasers through martial attacks and grows through three awakenings into an armor-breaking area damage dealer.": [
+   "Summary"
+  ],
+  "A mobile mage who builds lightning through movement and fights with close slashes and ranged lances.": [
+   "TraitDescription"
+  ],
+  "A mobile melee protector who arrives with Hand Sonic and earns her other signature equipment through companion bonds.": [
+   "Summary"
+  ],
+  "A mobile swordswoman whose every art leaves a crest. Stronger arts bring stronger delayed bursts.": [
+   "Summary"
+  ],
+  "A mountain ambush camp disrupts ritual timing. She asks you to lead the test of her revised seals.": [
+   "LocationDescription",
+   "RevealText"
+  ]
+ }
+}
