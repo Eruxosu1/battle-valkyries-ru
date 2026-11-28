@@ -1,0 +1,624 @@
+{
+ "chunk": "01e",
+ "_comment": "Часть 5 куска chunk_01 (строки 500–649). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Adds business reputation to the current company.": "Добавляет деловую репутацию текущей компании.",
+  "Adds crowns immediately and refreshes the world topbar.": "Сразу добавляет кроны и обновляет верхнюю панель мира.",
+  "Adds ten Light of a Remembered Meeting consumables to the stash.": "Добавляет на склад десять расходников «Свет памятной встречи».",
+  "Adds ten Traveler's Restored Page consumables to the stash.": "Добавляет на склад десять расходников «Восстановленная страница путника».",
+  "Adds ten consumables that each grant one perk point.": "Добавляет десять расходников, каждый из которых даёт одно очко перка.",
+  "Adjacent allies are ignored; this skill has no friendly fire.": "Союзники рядом игнорируются; у этого навыка нет дружественного огня.",
+  "Adjacent enemies: 100% current weapon damage, 100% armor damage, and 10 fixed hitpoint damage that ignores armor.": "Соседние враги: 100% текущего урона оружием, 100% урона по броне и 10 фиксированного урона здоровью, игнорирующего броню.",
+  "Adjacent enemy targets: one roll of current weapon damage, 150% armor damage, and fixed 10 hitpoint damage that ignores armor.": "Соседние цели-враги: один бросок текущего урона оружием, 150% урона по броне и фиксированные 10 урона здоровью, игнорирующие броню.",
+  "Adjust shared and dedicated Valkyrie combat voices independently. Defaults to 300%, up to 300%; 0% mutes voices. Changes apply to the next line. Music, weapon sounds, and skill effects are unaffected.": "Громкость боевых голосов валькирий (общих и личных) регулируется независимо. По умолчанию 300%, максимум 300%; 0% выключает голоса. Изменения применяются к следующей реплике. Музыка, звуки оружия и эффекты навыков не меняются.",
+  "Adrenaline Gland": "Адреналиновая железа",
+  "Adult Fate with a white cape, black battle dress and restrained red ribbons. Appearance only.": "Взрослая Судьба в белом плаще, чёрном боевом платье и сдержанных красных лентах. Только внешний вид.",
+  "Advance %d tiles to the enemy, leaving crests along the route and at the target. Can disengage from enemies, but terrain hazards still apply.": "Продвигается на %d клеток к врагу, оставляя гербы по пути и на цели. Может отрываться от врагов, но опасности местности всё равно действуют.",
+  "Advance the story and reveal the next location.": "Продвигайте сюжет и откройте следующую локацию.",
+  "Advance the story and unlock this scene for replay.": "Продвигайте сюжет и откройте эту сцену для повторного просмотра.",
+  "Advance to next disaster and spawn enemies": "Переход к следующему бедствию и появление врагов",
+  "Advance up to 3 tiles along a legal path and strike. Shares the round's footwork allowance and respects entering spearwalls. First paid single-target sword attack each round gains +0.35x damage, consumed even on a miss.": "Продвигается до 3 клеток по допустимому пути и наносит удар. Использует общий лимит передвижения раунда и учитывает вход в стены копий. Первая оплаченная одноцелевая атака мечом за раунд получает +0.35× урона, расходуется даже при промахе.",
+  "Advance up to 3 tiles and attack for 2 AP; shares the round's footwork allowance. +10 melee and ranged defense until the next normal turn after moving. The owner's blade reduces the next basic cut's fatigue by 4 this round.": "Продвигается до 3 клеток и атакует за 2 ОД; использует общий лимит передвижения раунда. +10 к защите от ближнего и дальнего боя до следующего обычного хода после перемещения. Клинок владельца снижает усталость следующего базового удара на 4 в этом раунде.",
+  "Advanced to day %d: %s, %s. Enemy host spawned.": "Продвинулась к дню %d: %s, %s. Появился отряд врагов.",
+  "Aero Erosion Web": "Паутина аэро-эрозии",
+  "Aether Editing": "Редактирование эфира",
+  "After George: +%d%%. Attached bat: +%d%%. These bonuses add together.": "После Джорджа: +%d%%. Прикреплённая летучая мышь: +%d%%. Эти бонусы складываются.",
+  "After Scarlet Shadow completes an ordinary melee attack, she gains 1 Flyflower layer, up to 6. At 2-3 layers she can release stage 2, at 4-5 layers stage 4, and at 6 layers stage 6; releasing any stage clears Flyflower.": "После того как Алая тень совершает обычную атаку ближним боем, она получает 1 слой Летоцвета, до 6. При 2–3 слоях может высвободить стадию 2, при 4–5 — стадию 4, при 6 — стадию 6; высвобождение любой стадии очищает летоцвет.",
+  "After a target is locked, the final warp costs": "После того как цель захвачена, финальный перенос стоит",
+  "After an actively initiated Blade Dance or Noble Phantasm deals HP or armor damage, gain one Sadism stack per action, up to three. Each stack grants +10% damage to subsequent signature attacks. While any stacks remain, Melee Defense -5. Reset at the start of your next turn, not on waiting. Counters, follow-ups, opportunity attacks and damage over time grant no stacks.": "После того как активно начатый Танец клинков или Благородная фантазма наносит урон здоровью или броне, получает один заряд Садизма за действие, до трёх. Каждый заряд даёт +10% урона последующим фирменным атакам. Пока есть заряды, −5 к защите от ближнего боя. Сбрасывается в начале вашего следующего хода, не при ожидании. Контратаки, продолжения, атаки при отступлении и урон со временем зарядов не дают.",
+  "After an ordinary active weapon attack hits its main target and leaves it alive, deal fixed HP damage equal to 15% of Yixuan's maximum HP, rounded down, up to 25.": "После обычной атаки активным оружием, попавшей в основную цель и оставившей её живой, наносится фиксированный урон здоровью, равный 15% максимального здоровья Ицюань, округлённым вниз, до 25.",
+  "After another roster ally completes a direct attack, make one free Thunderhunt each round against its target or the nearest legal enemy within 4 tiles.": "После того как другой союзник из состава совершает прямую атаку, один раз за раунд делает бесплатный «Громовой охотник» по её цели или ближайшему допустимому врагу в пределах 4 клеток.",
+  "After any allied unit makes an active direct attack, Himeko follows up once against that attack's primary target. Himeko's own active attacks also qualify.": "После любой активной прямой атаки союзника Химэко один раз атакует вслед за ней основную цель этой атаки. Её собственные активные атаки тоже подходят.",
+  "After at least 5 HP damage to a bleedable, debuffable target, reduce melee and ranged attack by 10% until its next normal turn ends. Immune targets still take the piercing attack.": "После нанесения как минимум 5 урона здоровью по цели, которую можно вызвать кровотечение или ослабить, снижает атаки ближнего и дальнего боя на 10% до конца её следующего обычного хода. Иммунные цели всё равно получают пронзающую атаку.",
+  "After breaking the camp, she returns command to you. The defender is willing to let your judgment unite her duties.": "После разгрома лагеря она возвращает вам командование. Защитница готова, чтобы ваше суждение объединило её обязанности.",
+  "After breaking the line she stops at your chosen position. Precise obedience has become the skill she is proudest of.": "После разрыва строя она останавливается на выбранной вами позиции. Точное повиновение стало тем навыком, которым она больше всего гордится.",
+  "After casting, gain an 80 HP barrier until your next normal turn; refreshes without stacking.": "После применения получает барьер в 80 здоровья до вашего следующего обычного хода; обновляется без накопления.",
+  "After defeat, she enters the company as a captive.": "После поражения она входит в отряд как пленница.",
+  "After each trip we need to sort samples, tend wounds and ask the hunters for fresh tracks. Three days of preparation will keep everyone ready.": "После каждой вылазки нужно разобрать образцы, перевязать раны и расспросить охотников о свежих следах. Три дня подготовки удержат всех в готовности.",
+  "After investigating the Septium Workshop, Tio joins the company to study orbal phenomena in this unfamiliar world.": "После расследования Септиумной мастерской Тио присоединяется к отряду, чтобы изучать орбальные явления в этом незнакомом мире.",
+  "After reaching the destination, gains Flame Dance for the rest of this turn and the next two of Mai's turns: +10 defenses, -2 AP for melee and thrown weapon attacks (minimum 2), and doubled Fatigue recovery.": "Достигнув цели, получает Танец пламени на остаток этого хода и следующие два хода Май: +10 ко всем защитам, −2 ОД для атак ближним и метательным оружием (минимум 2) и удвоенное восстановление усталости.",
+  "After routing the camp she salutes from the tower, entrusting every advance and withdrawal to your judgment.": "После разгрома лагеря она салютует с башни, доверяя каждое продвижение и отступление вашему суждению.",
+  "After shattering the enemy camp, she salutes beside the new wall. The order you have built is what she truly wants to defend.": "После разгрома вражеского лагеря она салютует рядом с новой стеной. Порядок, который вы построили, — именно то, что она по-настоящему хочет защищать.",
+  "After she joins the company, victories raise Bond and gradually unlock personal stories and challenges.": "После того как она вступает в отряд, победы повышают связь и постепенно открывают личные истории и испытания.",
+  "After the Surrender": "После капитуляции",
+  "After the White Tide oath ended, a quiet tide remained for those who came home.": "После окончания клятвы Белого прилива осталась тихая волна для тех, кто вернулся домой.",
+  "After the Wind Falls": "Когда ветер стихает",
+  "After the attack resolves, gain 2 Incandescence whether it hits or misses. Can be used once during each of Jinhsi's turns.": "После того как атака разрешается, получает 2 Накала независимо от попадания или промаха. Можно использовать один раз в каждый ход Цзиньси.",
+  "After the camp falls, she returns its stolen provisions. At the next command she raises her shield immediately, without looking back.": "После падения лагеря она возвращает украденные припасы. На следующем приказе сразу поднимает щит, не оглядываясь.",
+  "After the cut, automatically retreat to an adjacent empty tile, preferring lower threat. Warabi ignores only the struck enemy's leaving attack; other enemies still react. While rooted, attack without retreat.": "После удара автоматически отступает на соседнюю свободную клетку, предпочитая меньшую угрозу. Варави игнорирует только атаку при отступлении поражённого врага; остальные враги всё равно реагируют. Будучи закреплённой, атакует без отступления.",
+  "After the fight, the station gates opened. The courier recovered the withdrawal order from a locked storehouse, its envelope still stained from his arrest.": "После боя ворота станции открылись. Курьер вытащил приказ об отступлении из запертой кладовой; конверт всё ещё был в пятнах от его ареста.",
+  "After the first kill each turn, the next direct weapon attack gains +25 chance to hit and +25% total damage.": "После первого убийства за ход следующая прямая атака оружием получает +25 к шансу попадания и +25% общего урона.",
+  "After the first resolved Netherwing Descent each battle, recover 10 fatigue. Equipment changes, waiting and extra actions do not reset this use.": "После первого разрешённого «Спуска Подкрылья бездны» в каждом бою восстанавливает 10 усталости. Смена снаряжения, ожидание и дополнительные действия не сбрасывают это использование.",
+  "After the first successful Feather Rescue each battle, recover 5 fatigue. Equipment changes, waiting and extra actions do not reset this use.": "После первого успешного «Спасения пера» в каждом бою восстанавливает 5 усталости. Смена снаряжения, ожидание и дополнительные действия не сбрасывают это использование.",
+  "After the first valid airstrike resolves each battle, recover 1 sortie, up to 3. Misses count as a sortie; no valid targets or caster death do not trigger it. Does not reset the round limit or Decisive Airwing. Rebuilding skills or changing equipment does not reset usage.": "После первого действительного воздушного удара в каждом бою восстанавливает 1 вылазку, до 3. Промахи считаются вылазкой; отсутствие допустимых целей или гибель заклинателя не запускают её. Не сбрасывает лимит раундов или «Решающее крыло». Перестройка навыков или смена снаряжения не сбрасывает использования.",
+  "After the gate falls, the palace guard continues to surround the stores. Prim stands behind them until the last shield rank is driven back, then orders the ceasefire horn.": "После падения ворот дворцовая стража продолжает окружать склады. Прим стоит за ними, пока последний ряд щитов не отброшен, затем приказывает трубить прекращение огня.",
+  "After the guards fall, Silver Wolf ignores the gilded chests and kneels by a paste-stained toolbox. The transfer slip calls it scrap.": "После падения стражи Серебряный волк не обращает внимания на позолоченные сундуки и опускается на колени у ящика с пятнами пасты. Записка о передаче называет его хламом.",
+  "After the handover, there is finally time for a letter home.": "После передачи наконец появляется время для письма домой.",
+  "After the last strike, I fall back to you. Two signals; if we cannot hear them, withdraw at the agreed time.": "После последнего удара я отхожу к вам. Два сигнала; если мы их не услышим, отступайте в согласованное время.",
+  "After the money went to the church, they sent only a receipt for consolidated war funds. I asked... They told me a princess should not question wartime accounts.": "Когда деньги ушли церкви, мне прислали лишь квитанцию по консолидированным военным фондам. Я спросила... Мне сказали, что принцессе не следует проверять военные расходы.",
+  "After the original attack resolves, each surviving enemy hit takes 30 fixed Hitpoint damage once per action.": "После того как исходная атака разрешается, каждый выживший враг, получивший попадание, получает 30 фиксированного урона здоровью один раз за действие.",
+  "After the stage-20 challenge, show the animated base. Off, simplified or full detail. Inspiration nodes reflect the actual resource.": "После испытания на стадии 20 показать анимированную базу. Выключено, упрощённо или полная детализация. Узлы Вдохновения отражают реальный ресурс.",
+  "After the storehouse beasts fall, wind continues to hum through a cracked copper pipe.": "После падения зверей склада ветер продолжает гудеть в треснувшей медной трубе.",
+  "After the strike, allied characters within 3 tiles recover 20 hitpoints. Castorice is excluded.": "После удара союзные персонажи в пределах 3 клеток восстанавливают 20 здоровья. Кастороис исключена.",
+  "After the strike, enemy targets receive Oblivion for 3 turns. Evernight gains Darkest Riddle for 3 turns. Allies are ignored.": "После удара вражеские цели получают Забвение на 3 хода. Вечная ночь получает Тёмную загадку на 3 хода. Союзники игнорируются.",
+  "After three traders vanished, the guild brought you a ferry ticket still dripping seawater. Its destination was White Tide Harbor, destroyed by fire twelve years ago.": "Когда исчезли три торговца, гильдия принесла вам билет на паром, который всё ещё капал морской водой. Его пункт назначения — Гавань Белого прилива, разрушенная пожаром двенадцать лет назад.",
+  "After use Jeanne's current AP becomes 0 and she keeps the banner raised. Restored AP cannot enable attack skills before her next normal turn.": "После использования текущие ОД Жанны становятся 0, и она держит знамя поднятым. Восстановленные ОД не могут открыть атакующие навыки до её следующего обычного хода.",
+  "After use, Flyflower is set to 6 layers; stages 2 and 4 are skipped, and stage 6 is ready.": "После использования Летоцвет устанавливается на 6 слоёв; стадии 2 и 4 пропускаются, стадия 6 готова.",
+  "After victory her banner still stands. She obeys because you have never left anyone's courage unsupported.": "После победы её знамя всё ещё стоит. Она подчиняется, потому что вы никогда не оставляли ничьей храбрости без поддержки.",
+  "After victory she asks for no prize, only that you accept her allegiance. Her oath belongs to someone she has chosen herself.": "После победы она не просит награды, только чтобы вы приняли её верность. Её клятва принадлежит тому, кого она выбрала сама.",
+  "After victory she sheathes her sword on command and reports without a challenge. The quiet salute marks her first acceptance of your discipline.": "После победы она по команде вкладывает меч в ножны и докладывает без вызова. Тихий салют отмечает её первое принятие вашей дисциплины.",
+  "After victory she writes your commands in the margin of a talisman, placing your judgment before its old commentary.": "После победы она пишет ваши приказы на полях талисмана, ставя ваше суждение выше его старых комментариев.",
+  "After victory, she offers the salute of a royal guard and freely places her sword and shield within your command.": "После победы она отдаёт салют королевского стража и свободно вкладывает меч и щит под ваше командование.",
+  "After victory: Banner allies recover 5 fatigue each round; improve Rally. Maximum AP: 10": "После победы: союзники знамени восстанавливают 5 усталости каждый раунд; улучшает «Сбор». Максимум ОД: 10",
+  "After victory: Banner radius becomes 6; improve attributes and fatigue recovery. Maximum AP: 11": "После победы: радиус знамени становится 6; улучшает характеристики и восстановление усталости. Максимум ОД: 11",
+  "After victory: Banner radius becomes 8; improve aura, twin strikes and Rally. Maximum AP: 12": "После победы: радиус знамени становится 8; улучшает ауру, двойные удары и «Сбор». Максимум ОД: 12",
+  "After victory: Enter with 3 sword stacks, cap 8; each stack adds 5% weapon damage. Maximum AP: 11": "После победы: вход с 3 зарядами меча, предел 8; каждый заряд даёт +5% урона оружием. Максимум ОД: 11",
+  "After victory: Enter with 5 permanent stacks, cap 10; improve triple strikes. Maximum AP: 12": "После победы: вход с 5 постоянными зарядами, предел 10; улучшает тройные удары. Максимум ОД: 12",
+  "After victory: Furnace Release replaces Pressure Vent. Maximum AP: 12": "После победы: «Высвобождение печи» заменяет «Сброс давления». Максимум ОД: 12",
+  "After victory: Healing adds half recovery to one nearby ally; the first actual recovery refunds 10 fatigue. Maximum AP: 10": "После победы: лечение добавляет половину восстановления одному соседнему союзнику; первое реальное восстановление возвращает 10 усталости. Максимум ОД: 10",
+  "After victory: Improve counters and recovery; the first paid hit each round grants an extra stack. Maximum AP: 11": "После победы: улучшает контратаки и восстановление; первый оплаченный удар каждый раунд даёт дополнительный заряд. Максимум ОД: 11",
+  "After victory: Improve personal and aura protection; recover 25 fatigue per normal round. Maximum AP: 12": "После победы: улучшает личную защиту и защиту от ауры; восстанавливает 25 усталости в каждом обычном раунде. Максимум ОД: 12",
+  "After victory: Maximum fatigue +20, pressure coefficient 50%, vent cap 60. Maximum AP: 11": "После победы: максимальная усталость +20, коэффициент давления 50%, предел сброса 60. Максимум ОД: 11",
+  "After victory: Obsidian Fortress replaces Obsidian Stance. Maximum AP: 11": "После победы: «Обсидиановая крепость» заменяет «Обсидиановую стойку». Максимум ОД: 11",
+  "After victory: Permanent Fortress, improved attacks and two exchanges per round. Maximum AP: 12": "После победы: постоянная крепость, улучшенные атаки и два обмена за раунд. Максимум ОД: 12",
+  "After victory: Recover 15 fatigue each normal round; halve shield wear. Maximum AP: 10": "После победы: восстанавливает 15 усталости в каждом обычном раунде; вдвое снижает износ щита. Максимум ОД: 10",
+  "After victory: Seals reduce 3 AP, 35% direct damage and 20 defense, blocking active displacement. Maximum AP: 11": "После победы: печати снижают 3 ОД, 35% прямого урона и 20 защиты, блокируя активное смещение. Максимум ОД: 11",
+  "After victory: Seals reduce defense by 15; the first new seal each round refunds 10 fatigue. Maximum AP: 10": "После победы: печати снижают защиту на 15; первая новая печать каждый раунд возвращает 10 усталости. Максимум ОД: 10",
+  "After victory: Slashes improve; recover 20 fatigue at the first normal turn each round. Maximum AP: 11": "После победы: удары улучшаются; восстанавливает 20 усталости в первом обычном ходу каждого раунда. Максимум ОД: 11",
+  "After victory: Stronger Shatter; add 50 damage percentage points against completely unarmored targets. Maximum AP: 11": "После победы: сильнее «Разрушение»; +50 процентных пунктов урона против полностью незащищённых целей. Максимум ОД: 11",
+  "After victory: Unlock Absolute Shelter and improve blessings. Maximum AP: 12": "После победы: открывает «Абсолютное укрытие» и улучшает благословения. Максимум ОД: 12",
+  "After victory: Unlock Armor Wedge; the first paid armor break each round refunds 12 fatigue. Maximum AP: 10": "После победы: открывает «Броневой клин»; первый оплаченный пролом брони каждый раунд возвращает 12 усталости. Максимум ОД: 10",
+  "After victory: Unlock Banner Cleanse. Maximum AP: 11": "После победы: открывает «Очищение знамени». Максимум ОД: 11",
+  "After victory: Unlock Celestial Judgment. Maximum AP: 13": "После победы: открывает «Небесный суд». Максимум ОД: 13",
+  "After victory: Unlock Cityquake. Maximum AP: 11": "После победы: открывает «Землетрясение города». Максимум ОД: 11",
+  "After victory: Unlock Darkmoon Blades. Maximum AP: 10": "После победы: открывает «Клинки тёмной луны». Максимум ОД: 10",
+  "After victory: Unlock Earth Sweep. Maximum AP: 10": "После победы: открывает «Земляной размах». Максимум ОД: 10",
+  "After victory: Unlock Eightfold Seal. Maximum AP: 11": "После победы: открывает «Восьмикратную печать». Максимум ОД: 11",
+  "After victory: Unlock Farshore Gate. Maximum AP: 11": "После победы: открывает «Врата дальнего берега». Максимум ОД: 11",
+  "After victory: Unlock Moonwheel Sweep. Maximum AP: 10": "После победы: открывает «Размах лунного колеса». Максимум ОД: 10",
+  "After victory: Unlock Red Furnace Spin. Maximum AP: 10": "После победы: открывает «Вращение красной печи». Максимум ОД: 10",
+  "After victory: Unlock Redwolf Battlecry. Maximum AP: 11": "После победы: открывает «Боевой клич красного волка». Максимум ОД: 11",
+  "After victory: Unlock Redwolf Sweep. Maximum AP: 10": "После победы: открывает «Размах красного волка». Максимум ОД: 10",
+  "After victory: Unlock Resurrection Seal; healing reaches two extra allies at 75% strength. Maximum AP: 14": "После победы: открывает «Печать воскрешения»; лечение достигает ещё двух союзников с силой 75%. Максимум ОД: 14",
+  "After victory: Unlock Shieldbreak Pursuit. Maximum AP: 10": "После победы: открывает «Погоню за разбитием щита». Максимум ОД: 10",
+  "After victory: Unlock Silver Triple. Maximum AP: 10": "После победы: открывает «Серебряный тройной». Максимум ОД: 10",
+  "After victory: Unlock Solar Purge; seals become stronger and last for the battle. Maximum AP: 12": "После победы: открывает «Солнечную очистку»; печати становятся сильнее и действуют весь бой. Максимум ОД: 12",
+  "After victory: Unlock Swordheart Breath; paid hits expose targets and ignore shields. Maximum AP: 10": "После победы: открывает «Дыхание сердца меча»; оплаченные попадания раскрывают цели и игнорируют щиты. Максимум ОД: 10",
+  "After victory: Unlock Triple Cleaver. Maximum AP: 11": "После победы: открывает «Тройной рубящий». Максимум ОД: 11",
+  "After victory: Unlock Twin Star Thrust. Maximum AP: 10": "После победы: открывает «Выпад двойной звезды». Максимум ОД: 10",
+  "After victory: Unlock White City Fall; Shatter lasts for the battle. Maximum AP: 12": "После победы: открывает «Падение белого города»; «Разрушение» действует весь бой. Максимум ОД: 12",
+  "After winning the marked camp battle: Complete Neo awakening; unlock Spirit King of Sublimity and repeatable Delarion. Summon limit increases to 4 entities per normal owner turn. Permanently grants the summoner +1 maximum AP, stacking with equipment bonuses.": "После победы в отмеченном бою лагеря: завершает пробуждение Нео; открывает Духа-короля возвышения и повторяемую Делариону. Лимит призыва увеличивается до 4 существ за обычный ход владельца. Постоянно даёт призывателю +1 к максимуму ОД, суммируется с бонусами снаряжения.",
+  "After winning the marked camp battle: Complete first awakening; unlock greater spirits, Louise, Echeverria, Kasijas and Spirit Sacrifice. Summon limit increases to 2 entities per normal owner turn.": "После победы в отмеченном бою лагеря: завершает первое пробуждение; открывает больших духов, Луизу, Эчеверию, Касиас и «Жертву духа». Лимит призыва увеличивается до 2 существ за обычный ход владельца.",
+  "After winning the marked camp battle: Complete second awakening; unlock Kuruta, Hailom, Lamos, Moonshade and Dark Moon. Summon limit increases to 3 entities per normal owner turn.": "После победы в отмеченном бою лагеря: завершает второе пробуждение; открывает Курута, Хайлома, Ламоса, «Лунную тень» и «Тёмную луну». Лимит призыва увеличивается до 3 существ за обычный ход владельца.",
+  "After your first weapon miss each natural turn, the next weapon attack against that target this turn gains 10 accuracy. Once per turn.": "После вашего первого промаха оружием в каждом природном ходу следующая атака оружием по этой цели в этом ходу получает +10 к точности. Один раз за ход.",
+  "Afternoon Tea at Camp": "Послеполуденный чай в лагере",
+  "Against Black Flame targets, melee weapon attacks gain +15 chance to hit, +20% weapon damage, and +10 percentage points of armor penetration.": "Против целей с Чёрным пламенем атаки ближним оружием получают +15 к шансу попадания, +20% урона оружием и +10 процентных пунктов пробития брони.",
+  "Against a Dazed or Staggered enemy, weapon damage is increased by 25% and armor penetration by 30 percentage points.": "Против врага в состоянии Ошеломления или Пошатывания урон оружием повышается на 25%, а пробитие брони на 30 процентных пунктов.",
+  "Against goblins, deal 210% weapon damage instead.": "Против гоблинов вместо этого наносится 210% урона оружием.",
+  "Against unarmored targets each adaptive hit adds 5 fixed HP damage; the finisher deals 100% weapon damage, 150% armor damage, +30 penetration points, and 20 fixed HP damage.": "Против целей без брони каждое адаптивное попадание добавляет 5 фиксированного урона здоровью; добивание наносит 100% урона оружием, 150% урона по броне, +30 очков пробития и 20 фиксированного урона здоровью.",
+  "Aglaea Skin": "Скин Аглаи",
+  "Aglaea enters Supreme Stance, causing Seam Stitch attacks to deal 20 more additional hitpoint damage.": "Аглая входит в Высшую стойку, из-за чего атаки Стежком шва наносят ещё 20 дополнительного урона здоровью.",
+  "Aglaea is holding the supreme thread of fate, strengthening her follow-up attacks against Seam Stitch targets.": "Аглая держит высшую нить судьбы и усиливает последующие атаки против целей со Стежком шва.",
+  "Aglaea restores 2 AP when she successfully attacks this target.": "Аглая восстанавливает 2 ОД, когда успешно атакует эту цель.",
+  "Aglaea unfurls the golden thread of fate, applying Seam Stitch to one enemy and adjacent enemies while entering Supreme Stance. This skill has no friendly fire.": "Аглая разворачивает золотую нить судьбы, накладывая Стежок шва на одного врага и соседних, входя в Высшую стойку. У этого навыка нет дружественного огня.",
+  "Aglaea uses Seam Stitch to mark enemies and punish marked targets. Her Destined Weaving Dance spreads Seam Stitch and opens Supreme Stance.": "Аглая использует Стежок шва, чтобы метить врагов и наказывать помеченные цели. Её Танец предначертанного плетения распространяет Стежок шва и открывает Высшую стойку.",
+  "Aglaea's attacks weave golden seams into enemies. Attacking an unmarked enemy applies Seam Stitch; attacking a marked enemy deals extra life damage and restores AP.": "Атаки Аглаи вплетают золотые швы во врагов. Атака по неотмеченному врагу накладывает Стежок шва; атака по помеченному врагу наносит дополнительный урон жизни и восстанавливает ОД.",
+  "Aglaea's successful attacks against this target deal 30 additional hitpoint damage that ignores armor.": "Успешные атаки Аглаи по этой цели наносят 30 дополнительного фиксированного урона здоровью, игнорирующего броню.",
+  "Aglaea, the Goldweaver, enters battle with golden thread and a quiet command over fate. Her strikes leave Seam Stitches that turn every follow-up into a cutting thread of life damage.": "Аглая, Золотая ткачиха, вступает в бой с золотой нитью и тихой властью над судьбой. Её удары оставляют Стежки шва, которые превращают каждое продолжение в режущую нить урона жизни.",
+  "Agreed. Captain, see that the driver is cared for before we move out. Xiaoguang, stay with me. Don't pursue anyone into the shrine alone.": "Согласна. Капитан, позаботьтесь о водителе, прежде чем мы выступим. Сяогуан, держись рядом со мной. Не преследуйте никого в святилище в одиночку.",
+  "Agreed. Set the scouting limit and withdrawal signal first. I will cover you from where you can see me.": "Согласна. Сначала установите лимит разведки и сигнал отхода. Я прикрою вас оттуда, где вы меня видите.",
+  "Agreed. They guard the stores. You two serve under my command. Put that in writing too.": "Согласна. Они охраняют склады. Вы двое подчиняетесь мне. Запишите и это тоже.",
+  "Aion Sense": "Чутьё Эона",
+  "Airstrike this round: available": "Воздушный удар в этом раунде: доступен",
+  "Airstrike this round: used": "Воздушный удар в этом раунде: использован",
+  "Airstrikes use independent base damage with general damage modifiers and enemy ranged defense. Ignore cover, shields, distance and elevation accuracy modifiers. They are not arrows, consume no ammunition and are unaffected by disarm or bow mastery. Require visible targets; at most one airstrike per round.": "Воздушные удары используют независимый базовый урон с общими модификаторами урона и дальнюю защиту врага. Игнорируют укрытие, щиты, дистанцию и модификаторы точности от высоты. Это не стрелы, не расходуют боеприпасы и не зависят от обезоруживания или мастерства лука. Требуют видимых целей; не более одного воздушного удара за раунд.",
+  "Alchemy Pulse": "Пульс алхимии",
+  "Alchemy Workshop": "Алхимическая мастерская",
+  "Alchemy is currently unavailable.": "Алхимия сейчас недоступна.",
+  "Alchemy traits:": "Черты алхимии:",
+  "Alicia draws before every command and delays putting her blade away. Repetition teaches her that restraint is part of swordsmanship.": "Алисия перед каждым приказом тянется к клинку и медлит, прежде чем убрать его. Повторение учит её, что сдержанность — часть фехтования.",
+  "Alicia hears the side-gate winch turn. She does not look back. She withdraws the crossbows, then meets our advance at the bridge mouth herself.": "Алисия слышит, как поворачивается лебёдка бокового ворота. Она не оглядывается. Она отводит арбалетчиков, а потом сама встречает наш рывок у начала моста.",
+  "Alicia is captured when her sword formation breaks. Instead of the duel she demands, you assign daily drills in footwork, discipline and escort duty. She counts each order as an affront.": "Алисия попадает в плен, когда её мечевой строй ломается. Вместо дуэли, которой она требует, вы назначаете ей ежедневные упражнения в передвижении, дисциплине и сопровождении. Каждый приказ она считает оскорблением.",
+  "Alicia looks toward the city. She permits the banner to be lowered, but demands to watch the wounded leave. We agree.": "Алисия смотрит в сторону города. Она разрешает опустить знамя, но требует смотреть, как уходят раненые. Мы соглашаемся.",
+  "Alicia writes a new oath in the chapel, recording how your conduct turned honor from a title into action.": "Алисия пишет новую клятву в часовне, записывая, как ваше поведение превратило честь из титула в поступок.",
+  "Alicia, Prim and Kaguya are waiting to join the company. Free enough roster slots, then click Refresh.": "Алисия, Прим и Кагуя ждут, чтобы присоединиться к отряду. Освободите достаточно мест в составе, затем нажмите «Обновить».",
+  "Alicia, Prim and Kaguya enter their names on the muster roll and join the company. Each puts away her copy of the armistice. They will be back on the military road before dawn.": "Алисия, Прим и Кагуя вписывают свои имена в список построения и присоединяются к отряду. Каждая убирает свою копию перемирия. Они вернутся на военную дорогу до рассвета.",
+  "Alien Octopus": "Чужой осьминог",
+  "Align the threshold with the way home": "Выровняйте порог с дорогой домой",
+  "Alive on the Casualty Roll": "Живой в списке потерь",
+  "All 6 alchemy trait slots are occupied": "Все 6 слотов черт алхимии заняты",
+  "All Schemes to Know": "Все схемы, которые нужно знать",
+  "All Things in Nature": "Всё в природе",
+  "All adjacent enemies take 70% Spirit Power, heavy Stagger, and knockback. Four uses per battle.": "Все соседние враги получают 70% урона Духовной силой, тяжёлое Пошатывание и отбрасывание. Четыре использования за бой.",
+  "All adjacent enemies take 80% Spirit Power, 220% armor damage, and Stagger. Four uses per battle.": "Все соседние враги получают 80% урона Духовной силой, 220% урона по броне и Пошатывание. Четыре использования за бой.",
+  "All allies recover 15 Hitpoints and attempt to improve morale by one level.": "Все союзники восстанавливают 15 здоровья и пытаются повысить мораль на один уровень."
+ },
+ "ctx": {
+  "Adds business reputation to the current company.": [],
+  "Adds crowns immediately and refreshes the world topbar.": [],
+  "Adds ten Light of a Remembered Meeting consumables to the stash.": [],
+  "Adds ten Traveler's Restored Page consumables to the stash.": [],
+  "Adds ten consumables that each grant one perk point.": [],
+  "Adjacent allies are ignored; this skill has no friendly fire.": [
+   "Text",
+   "text"
+  ],
+  "Adjacent enemies: 100% current weapon damage, 100% armor damage, and 10 fixed hitpoint damage that ignores armor.": [
+   "Text",
+   "text"
+  ],
+  "Adjacent enemy targets: one roll of current weapon damage, 150% armor damage, and fixed 10 hitpoint damage that ignores armor.": [
+   "Text",
+   "text"
+  ],
+  "Adjust shared and dedicated Valkyrie combat voices independently. Defaults to 300%, up to 300%; 0% mutes voices. Changes apply to the next line. Music, weapon sounds, and skill effects are unaffected.": [],
+  "Adrenaline Gland": [
+   "Name"
+  ],
+  "Adult Fate with a white cape, black battle dress and restrained red ribbons. Appearance only.": [
+   "Description"
+  ],
+  "Advance %d tiles to the enemy, leaving crests along the route and at the target. Can disengage from enemies, but terrain hazards still apply.": [],
+  "Advance the story and reveal the next location.": [
+   "Special"
+  ],
+  "Advance the story and unlock this scene for replay.": [
+   "Special"
+  ],
+  "Advance to next disaster and spawn enemies": [],
+  "Advance up to 3 tiles along a legal path and strike. Shares the round's footwork allowance and respects entering spearwalls. First paid single-target sword attack each round gains +0.35x damage, consumed even on a miss.": [
+   "inaba_tsukuyo_dash"
+  ],
+  "Advance up to 3 tiles and attack for 2 AP; shares the round's footwork allowance. +10 melee and ranged defense until the next normal turn after moving. The owner's blade reduces the next basic cut's fatigue by 4 this round.": [
+   "hanasaka_warabi_leap"
+  ],
+  "Advanced to day %d: %s, %s. Enemy host spawned.": [],
+  "Aero Erosion Web": [
+   "Name"
+  ],
+  "Aether Editing": [
+   "Name"
+  ],
+  "After George: +%d%%. Attached bat: +%d%%. These bonuses add together.": [],
+  "After Scarlet Shadow completes an ordinary melee attack, she gains 1 Flyflower layer, up to 6. At 2-3 layers she can release stage 2, at 4-5 layers stage 4, and at 6 layers stage 6; releasing any stage clears Flyflower.": [
+   "Description"
+  ],
+  "After a target is locked, the final warp costs": [
+   "Text",
+   "text"
+  ],
+  "After an actively initiated Blade Dance or Noble Phantasm deals HP or armor damage, gain one Sadism stack per action, up to three. Each stack grants +10% damage to subsequent signature attacks. While any stacks remain, Melee Defense -5. Reset at the start of your next turn, not on waiting. Counters, follow-ups, opportunity attacks and damage over time grant no stacks.": [
+   "Description"
+  ],
+  "After an ordinary active weapon attack hits its main target and leaves it alive, deal fixed HP damage equal to 15% of Yixuan's maximum HP, rounded down, up to 25.": [
+   "Text",
+   "text"
+  ],
+  "After another roster ally completes a direct attack, make one free Thunderhunt each round against its target or the nearest legal enemy within 4 tiles.": [
+   "Text",
+   "text"
+  ],
+  "After any allied unit makes an active direct attack, Himeko follows up once against that attack's primary target. Himeko's own active attacks also qualify.": [
+   "text"
+  ],
+  "After at least 5 HP damage to a bleedable, debuffable target, reduce melee and ranged attack by 10% until its next normal turn ends. Immune targets still take the piercing attack.": [
+   "kikakujo_mary_nerve"
+  ],
+  "After breaking the camp, she returns command to you. The defender is willing to let your judgment unite her duties.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After breaking the line she stops at your chosen position. Precise obedience has become the skill she is proudest of.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After casting, gain an 80 HP barrier until your next normal turn; refreshes without stacking.": [
+   "Description"
+  ],
+  "After defeat, she enters the company as a captive.": [
+   "Text"
+  ],
+  "After each trip we need to sort samples, tend wounds and ask the hunters for fresh tracks. Three days of preparation will keep everyone ready.": [
+   "Text"
+  ],
+  "After investigating the Septium Workshop, Tio joins the company to study orbal phenomena in this unfamiliar world.": [
+   "BackgroundDescription"
+  ],
+  "After reaching the destination, gains Flame Dance for the rest of this turn and the next two of Mai's turns: +10 defenses, -2 AP for melee and thrown weapon attacks (minimum 2), and doubled Fatigue recovery.": [
+   "Text",
+   "text"
+  ],
+  "After routing the camp she salutes from the tower, entrusting every advance and withdrawal to your judgment.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After shattering the enemy camp, she salutes beside the new wall. The order you have built is what she truly wants to defend.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After she joins the company, victories raise Bond and gradually unlock personal stories and challenges.": [
+   "bondUnavailableDescription"
+  ],
+  "After the Surrender": [
+   "Title"
+  ],
+  "After the White Tide oath ended, a quiet tide remained for those who came home.": [
+   "Description"
+  ],
+  "After the Wind Falls": [
+   "Name",
+   "Title"
+  ],
+  "After the attack resolves, gain 2 Incandescence whether it hits or misses. Can be used once during each of Jinhsi's turns.": [
+   "Text",
+   "text"
+  ],
+  "After the camp falls, she returns its stolen provisions. At the next command she raises her shield immediately, without looking back.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After the cut, automatically retreat to an adjacent empty tile, preferring lower threat. Warabi ignores only the struck enemy's leaving attack; other enemies still react. While rooted, attack without retreat.": [
+   "hanasaka_warabi_weapon"
+  ],
+  "After the fight, the station gates opened. The courier recovered the withdrawal order from a locked storehouse, its envelope still stained from his arrest.": [
+   "Text"
+  ],
+  "After the first kill each turn, the next direct weapon attack gains +25 chance to hit and +25% total damage.": [
+   "Text",
+   "text"
+  ],
+  "After the first resolved Netherwing Descent each battle, recover 10 fatigue. Equipment changes, waiting and extra actions do not reset this use.": [],
+  "After the first successful Feather Rescue each battle, recover 5 fatigue. Equipment changes, waiting and extra actions do not reset this use.": [],
+  "After the first valid airstrike resolves each battle, recover 1 sortie, up to 3. Misses count as a sortie; no valid targets or caster death do not trigger it. Does not reset the round limit or Decisive Airwing. Rebuilding skills or changing equipment does not reset usage.": [],
+  "After the gate falls, the palace guard continues to surround the stores. Prim stands behind them until the last shield rank is driven back, then orders the ceasefire horn.": [
+   "Text"
+  ],
+  "After the guards fall, Silver Wolf ignores the gilded chests and kneels by a paste-stained toolbox. The transfer slip calls it scrap.": [
+   "Text"
+  ],
+  "After the handover, there is finally time for a letter home.": [
+   "Caption"
+  ],
+  "After the last strike, I fall back to you. Two signals; if we cannot hear them, withdraw at the agreed time.": [
+   "Text"
+  ],
+  "After the money went to the church, they sent only a receipt for consolidated war funds. I asked... They told me a princess should not question wartime accounts.": [
+   "Text"
+  ],
+  "After the original attack resolves, each surviving enemy hit takes 30 fixed Hitpoint damage once per action.": [
+   "text"
+  ],
+  "After the stage-20 challenge, show the animated base. Off, simplified or full detail. Inspiration nodes reflect the actual resource.": [],
+  "After the storehouse beasts fall, wind continues to hum through a cracked copper pipe.": [
+   "Text"
+  ],
+  "After the strike, allied characters within 3 tiles recover 20 hitpoints. Castorice is excluded.": [
+   "Text",
+   "text"
+  ],
+  "After the strike, enemy targets receive Oblivion for 3 turns. Evernight gains Darkest Riddle for 3 turns. Allies are ignored.": [
+   "Text",
+   "text"
+  ],
+  "After three traders vanished, the guild brought you a ferry ticket still dripping seawater. Its destination was White Tide Harbor, destroyed by fire twelve years ago.": [
+   "Text"
+  ],
+  "After use Jeanne's current AP becomes 0 and she keeps the banner raised. Restored AP cannot enable attack skills before her next normal turn.": [
+   "text"
+  ],
+  "After use, Flyflower is set to 6 layers; stages 2 and 4 are skipped, and stage 6 is ready.": [
+   "text"
+  ],
+  "After victory her banner still stands. She obeys because you have never left anyone's courage unsupported.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After victory she asks for no prize, only that you accept her allegiance. Her oath belongs to someone she has chosen herself.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After victory she sheathes her sword on command and reports without a challenge. The quiet salute marks her first acceptance of your discipline.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After victory she writes your commands in the margin of a talisman, placing your judgment before its old commentary.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After victory, she offers the salute of a royal guard and freely places her sword and shield within your command.": [
+   "Description",
+   "VictoryText"
+  ],
+  "After victory: Banner allies recover 5 fatigue each round; improve Rally. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Banner radius becomes 6; improve attributes and fatigue recovery. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Banner radius becomes 8; improve aura, twin strikes and Rally. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Enter with 3 sword stacks, cap 8; each stack adds 5% weapon damage. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Enter with 5 permanent stacks, cap 10; improve triple strikes. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Furnace Release replaces Pressure Vent. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Healing adds half recovery to one nearby ally; the first actual recovery refunds 10 fatigue. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Improve counters and recovery; the first paid hit each round grants an extra stack. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Improve personal and aura protection; recover 25 fatigue per normal round. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Maximum fatigue +20, pressure coefficient 50%, vent cap 60. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Obsidian Fortress replaces Obsidian Stance. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Permanent Fortress, improved attacks and two exchanges per round. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Recover 15 fatigue each normal round; halve shield wear. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Seals reduce 3 AP, 35% direct damage and 20 defense, blocking active displacement. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Seals reduce defense by 15; the first new seal each round refunds 10 fatigue. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Slashes improve; recover 20 fatigue at the first normal turn each round. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Stronger Shatter; add 50 damage percentage points against completely unarmored targets. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Absolute Shelter and improve blessings. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Unlock Armor Wedge; the first paid armor break each round refunds 12 fatigue. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Banner Cleanse. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Celestial Judgment. Maximum AP: 13": [
+   "RewardText"
+  ],
+  "After victory: Unlock Cityquake. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Darkmoon Blades. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Earth Sweep. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Eightfold Seal. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Farshore Gate. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Moonwheel Sweep. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Red Furnace Spin. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Redwolf Battlecry. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Redwolf Sweep. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Resurrection Seal; healing reaches two extra allies at 75% strength. Maximum AP: 14": [
+   "RewardText"
+  ],
+  "After victory: Unlock Shieldbreak Pursuit. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Silver Triple. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Solar Purge; seals become stronger and last for the battle. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After victory: Unlock Swordheart Breath; paid hits expose targets and ignore shields. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock Triple Cleaver. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "After victory: Unlock Twin Star Thrust. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Unlock White City Fall; Shatter lasts for the battle. Maximum AP: 12": [
+   "RewardText"
+  ],
+  "After winning the marked camp battle: Complete Neo awakening; unlock Spirit King of Sublimity and repeatable Delarion. Summon limit increases to 4 entities per normal owner turn. Permanently grants the summoner +1 maximum AP, stacking with equipment bonuses.": [],
+  "After winning the marked camp battle: Complete first awakening; unlock greater spirits, Louise, Echeverria, Kasijas and Spirit Sacrifice. Summon limit increases to 2 entities per normal owner turn.": [],
+  "After winning the marked camp battle: Complete second awakening; unlock Kuruta, Hailom, Lamos, Moonshade and Dark Moon. Summon limit increases to 3 entities per normal owner turn.": [],
+  "After your first weapon miss each natural turn, the next weapon attack against that target this turn gains 10 accuracy. Once per turn.": [
+   "Description"
+  ],
+  "Afternoon Tea at Camp": [
+   "Name",
+   "Title"
+  ],
+  "Against Black Flame targets, melee weapon attacks gain +15 chance to hit, +20% weapon damage, and +10 percentage points of armor penetration.": [
+   "Text",
+   "text"
+  ],
+  "Against a Dazed or Staggered enemy, weapon damage is increased by 25% and armor penetration by 30 percentage points.": [
+   "Text",
+   "text"
+  ],
+  "Against goblins, deal 210% weapon damage instead.": [
+   "Text",
+   "text"
+  ],
+  "Against unarmored targets each adaptive hit adds 5 fixed HP damage; the finisher deals 100% weapon damage, 150% armor damage, +30 penetration points, and 20 fixed HP damage.": [
+   "Text",
+   "text"
+  ],
+  "Aglaea Skin": [
+   "Name"
+  ],
+  "Aglaea enters Supreme Stance, causing Seam Stitch attacks to deal 20 more additional hitpoint damage.": [
+   "Text",
+   "text"
+  ],
+  "Aglaea is holding the supreme thread of fate, strengthening her follow-up attacks against Seam Stitch targets.": [
+   "Description"
+  ],
+  "Aglaea restores 2 AP when she successfully attacks this target.": [
+   "text"
+  ],
+  "Aglaea unfurls the golden thread of fate, applying Seam Stitch to one enemy and adjacent enemies while entering Supreme Stance. This skill has no friendly fire.": [
+   "Description"
+  ],
+  "Aglaea uses Seam Stitch to mark enemies and punish marked targets. Her Destined Weaving Dance spreads Seam Stitch and opens Supreme Stance.": [
+   "TraitDescription"
+  ],
+  "Aglaea's attacks weave golden seams into enemies. Attacking an unmarked enemy applies Seam Stitch; attacking a marked enemy deals extra life damage and restores AP.": [
+   "Description"
+  ],
+  "Aglaea's successful attacks against this target deal 30 additional hitpoint damage that ignores armor.": [
+   "text"
+  ],
+  "Aglaea, the Goldweaver, enters battle with golden thread and a quiet command over fate. Her strikes leave Seam Stitches that turn every follow-up into a cutting thread of life damage.": [
+   "BackgroundDescription"
+  ],
+  "Agreed. Captain, see that the driver is cared for before we move out. Xiaoguang, stay with me. Don't pursue anyone into the shrine alone.": [
+   "Text"
+  ],
+  "Agreed. Set the scouting limit and withdrawal signal first. I will cover you from where you can see me.": [
+   "Text"
+  ],
+  "Agreed. They guard the stores. You two serve under my command. Put that in writing too.": [
+   "Text"
+  ],
+  "Aion Sense": [
+   "Name"
+  ],
+  "Airstrike this round: available": [],
+  "Airstrike this round: used": [],
+  "Airstrikes use independent base damage with general damage modifiers and enemy ranged defense. Ignore cover, shields, distance and elevation accuracy modifiers. They are not arrows, consume no ammunition and are unaffected by disarm or bow mastery. Require visible targets; at most one airstrike per round.": [
+   "text"
+  ],
+  "Alchemy Pulse": [
+   "Name"
+  ],
+  "Alchemy Workshop": [],
+  "Alchemy is currently unavailable.": [],
+  "Alchemy traits:": [],
+  "Alicia draws before every command and delays putting her blade away. Repetition teaches her that restraint is part of swordsmanship.": [
+   "Text"
+  ],
+  "Alicia hears the side-gate winch turn. She does not look back. She withdraws the crossbows, then meets our advance at the bridge mouth herself.": [
+   "Text"
+  ],
+  "Alicia is captured when her sword formation breaks. Instead of the duel she demands, you assign daily drills in footwork, discipline and escort duty. She counts each order as an affront.": [
+   "Description",
+   "Text"
+  ],
+  "Alicia looks toward the city. She permits the banner to be lowered, but demands to watch the wounded leave. We agree.": [
+   "Text"
+  ],
+  "Alicia writes a new oath in the chapel, recording how your conduct turned honor from a title into action.": [
+   "Text"
+  ],
+  "Alicia, Prim and Kaguya are waiting to join the company. Free enough roster slots, then click Refresh.": [],
+  "Alicia, Prim and Kaguya enter their names on the muster roll and join the company. Each puts away her copy of the armistice. They will be back on the military road before dawn.": [
+   "Text"
+  ],
+  "Alien Octopus": [
+   "Name"
+  ],
+  "Align the threshold with the way home": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Alive on the Casualty Roll": [
+   "Name",
+   "Title"
+  ],
+  "All 6 alchemy trait slots are occupied": [],
+  "All Schemes to Know": [
+   "Name"
+  ],
+  "All Things in Nature": [
+   "Name"
+  ],
+  "All adjacent enemies take 70% Spirit Power, heavy Stagger, and knockback. Four uses per battle.": [
+   "Description"
+  ],
+  "All adjacent enemies take 80% Spirit Power, 220% armor damage, and Stagger. Four uses per battle.": [
+   "Description"
+  ],
+  "All allies recover 15 Hitpoints and attempt to improve morale by one level.": [
+   "text"
+  ]
+ }
+}
