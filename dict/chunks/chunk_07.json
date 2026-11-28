@@ -1,0 +1,3383 @@
+{
+ "chunk": "07",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Take 10% less direct hitpoint damage, multiplicative with other reductions.": "",
+  "Take 10% less hitpoint damage; armor damage is unaffected.": "",
+  "Take 15% less hitpoint damage from ranged attacks. Multiplies with other reductions.": "",
+  "Take 20 HP damage at each of the next two normal turn ends; refreshes without stacking.": "",
+  "Take 20% less ordinary damage. The signature SMG can fire adjacent to enemies. Gun attacks gain +10 accuracy at range 1-2; beyond range 3, lose 5 accuracy per tile. Magazine: 3 bursts at battle start; equipment changes do not refill it.": "",
+  "Take that resolve to the moon court. The fourth seal is yours.": "",
+  "Take the bandit-held shrine, search for the missing drivers and recover the bronze bell. Yixuan and Ye Shunguang must fight and survive.": "",
+  "Take the cracked coin.": "",
+  "Take the latch plan. There is no pardon. He hands over the original accounts.": "",
+  "Take the narrow path to the bridge.": "",
+  "Take the ward tower. Its priest raises dead guards. Eliminate the priest before clearing the remaining dead.": "",
+  "Take the weight on the banner's other side.": "",
+  "Take today's medicine as your physician prescribed. We have time to listen.": "",
+  "Taken from your stock on submission:": "",
+  "Taking Back the Bell": "",
+  "Talismans have +20 accuracy without distance decay; barriers raise both defenses. The automatic-hit finisher needs spirit, and ordinary attacks have only 80% armor damage.": "",
+  "Talk later.": "",
+  "Tamed Wolf": "",
+  "Target Melee Defense -100 and Ranged Defense -100.": "",
+  "Target Melee Skill -100 and Ranged Skill -100.": "",
+  "Target an enemy 2–7 tiles away. Strike enemies within radius 2 (up to 19 tiles), rolling separately with +40 Ranged hit chance. No friendly fire; ignores shield and distance penalties, but terrain line of sight still applies.": "",
+  "Target and adjacent enemies take 150% Spirit Power and 250% armor damage; main target is stunned, others staggered. Two uses per battle.": "",
+  "Target and adjacent enemies: 55–75 + 0.4R damage, 80% armor damage, 30% penetration. Hits apply stacking chill for 2 rounds: -25 initiative and +1 movement AP. Cooldown: 3 rounds. R is own ranged skill.": "",
+  "Target or landing route is no longer valid.": "",
+  "Target selected. Select this skill again, then a destination; click its current tile to cancel. Costs 1 Wind and 2 Fatigue.": "",
+  "Target selected. Use Silpheed again to choose a landing tile.": "",
+  "Targets 1-4 tiles away and their adjacent enemies. Deals 100% weapon damage plus 30% per stored point, with 150% armor damage and +30 chance to hit.": "",
+  "Targets 2-7 tiles away, affects a radius of 1, costs 5 AP and 20 Fatigue, and can be used once per battle.": "",
+  "Targets Xilian or one allied character within 6 tiles.": "",
+  "Targets already bearing Black Flame at the area snapshot take 240% weapon damage, +45 accuracy and +10 penetration points. A hit adds 60 fixed HP damage if the target survives. Dispel, Black Flame refresh and buff denial remain unchanged.": "",
+  "Targets an enemy within 6 tiles and also strikes adjacent enemies.": "",
+  "Targets an enemy within 6 tiles and does not make a hit-chance roll.": "",
+  "Targets enemies 1–2 tiles away and gains +15% chance to hit.": "",
+  "Targets one allied character within 5 tiles, excluding Xilian herself.": "",
+  "Targets one allied character within 6 tiles. Cerydra cannot target herself.": "",
+  "Targets one enemy within 6 tiles and every adjacent enemy. Allies are ignored.": "",
+  "Targets one visible enemy at range 1-3 with +20 chance to hit, no distance penalty, and ignores shield defense.": "",
+  "Targets one visible enemy at range 2-6 and enemies within radius 1. Each attack has +30 chance to hit, no distance penalty, and ignores shield defense.": "",
+  "Targets that were already cursed when the area was selected instead receive +45 hit chance, 180% weapon damage, +10 penetration points, and 40 fixed hitpoint damage on hit. Every living hit target loses registered temporary buffs, gains or refreshes Black Flame, then receives Strengthening Lockout.": "",
+  "Targets: %d enemies, with separate hit rolls": "",
+  "Tau King Kuruta": "",
+  "Tea That Never Cools": "",
+  "Tea with Rachel": "",
+  "Team recovery and extra actions scale with roster size.": "",
+  "Team synergy": "",
+  "Teana Transformation": "",
+  "Tear open the line with the Astral Pioneer Lance. Its precision rails let this legendary red weapon deliver a two-handed blow for only 3 AP.": "",
+  "Telegraphed area attack: 100-140 base damage, 180% armor damage and 35% penetration.": "",
+  "Teleport, control and follow-ups need safe entry support.": "",
+  "Teleporting beside a target and free sword follow-ups improve tempo. Mitigation and the first-kill heal do not repair armor, so deep entry needs protection.": "",
+  "Teleports Cipher to an empty tile within 6 tiles.": "",
+  "Tell me about tomorrow, too.": "",
+  "Tell me if it does not fit. We can try again.": "",
+  "Tell me sooner next time. You do not have to repair every mistake alone.": "",
+  "Temper at the Shield Rim": "",
+  "Tempest Break Tides": "",
+  "Tempest Dahlia": "",
+  "Template name": "",
+  "Temporal Boost": "",
+  "Temporal Haste": "",
+  "Temporal boost": "",
+  "Temporal haste": "",
+  "Temporarily changes one legal enemy to the player faction while retaining its original AI. It acts automatically and cannot be controlled directly. No morale check is made, so ordinary morale-immune enemies remain valid.": "",
+  "Temporarily controlled by Olga until the end of your next normal turn. Retain AP, fatigue, ammunition and cooldowns; inventory access and retreat are disabled. Returns to its original side early if Olga dies, leaves battle, or no other enemies remain.": "",
+  "Temporary protection or nerve pain.": "",
+  "Tenko Thunder Domain": "",
+  "Terminal Guardian": "",
+  "Terms Before the Throne": "",
+  "Test action failed.": "",
+  "Test items": "",
+  "Test options scrollbar": "",
+  "Test origin only. Enables the wheel and advances the real world calendar to spawn the next assault. An unfinished pursuit is marked missed without rewards. Unavailable during contracts or combat.": "",
+  "Test origin only. Spawns four complete boss hosts nearby, including guards and support, using the current day and selected difficulty. Works with the wheel disabled. Does not advance the calendar or wheel, or grant wheel rewards. Unavailable during contracts or combat.": "",
+  "Test: Annihilate All": "",
+  "Test: Full Battlefield Vision": "",
+  "Testimony for the Living": "",
+  "Texas Tradition": "",
+  "Texas enters the enemy formation with a wolf's composure and an executor's speed. Her unique active skills require a melee weapon.": "",
+  "Texas the Omertosa": "",
+  "Texas the Omertosa gains +30 armor penetration points when attacking this target.": "",
+  "Texas the Omertosa in black-and-white tactical dress, wielding twin blades through cobalt sword rain.": "",
+  "Texas the Omertosa: Extermination": "",
+  "That brother is no longer in the company. Refresh the interface and try again.": "",
+  "That explains it. These men broke into the tomb above us and removed its warding bell. The broken seal let the nightmare out. Then they ambushed the wagons.": "",
+  "That is an order people can come home under. We both follow it.": "",
+  "That is enough practice for tonight.": "",
+  "That is far enough. Take another step and you’ll have no way back.": "",
+  "That is why the living need their wages. Otherwise, who will march next time?": "",
+  "That last part was meant for me too, wasn't it?": "",
+  "That mark came from your favorite attack, did it not?": "",
+  "That means you can leave as well.": "",
+  "That memory keepsake does not exist or is no longer available.": "",
+  "That shine on the paper is not water. It is paint, still wet.": "",
+  "The 150% weapon area attack has accuracy, shield bypass and control. Its 7 AP and 30 fatigue cost restrict repetition; no starting signature weapon is granted.": "",
+  "The 3 AP aimed shot has +20 accuracy and two armor-oriented ammo types. Initial cannon charge is useful, but reload AP, distance, darkness and adjacency matter.": "",
+  "The 3 AP attack enables repeated shots; ink lowers defenses and amplifies later damage. Art and ink need setup before the finisher.": "",
+  "The 3 AP spell works alone, but mirror follow-ups require different allies alternating melee and ranged attacks. The palace boosts this pattern rather than dealing area damage itself.": "",
+  "The 4-tile stage improves accuracy, Resolve and recovery. Climax discounts active weapon attacks, not independent spells or reloads, so larger weapon teams benefit most.": "",
+  "The Alliance banner rises behind the garrison. Shields block the military road, polearms and crossbows cover the flanks, and horns call the soldiers into position.": "",
+  "The Alliance has stamped the surrender papers as received. The returning chest contains only a letter, not even an empty coin sack.": "",
+  "The Armistice of the First Three Shields": "",
+  "The Army Forbidden to Return": "",
+  "The Audience Beneath the Floor": "",
+  "The Axe by the Gate": "",
+  "The Banner and Returning Tide": "",
+  "The Banner as Faith": "",
+  "The Banner on the Moon Terrace": "",
+  "The Black City has ceased resistance. Its banner and surrender are sent to the employer. Chloe and Olga sign new contracts and draw the company’s pay. At tomorrow’s muster, they will stand beneath your flag.": "",
+  "The Black City has surrendered, but the promised bounty never arrives. The Alliance seals the return road, accusing the company of sheltering the Black Queen. Carry the original contract along the tax road and take Fortresses One through Three.": "",
+  "The Black Moon on the Contract": "",
+  "The Black Queen Defeated": "",
+  "The Blackblade's Faith": "",
+  "The Blackgold Auction and the Thirteenth Forgery": "",
+  "The Blade and Its Returning Bearer": "",
+  "The Box Worth Stealing": "",
+  "The Breach and the Order": "",
+  "The Bridge in the Storm": "",
+  "The Captive Light Causeway": "",
+  "The Carrion Bloom Mother falls, and its parasitic roots wither. You clear the contamination, bury the remains, and place ordinary flower seeds in Lya's hands.": "",
+  "The City Beneath the Lights": "",
+  "The Complete Combustion Echo Camp appears near the company. Defeat it to give Liuying 2 perk points and unlock the full SAM transformation upgrade.": "",
+  "The Convoy Refuses to Halt": "",
+  "The Cost of Purification": "",
+  "The Crown That Would Not Fall": "",
+  "The Curator is preparing Whitewash along the marked line. Leave the marked tiles!": "",
+  "The Curator's blank mask cracked and the painted harbor faded. You led everyone across the real threshold before the illusion could collapse around them.": "",
+  "The Damp Ticket": "",
+  "The Dark Queen": "",
+  "The Darkened Bell Platform": "",
+  "The Dawn Knights' Two Lines": "",
+  "The Delayed Salute": "",
+  "The Dendro Archon's white, verdant, and gold leaf-patterned attire.": "",
+  "The Divine Within Her Heart": "",
+  "The Dusk Convoy": "",
+  "The Embargo on the Return Road": "",
+  "The Empty Cup and the Road Home": "",
+  "The End: Destroyer": "",
+  "The Eternal Vow": "",
+  "The Evening She Stayed": "",
+  "The Fading Hand Camp appears near the company. Defeat it to gain 500 Crowns and 1 perk point for Liuying.": "",
+  "The Familiars' Little Expedition": "",
+  "The Fifth Shield: The Axe Comes Down": "",
+  "The Final Pass": "",
+  "The First Chaser": "",
+  "The First Encore": "",
+  "The First Ensemble": "",
+  "The First Pact Beneath the Moon": "",
+  "The First Page": "",
+  "The First Page of Tomorrow": "",
+  "The First Page of Tomorrow is unlocked.": "",
+  "The First Shield Banner Falls": "",
+  "The Flame She Chooses": "",
+  "The Flower Princess holds her spear with a gentle but earnest expression.": "",
+  "The Flower Princess's Ledger": "",
+  "The Foreigner bearing the name Hokusai appears as Oei and her octopus-shaped father. Mercenaries, monsters, mountains and seas all become subjects for their paintings.": "",
+  "The Forge Debrief": "",
+  "The Fourth Fortress pay chest is still empty. Resting against the battlements, Maia sees how closely her defense contract resembles our unpaid commission.": "",
+  "The Fourth Shield: Mercenary Terms": "",
+  "The Full Swing discount has already been used this global round.": "",
+  "The Gardener's Cottage": "",
+  "The Glamoth Signal Camp appears near the company. Defeat it to give Liuying 1 perk point, +5 to all attributes, and the SAM Activation Core.": "",
+  "The Grail can wait. Wealth, valor, or companionship. Read what each grants before deciding.": "",
+  "The Grail forged an unwavering oath into a two-handed spear, capable of precise thrusts and armor-breaking strikes. One of four pieces in the Grail Court set (weapon).": "",
+  "The Guard on the Bridge": "",
+  "The Guard’s Fallen Sword": "",
+  "The Guiding Pact is unavailable. Check the item in your stash on the world map.": "",
+  "The HP-based follow-up is capped and requires the main target to survive weapon damage. It does not repeat on every area target; accuracy and HP investment improve it.": "",
+  "The Herta": "",
+  "The Herta compresses the battlefield into an equation she may revise at leisure. At 4 Inspiration, the answer is ready.": "",
+  "The Herta is not in the company, or the equipment system is disabled.": "",
+  "The Herta thinks fast enough to move before the battlefield. Gains +20 Ranged Skill, +30 Initiative, +15 Fatigue, and +1 Vision.": "",
+  "The Herta's equipment upgrade quotas are full.": "",
+  "The Herta: A Temporary Assistant": "",
+  "The Herta: An Answer in Her Absence": "",
+  "The Herta: An Extra Cup of Tea": "",
+  "The Herta: Original": "",
+  "The Herta: The Evening She Stayed": "",
+  "The Herta: The Exception I Choose": "",
+  "The Herta’s animated astrolabe": "",
+  "The Herta’s two-handed greatsword, Legendary": "",
+  "The Herta’s two-handed staff, Legendary": "",
+  "The Hide Weapons setting also applies to this skin.": "",
+  "The Hollow Echo Lair": "",
+  "The Hollow Echo Lord begins charging: a two-tile wave releases on its first action two rounds from now. Three distinct attackers can interrupt it!": "",
+  "The Hollow Echo Lord falls. Miners seal the cleared connection, and Mia and the captain inspect every pipe before returning the performance to town.": "",
+  "The Hollow Echo Lord releases its two-tile wave!": "",
+  "The Hollow Echo Lord’s charge is interrupted!": "",
+  "The Jikishinkage-ryu swordswoman's sailor uniform and half-oni mask, with matching battlefield, fallen and world portraits.": "",
+  "The Keeper’s Old Home": "",
+  "The Key to Fortress Two": "",
+  "The King Does Not Cheat": "",
+  "The King at Rest, an Oath with You": "",
+  "The King of Knights brings a dragon's vitality, peerless swordsmanship, and unwavering royal authority to the front line.": "",
+  "The Last Answer from Fortress Seven": "",
+  "The Last Lantern": "",
+  "The Last Line at the Sluice": "",
+  "The Last Oath Regent fell. No order of succession followed. Cerydra stopped the core herself, bringing its endless vigil to an end.": "",
+  "The Last Order": "",
+  "The Last Pot of Soup": "",
+  "The Last Wagon": "",
+  "The Living in the Warehouse": "",
+  "The Military Merit target grants 1 Edict whenever they use an attack skill, hit or miss, once per skill use.": "",
+  "The Moonshade": "",
+  "The Muster Roll after Settlement": "",
+  "The Name Beneath the Banner": "",
+  "The Name Beyond Fire Camp appears near the company. Defeat it to gain 800 Crowns and 1 perk point for Liuying.": "",
+  "The Name Beyond the Saint": "",
+  "The Naming of Five Blades": "",
+  "The Night Navigator's Circlet": "",
+  "The Night of Fading": "",
+  "The Nightmare marked the tile you occupied when this warning appeared. At the start of its next turn, that tile and its 1-tile radius suffer 40 armor-ignoring HP damage and 20 fatigue. The strike does not follow you. Move at least 2 tiles from the original position.": "",
+  "The Oathbound Throne": "",
+  "The Observer's Choice": "",
+  "The Observer's Empty Seat": "",
+  "The Offered Sword": "",
+  "The Old Gate Beneath the Bridge": "",
+  "The Old Royal Seal": "",
+  "The Orbal Workshop": "",
+  "The Painted Harbor and the Last Lantern": "",
+  "The People of Fortress Five": "",
+  "The Plum Branch Remembers the Road": "",
+  "The Procession in the Rain": "",
+  "The Promise After Folding the Flag": "",
+  "The Raiden Shogun cuts one enemy within 5 tiles with a single stroke of thunder.": "",
+  "The Raiden Shogun is Inazuma's Electro Archon, born from both Raiden Ei and the puppet ruler she created. She once sealed her nation in the name of eternity, but through loss and reflection learned again what it means to protect her people.": "",
+  "The Raiden Shogun's eternal thunder grants Melee Skill +10, Resolve +20, Melee Defense +10, and Initiative +5.": "",
+  "The Raiden Shogun's melee attacks carry thunderous authority, and all attacks pierce armor.": "",
+  "The Rain Bridge Seal": "",
+  "The Rebuilt Battlement": "",
+  "The Redwolf Returns to the Banner": "",
+  "The Redwolf on the Tower": "",
+  "The Rest in the Score": "",
+  "The Return-Road Embargo": "",
+  "The Reversed Street": "",
+  "The Royal Banner and Returning Tide": "",
+  "The Saint Who Refused the Chair": "",
+  "The Sealed Instruments": "",
+  "The Seventh Shield: Armistice in the White City": "",
+  "The Seventh Shield: White City Armistice": "",
+  "The Shared Standard": "",
+  "The Shield Beside the Fire": "",
+  "The Shrine of Maya has already been manifested this battle.": "",
+  "The Silent Night": "",
+  "The Sixth Fortress bridgehead cannot hold. Claudia leads the survivors toward the White City, where someone still depends on her final stand.": "",
+  "The Sixth Shield: The Knight at the Sluice": "",
+  "The Sleeping Trailblazer": "",
+  "The Starry Fugue empowers this action; its first direct damaging hit triggers Robin's harmonic echo.": "",
+  "The Street That Cannot Change": "",
+  "The Surrendered Key": "",
+  "The Sword Entrusted to You": "",
+  "The Sword-Banner Crosses the Causeway": "",
+  "The Tax Convoy Refuses to Halt": "",
+  "The Third Fortress Bell Falls Silent": "",
+  "The Third Fortress ledger traces the withheld bounty to the Alliance court. Cross Maia's mercenary line at Fortress Four and Luu Luu's clan defenses at Five, defeat Claudia's Dawn Knights, and demand a final answer at Fortress Seven.": "",
+  "The Thirteenth Forgery": "",
+  "The Thirteenth Toll": "",
+  "The Tide Beyond the Royal Tent": "",
+  "The Unclaimed Grail and Four Oaths": "",
+  "The Unsent Letter": "",
+  "The Unsent Letter Den appears near the company. Defeat it to gain 300 Crowns and 1 perk point for Liuying.": "",
+  "The Valkyrie could not be recruited. The pending reward remains available.": "",
+  "The Valkyries' command interface is ready. More exclusive systems will be added here later.": "",
+  "The Watchtower Oath": "",
+  "The Weight of the Banner": "",
+  "The White City's final defense falls silent. Celestine lowers her staff and signs the settlement herself. This time, the great seal must be backed by actual silver.": "",
+  "The Wish Executor fell and the core went quiet. The remaining cup commanded no one. It waited for a freely chosen wish.": "",
+  "The Wishforged Guards shattered. The four effigies went dark, releasing the names they had stolen.": "",
+  "The Withheld Armistice": "",
+  "The Yunki Exorcism Chronicle": "",
+  "The accounts show a deposit on lot thirteen without a buyer’s name. Someone has already bid for us.": "",
+  "The action could not be completed. Please try again.": "",
+  "The action rests on a false assumption, delaying even the time at which its conclusion may be reached.": "",
+  "The advance. As for the balance, the quartermaster's mouth is tighter than the gate.": "",
+  "The alien flowers are gone. The plants by the window still need care. You promise to visit again.": "",
+  "The answer was never waiting at the end of battle. The Herta merely lets everyone else see it later.": "",
+  "The aura improves combat stats and Resolve; a carry's attacks build edicts. Command grants turns without bypassing per-round skill limits, favoring a developed carry.": "",
+  "The awakening is recorded; skill or skin delivery is pending. Progress is retained for retry.": "",
+  "The awl, the spool, the worn finger guard. Whoever earns a living with these would never call them scrap.": "",
+  "The axe was aimed at someone carrying a wounded man. I was closest. There wasn't time to do anything but block it.": "",
+  "The backstage ambush is defeated. Weiss’s forged service contract lists the two guests as the thirteenth lot.": "",
+  "The banner begins to stand for a road chosen together.": "",
+  "The banner has changed, but she still takes her place beside the queen.": "",
+  "The base area attacks gain +30 chance to hit and roll independently for each target.": "",
+  "The basic orbital skill removes fixed armor and HP, while follow-ups read the weapon. Later Trailblaze support requires bond progression and is excluded from startup strength.": "",
+  "The bell bears the same pattern as the mist beneath the wagon. Yixuan marks three points; a single poison gland will make the cleansing mixture.": "",
+  "The bell has fallen silent. Your final cut arrived first.": "",
+  "The bell officer's pendulum breaks. The side alleys open, and the company escorts the residents beyond the barricades.": "",
+  "The bellspring tower has no clapper. Mia closes the last auditorium window and hands the captain the merchants’ investigation fee.": "",
+  "The black moon banner still flies above the outpost. The garrison blocks the road to the royal city, crossbow bolts glinting behind its shields.": "",
+  "The blade is here, but its core is gone. Drawing it now would split the channels further. We'll seal it for protection and repair it once we recover the core.": "",
+  "The blockade fell. The first wagon of wounded civilians rolled through the open gate.": "",
+  "The blockade invoked quarantine, but its officer ordered a volley at the messenger. The company broke the barricade and detained those who surrendered.": "",
+  "The blue light steadies. The mine falls quiet, and the workshop lamps return.": "",
+  "The boss will strike the original marked tile and all adjacent tiles next turn. Move more than one tile from that position.": "",
+  "The bounty target could not be created. No contract was accepted.": "",
+  "The breeze lifts their sleeves. Hyacine settles the wrap over Castorice's shoulder, and they quietly watch the unflowering leaves.": "",
+  "The bridge horn sounds three times that night. The third call is shorter. You keep the tally close and wait for a watch change with no supplies behind it.": "",
+  "The bridge is reclaimed, her shield facing the greatest danger throughout. She freely entrusts the direction of her courage to you.": "",
+  "The bridge opens. Saluting with her naginata, she says her obedience follows what she has witnessed it achieve.": "",
+  "The broken relay": "",
+  "The brother must be alive and in the world-map roster": "",
+  "The built-in Thunderhunt deals 60% weapon damage and 100% armor damage, and both attacks advance Flying Aureus. Waraxe can be used once per battle round; extra turns do not refresh it.": "",
+  "The calculation failed; no materials or quota were consumed.": "",
+  "The camp will remain revealed and highlighted. Artoria must participate and survive the victory; retreat does not complete the stage.": "",
+  "The camp will remain revealed and highlighted. The Herta must participate and survive the victory; retreat does not complete the stage.": "",
+  "The captain agreed. Hysilens opened her chart, and Cerydra weighted its corner with the seal. They had always known where the other would stand. Now they needed a way back.": "",
+  "The captain checks the retreat route. The shields held their ground, and the miners’ guide rope remains intact.": "",
+  "The captain compared both lists, retained the originals and asked the soldier for the route. The garrison could no longer clear the checkpoint.": "",
+  "The captain confirms the plan: during the lord’s charge, three different company members attack to break its rhythm. Otherwise, move beyond its two-tile wave.": "",
+  "The captain crossed out neither name, but placed a pencil between them. “Add the relief. Who gives the signal, who receives you? Write it down.”": "",
+  "The captain is checking. According to the plan, you come to me now.": "",
+  "The captain orders the pipe wrapped and the shelves searched. Gray quarry dust lies beside the old plans.": "",
+  "The captain orders tools and medicine packed and follows the old road marked by the merchant.": "",
+  "The captain repeated the signal and relief time. Both confirmed their withdrawal positions without moving their names to the rear.": "",
+  "The captain replies, “We have signals. Stop, reposition, fall back. We practice them.”": "",
+  "The captain sealed the chest and receipt. The order to burn the old records would wait until the rightful recipients were established.": "",
+  "The captain tells Mia what was found, including the nearby leader. She points to the abandoned quarry outside town.": "",
+  "The captured redwolf warrior tests her new companions with her shield and redefines strength through protecting them.": "",
+  "The captured tax money replenishes medicine and tools. Beneath it is an order telling Fortress One to detain the mercenaries returning with the Black Queen.": "",
+  "The cemetery map fills the gaps on worn nameplates. Those overlooked have a recorded place, and Mare no longer has to guess.": "",
+  "The chains in the tower keep rattling after the priest falls. Shieldmen hold the stairs while the smith cuts the copper feeds to all three lamps.": "",
+  "The challenge camp is revealed and remains highlighted like a contract objective until it is destroyed.": "",
+  "The challenge is complete, but some rewards are pending. Make room in the stash and speak again; completed growth is never granted twice.": "",
+  "The challenge is marked on the world map. Olga must personally fight, survive and win. Reading the story or reaching a threshold does not unlock a stage. You may travel to the challenge later.": "",
+  "The challenge is marked on the world map. Rachel must fight, survive and defeat its defenders. You may retry after retreating.": "",
+  "The character must participate and survive victory. Retreat, absence or death grants no stage; the challenge can be attempted again.": "",
+  "The character or position is unavailable. Refresh and try again.": "",
+  "The chest found when the bell was recovered has reached the preparation site. It contains one preserved poison gland for cleansing the bell.": "",
+  "The chests bear church seals. Keep the wagons intact and give the horses room to bolt.": "",
+  "The child from the trial claps once. His mother looks at the tower: no rumble, no falling stone. Her shoulders relax, and she adds the second clap.": "",
+  "The child looks at the tower. “Not the song. I’m afraid it will hear us liking it.”": "",
+  "The church issued the order. Its execution is assigned to Alicia's Holy Iris Knights.": "",
+  "The church took your money. Why are you at my gate?": "",
+  "The city’s stores cannot wait. Send out the ceasefire today.": "",
+  "The clerks do not emerge. Fire flares behind the vault door as boxes of receipts are carried to the furnace. The inner guard closes the gate as Celestine turns.": "",
+  "The combat limit is reached. Choose an occupied position to swap.": "",
+  "The commanded action has ended. After this ally's restored normal turn ends, Peerage is downgraded to Military Merit.": "",
+  "The commander of the Dawn Knights, holding the line in heavy armor with her polehammer.": "",
+  "The commander of the Holy Iris Knights, resolute and ready with sword and shield.": "",
+  "The company escorts Rutt over the bridge. Mia takes his hand on the far bank. The witness is safe.": "",
+  "The company prepares a remembrance evening, honoring the departed and celebrating those who returned. A black, red and gold dress bears plum blossoms and lantern patterns. Hu Tao jokes about her appearance fee, though she has already written every lamp's dedication. You leave her a chair at the table.": "",
+  "The company's shared charge has been spent for this battle. It refreshes next battle.": "",
+  "The consuming allied attack gains +35 chance to hit and ignores only defense supplied by the target's shield. Hit or miss, the omen is consumed once.": "",
+  "The contract grants accuracy, damage and fatigue recovery to one carry. Regeneration and one survival trigger do not repair armor or replace an equipped tank.": "",
+  "The contract lies on a table still wet with spilled ale. Its seal is cracked. Half a trade map is tucked inside; the road to the Black City has been heavily inked.": "",
+  "The contract may be examined. Weapons may not enter.": "",
+  "The contract paid our way here. The battles on the bridge and in your tower decided the rest.": "",
+  "The contract said to take the Black City. We have taken it. Now they have added a condition.": "",
+  "The convoy is gone. Its raiders have kept the crystals as trophies.": "",
+  "The convoy officer orders the crossbows loaded as soon as we name the contract date. He knows the contract, and he knows what is in the chests.": "",
+  "The copies disagree about tomorrow. One wants to scout, another worries about the wounded, a third thinks everyone needs rest. Kanade begins to absorb them, then realizes she agrees with all three. White and blue cloth lie side by side on the table. This time she lets the others share the work.": "",
+  "The core holds power. It can use Qingming to spread the mist and lure people in from beyond the mountain. We need to recover it and find the remaining captives.": "",
+  "The core rises from the stilled mechanism, reflected in Answer Foreordained. The Herta fits it into the spine, extending silver paths into a protective arc. “The answer stays. The defense can be steadier.” She leaves the sword suspended beside her and looks at your bandage. “We change that first tonight. The notes can wait.”": "",
+  "The core should be that way. It's taking people to the altar to keep feeding the array.": "",
+  "The court ceases resistance. All troops withdraw to the courtyard. No further attacks.": "",
+  "The court doors stand open. Olga is not seated on her throne. She stands before its steps, the end of her staff pinning a corner of her cape.": "",
+  "The court falls quiet. Olga and Chloe rest below the steps, their weapons set aside. A surrender document lies on the table, its ink still wet and one corner weighed down by the royal banner.": "",
+  "The crates hold armor patches, bandages, and a wooden tally listing the bridge watches. After nightfall, the guard is due to rotate out for supplies.": "",
+  "The crossbowmen above have stopped firing. I will clear the near side; bring the supply cart through.": "",
+  "The crowd finally clears. She braces her axe against the stones, cannot lift it again, and sits on a block beside the gate.": "",
+  "The current Peerage target is outside the 6-tile command range.": "",
+  "The current Peerage target must be within 6 tiles.": "",
+  "The current directive target's first actual hitpoint or armor damage each round restores 2 AP to Kafka, up to her maximum AP.": "",
+  "The current loadout is saved": "",
+  "The current passive bypasses armor, a major benefit against BB heavy armor. The fixed-base active is once per battle; sustained combat still needs a weapon, accuracy and armor.": "",
+  "The current world state is unavailable, so inscription cannot proceed.": "",
+  "The current world state is unavailable, so the exchange cannot proceed.": "",
+  "The dark elf guard of the Black Bridge, watchful eyes beneath silver hair.": "",
+  "The dash has not finished.": "",
+  "The dead guard the shrine of oath bells. She asks to enter the final trial and release the furnace in defense of her comrades.": "",
+  "The dead hold the final oath camp. She asks to clear it with you, defending the new belief with an unbreakable shield.": "",
+  "The dead occupy the place of vows. She will clear it, guard her comrades with a seal of life, and affirm her choice.": "",
+  "The deeds are restored and the witnesses leave safely. Silver Wolf remembers an exit for a third person; Kafka entrusts her own escape to her companion.": "",
+  "The defeated royal guard of the dark city enters the company, torn between her old loyalty and the people now fighting beside her.": "",
+  "The different-martial-skill Chaser bonus has not triggered this global round.": "",
+  "The different-martial-skill Chaser bonus has triggered this global round. Refreshes next global round.": "",
+  "The door is also for the girl holding its key.": "",
+  "The drainage beasts are cleared. Beyond the broken copper pipe, mine air carries a deeper echo.": "",
+  "The drawbridge falls, but Alicia remains at the First Fortress gate. Only when the wounded are clear does she lower her sword.": "",
+  "The driver harnesses the horses again, every mounting ring recovered. That evening The Herta fits Unending Inquiry with a new violet calibration crystal. Thin luminous lines join beneath her feet. “The same question can leave us more room to breathe.” She turns the shaft and pushes the ledger toward you. “Record the adjustment. Your seat is still here.”": "",
+  "The driver points toward an old shrine on the slope. The bandits took their cargo there. He remembers one of them saying the sword piece had to be delivered to an altar farther up.": "",
+  "The driver's crate holds one set of teeth and silk, enough for this ritual. They stay at the site and use no stash space.": "",
+  "The earlier receipt also bears your seal. Why did it take six fallen fortresses to say must?": "",
+  "The east corridor is yours to judge. If the route changes, do not wait for my permission.": "",
+  "The east corridor still carries its signal. Cut the outer circuit there and the core cannot wake the dead beyond the seawall.": "",
+  "The effect does not strengthen the attack that consumed Death Omen. It does not stack, refreshes within the current round, and ends at the next round boundary or on death.": "",
+  "The employer will pay the company to take the Black City and break Queen Olga’s blockade. The balance is due upon delivery of the royal banner and her surrender. Her head is not required.": "",
+  "The empty plate fills with pudding again, but its guest cannot recognize her spoon. You record the anomaly.": "",
+  "The enemies are defeated, but bindings remain. Keep moving and use Unbind on all three markers to complete the challenge.": "",
+  "The equipment system is not enabled, so enchantment promotion is unavailable.": "",
+  "The evidence messenger returned with the town’s receipt. Beds and shelter were ready, but Hermann’s personal troops were approaching the final pass.": "",
+  "The exchange could not complete safely. Resources were restored.": "",
+  "The exclusive strike and 30 fixed HP follow-up help against armor. The strike is once per battle, so sustained output still needs an appropriate weapon.": "",
+  "The expansion would exceed the stash capacity supported by saves. No further items or slots were added.": "",
+  "The faceless clockwork figures fall. The observer watched only its assigned places; the gatekeeper never left its partner.": "",
+  "The fifth shield banner comes down. Luu Luu keeps her axe. Her thumbprint marks the ceasefire, lime from the gate still beneath her nails.": "",
+  "The fighters remove their armor, and those who stayed in camp join them by the fire. She cooks the fresh rice; the first bowl she offers still sends up white steam.": "",
+  "The final empowered attack is resolving; Seven-Phase Flash ends afterwards.": "",
+  "The final route allows only one person to return. Es lays the drawing before Rachel.": "",
+  "The final warp consumes 5 hitpoints from Tilixibiesi and requires more than 5 current hitpoints.": "",
+  "The finale has already been performed this battle.": "",
+  "The first Condemnation each turn costs no Action Points or Fatigue and deals 30% more total damage.": "",
+  "The first assault arrives after preparation plus one interval. Existing saves use the actual world day for enemy strength.": "",
+  "The first break of each enemy's head or body armor grants 1 Charge, and defeating that enemy grants 1 more; Charge has no maximum.": "",
+  "The first direct active attack each round that deals Hitpoint or armor damage grants 1 Spirit Power. Counters, attacks of opportunity, follow-ups, damage over time, fixed bonus damage, and Fantasy Seal do not qualify.": "",
+  "The first direct melee attack each turn gains +20 chance to hit, +20% weapon damage, and +15 armor penetration points. A miss still consumes it.": "",
+  "The first direct melee attack each turn gains major accuracy, damage, and penetration bonuses.": "",
+  "The first effective prayer each turn grants 1 Blight.": "",
+  "The first enemy direct attack each round is fully blocked for 1 Stance.": "",
+  "The first enemy direct attack each round that misses Reimu or an ally protected by her Duplex Barrier grants 1 Spirit Power.": "",
+  "The first melee hit adds fixed HP damage and a kill returns 3 AP. Blood Slash scales with the weapon and recovers fatigue on kills; armor and defense can disrupt the chain.": "",
+  "The first melee hit each turn deals 30 extra direct hitpoint damage.": "",
+  "The first messenger borrowed pen and paper but could not find a beginning. M4 placed ink beside him. “Start by saying you are alive.”": "",
+  "The first ordinary movement tile each natural turn costs 1 less AP, to a minimum of 1. Waiting and extra turns do not refresh it.": "",
+  "The first personal goblin kill each turn restores Action Points to maximum.": "",
+  "The first personal kill each turn restores 4 Action Points, removes 12 Fatigue, and resets Condemnation once.": "",
+  "The first prayer each battle additionally removes 10 Fatigue from every eligible recipient who receives its prayer effect.": "",
+  "The first qualifying hit each turn gains +15 chance to hit; a miss does not consume this opportunity.": "",
+  "The first successful evasion of an enemy melee attack each round gains 1 Stance.": "",
+  "The first successful ranged hit each turn applies Staggered for 1 turn.": "",
+  "The first sword attack each round can deal 2.70x damage. Readiness costs 0 AP, so a 5 AP iaido and a 4 AP basic attack can retain defense. Counters never refresh first-strike or cooldown budgets.": "",
+  "The first three fortresses lower their Alliance banners. Alicia, Prim and Kaguya join the company under the armistice. The original unpaid account and the road to Fortress Four are now in our hands.": "",
+  "The first thrown weapon hit of each of Mai's turns adds 10 fixed hitpoint damage that ignores armor.": "",
+  "The first valid reload each battle costs 1 less AP. Standard and armor-piercing reloads share the use. Unloading, reserve expenditure and loading work normally. Invalid reloads do not consume it. Changing equipment or rebuilding skills does not reset usage.": "",
+  "The first-strike bonus is consumed even if the attack misses.": "",
+  "The flame still protects her: immune to damage for %d more turns.": "",
+  "The follow-up costs no AP, Fatigue, ammunition, or durability; it deals 100% weapon damage, 150% armor damage, and gains +25 percentage points of armor penetration, with no range limit.": "",
+  "The formation change did not complete. Refresh and try again.": "",
+  "The fresh rice is packed. Use the older provisions first, and make sure everyone gets a meal.": "",
+  "The full four-layer bonus applies to all attacks; all layers are cleared after resolution even if every attack misses.": "",
+  "The garrison has reached safety. The receiving town is auditing the ledgers, wages and compensation. The fallen will not be forgotten.": "",
+  "The gate is ours. Your people put down their weapons. The wounded leave by the north gate.": "",
+  "The gate was only a terminal. The circuit still feeds on their wishes.": "",
+  "The girl's name matches the fire records, but the portrait holds no new memories. Hokusai traces the pigment supply toward the clocktower.": "",
+  "The gold socket is the center. Each line meets recipes independently; base bonuses count once.": "",
+  "The grain carts cross the bank, but bandits block the road before the granary. Shu puts the ledger away and moves the newly arrived sacks beneath the eaves.": "",
+  "The grain road grows quiet. Farmers carry the last sack into the storehouse, and Shu marks the harvest as secured in her ledger.": "",
+  "The grain went to the wounded. One lamp remained in the watchroom. Cerydra cut away the bloodied sleeve and wound the bandage firmly, gently.": "",
+  "The granary key stays in the city. This one opens the appropriation cabinet. I am keeping it.": "",
+  "The guests have arrived. Tomorrow can finally be awaited.": "",
+  "The half I promised you. Your move.": "",
+  "The halfling clan leader, her gaze unyielding beneath a wide-brimmed hat.": "",
+  "The handover is complete. This table is your place now, too.": "",
+  "The healer agreed to keep them until they can walk. I'll leave money, and return to check on them.": "",
+  "The heart and casket fit again, and the return ward remains stable. Submit this stage to complete Qingming before facing the nightmare.": "",
+  "The holy sword manifested through a restored mana circuit. Its blue-and-gold hilt is familiar, but its bearer has learned to entrust her road home to another.": "",
+  "The hostile test faction is unavailable.": "",
+  "The houses outside the chapel are lit. Their families can finally sleep.": "",
+  "The hum travels through loose supports. The repair points are marked so the tools can make the stage safe.": "",
+  "The hunters have confirmed fresh tracks. Let's check the workshop and choose our next route!": "",
+  "The inner guard's shield line falls first. Claudia can no longer cover both galleries. The light wall sustained by Celestine dims, fragment by fragment.": "",
+  "The inner layer has broken; the Defense bonuses remain.": "",
+  "The inscription transaction could not complete safely. No rewards were granted.": "",
+  "The item is not in the stash or is ineligible for promotion.": "",
+  "The item or stash changed. Close and reopen the workshop.": "",
+  "The keeper places two charts beside the bed and points toward the old orders. Medicine and grain will stay with the wounded at the lighthouse.": "",
+  "The keeper repaired an external signal cable. He thought he was restoring the light. Instead, he woke the fortress oath.": "",
+  "The keyboardist of Ave Mujica shapes her stage with calm resolve. Beyond moonlit curtains, her music brings scattered footsteps into rhythm, giving every companion a vital part in the ensemble.": "",
+  "The keys are genuine. Whoever gave them to us really wants us inside.": "",
+  "The last White Priestess of Land's End. She bears the Blight through prayer while twenty-six purified spirits wield their strength in her stead.": "",
+  "The last ancient shield fell on the causeway. Freed from his cell, the keeper clutched an unlit lantern and kept apologizing.": "",
+  "The last crest binding the clock breaks. Es crosses the fading lightning curtain and takes Rachel's hand. The company answers from outside.": "",
+  "The last gallery guard fell. Color followed the names back into living bodies: not only the three traders, but travelers never entered in any ledger.": "",
+  "The last king never returned. The order still demands that everyone wait.": "",
+  "The last light sinks into the cracked bell. Kaguya sits against the steps and pushes the oath chest within reach.": "",
+  "The last line of the soul array is severed, releasing the light trapped over the altar. Ye Shunguang does not reach for the core at once. She first helps up a captive lying below the steps.": "",
+  "The last old inscription fades. For the first time, staff and sword shine along the same orbit. Back at camp, you move the table beside the window. She no longer calls your seat temporary. Under the lamp, the shadows of the two chairs touch.": "",
+  "The last reflector comes down, and the observation chart steadies. The Herta removes several redundant checks from her staff’s formula; False Premise becomes easier to cast. When you reach the tent, she has brewed fresh tea. “Sit here.” She points to the same chair.": "",
+  "The last resident reaches the refuge. The captain distributes medicine and assigns guards to the outer route.": "",
+  "The last wagon stops at the kiln. Guards lie beside the shafts. Bolts stud the cart, but most of the grain sacks are intact.": "",
+  "The latest result could not be confirmed. Refresh and check your stash and brothers. Synthesis is paused until then.": "",
+  "The ledger named Evan, the lantern keeper, as recipient. His old home stood beneath the clocktower.": "",
+  "The light dies. The dead guards collapse, helmets striking stone. The violet veil over the palace gate finally breaks.": "",
+  "The line, ropes and residents' evacuation route are confirmed. The stage is ready. They will sing the last passage on their own terms.": "",
+  "The lining keeps the warmth; the plates turn the blade. Once her coat is fastened, she checks your buttons too.": "",
+  "The listed companions and recipe materials will be consumed to create the result. The first companion supplies the retained name. Donors are not returned.": "",
+  "The loadout was recorded, but runtime skill reconstruction failed.": "",
+  "The logs finally agree: the mine overseer has been interpreting distress signals as intrusions.": "",
+  "The long darkness did not take her mercy; it showed her the light she must reach with her own hands.": "",
+  "The longer we delay, the less stable the exit becomes. Do you understand that cost?": "",
+  "The main and secondary strikes do not make hit-chance rolls.": "",
+  "The main gate is a lure. An old spillway leads to the bridge winch room. Ten tools will clear the rusted grate and repair its broken axle.": "",
+  "The main road is exposed. Survey the quarry road. The evacuation cannot wait here while we improvise.": "",
+  "The main strike deals 100% weapon damage and 125% armor damage.": "",
+  "The map reveals the main roots' course. Rather than press deeper immediately, you bring the legible names back.": "",
+  "The map they revise together finally holds a way home for both.": "",
+  "The marking Enterprise’s next airstrike containing this target gains +10 accuracy and ×1.20 base damage against it, consuming this lock even on a miss. Other units gain no benefit. Expires at Enterprise’s next normal turn.": "",
+  "The meal is still warm when you return. Wearing her repaired coat, Hu Tao finally hands the watch lamp to the next shift and sits down to finish dinner.": "",
+  "The memory item could not be created. No resources were deducted.": "",
+  "The memory shop has no keepsakes available yet.": "",
+  "The merchant says his drivers found the casket outside the northern ruins. They were due back two days ago. A searcher found an overturned wagon yesterday and saw several people walking into the mist. None answered his calls.": "",
+  "The momentum of Shinobi Bachi accelerates Mai Shiranui's offense, defense, and breath control.": "",
+  "The money exists. Someone merely expected us never to collect it.": "",
+  "The money is counted. You kept your word. I will sign.": "",
+  "The mountain mist parts. Bells, festival drums and the smell of roasted dumplings drift from an academy absent from your maps.": "",
+  "The nameplates and cemetery map are matched, and the care book passes to its new keeper. Mare writes down unfinished tasks: which pot needs less water, which window should open in the afternoon.": "",
+  "The narrow stair only works for me. Keep this freight route for the whole company.": "",
+  "The near side is clear. Take the stretchers slowly; your relief is below the slope.": "",
+  "The new notice outside the tollhouse is still wet. The keeper sees our old travel token and shuts the window.": "",
+  "The next Condemning Draw this turn makes two cuts for 85% weapon damage each. Consumed on use.": "",
+  "The next Thunderous Wheel this turn gains +15 accuracy. Consumed on use.": "",
+  "The next allied direct attack gains +35 chance to hit, ignores shield defense, and consumes this omen after hit or miss.": "",
+  "The next direct attack deals 40% less hitpoint and armor damage, then consumes this ward. Expires at the caster Mei's next normal turn. Uses the stronger reduction with Thunder Parry. Multiple wards do not reduce the same hit repeatedly.": "",
+  "The next dried harvest will arrive in three days. Tonight, everyone on the roster can sit together and finish this meal at their own pace.": "",
+  "The next manually initiated dagger attack this turn gains +20 accuracy and 30% damage for the whole action. Consumed on initiation. Free follow-ups and counters neither consume nor benefit from this effect.": "",
+  "The next watch... someone has taken it, haven’t they?": "",
+  "The nightmare has left the tomb. Breaking the bell won't stop it. It was made to ward off nightmares. Once cleansed, it can wake the people under its influence.": "",
+  "The nursery's branch roots are cleared. Castorice retrieves a crystal from a root knot; Hyacine checks it can be purified before sealing it away.": "",
+  "The officer carried a different order: no living person or old ledger was to leave the pass. A prisoner said his briefing had mentioned only disease.": "",
+  "The old gardener Mare loads grain and ordinary flower seeds onto the cart. He can afford half a deposit for an escort to Whiteflower Waystation.": "",
+  "The old interval would have made you turn to find me. I chose one you could enter directly.": "",
+  "The old oath is ended and the lighthouse returned to its people. Beneath the royal banner, the tide welcomes those who return.": "",
+  "The old one caught your sleeve. Bring it back after the battle.": "",
+  "The one facing my blade held firm; the flank did not rush. You earned a steady victory.": "",
+  "The one from rehearsal. Let him give the first beat.": "",
+  "The original attack resolves first. No follow-up is made if its primary target is dead or removed; counters, attacks of opportunity, and follow-ups cannot trigger it.": "",
+  "The original contract, appropriation book and paid receipt. All three are here. Sign now.": "",
+  "The original deeds and the witness are across. Kafka withdraws to the bridge’s center, where the cargo lever jams behind her.": "",
+  "The original deeds lie under the press. Rutt identifies their owners. Silver Wolf copies the corrupt internal accounts for the display case; the witness keeps the originals.": "",
+  "The original petitions asked for missing relatives. The Executor copied every name into a death warrant.": "",
+  "The originals ask for missing relatives to be found. None asks for an execution. Their signatures and dates can be checked against the verdicts.": "",
+  "The outer ring sustains the repetition. Sever it, and the tower can no longer draw memories from here.": "",
+  "The overseer reveals its aim while charging. Clear the marked area and deal with the relay guards protecting it.": "",
+  "The painted creature tears at an adjacent target with pigment-soaked arms.": "",
+  "The painted exit now matches the real shore. The blank space belongs to tomorrow rather than becoming another prison built from memories.": "",
+  "The painted harbor has faded and the living have returned home. A Human Brushstroke and Homeward Prayer are unlocked, with four character CGs in the gallery.": "",
+  "The palace and homes share a circuit. Cutting it would darken the shelters as well; the connections must first be separated.": "",
+  "The passive boosts throwing while the entry requires a melee weapon and a legal straight path. Swapping costs AP and two weapon sets raise startup investment.": "",
+  "The pending Valkyrie recruit has joined your company.": "",
+  "The penitential chair’s chains snapped. The transferred pain ceased with the machinery.": "",
+  "The personal challenge remains unfinished.": "",
+  "The pike and shield line bunches around the wagons. The crossbowmen cannot reach a second rank. When the fight ends, the clerk still clutches a key with a broken tooth.": "",
+  "The platform loads and escape lines are measured. Fifteen tools and one spider silk will secure them away from the fractures that amplify the hum.": "",
+  "The plum fragrance lingers; her journey is not over. Hu Tao returns from the brink of death and grips her spear once more.": "",
+  "The portraits and names identify those who must return, and the surveyed coordinates anchor the threshold. Abigail sees something beyond it waiting for her to call its name.": "",
+  "The primary enemy is Dazed for 1 turn.": "",
+  "The primary target gains +30 percentage points armor penetration and, if it survives a hit, takes 40 fixed Hitpoint damage.": "",
+  "The prisoner sits on a captured grain chest, a waterskin within reach. Whenever violet light pulses from the palace tower, she looks up.": "",
+  "The public concert must wait. We and the company will handle the dangerous performance.": "",
+  "The pudding has returned. The person who ate it no longer remembers its taste.": "",
+  "The pursuers were defeated. Hermann could no longer close the pass with an order. Each wounded survivor crossed the receiving line and had their name checked by both teams.": "",
+  "The pursuing vanguard blocked the exit. While the company engaged it, Ronne led the walking soldiers in clearing rubble and lowering the first stretcher.": "",
+  "The queen strengthens nearby allies and restores the action points and fatigue of one ally or herself.": "",
+  "The queen won’t surrender because I lost.": "",
+  "The quiet student council president from Angel Beats! turns her arms into sonic blades and shields her companions from arrows. She remembers a past farewell while learning to share tomorrow with new companions.": "",
+  "The rebuilt battlement bears your banner. Asked to undergo the strictest drills again, Claudia answers before anyone else.": "",
+  "The recorder projects the outline of another city. Tio pauses, then tightens her grip on her staff.": "",
+  "The records show evacuation was authorized, while the core repeats an obsolete order. The plans reveal its sole outward relay.": "",
+  "The recovered core part no longer transmits commands. Hysilens confirms it can repair the oathblade; the tools are reserved for that work.": "",
+  "The recovered order authorizes withdrawal. The quarry road avoids the blockade, but two sections must be reinforced.": "",
+  "The recovered quartz is sorted. Clear stash space to claim the rest; pending rewards survive later expeditions.": "",
+  "The recovered worker sketches the route he remembers: behind the shrine stands a stone gate guarded by dead men in armor. The other drivers were taken through it.": "",
+  "The register is matched to personal keepsakes. With their wounds treated, the residents can finally speak their names.": "",
+  "The relay broadcasts faulty orders. Guards gather beneath flashing warning lights.": "",
+  "The remaining guards have withdrawn behind the portcullis. She does not look back, but her ears follow every retreating footstep.": "",
+  "The remnants of an old order haunt its oath hall. One final battle will end her belief that allegiance must follow birth.": "",
+  "The repaired sign points out of the city. Three residents tell the same story, with exactly the same pauses.": "",
+  "The repaired stove no longer leaks smoke. An old belt is set aside, and soup made from the first ration delivery passes down the table.": "",
+  "The repaired tower rings once in the distance. Es looks at the other cup.": "",
+  "The replacement circuit is stable. Shutting this down will not hurt the city.": "",
+  "The residents took the lighthouse keys. At dawn, the two changed out of their sea-soaked battle clothes and returned to the seawall. No one interrupted their promised half hour.": "",
+  "The resin is ready and the tools will secure the clasps. The wounded and retreat route are checked; the sword heart must still be recovered from the array.": "",
+  "The resonance platform and escape ropes are checked. There is no audience for this rehearsal; everyone practices the stop signal first.": "",
+  "The restart needs a full cycle. I will connect the Star Reader to the main circuit.": "",
+  "The rewards could not be settled safely. Nothing has been lost; leave this contract open and try again.": "",
+  "The river wind catches their evening clothes. They stand on the same bank, without invitations but with a real road ahead.": "",
+  "The road ahead will be harder. Be certain.": "",
+  "The road to Fortress Six passes through this gate.": "",
+  "The road traveled together becomes a home she chooses for herself. Gain 4 bond when she participates and survives a victory. Rewards follow completed challenges.": "",
+  "The root-bound guards fall. You lift each nameplate from the mud beside the sluice and wrap it separately.": "",
+  "The roots did not grow from the flower seeds. A storm broke the old battlefield cemetery's drainage wall and carried them here.": "",
+  "The roster changed. The list has been refreshed; please try again.": "",
+  "The roster is full. Free one slot to recruit; an existing Valkyrie can still be completed.": "",
+  "The royal banner stirred behind them. Side by side, they listened to the returning tide until the first boat of the living left the harbor.": "",
+  "The sacred banner grants direct-attack invulnerability for 2 normal turns, using the same timer as Holy Maiden's Blessing.": "",
+  "The sacred chains of the scales tighten around the target while awaiting final judgment.": "",
+  "The saint's prayer grants defense and healing for 2 normal turns, using the same timer as Holy Flag Protection.": "",
+  "The savior saint of France, summoned in the Ruler class. She bears the sacred banner she carried in life, judges friend and foe amid the chaos of battle, inspires her companions, and turns steadfast faith into a light that shelters them from despair.": "",
+  "The seal is intact. Bring out the copy you witnessed.": "",
+  "The seal is unbroken. He came to deliver a letter, not collect compensation for his own death.": "",
+  "The sealed chest went to the auditors. Survivors would recover their names and unpaid wages. The fallen remained on the roll, with compensation due to their families after verification. The investigation continued.": "",
+  "The seals come from the same city, but the titles contradict one another. The refugees recognize the gate depicted on the paper.": "",
+  "The second messenger never returned. The third was turned away at Fortress One with an embargo: no town may sell provisions to the company.": "",
+  "The second wave will arrive near the marked lantern shadows next round.": "",
+  "The selected Valkyrie is already in your company.": "",
+  "The selected Valkyrie is no longer available.": "",
+  "The shield cannot be destroyed; immune to stun, daze and stagger.": "",
+  "The shrine defenders hold behind the bell platform while crossbows fire between pillars. Kaguya's spell lights the steps again and again until we occupy the space between her and her guards.": "",
+  "The shrine maiden who guards the boundary of Gensokyo. Guided by effortless intuition, Reimu casts homing amulets, raises sacred barriers, and seals disturbances before they can upset the balance.": "",
+  "The shrine maiden, composed in bearing and steady in her gaze.": "",
+  "The shrine's line is broken. Two conflicting receipts bear the same seal. For the first time, Kaguya demands an account of the papers her own allies supplied.": "",
+  "The silver and violet ring she placed on your hand. You are the exception she chooses to keep. A keepsake with no equipment slot or stat bonuses; it cannot be consumed, sold or discarded.": "",
+  "The silver can be reforged, but she kept the red cord. The knot is not beautiful; its fit is exactly right.": "",
+  "The skill is on cooldown.": "",
+  "The smith sets the purified crystal into the prepared scythe frame. Hyacine tunes the energy along the blade and ties a green ribbon in place.": "",
+  "The smugglers fell, and the pale figures slumped like wet paper. The first missing trader huddled beside crates that cast no shadows.": "",
+  "The song improves accuracy, morale and recovery immediately. Allied attacks build Harmony for extra actions; these do not refresh cooldowns or ammunition.": "",
+  "The staff strikes a step. The black flame flashes one last time. Olga falls against the foot of her throne, trying to rise on an arm that no longer obeys her.": "",
+  "The stage grants +10 Melee and Ranged Skill, +15 Resolve and 5 Fatigue recovery at normal turn start once per round. Piano improves penetration, Organ improves defense and endurance. Fever grants both and discounts the first two active weapon attacks of normal turns by 2 AP, minimum 2 AP.": "",
+  "The stage, its skills and maximum Action Points have been synchronized.": "",
+  "The stalls grow quiet, and for the first time you can hear the bamboo leaves.": "",
+  "The starting reset is once per battle and restores allied AP, HP and armor. It supplies no constant team offense; full-bond upgrades are part of mature strength.": "",
+  "The stash contains no enchanted item eligible for further promotion.": "",
+  "The stash could not accept all test items.": "",
+  "The stash has no room for the exchanged item.": "",
+  "The stash is full.": "",
+  "The stash is full. Make room for the armor reward; delivery will retry and survives loading.": "",
+  "The stash is full. Make room to collect the rice; earned grain stays safe and its freshness begins on delivery.": "",
+  "The stash is full. Your sword entitlement is saved and delivery will retry when space is available.": "",
+  "The stash is unavailable. Inscription was cancelled to prevent equipment loss.": "",
+  "The stash lacks enough empty slots for all of this brother's equipment. Inscription was cancelled.": "",
+  "The summon could not be completed. Your choice has not been committed. Please retry or choose another character.": "",
+  "The summon failed.": "",
+  "The supply wagons bypass the Black Bridge. They change teams at the eastern kiln.": "",
+  "The survivors answer the roll, and the retreat order passes to the escorts. Roen takes down the old banner, folds it carefully and places it in his pack.": "",
+  "The table, accounts and empty plinth agree: twelve registered guests, fourteen place settings, and one unnamed lot.": "",
+  "The target deals +25% damage until the end of their next action.": "",
+  "The target is slowed and dazed by three Glacio Bites.": "",
+  "The theater, tower and old drain. Three routes meet beside the mine.": "",
+  "The ticket fits a gap in the painting, but the tide sounds from behind the paper. Hokusai marks the damage that needs cloth backing.": "",
+  "The tide washed an old command seal into camp. Its banner belonged to no living sovereign, yet the distant lighthouse still flashed its orders.": "",
+  "The toll ledger is clear: Fortress Two assembled the expedition bounty and transferred it to the church. The money left the treasury while we were still bleeding in the Black City.": "",
+  "The tools become temporary lightning frames. Es inscribes crests along them, allowing two anchors to hold the exit in turn.": "",
+  "The tower guards broke and the pigment channels stopped. For the first time, the festival music failed to begin on cue.": "",
+  "The tower’s glare contracts, revealing the mountain road in morning light. The Herta checks that every companion is clear of the array before putting away her weapons. She turns the ring on her left hand, and a gentle, steady point remains in the star chart beneath her feet. “Some answers I am willing to keep for you.” Two lamps glow beside the new table when you return.": "",
+  "The town gates are at the end of this road. Once we reach them, we can exchange names.": "",
+  "The transformation reverts automatically after battle.": "",
+  "The tunnels are sealed. Residents may sing, applaud, or simply listen. Three chapter CGs and completed dialogue remain available for replay.": "",
+  "The unique Four Oaths Grail, four traveler skins, and the ending CG.": "",
+  "The unique passive Newbud grants Hitpoints +48. Cocoon Drain grants Newbud; Netherwing Descent consumes full Newbud.": "",
+  "The unique unclaimed Grail. Use on the world map or open its chapter to inspect three wishes. Consumed only on confirmation; cancel to keep it. Cannot be sold, discarded or equipped.": "",
+  "The vault guards are defeated. Three keys open three locks, but Silver Wolf stops at the threshold and lifts the alarm wires behind them.": "",
+  "The villagers raise their recovered banner. She stays among them, giving her first obedience a human reason.": "",
+  "The war against the Seven Shields is over. From the Black City to the White City, we have finally collected what the contract promised.": "",
+  "The ward patrol uses the old armory passage. The guard holds the keys.": "",
+  "The ward stays until dawn. If you force entry, the shrine will defend itself.": "",
+  "The warehouse plans identify the broken key mechanism. The recovered parts fit it, and Noel finally hears a complete phrase.": "",
+  "The waterline, the footholds, the distance to our support. All marked here.": "",
+  "The waterway is open. I will bring clean water and medicine back first.": "",
+  "The way home is open.": "",
+  "The weapon deals 110–140 damage, 175% armor damage, and 45% direct damage.": "",
+  "The western path is open. Your people are through.": "",
+  "The wheel is stuck. Stay any longer, and none of us gets out.": "",
+  "The white-and-blue pilot attire of the Digital Ghost.": "",
+  "The wind you left carried them farther.": "",
+  "The window frame leaks and diseased roots reach the healthy beds. The repair points and quarantine boundary are marked for the tools.": "",
+  "The witness crosses first. Then hold your companion’s hand.": "",
+  "The witness is at the shelter. Different people hold the originals and two copies, allowing the rescue to follow the true register.": "",
+  "The witness takes the originals. Copy these internal accounts for their most conspicuous display case.": "",
+  "The witnesses are ready to speak. We will take the originals home.": "",
+  "The workshop is restored. Orbments cannot be crafted; quartz can be recovered from the Septium Mine.": "",
+  "The workshop is safe. Seven districts preserve different quartz veins. Choose a district and depth.": "",
+  "The workshop is unavailable.": "",
+  "The workshop table is neatly arranged. Ryza records the expedition's finds in her journal and makes room for the next synthesis.": "",
+  "The world is not ready to issue a bounty.": "",
+  "The wound hasn't reached the bone. We'll dress it first. Xiaoguang, the water.": "",
+  "The wounded and their families are accounted for, and shelter is ready. Medicine and bread will let the relief work begin.": "",
+  "The wounded can stay here. I will dress their wounds. No one must suffer to prove their faith.": "",
+  "The wounded give names and units matching the casualty register. Bread and medicine will go to these living people.": "",
+  "The wounded go with the message. We hold the bridge.": "",
+  "The wounded list reaches the captain. Medicine will be issued when this stage is submitted.": "",
+  "The wounded soldier tumbled down the snowy slope and asked whether the grain was for the pass. The captain found the name he had just given on the casualty roll.": "",
+  "Their colors are back. Abby, now we open their door.": "",
+  "Their memories are still connected to that ring. If we cut it now, they will disappear with it.": "",
+  "Their timing aligns, with pauses left for each other to enter. The rehearsal draws no new audience.": "",
+  "Then I watch her, and she watches you. Someone must always see the next step.": "",
+  "Then I will come too. I signed the account. I have to see this through.": "",
+  "Then I will keep using this space.": "",
+  "Then I will open it only for the journey home. No bargain. Nobody left behind.": "",
+  "Then I'll carry it like this for now. Bear with me, Qingming.": "",
+  "Then I'll stay where you can see me. And if you need help with the people behind us, call me. Don't try to take care of everything yourself.": "",
+  "Then I'll watch the path ahead. Qingming has settled too. Did the bell suppress the taint in the casket?": "",
+  "Then deals 25 fixed hitpoint damage that ignores armor to each affected enemy.": "",
+  "Then draw its answer outside town, into open ground with escape routes and visible lines.": "",
+  "Then eat it before it spoils. Must I teach you something so simple?": "",
+  "Then keep this cup for me.": "",
+  "Then lead the way, Captain.": "",
+  "Then leave yourself a little room for the next change of tone too.": "",
+  "Then let us note who expects payment. Keep the light still. One lock left.": "",
+  "Then let us see what he intends to sell. Bring the company, and a way out.": "",
+  "Then please choose a plan that needs no concealment.": "",
+  "Then put it away safely for now. You'll have plenty of time with it. You don't need to say everything today.": "",
+  "Then see the account through. Whoever withheld the wages must also face the names of the dead.": "",
+  "Then show your people the contract. Let them see more than the arrest order.": "",
+  "Then sit a little longer, Sword-Banner Duke. Today the tide calls no one to war.": "",
+  "Then take a flower with your seal. Smile a little; the festival is only halfway through.": "",
+  "Then tell her why, to her face. I want a living queen and a living guard.": "",
+  "Then this rain must continue. Nago, cover her back.": "",
+  "Then tomorrow, we find our first contract. Raise the banner again, and begin a new account.": "",
+  "Then wait for the bell to fade.": "",
+  "Then wake me for the late watch. Promise, Master. Don't stay up until dawn on your own again.": "",
+  "Then watch closely. The guard of the Black Bridge will not stand aside.": "",
+  "Then we follow your chart. Sword-Banner Duke, lead on.": "",
+  "Then we must find their colors too. Every last one.": "",
+  "Then we must not go in with a broken casket. Commander, prepare ten tools. We can gather hardened resin by the old tree, seal the cracks and secure the clasps before seeking the sword heart.": "",
+  "Then we shall see whether your wind passes through before our formation closes.": "",
+  "Then you know we are not inventing this debt.": "",
+  "There are no eligible ordinary brothers. Fallen brothers, Valkyries, special heroes, origin protagonists, and temporary units never appear here.": "",
+  "There are not enough memory resources for this exchange.": "",
+  "There are things in this soil that do not belong in a garden. The roots follow the old waterway.": "",
+  "There are two. One says paid. One says suspended. Written on the same day.": "",
+  "There had better be a hot meal when we return. Four portions. No exceptions.": "",
+  "There is a return route missing here.": "",
+  "There is no fatigue to recover.": "",
+  "There is no suitable battlefield nearby. Move to open land and continue from the bond menu. Your story progress is preserved.": "",
+  "There is no suitable nearby land for the challenge camp. Progress is preserved; travel a little and try again.": "",
+  "There was no distance left for awaiting orders. Hysilens drew her chair closer, and Cerydra moved the lamp where both could see.": "",
+  "There will be an instant when I cannot sustain the lightning curtain. That step is yours.": "",
+  "There you are. Master, could you take a look? Is the sword damaged?": "",
+  "There's nothing to fear. Come with us, if you like. You'll have somewhere safe to rest.": "",
+  "These are not drains. They carry low notes to the tower, then into the rock.": "",
+  "These blades are not a prize for one person. They belong to the company that completed all five trials.": "",
+  "These names must not be thrown away. When we find the cemetery, I will take them home.": "",
+  "These supplies are ready. I'll keep anything you cannot carry safely here.": "",
+  "They agree on a new bridge signal. No one is disarmed, and a forged paper makes no one merchandise.": "",
+  "They are burning the accounts. Once the fire dies, anyone can deny the debt.": "",
+  "They are no longer just waiting for reinforcements. Someone stepped forward for every stretcher.": "",
+  "They are not carrying bodies. I will retrieve what is in that coffin.": "",
+  "They are selling people as pigments. Even a perfect painted exit cannot return what has been stolen.": "",
+  "They are still alive. Keep pushing. I will hold this side.": "",
+  "They are waiting to be relieved. The roll below has already declared them dead.": "",
+  "They came through here. The blood on the cloth is still wet. They can't be far ahead.": "",
+  "They charged the missing grain and relief funds to the pass, then planned to erase the witnesses.": "",
+  "They finish the final checks and mark the road back to the waystation. Their promise to return is settled; Liuchun needs only its final seal.": "",
+  "They followed every duty precisely, yet never knew why. The keeper chose poor successors.": "",
+  "They gathered here, not by the cash box. This note attracted them.": "",
+  "They left through the north gate. She checked every wounded soldier herself.": "",
+  "They need not rise again. We have heard them.": "",
+  "They review the evacuation map beside the chapel pew. This time, Rachel places the entire plan before Es.": "",
+  "They rewrote the accounts and forgot to pay the craftsman. Better than a password.": "",
+  "They sat beside the stove. M4 removed her wet gloves and Enterprise moved the bowl closer. Nobody insisted she eat; the place simply belonged to her.": "",
+  "They sat together at the tent opening, moonlight catching their boots. The tide came and went; half an hour in the future now belonged to them both.": "",
+  "They wanted an eternal fuel source. I will give them lamps ordinary people can maintain.": "",
+  "They will not hear quiet instructions out here.": "",
+  "Thick Earth": "",
+  "Thick Earth, Evergreen and Bountiful Harvest": "",
+  "Third awakening completed. Unlocks Neo: Battle Mage, Ancient War Spirit and Ancient Starfall, permanently grants one AP, and completes the signature equipment upgrades.": "",
+  "Third awakening, once per battle. 7 AP, 40 fatigue, range 1–3. Consumes 4–8 Chasers. Primary base damage is 300% skill base damage plus 15 per Chaser; adjacent enemies take half. Returns two Chasers after resolution if the caster survives.": "",
+  "Third awakening: +1 maximum AP, stacking with other sources.": "",
+  "Third camp victory reward: Homeward Vestment.": "",
+  "Thirty-Six Views of Mount Fuji": "",
+  "This Auction Is Closed": "",
+  "This Banner Stands With You": "",
+  "This Chaser mode is already active.": "",
+  "This Move Is Yours": "",
+  "This Sword, in Humanity's Name": "",
+  "This Time, I Listen": "",
+  "This Valkyrie does not exist.": "",
+  "This Valkyrie has no skin configured.": "",
+  "This Valkyrie is already in your company.": "",
+  "This Valkyrie template does not exist.": "",
+  "This action is available only in the Battle Valkyries test origin.": "",
+  "This action is unavailable.": "",
+  "This ally has already received Cerydra's direct command this round.": "",
+  "This ally has been decorated by Cerydra and is earning the next royal title.": "",
+  "This attack builds no Fatigue.": "",
+  "This auction is closed.": "",
+  "This batch is safe. If your stash has no room yet, that is all right. We will keep it on the ledger until there is space.": "",
+  "This bond camp has been revealed and remains permanently highlighted like a contract objective until defeated.": "",
+  "This bounty has already been completed.": "",
+  "This bounty is no longer valid.": "",
+  "This brother will be permanently consumed and leave the company. All equipment and bag items return to the stash.": "",
+  "This brother will permanently leave the company and the action cannot be undone. Equipment returns to the stash first; inscription is blocked if space is insufficient.": "",
+  "This chair can stay here for whoever needs it afterward.": "",
+  "This character is already in your company, or the roster is full.": "",
+  "This character is anchored to the first page of tomorrow.": "",
+  "This character is sponsored by @雾子.": "",
+  "This circuit catches the escaping power. It needs neither your blood nor anyone else's life.": "",
+  "This companion is absent or cannot receive the blessing. Return with them alive and refresh.": "",
+  "This company pays against the muster roll. The living collect in person. The dead have named beneficiaries.": "",
+  "This distance is enough. We need not spend all our strength merely to be louder.": "",
+  "This effect is currently inactive.": "",
+  "This enemy is being hollowed out by Hysilens' corrosive tide.": "",
+  "This enemy is slipping into Evernight's frozen oblivion.": "",
+  "This enemy survived a foretold death and is now being driven toward the ending Yuno has already seen.": "",
+  "This entered encounter has lost its location. Abandon this cycle to start afresh. Old locations cannot award another harvest.": "",
+  "This expedition's site is missing. Enemies will not be restored. You may abandon this cycle and depart again in three days.": "",
+  "This identity trait grants no additional attributes. Enterprise’s managed skills provide the air wing, Lucky E and combat resources.": "",
+  "This is a visual-only trait and does not grant attributes, skills, or equipment effects.": "",
+  "This is not revenge. It is murder signed with someone else’s name. I will not light its fire.": "",
+  "This is the exit. Ugly or incomplete, it must lead somewhere that truly exists.": "",
+  "This item is already at maximum rarity.": "",
+  "This lantern is warm. But none of the street lanterns can light my hand.": "",
+  "This loadout has unsaved changes": "",
+  "This member cannot deploy right now.": "",
+  "This memory has already been inscribed and cannot grant rewards twice.": "",
+  "This normal turn's Neo orb opportunity has been consumed. Refreshes next normal turn; waiting and extra activations do not refresh it.": "",
+  "This one is for you. A piece of railing is missing and the sky is uneven. You will have to forgive the artist.": "",
+  "This orbment is no longer in the stash.": "",
+  "This path leads to the nursery. Before we return, let me check everyone's injuries.": "",
+  "This pending recruit is no longer available.": "",
+  "This player does not support the video": "",
+  "This pudding will not return to how it was.": "",
+  "This raindrop has returned to the top of the envelope three times. Such careless concealment is irritating.": "",
+  "This remained from our arrival here. It can answer one more call. Keep it until you need it.": "",
+  "This route is slower, but nobody has to stay behind.": "",
+  "This skill is cooling down.": "",
+  "This skill is currently unavailable.": "",
+  "This skill is on cooldown.": "",
+  "This skill is still cooling down.": "",
+  "This skill requires a different form.": "",
+  "This skin is sponsored by @雾子": "",
+  "This slot cannot be summoned.": "",
+  "This stage has awarded its techniques, 1 freely assignable perk point, and any associated signature equipment. Equipment is delivered to the company stash.": "",
+  "This stage's abilities are unlocked.": "",
+  "This stage's armor reward has been placed in the stash.": "",
+  "This stage's crowns and supplies have been awarded.": "",
+  "This stage's growth and equipment upgrades are active. Lost equipment can be replaced through the recovery dialogue; the final stage unlocks the commemorative dress.": "",
+  "This stage's perk point and ability upgrade have been granted. Wedding keepsakes follow the final story.": "",
+  "This stage's permanent upgrade and supplies have been claimed.": "",
+  "This story begins when Olga joins the company. Her battles and choices determine the stages that follow.": "",
+  "This target is at the center of Sparkle's camera. When a player-roster unit actively hits it, Sparkle sends an Audience Gift after the original action fully ends, provided the guest is still alive.": "",
+  "This time no patron marks the enemy positions for us. Seven fortresses, seven shield banners. The road to payment is longer than the road to war.": "",
+  "This time you leave through that door with us.": "",
+  "This time, I will listen to you.": "",
+  "This time, the clerk does not enter their names under suspended.": "",
+  "This time, there are places for both of us.": "",
+  "This time, we are both going back.": "",
+  "This time, we sing for those who choose to stay.": "",
+  "This type of enemy cannot be controlled.": "",
+  "This unit retains its original behavior and uses independent enemy tier modifiers.": "",
+  "This visual trait displays": "",
+  "This was not about who could endure longest. Everyone carried their part.": "",
+  "This will buy food and repairs. There's enough to give you two something for the road as well. Thank you.": "",
+  "Thorn Ambusher [T2.5]": "",
+  "Thornback Lindwurm [T4]": "",
+  "Thornfire Goblin Camp": "",
+  "Thornhide Stalker": "",
+  "Thornscale Serpent [T4]": "",
+  "Those Who Return, Words Unfinished": "",
+  "Those Who Stayed": "",
+  "Those hurt by the parasite can begin to recover. Their existing illnesses still need care and medicine.": "",
+  "Those in reserve are waiting for a meal too. Do not worry; they will have their share.": "",
+  "Those scrape marks are too high. The creatures we fought were not the largest.": "",
+  "Those two extra places are not for late arrivals.": "",
+  "Though her eyes are covered, her mind senses killing intent before sight ever could.": "",
+  "Thousand Petals guard ready: not yet triggered this battle.": "",
+  "Thousand Petals has triggered and its damage reduction has resolved. Cannot trigger again this battle; refreshes next battle.": "",
+  "Thousand-Petal Dance": "",
+  "Thousand-Petal Heartguard Robe": "",
+  "Three Chill stacks freeze a foe for its next normal turn. The first paid direct allied hit shatters it for 80 HP damage, once per freeze. Two rounds of freeze resistance follow. Freeze-immune foes instead take 100 HP ice damage.": "",
+  "Three Dark Lamps Extinguished": "",
+  "Three Headed Flail": "",
+  "Three bolts left. Whether that's enough depends on what they believe.": "",
+  "Three clues, and a pastry saved for the way home.": "",
+  "Three guard shifts cover the provision gate beside the stores. Even food wagons must lose their wheels at a shift change. Negotiations linger at the front gate while ropes tighten at the rear.": "",
+  "Three messengers brought back no payment. This time I travel with the standard.": "",
+  "Three of a kind": "",
+  "Three stacks freeze; cannot freeze again during the subsequent two rounds.": "",
+  "Three ward lamps feed the court. The main gate is sealed. Bring another company and you’ll only crowd the road.": "",
+  "Three-round Burst": "",
+  "Threefold Insight": "",
+  "Threehead Spirit Vulture": "",
+  "Threshold or preceding stage incomplete": "",
+  "Through Wind and Snow": "",
+  "Throw Stone": "",
+  "Throwing Axe": ""
+ },
+ "ctx": {
+  "Take 10% less direct hitpoint damage, multiplicative with other reductions.": [
+   "Description"
+  ],
+  "Take 10% less hitpoint damage; armor damage is unaffected.": [
+   "Description"
+  ],
+  "Take 15% less hitpoint damage from ranged attacks. Multiplies with other reductions.": [
+   "Description"
+  ],
+  "Take 20 HP damage at each of the next two normal turn ends; refreshes without stacking.": [
+   "burn"
+  ],
+  "Take 20% less ordinary damage. The signature SMG can fire adjacent to enemies. Gun attacks gain +10 accuracy at range 1-2; beyond range 3, lose 5 accuracy per tile. Magazine: 3 bursts at battle start; equipment changes do not refill it.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Take that resolve to the moon court. The fourth seal is yours.": [
+   "Text"
+  ],
+  "Take the bandit-held shrine, search for the missing drivers and recover the bronze bell. Yixuan and Ye Shunguang must fight and survive.": [
+   "Brief"
+  ],
+  "Take the cracked coin.": [
+   "RevealOption"
+  ],
+  "Take the latch plan. There is no pardon. He hands over the original accounts.": [
+   "Text"
+  ],
+  "Take the narrow path to the bridge.": [
+   "ChallengeOption"
+  ],
+  "Take the ward tower. Its priest raises dead guards. Eliminate the priest before clearing the remaining dead.": [
+   "Brief"
+  ],
+  "Take the weight on the banner's other side.": [
+   "RevealOption"
+  ],
+  "Take today's medicine as your physician prescribed. We have time to listen.": [
+   "Text"
+  ],
+  "Taken from your stock on submission:": [],
+  "Taking Back the Bell": [
+   "Name",
+   "Title"
+  ],
+  "Talismans have +20 accuracy without distance decay; barriers raise both defenses. The automatic-hit finisher needs spirit, and ordinary attacks have only 80% armor damage.": [
+   "Analysis"
+  ],
+  "Talk later.": [
+   "DeferOption",
+   "Text"
+  ],
+  "Tamed Wolf": [
+   "Name"
+  ],
+  "Target Melee Defense -100 and Ranged Defense -100.": [
+   "Text",
+   "text"
+  ],
+  "Target Melee Skill -100 and Ranged Skill -100.": [
+   "Text",
+   "text"
+  ],
+  "Target an enemy 2–7 tiles away. Strike enemies within radius 2 (up to 19 tiles), rolling separately with +40 Ranged hit chance. No friendly fire; ignores shield and distance penalties, but terrain line of sight still applies.": [
+   "text"
+  ],
+  "Target and adjacent enemies take 150% Spirit Power and 250% armor damage; main target is stunned, others staggered. Two uses per battle.": [
+   "Description"
+  ],
+  "Target and adjacent enemies: 55–75 + 0.4R damage, 80% armor damage, 30% penetration. Hits apply stacking chill for 2 rounds: -25 initiative and +1 movement AP. Cooldown: 3 rounds. R is own ranged skill.": [
+   "Description"
+  ],
+  "Target or landing route is no longer valid.": [
+   "reason"
+  ],
+  "Target selected. Select this skill again, then a destination; click its current tile to cancel. Costs 1 Wind and 2 Fatigue.": [],
+  "Target selected. Use Silpheed again to choose a landing tile.": [],
+  "Targets 1-4 tiles away and their adjacent enemies. Deals 100% weapon damage plus 30% per stored point, with 150% armor damage and +30 chance to hit.": [
+   "Text",
+   "text"
+  ],
+  "Targets 2-7 tiles away, affects a radius of 1, costs 5 AP and 20 Fatigue, and can be used once per battle.": [
+   "text"
+  ],
+  "Targets Xilian or one allied character within 6 tiles.": [],
+  "Targets already bearing Black Flame at the area snapshot take 240% weapon damage, +45 accuracy and +10 penetration points. A hit adds 60 fixed HP damage if the target survives. Dispel, Black Flame refresh and buff denial remain unchanged.": [],
+  "Targets an enemy within 6 tiles and also strikes adjacent enemies.": [
+   "text"
+  ],
+  "Targets an enemy within 6 tiles and does not make a hit-chance roll.": [
+   "text"
+  ],
+  "Targets enemies 1–2 tiles away and gains +15% chance to hit.": [
+   "text"
+  ],
+  "Targets one allied character within 5 tiles, excluding Xilian herself.": [],
+  "Targets one allied character within 6 tiles. Cerydra cannot target herself.": [
+   "text"
+  ],
+  "Targets one enemy within 6 tiles and every adjacent enemy. Allies are ignored.": [
+   "Text",
+   "text"
+  ],
+  "Targets one visible enemy at range 1-3 with +20 chance to hit, no distance penalty, and ignores shield defense.": [
+   "text"
+  ],
+  "Targets one visible enemy at range 2-6 and enemies within radius 1. Each attack has +30 chance to hit, no distance penalty, and ignores shield defense.": [
+   "text"
+  ],
+  "Targets that were already cursed when the area was selected instead receive +45 hit chance, 180% weapon damage, +10 penetration points, and 40 fixed hitpoint damage on hit. Every living hit target loses registered temporary buffs, gains or refreshes Black Flame, then receives Strengthening Lockout.": [
+   "Text",
+   "text"
+  ],
+  "Targets: %d enemies, with separate hit rolls": [],
+  "Tau King Kuruta": [],
+  "Tea That Never Cools": [
+   "Name",
+   "Title"
+  ],
+  "Tea with Rachel": [
+   "Title"
+  ],
+  "Team recovery and extra actions scale with roster size.": [
+   "Summary"
+  ],
+  "Team synergy": [
+   "team"
+  ],
+  "Teana Transformation": [
+   "Name"
+  ],
+  "Tear open the line with the Astral Pioneer Lance. Its precision rails let this legendary red weapon deliver a two-handed blow for only 3 AP.": [
+   "Description"
+  ],
+  "Telegraphed area attack: 100-140 base damage, 180% armor damage and 35% penetration.": [
+   "Description"
+  ],
+  "Teleport, control and follow-ups need safe entry support.": [
+   "Summary"
+  ],
+  "Teleporting beside a target and free sword follow-ups improve tempo. Mitigation and the first-kill heal do not repair armor, so deep entry needs protection.": [
+   "Analysis"
+  ],
+  "Teleports Cipher to an empty tile within 6 tiles.": [
+   "Text",
+   "text"
+  ],
+  "Tell me about tomorrow, too.": [
+   "RevealOption"
+  ],
+  "Tell me if it does not fit. We can try again.": [
+   "RevealOption"
+  ],
+  "Tell me sooner next time. You do not have to repair every mistake alone.": [
+   "Text"
+  ],
+  "Temper at the Shield Rim": [
+   "Name"
+  ],
+  "Tempest Break Tides": [
+   "Name"
+  ],
+  "Tempest Dahlia": [
+   "Name"
+  ],
+  "Template name": [
+   "templateName"
+  ],
+  "Temporal Boost": [
+   "Name"
+  ],
+  "Temporal Haste": [
+   "Name"
+  ],
+  "Temporal boost": [
+   "boost"
+  ],
+  "Temporal haste": [
+   "haste"
+  ],
+  "Temporarily changes one legal enemy to the player faction while retaining its original AI. It acts automatically and cannot be controlled directly. No morale check is made, so ordinary morale-immune enemies remain valid.": [
+   "text"
+  ],
+  "Temporarily controlled by Olga until the end of your next normal turn. Retain AP, fatigue, ammunition and cooldowns; inventory access and retreat are disabled. Returns to its original side early if Olga dies, leaves battle, or no other enemies remain.": [
+   "Description"
+  ],
+  "Temporary protection or nerve pain.": [
+   "Description"
+  ],
+  "Tenko Thunder Domain": [
+   "Name"
+  ],
+  "Terminal Guardian": [],
+  "Terms Before the Throne": [
+   "Name",
+   "Title"
+  ],
+  "Test action failed.": [
+   "Message"
+  ],
+  "Test items": [
+   "items"
+  ],
+  "Test options scrollbar": [
+   "ScrollLabel"
+  ],
+  "Test origin only. Enables the wheel and advances the real world calendar to spawn the next assault. An unfinished pursuit is marked missed without rewards. Unavailable during contracts or combat.": [],
+  "Test origin only. Spawns four complete boss hosts nearby, including guards and support, using the current day and selected difficulty. Works with the wheel disabled. Does not advance the calendar or wheel, or grant wheel rewards. Unavailable during contracts or combat.": [],
+  "Test: Annihilate All": [
+   "Name"
+  ],
+  "Test: Full Battlefield Vision": [
+   "Name"
+  ],
+  "Testimony for the Living": [
+   "Name",
+   "Title"
+  ],
+  "Texas Tradition": [
+   "Name"
+  ],
+  "Texas enters the enemy formation with a wolf's composure and an executor's speed. Her unique active skills require a melee weapon.": [
+   "TraitDescription"
+  ],
+  "Texas the Omertosa": [
+   "Name"
+  ],
+  "Texas the Omertosa gains +30 armor penetration points when attacking this target.": [
+   "text"
+  ],
+  "Texas the Omertosa in black-and-white tactical dress, wielding twin blades through cobalt sword rain.": [
+   "Description"
+  ],
+  "Texas the Omertosa: Extermination": [
+   "Name"
+  ],
+  "That brother is no longer in the company. Refresh the interface and try again.": [
+   "actor_not_found"
+  ],
+  "That explains it. These men broke into the tomb above us and removed its warding bell. The broken seal let the nightmare out. Then they ambushed the wagons.": [
+   "Text"
+  ],
+  "That is an order people can come home under. We both follow it.": [
+   "Text"
+  ],
+  "That is enough practice for tonight.": [
+   "RevealOption"
+  ],
+  "That is far enough. Take another step and you’ll have no way back.": [
+   "Text"
+  ],
+  "That is why the living need their wages. Otherwise, who will march next time?": [
+   "Text"
+  ],
+  "That last part was meant for me too, wasn't it?": [
+   "Text"
+  ],
+  "That mark came from your favorite attack, did it not?": [
+   "Text"
+  ],
+  "That means you can leave as well.": [
+   "Text"
+  ],
+  "That memory keepsake does not exist or is no longer available.": [
+   "invalid_product"
+  ],
+  "That shine on the paper is not water. It is paint, still wet.": [
+   "Text"
+  ],
+  "The 150% weapon area attack has accuracy, shield bypass and control. Its 7 AP and 30 fatigue cost restrict repetition; no starting signature weapon is granted.": [
+   "Analysis"
+  ],
+  "The 3 AP aimed shot has +20 accuracy and two armor-oriented ammo types. Initial cannon charge is useful, but reload AP, distance, darkness and adjacency matter.": [
+   "Analysis"
+  ],
+  "The 3 AP attack enables repeated shots; ink lowers defenses and amplifies later damage. Art and ink need setup before the finisher.": [
+   "Analysis"
+  ],
+  "The 3 AP spell works alone, but mirror follow-ups require different allies alternating melee and ranged attacks. The palace boosts this pattern rather than dealing area damage itself.": [
+   "Analysis"
+  ],
+  "The 4-tile stage improves accuracy, Resolve and recovery. Climax discounts active weapon attacks, not independent spells or reloads, so larger weapon teams benefit most.": [
+   "Analysis"
+  ],
+  "The Alliance banner rises behind the garrison. Shields block the military road, polearms and crossbows cover the flanks, and horns call the soldiers into position.": [
+   "Description"
+  ],
+  "The Alliance has stamped the surrender papers as received. The returning chest contains only a letter, not even an empty coin sack.": [
+   "Text"
+  ],
+  "The Armistice of the First Three Shields": [
+   "Title"
+  ],
+  "The Army Forbidden to Return": [
+   "Name",
+   "Title"
+  ],
+  "The Audience Beneath the Floor": [
+   "Name",
+   "Title"
+  ],
+  "The Axe by the Gate": [
+   "Title"
+  ],
+  "The Banner and Returning Tide": [
+   "Title"
+  ],
+  "The Banner as Faith": [
+   "Name"
+  ],
+  "The Banner on the Moon Terrace": [
+   "Name"
+  ],
+  "The Black City has ceased resistance. Its banner and surrender are sent to the employer. Chloe and Olga sign new contracts and draw the company’s pay. At tomorrow’s muster, they will stand beneath your flag.": [
+   "Ending"
+  ],
+  "The Black City has surrendered, but the promised bounty never arrives. The Alliance seals the return road, accusing the company of sheltering the Black Queen. Carry the original contract along the tax road and take Fortresses One through Three.": [
+   "Description"
+  ],
+  "The Black Moon on the Contract": [
+   "Title"
+  ],
+  "The Black Queen Defeated": [
+   "Name",
+   "Title"
+  ],
+  "The Blackblade's Faith": [
+   "Name"
+  ],
+  "The Blackgold Auction and the Thirteenth Forgery": [
+   "Name",
+   "Title"
+  ],
+  "The Blade and Its Returning Bearer": [
+   "Title"
+  ],
+  "The Box Worth Stealing": [
+   "Name",
+   "Title"
+  ],
+  "The Breach and the Order": [
+   "Name"
+  ],
+  "The Bridge in the Storm": [
+   "Name"
+  ],
+  "The Captive Light Causeway": [
+   "Name"
+  ],
+  "The Carrion Bloom Mother falls, and its parasitic roots wither. You clear the contamination, bury the remains, and place ordinary flower seeds in Lya's hands.": [
+   "Text"
+  ],
+  "The City Beneath the Lights": [
+   "Name",
+   "Title"
+  ],
+  "The Complete Combustion Echo Camp appears near the company. Defeat it to give Liuying 2 perk points and unlock the full SAM transformation upgrade.": [
+   "ChallengeText"
+  ],
+  "The Convoy Refuses to Halt": [
+   "Name"
+  ],
+  "The Cost of Purification": [
+   "Name"
+  ],
+  "The Crown That Would Not Fall": [
+   "Name",
+   "Title"
+  ],
+  "The Curator is preparing Whitewash along the marked line. Leave the marked tiles!": [],
+  "The Curator's blank mask cracked and the painted harbor faded. You led everyone across the real threshold before the illusion could collapse around them.": [
+   "Text"
+  ],
+  "The Damp Ticket": [
+   "Title"
+  ],
+  "The Dark Queen": [
+   "Title"
+  ],
+  "The Darkened Bell Platform": [
+   "Title"
+  ],
+  "The Dawn Knights' Two Lines": [
+   "Name",
+   "Title"
+  ],
+  "The Delayed Salute": [
+   "Name"
+  ],
+  "The Dendro Archon's white, verdant, and gold leaf-patterned attire.": [
+   "Description"
+  ],
+  "The Divine Within Her Heart": [
+   "Name"
+  ],
+  "The Dusk Convoy": [
+   "Name",
+   "Title"
+  ],
+  "The Embargo on the Return Road": [
+   "Name",
+   "Title"
+  ],
+  "The Empty Cup and the Road Home": [
+   "Name",
+   "Title"
+  ],
+  "The End: Destroyer": [
+   "Name"
+  ],
+  "The Eternal Vow": [
+   "Name"
+  ],
+  "The Evening She Stayed": [
+   "Name"
+  ],
+  "The Fading Hand Camp appears near the company. Defeat it to gain 500 Crowns and 1 perk point for Liuying.": [
+   "ChallengeText"
+  ],
+  "The Familiars' Little Expedition": [
+   "Name",
+   "Title"
+  ],
+  "The Fifth Shield: The Axe Comes Down": [
+   "Name",
+   "Title"
+  ],
+  "The Final Pass": [
+   "Name"
+  ],
+  "The First Chaser": [
+   "Title"
+  ],
+  "The First Encore": [
+   "Title"
+  ],
+  "The First Ensemble": [
+   "Name",
+   "Title"
+  ],
+  "The First Pact Beneath the Moon": [],
+  "The First Page": [
+   "Title"
+  ],
+  "The First Page of Tomorrow": [
+   "Title"
+  ],
+  "The First Page of Tomorrow is unlocked.": [
+   "text"
+  ],
+  "The First Shield Banner Falls": [
+   "Name",
+   "Title"
+  ],
+  "The Flame She Chooses": [
+   "Name",
+   "Title"
+  ],
+  "The Flower Princess holds her spear with a gentle but earnest expression.": [
+   "Description"
+  ],
+  "The Flower Princess's Ledger": [
+   "Name",
+   "Title"
+  ],
+  "The Foreigner bearing the name Hokusai appears as Oei and her octopus-shaped father. Mercenaries, monsters, mountains and seas all become subjects for their paintings.": [
+   "BackgroundDescription"
+  ],
+  "The Forge Debrief": [
+   "Name"
+  ],
+  "The Fourth Fortress pay chest is still empty. Resting against the battlements, Maia sees how closely her defense contract resembles our unpaid commission.": [
+   "Caption"
+  ],
+  "The Fourth Shield: Mercenary Terms": [
+   "Name",
+   "Title"
+  ],
+  "The Full Swing discount has already been used this global round.": [],
+  "The Gardener's Cottage": [
+   "Name"
+  ],
+  "The Glamoth Signal Camp appears near the company. Defeat it to give Liuying 1 perk point, +5 to all attributes, and the SAM Activation Core.": [
+   "ChallengeText"
+  ],
+  "The Grail can wait. Wealth, valor, or companionship. Read what each grants before deciding.": [
+   "Text"
+  ],
+  "The Grail forged an unwavering oath into a two-handed spear, capable of precise thrusts and armor-breaking strikes. One of four pieces in the Grail Court set (weapon).": [
+   "Description"
+  ],
+  "The Guard on the Bridge": [
+   "Name"
+  ],
+  "The Guard’s Fallen Sword": [
+   "Name",
+   "Title"
+  ],
+  "The Guiding Pact is unavailable. Check the item in your stash on the world map.": [],
+  "The HP-based follow-up is capped and requires the main target to survive weapon damage. It does not repeat on every area target; accuracy and HP investment improve it.": [
+   "Analysis"
+  ],
+  "The Herta": [
+   "Name"
+  ],
+  "The Herta compresses the battlefield into an equation she may revise at leisure. At 4 Inspiration, the answer is ready.": [
+   "Description"
+  ],
+  "The Herta is not in the company, or the equipment system is disabled.": [
+   "disabled"
+  ],
+  "The Herta thinks fast enough to move before the battlefield. Gains +20 Ranged Skill, +30 Initiative, +15 Fatigue, and +1 Vision.": [
+   "TraitDescription"
+  ],
+  "The Herta's equipment upgrade quotas are full.": [],
+  "The Herta: A Temporary Assistant": [
+   "Title"
+  ],
+  "The Herta: An Answer in Her Absence": [
+   "Title"
+  ],
+  "The Herta: An Extra Cup of Tea": [
+   "Title"
+  ],
+  "The Herta: Original": [
+   "Name"
+  ],
+  "The Herta: The Evening She Stayed": [
+   "Title"
+  ],
+  "The Herta: The Exception I Choose": [
+   "Title"
+  ],
+  "The Herta’s animated astrolabe": [],
+  "The Herta’s two-handed greatsword, Legendary": [],
+  "The Herta’s two-handed staff, Legendary": [],
+  "The Hide Weapons setting also applies to this skin.": [
+   "text"
+  ],
+  "The Hollow Echo Lair": [
+   "Name"
+  ],
+  "The Hollow Echo Lord begins charging: a two-tile wave releases on its first action two rounds from now. Three distinct attackers can interrupt it!": [],
+  "The Hollow Echo Lord falls. Miners seal the cleared connection, and Mia and the captain inspect every pipe before returning the performance to town.": [
+   "Text"
+  ],
+  "The Hollow Echo Lord releases its two-tile wave!": [],
+  "The Hollow Echo Lord’s charge is interrupted!": [],
+  "The Jikishinkage-ryu swordswoman's sailor uniform and half-oni mask, with matching battlefield, fallen and world portraits.": [
+   "Description"
+  ],
+  "The Keeper’s Old Home": [
+   "Name"
+  ],
+  "The Key to Fortress Two": [
+   "Name",
+   "Title"
+  ],
+  "The King Does Not Cheat": [
+   "Name",
+   "Title"
+  ],
+  "The King at Rest, an Oath with You": [
+   "Name",
+   "Title"
+  ],
+  "The King of Knights brings a dragon's vitality, peerless swordsmanship, and unwavering royal authority to the front line.": [
+   "TraitDescription"
+  ],
+  "The Last Answer from Fortress Seven": [
+   "Name",
+   "Title"
+  ],
+  "The Last Lantern": [
+   "Name",
+   "Title"
+  ],
+  "The Last Line at the Sluice": [
+   "Title"
+  ],
+  "The Last Oath Regent fell. No order of succession followed. Cerydra stopped the core herself, bringing its endless vigil to an end.": [
+   "Text"
+  ],
+  "The Last Order": [
+   "Name",
+   "Title"
+  ],
+  "The Last Pot of Soup": [
+   "Name",
+   "Title"
+  ],
+  "The Last Wagon": [
+   "SceneTitle",
+   "Title"
+  ],
+  "The Living in the Warehouse": [
+   "Name",
+   "Title"
+  ],
+  "The Military Merit target grants 1 Edict whenever they use an attack skill, hit or miss, once per skill use.": [
+   "Text",
+   "text"
+  ],
+  "The Moonshade": [],
+  "The Muster Roll after Settlement": [
+   "Title"
+  ],
+  "The Name Beneath the Banner": [
+   "EndingReplayLabel",
+   "Title"
+  ],
+  "The Name Beyond Fire Camp appears near the company. Defeat it to gain 800 Crowns and 1 perk point for Liuying.": [
+   "ChallengeText"
+  ],
+  "The Name Beyond the Saint": [
+   "Title"
+  ],
+  "The Naming of Five Blades": [
+   "Name",
+   "Title"
+  ],
+  "The Night Navigator's Circlet": [
+   "Title"
+  ],
+  "The Night of Fading": [
+   "Title"
+  ],
+  "The Nightmare marked the tile you occupied when this warning appeared. At the start of its next turn, that tile and its 1-tile radius suffer 40 armor-ignoring HP damage and 20 fatigue. The strike does not follow you. Move at least 2 tiles from the original position.": [
+   "Description"
+  ],
+  "The Oathbound Throne": [
+   "Name"
+  ],
+  "The Observer's Choice": [
+   "Name",
+   "Title"
+  ],
+  "The Observer's Empty Seat": [
+   "Name",
+   "Title"
+  ],
+  "The Offered Sword": [
+   "Name"
+  ],
+  "The Old Gate Beneath the Bridge": [
+   "Name",
+   "Title"
+  ],
+  "The Old Royal Seal": [
+   "Title"
+  ],
+  "The Orbal Workshop": [
+   "Name"
+  ],
+  "The Painted Harbor and the Last Lantern": [
+   "Name"
+  ],
+  "The People of Fortress Five": [
+   "Name",
+   "Title"
+  ],
+  "The Plum Branch Remembers the Road": [
+   "Name",
+   "Title"
+  ],
+  "The Procession in the Rain": [
+   "Name",
+   "Title"
+  ],
+  "The Promise After Folding the Flag": [
+   "Name"
+  ],
+  "The Raiden Shogun cuts one enemy within 5 tiles with a single stroke of thunder.": [
+   "Description"
+  ],
+  "The Raiden Shogun is Inazuma's Electro Archon, born from both Raiden Ei and the puppet ruler she created. She once sealed her nation in the name of eternity, but through loss and reflection learned again what it means to protect her people.": [
+   "BackgroundDescription"
+  ],
+  "The Raiden Shogun's eternal thunder grants Melee Skill +10, Resolve +20, Melee Defense +10, and Initiative +5.": [
+   "TraitDescription"
+  ],
+  "The Raiden Shogun's melee attacks carry thunderous authority, and all attacks pierce armor.": [
+   "Description"
+  ],
+  "The Rain Bridge Seal": [
+   "Name"
+  ],
+  "The Rebuilt Battlement": [
+   "Name"
+  ],
+  "The Redwolf Returns to the Banner": [
+   "Name"
+  ],
+  "The Redwolf on the Tower": [
+   "Name"
+  ],
+  "The Rest in the Score": [
+   "Name",
+   "Title"
+  ],
+  "The Return-Road Embargo": [
+   "Name"
+  ],
+  "The Reversed Street": [
+   "Name",
+   "Title"
+  ],
+  "The Royal Banner and Returning Tide": [
+   "Name",
+   "Title"
+  ],
+  "The Saint Who Refused the Chair": [
+   "Name",
+   "Title"
+  ],
+  "The Sealed Instruments": [
+   "Name",
+   "Title"
+  ],
+  "The Seventh Shield: Armistice in the White City": [
+   "Name",
+   "Title"
+  ],
+  "The Seventh Shield: White City Armistice": [
+   "Name"
+  ],
+  "The Shared Standard": [
+   "Name"
+  ],
+  "The Shield Beside the Fire": [
+   "Name"
+  ],
+  "The Shrine of Maya has already been manifested this battle.": [
+   "text"
+  ],
+  "The Silent Night": [
+   "Name"
+  ],
+  "The Sixth Fortress bridgehead cannot hold. Claudia leads the survivors toward the White City, where someone still depends on her final stand.": [
+   "Caption"
+  ],
+  "The Sixth Shield: The Knight at the Sluice": [
+   "Name",
+   "Title"
+  ],
+  "The Sleeping Trailblazer": [
+   "Title"
+  ],
+  "The Starry Fugue empowers this action; its first direct damaging hit triggers Robin's harmonic echo.": [
+   "Description"
+  ],
+  "The Street That Cannot Change": [
+   "Name",
+   "Title"
+  ],
+  "The Surrendered Key": [
+   "Title"
+  ],
+  "The Sword Entrusted to You": [
+   "Name",
+   "Title"
+  ],
+  "The Sword-Banner Crosses the Causeway": [
+   "Name",
+   "Title"
+  ],
+  "The Tax Convoy Refuses to Halt": [
+   "Name",
+   "Title"
+  ],
+  "The Third Fortress Bell Falls Silent": [
+   "Name",
+   "Title"
+  ],
+  "The Third Fortress ledger traces the withheld bounty to the Alliance court. Cross Maia's mercenary line at Fortress Four and Luu Luu's clan defenses at Five, defeat Claudia's Dawn Knights, and demand a final answer at Fortress Seven.": [
+   "Description"
+  ],
+  "The Thirteenth Forgery": [
+   "Name",
+   "Title"
+  ],
+  "The Thirteenth Toll": [
+   "Name",
+   "Title"
+  ],
+  "The Tide Beyond the Royal Tent": [
+   "Name",
+   "Title"
+  ],
+  "The Unclaimed Grail and Four Oaths": [
+   "Name"
+  ],
+  "The Unsent Letter": [
+   "Name",
+   "Title"
+  ],
+  "The Unsent Letter Den appears near the company. Defeat it to gain 300 Crowns and 1 perk point for Liuying.": [
+   "ChallengeText"
+  ],
+  "The Valkyrie could not be recruited. The pending reward remains available.": [],
+  "The Valkyries' command interface is ready. More exclusive systems will be added here later.": [
+   "Body"
+  ],
+  "The Watchtower Oath": [
+   "Name"
+  ],
+  "The Weight of the Banner": [
+   "Name"
+  ],
+  "The White City's final defense falls silent. Celestine lowers her staff and signs the settlement herself. This time, the great seal must be backed by actual silver.": [
+   "Caption"
+  ],
+  "The Wish Executor fell and the core went quiet. The remaining cup commanded no one. It waited for a freely chosen wish.": [
+   "Caption",
+   "Text"
+  ],
+  "The Wishforged Guards shattered. The four effigies went dark, releasing the names they had stolen.": [
+   "Text"
+  ],
+  "The Withheld Armistice": [
+   "Name",
+   "Title"
+  ],
+  "The Yunki Exorcism Chronicle": [
+   "Name"
+  ],
+  "The accounts show a deposit on lot thirteen without a buyer’s name. Someone has already bid for us.": [
+   "Text"
+  ],
+  "The action could not be completed. Please try again.": [
+   "failed"
+  ],
+  "The action rests on a false assumption, delaying even the time at which its conclusion may be reached.": [
+   "Description"
+  ],
+  "The advance. As for the balance, the quartermaster's mouth is tighter than the gate.": [
+   "Text"
+  ],
+  "The alien flowers are gone. The plants by the window still need care. You promise to visit again.": [
+   "Ending"
+  ],
+  "The answer was never waiting at the end of battle. The Herta merely lets everyone else see it later.": [
+   "Description"
+  ],
+  "The aura improves combat stats and Resolve; a carry's attacks build edicts. Command grants turns without bypassing per-round skill limits, favoring a developed carry.": [
+   "Analysis"
+  ],
+  "The awakening is recorded; skill or skin delivery is pending. Progress is retained for retry.": [
+   "Text"
+  ],
+  "The awl, the spool, the worn finger guard. Whoever earns a living with these would never call them scrap.": [
+   "Text"
+  ],
+  "The axe was aimed at someone carrying a wounded man. I was closest. There wasn't time to do anything but block it.": [
+   "Text"
+  ],
+  "The backstage ambush is defeated. Weiss’s forged service contract lists the two guests as the thirteenth lot.": [
+   "Text"
+  ],
+  "The banner begins to stand for a road chosen together.": [
+   "Caption"
+  ],
+  "The banner has changed, but she still takes her place beside the queen.": [
+   "Description"
+  ],
+  "The base area attacks gain +30 chance to hit and roll independently for each target.": [
+   "text"
+  ],
+  "The basic orbital skill removes fixed armor and HP, while follow-ups read the weapon. Later Trailblaze support requires bond progression and is excluded from startup strength.": [
+   "Analysis"
+  ],
+  "The bell bears the same pattern as the mist beneath the wagon. Yixuan marks three points; a single poison gland will make the cleansing mixture.": [
+   "Text"
+  ],
+  "The bell has fallen silent. Your final cut arrived first.": [
+   "Text"
+  ],
+  "The bell officer's pendulum breaks. The side alleys open, and the company escorts the residents beyond the barricades.": [
+   "Text"
+  ],
+  "The bellspring tower has no clapper. Mia closes the last auditorium window and hands the captain the merchants’ investigation fee.": [
+   "Text"
+  ],
+  "The black moon banner still flies above the outpost. The garrison blocks the road to the royal city, crossbow bolts glinting behind its shields.": [
+   "Description"
+  ],
+  "The blade is here, but its core is gone. Drawing it now would split the channels further. We'll seal it for protection and repair it once we recover the core.": [
+   "Text"
+  ],
+  "The blockade fell. The first wagon of wounded civilians rolled through the open gate.": [
+   "Text"
+  ],
+  "The blockade invoked quarantine, but its officer ordered a volley at the messenger. The company broke the barricade and detained those who surrendered.": [
+   "Text"
+  ],
+  "The blue light steadies. The mine falls quiet, and the workshop lamps return.": [
+   "Text"
+  ],
+  "The boss will strike the original marked tile and all adjacent tiles next turn. Move more than one tile from that position.": [
+   "Description"
+  ],
+  "The bounty target could not be created. No contract was accepted.": [
+   "Message",
+   "spawn_failed"
+  ],
+  "The breeze lifts their sleeves. Hyacine settles the wrap over Castorice's shoulder, and they quietly watch the unflowering leaves.": [
+   "Text"
+  ],
+  "The bridge horn sounds three times that night. The third call is shorter. You keep the tally close and wait for a watch change with no supplies behind it.": [
+   "Text"
+  ],
+  "The bridge is reclaimed, her shield facing the greatest danger throughout. She freely entrusts the direction of her courage to you.": [
+   "Description",
+   "VictoryText"
+  ],
+  "The bridge opens. Saluting with her naginata, she says her obedience follows what she has witnessed it achieve.": [
+   "Description",
+   "VictoryText"
+  ],
+  "The broken relay": [
+   "Name",
+   "Title"
+  ],
+  "The brother must be alive and in the world-map roster": [],
+  "The built-in Thunderhunt deals 60% weapon damage and 100% armor damage, and both attacks advance Flying Aureus. Waraxe can be used once per battle round; extra turns do not refresh it.": [
+   "text"
+  ],
+  "The calculation failed; no materials or quota were consumed.": [
+   "generation_failed"
+  ],
+  "The camp will remain revealed and highlighted. Artoria must participate and survive the victory; retreat does not complete the stage.": [
+   "text"
+  ],
+  "The camp will remain revealed and highlighted. The Herta must participate and survive the victory; retreat does not complete the stage.": [
+   "text"
+  ],
+  "The captain agreed. Hysilens opened her chart, and Cerydra weighted its corner with the seal. They had always known where the other would stand. Now they needed a way back.": [
+   "Text"
+  ],
+  "The captain checks the retreat route. The shields held their ground, and the miners’ guide rope remains intact.": [
+   "Text"
+  ],
+  "The captain compared both lists, retained the originals and asked the soldier for the route. The garrison could no longer clear the checkpoint.": [
+   "Text"
+  ],
+  "The captain confirms the plan: during the lord’s charge, three different company members attack to break its rhythm. Otherwise, move beyond its two-tile wave.": [
+   "Text"
+  ],
+  "The captain crossed out neither name, but placed a pencil between them. “Add the relief. Who gives the signal, who receives you? Write it down.”": [
+   "Text"
+  ],
+  "The captain is checking. According to the plan, you come to me now.": [
+   "Text"
+  ],
+  "The captain orders the pipe wrapped and the shelves searched. Gray quarry dust lies beside the old plans.": [
+   "Text"
+  ],
+  "The captain orders tools and medicine packed and follows the old road marked by the merchant.": [
+   "Text"
+  ],
+  "The captain repeated the signal and relief time. Both confirmed their withdrawal positions without moving their names to the rear.": [
+   "Text"
+  ],
+  "The captain replies, “We have signals. Stop, reposition, fall back. We practice them.”": [
+   "Text"
+  ],
+  "The captain sealed the chest and receipt. The order to burn the old records would wait until the rightful recipients were established.": [
+   "Text"
+  ],
+  "The captain tells Mia what was found, including the nearby leader. She points to the abandoned quarry outside town.": [
+   "Text"
+  ],
+  "The captured redwolf warrior tests her new companions with her shield and redefines strength through protecting them.": [
+   "BackgroundDescription"
+  ],
+  "The captured tax money replenishes medicine and tools. Beneath it is an order telling Fortress One to detain the mercenaries returning with the Black Queen.": [
+   "Text"
+  ],
+  "The cemetery map fills the gaps on worn nameplates. Those overlooked have a recorded place, and Mare no longer has to guess.": [
+   "Text"
+  ],
+  "The chains in the tower keep rattling after the priest falls. Shieldmen hold the stairs while the smith cuts the copper feeds to all three lamps.": [
+   "Text"
+  ],
+  "The challenge camp is revealed and remains highlighted like a contract objective until it is destroyed.": [
+   "text"
+  ],
+  "The challenge is complete, but some rewards are pending. Make room in the stash and speak again; completed growth is never granted twice.": [],
+  "The challenge is marked on the world map. Olga must personally fight, survive and win. Reading the story or reaching a threshold does not unlock a stage. You may travel to the challenge later.": [
+   "text"
+  ],
+  "The challenge is marked on the world map. Rachel must fight, survive and defeat its defenders. You may retry after retreating.": [
+   "text"
+  ],
+  "The character must participate and survive victory. Retreat, absence or death grants no stage; the challenge can be attempted again.": [
+   "text"
+  ],
+  "The character or position is unavailable. Refresh and try again.": [],
+  "The chest found when the bell was recovered has reached the preparation site. It contains one preserved poison gland for cleansing the bell.": [
+   "Text"
+  ],
+  "The chests bear church seals. Keep the wagons intact and give the horses room to bolt.": [
+   "Text"
+  ],
+  "The child from the trial claps once. His mother looks at the tower: no rumble, no falling stone. Her shoulders relax, and she adds the second clap.": [
+   "Text"
+  ],
+  "The child looks at the tower. “Not the song. I’m afraid it will hear us liking it.”": [
+   "Text"
+  ],
+  "The church issued the order. Its execution is assigned to Alicia's Holy Iris Knights.": [
+   "Text"
+  ],
+  "The church took your money. Why are you at my gate?": [
+   "Text"
+  ],
+  "The city’s stores cannot wait. Send out the ceasefire today.": [
+   "Text"
+  ],
+  "The clerks do not emerge. Fire flares behind the vault door as boxes of receipts are carried to the furnace. The inner guard closes the gate as Celestine turns.": [
+   "Text"
+  ],
+  "The combat limit is reached. Choose an occupied position to swap.": [],
+  "The commanded action has ended. After this ally's restored normal turn ends, Peerage is downgraded to Military Merit.": [
+   "text"
+  ],
+  "The commander of the Dawn Knights, holding the line in heavy armor with her polehammer.": [
+   "Description"
+  ],
+  "The commander of the Holy Iris Knights, resolute and ready with sword and shield.": [
+   "Description"
+  ],
+  "The company escorts Rutt over the bridge. Mia takes his hand on the far bank. The witness is safe.": [
+   "Text"
+  ],
+  "The company prepares a remembrance evening, honoring the departed and celebrating those who returned. A black, red and gold dress bears plum blossoms and lantern patterns. Hu Tao jokes about her appearance fee, though she has already written every lamp's dedication. You leave her a chair at the table.": [
+   "Text"
+  ],
+  "The company's shared charge has been spent for this battle. It refreshes next battle.": [
+   "text"
+  ],
+  "The consuming allied attack gains +35 chance to hit and ignores only defense supplied by the target's shield. Hit or miss, the omen is consumed once.": [
+   "Text",
+   "text"
+  ],
+  "The contract grants accuracy, damage and fatigue recovery to one carry. Regeneration and one survival trigger do not repair armor or replace an equipped tank.": [
+   "Analysis"
+  ],
+  "The contract lies on a table still wet with spilled ale. Its seal is cracked. Half a trade map is tucked inside; the road to the Black City has been heavily inked.": [
+   "Text"
+  ],
+  "The contract may be examined. Weapons may not enter.": [
+   "Text"
+  ],
+  "The contract paid our way here. The battles on the bridge and in your tower decided the rest.": [
+   "Text"
+  ],
+  "The contract said to take the Black City. We have taken it. Now they have added a condition.": [
+   "Text"
+  ],
+  "The convoy is gone. Its raiders have kept the crystals as trophies.": [
+   "Text"
+  ],
+  "The convoy officer orders the crossbows loaded as soon as we name the contract date. He knows the contract, and he knows what is in the chests.": [
+   "Text"
+  ],
+  "The copies disagree about tomorrow. One wants to scout, another worries about the wounded, a third thinks everyone needs rest. Kanade begins to absorb them, then realizes she agrees with all three. White and blue cloth lie side by side on the table. This time she lets the others share the work.": [
+   "Text"
+  ],
+  "The core holds power. It can use Qingming to spread the mist and lure people in from beyond the mountain. We need to recover it and find the remaining captives.": [
+   "Text"
+  ],
+  "The core rises from the stilled mechanism, reflected in Answer Foreordained. The Herta fits it into the spine, extending silver paths into a protective arc. “The answer stays. The defense can be steadier.” She leaves the sword suspended beside her and looks at your bandage. “We change that first tonight. The notes can wait.”": [
+   "VictoryText"
+  ],
+  "The core should be that way. It's taking people to the altar to keep feeding the array.": [
+   "Text"
+  ],
+  "The court ceases resistance. All troops withdraw to the courtyard. No further attacks.": [
+   "Text"
+  ],
+  "The court doors stand open. Olga is not seated on her throne. She stands before its steps, the end of her staff pinning a corner of her cape.": [
+   "Text"
+  ],
+  "The court falls quiet. Olga and Chloe rest below the steps, their weapons set aside. A surrender document lies on the table, its ink still wet and one corner weighed down by the royal banner.": [
+   "Text"
+  ],
+  "The crates hold armor patches, bandages, and a wooden tally listing the bridge watches. After nightfall, the guard is due to rotate out for supplies.": [
+   "Text"
+  ],
+  "The crossbowmen above have stopped firing. I will clear the near side; bring the supply cart through.": [
+   "Text"
+  ],
+  "The crowd finally clears. She braces her axe against the stones, cannot lift it again, and sits on a block beside the gate.": [
+   "Text"
+  ],
+  "The current Peerage target is outside the 6-tile command range.": [
+   "text"
+  ],
+  "The current Peerage target must be within 6 tiles.": [
+   "text"
+  ],
+  "The current directive target's first actual hitpoint or armor damage each round restores 2 AP to Kafka, up to her maximum AP.": [
+   "Text",
+   "text"
+  ],
+  "The current loadout is saved": [
+   "spiritsSavedState"
+  ],
+  "The current passive bypasses armor, a major benefit against BB heavy armor. The fixed-base active is once per battle; sustained combat still needs a weapon, accuracy and armor.": [
+   "Analysis"
+  ],
+  "The current world state is unavailable, so inscription cannot proceed.": [
+   "world_unavailable"
+  ],
+  "The current world state is unavailable, so the exchange cannot proceed.": [
+   "world_unavailable"
+  ],
+  "The dark elf guard of the Black Bridge, watchful eyes beneath silver hair.": [
+   "Description"
+  ],
+  "The dash has not finished.": [],
+  "The dead guard the shrine of oath bells. She asks to enter the final trial and release the furnace in defense of her comrades.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "The dead hold the final oath camp. She asks to clear it with you, defending the new belief with an unbreakable shield.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "The dead occupy the place of vows. She will clear it, guard her comrades with a seal of life, and affirm her choice.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "The deeds are restored and the witnesses leave safely. Silver Wolf remembers an exit for a third person; Kafka entrusts her own escape to her companion.": [
+   "Ending"
+  ],
+  "The defeated royal guard of the dark city enters the company, torn between her old loyalty and the people now fighting beside her.": [
+   "BackgroundDescription"
+  ],
+  "The different-martial-skill Chaser bonus has not triggered this global round.": [],
+  "The different-martial-skill Chaser bonus has triggered this global round. Refreshes next global round.": [],
+  "The door is also for the girl holding its key.": [
+   "Caption"
+  ],
+  "The drainage beasts are cleared. Beyond the broken copper pipe, mine air carries a deeper echo.": [
+   "Text"
+  ],
+  "The drawbridge falls, but Alicia remains at the First Fortress gate. Only when the wounded are clear does she lower her sword.": [
+   "Caption"
+  ],
+  "The driver harnesses the horses again, every mounting ring recovered. That evening The Herta fits Unending Inquiry with a new violet calibration crystal. Thin luminous lines join beneath her feet. “The same question can leave us more room to breathe.” She turns the shaft and pushes the ledger toward you. “Record the adjustment. Your seat is still here.”": [
+   "VictoryText"
+  ],
+  "The driver points toward an old shrine on the slope. The bandits took their cargo there. He remembers one of them saying the sword piece had to be delivered to an altar farther up.": [
+   "Text"
+  ],
+  "The driver's crate holds one set of teeth and silk, enough for this ritual. They stay at the site and use no stash space.": [
+   "Text"
+  ],
+  "The earlier receipt also bears your seal. Why did it take six fallen fortresses to say must?": [
+   "Text"
+  ],
+  "The east corridor is yours to judge. If the route changes, do not wait for my permission.": [
+   "Text"
+  ],
+  "The east corridor still carries its signal. Cut the outer circuit there and the core cannot wake the dead beyond the seawall.": [
+   "Text"
+  ],
+  "The effect does not strengthen the attack that consumed Death Omen. It does not stack, refreshes within the current round, and ends at the next round boundary or on death.": [
+   "Text",
+   "text"
+  ],
+  "The employer will pay the company to take the Black City and break Queen Olga’s blockade. The balance is due upon delivery of the royal banner and her surrender. Her head is not required.": [
+   "Text"
+  ],
+  "The empty plate fills with pudding again, but its guest cannot recognize her spoon. You record the anomaly.": [
+   "Text"
+  ],
+  "The enemies are defeated, but bindings remain. Keep moving and use Unbind on all three markers to complete the challenge.": [],
+  "The equipment system is not enabled, so enchantment promotion is unavailable.": [
+   "researchUnavailable"
+  ],
+  "The evidence messenger returned with the town’s receipt. Beds and shelter were ready, but Hermann’s personal troops were approaching the final pass.": [
+   "Text"
+  ],
+  "The exchange could not complete safely. Resources were restored.": [
+   "purchase_failed"
+  ],
+  "The exclusive strike and 30 fixed HP follow-up help against armor. The strike is once per battle, so sustained output still needs an appropriate weapon.": [
+   "Analysis"
+  ],
+  "The expansion would exceed the stash capacity supported by saves. No further items or slots were added.": [],
+  "The faceless clockwork figures fall. The observer watched only its assigned places; the gatekeeper never left its partner.": [
+   "Text"
+  ],
+  "The fifth shield banner comes down. Luu Luu keeps her axe. Her thumbprint marks the ceasefire, lime from the gate still beneath her nails.": [
+   "Text"
+  ],
+  "The fighters remove their armor, and those who stayed in camp join them by the fire. She cooks the fresh rice; the first bowl she offers still sends up white steam.": [
+   "Text"
+  ],
+  "The final empowered attack is resolving; Seven-Phase Flash ends afterwards.": [
+   "text"
+  ],
+  "The final route allows only one person to return. Es lays the drawing before Rachel.": [
+   "Text"
+  ],
+  "The final warp consumes 5 hitpoints from Tilixibiesi and requires more than 5 current hitpoints.": [
+   "Text",
+   "text"
+  ],
+  "The finale has already been performed this battle.": [
+   "text"
+  ],
+  "The first Condemnation each turn costs no Action Points or Fatigue and deals 30% more total damage.": [
+   "Text",
+   "text"
+  ],
+  "The first assault arrives after preparation plus one interval. Existing saves use the actual world day for enemy strength.": [],
+  "The first break of each enemy's head or body armor grants 1 Charge, and defeating that enemy grants 1 more; Charge has no maximum.": [
+   "text"
+  ],
+  "The first direct active attack each round that deals Hitpoint or armor damage grants 1 Spirit Power. Counters, attacks of opportunity, follow-ups, damage over time, fixed bonus damage, and Fantasy Seal do not qualify.": [
+   "Text",
+   "text"
+  ],
+  "The first direct melee attack each turn gains +20 chance to hit, +20% weapon damage, and +15 armor penetration points. A miss still consumes it.": [
+   "text"
+  ],
+  "The first direct melee attack each turn gains major accuracy, damage, and penetration bonuses.": [
+   "Text"
+  ],
+  "The first effective prayer each turn grants 1 Blight.": [
+   "text"
+  ],
+  "The first enemy direct attack each round is fully blocked for 1 Stance.": [
+   "text"
+  ],
+  "The first enemy direct attack each round that misses Reimu or an ally protected by her Duplex Barrier grants 1 Spirit Power.": [
+   "Text",
+   "text"
+  ],
+  "The first melee hit adds fixed HP damage and a kill returns 3 AP. Blood Slash scales with the weapon and recovers fatigue on kills; armor and defense can disrupt the chain.": [
+   "Analysis"
+  ],
+  "The first melee hit each turn deals 30 extra direct hitpoint damage.": [
+   "Text"
+  ],
+  "The first messenger borrowed pen and paper but could not find a beginning. M4 placed ink beside him. “Start by saying you are alive.”": [
+   "Text"
+  ],
+  "The first ordinary movement tile each natural turn costs 1 less AP, to a minimum of 1. Waiting and extra turns do not refresh it.": [
+   "Description"
+  ],
+  "The first personal goblin kill each turn restores Action Points to maximum.": [
+   "Text",
+   "text"
+  ],
+  "The first personal kill each turn restores 4 Action Points, removes 12 Fatigue, and resets Condemnation once.": [
+   "Text",
+   "text"
+  ],
+  "The first prayer each battle additionally removes 10 Fatigue from every eligible recipient who receives its prayer effect.": [],
+  "The first qualifying hit each turn gains +15 chance to hit; a miss does not consume this opportunity.": [
+   "Text",
+   "text"
+  ],
+  "The first successful evasion of an enemy melee attack each round gains 1 Stance.": [
+   "Text",
+   "text"
+  ],
+  "The first successful ranged hit each turn applies Staggered for 1 turn.": [
+   "Text"
+  ],
+  "The first sword attack each round can deal 2.70x damage. Readiness costs 0 AP, so a 5 AP iaido and a 4 AP basic attack can retain defense. Counters never refresh first-strike or cooldown budgets.": [
+   "inaba_tsukuyo_iaido"
+  ],
+  "The first three fortresses lower their Alliance banners. Alicia, Prim and Kaguya join the company under the armistice. The original unpaid account and the road to Fortress Four are now in our hands.": [
+   "Ending"
+  ],
+  "The first thrown weapon hit of each of Mai's turns adds 10 fixed hitpoint damage that ignores armor.": [
+   "Text",
+   "text"
+  ],
+  "The first valid reload each battle costs 1 less AP. Standard and armor-piercing reloads share the use. Unloading, reserve expenditure and loading work normally. Invalid reloads do not consume it. Changing equipment or rebuilding skills does not reset usage.": [],
+  "The first-strike bonus is consumed even if the attack misses.": [
+   "Text"
+  ],
+  "The flame still protects her: immune to damage for %d more turns.": [],
+  "The follow-up costs no AP, Fatigue, ammunition, or durability; it deals 100% weapon damage, 150% armor damage, and gains +25 percentage points of armor penetration, with no range limit.": [
+   "text"
+  ],
+  "The formation change did not complete. Refresh and try again.": [
+   "failed"
+  ],
+  "The fresh rice is packed. Use the older provisions first, and make sure everyone gets a meal.": [
+   "Text"
+  ],
+  "The full four-layer bonus applies to all attacks; all layers are cleared after resolution even if every attack misses.": [
+   "Text",
+   "text"
+  ],
+  "The garrison has reached safety. The receiving town is auditing the ledgers, wages and compensation. The fallen will not be forgotten.": [
+   "Ending"
+  ],
+  "The gate is ours. Your people put down their weapons. The wounded leave by the north gate.": [
+   "Text"
+  ],
+  "The gate was only a terminal. The circuit still feeds on their wishes.": [
+   "Text"
+  ],
+  "The girl's name matches the fire records, but the portrait holds no new memories. Hokusai traces the pigment supply toward the clocktower.": [
+   "Text"
+  ],
+  "The gold socket is the center. Each line meets recipes independently; base bonuses count once.": [
+   "center"
+  ],
+  "The grain carts cross the bank, but bandits block the road before the granary. Shu puts the ledger away and moves the newly arrived sacks beneath the eaves.": [
+   "Text"
+  ],
+  "The grain road grows quiet. Farmers carry the last sack into the storehouse, and Shu marks the harvest as secured in her ledger.": [
+   "Text"
+  ],
+  "The grain went to the wounded. One lamp remained in the watchroom. Cerydra cut away the bloodied sleeve and wound the bandage firmly, gently.": [
+   "Text"
+  ],
+  "The granary key stays in the city. This one opens the appropriation cabinet. I am keeping it.": [
+   "Text"
+  ],
+  "The guests have arrived. Tomorrow can finally be awaited.": [
+   "Caption"
+  ],
+  "The half I promised you. Your move.": [
+   "Text"
+  ],
+  "The halfling clan leader, her gaze unyielding beneath a wide-brimmed hat.": [
+   "Description"
+  ],
+  "The handover is complete. This table is your place now, too.": [
+   "Text"
+  ],
+  "The healer agreed to keep them until they can walk. I'll leave money, and return to check on them.": [
+   "Text"
+  ],
+  "The heart and casket fit again, and the return ward remains stable. Submit this stage to complete Qingming before facing the nightmare.": [
+   "Text"
+  ],
+  "The holy sword manifested through a restored mana circuit. Its blue-and-gold hilt is familiar, but its bearer has learned to entrust her road home to another.": [
+   "Description"
+  ],
+  "The hostile test faction is unavailable.": [],
+  "The houses outside the chapel are lit. Their families can finally sleep.": [
+   "Text"
+  ],
+  "The hum travels through loose supports. The repair points are marked so the tools can make the stage safe.": [
+   "Text"
+  ],
+  "The hunters have confirmed fresh tracks. Let's check the workshop and choose our next route!": [
+   "Text"
+  ],
+  "The inner guard's shield line falls first. Claudia can no longer cover both galleries. The light wall sustained by Celestine dims, fragment by fragment.": [
+   "Text"
+  ],
+  "The inner layer has broken; the Defense bonuses remain.": [],
+  "The inscription transaction could not complete safely. No rewards were granted.": [
+   "archive_failed"
+  ],
+  "The item is not in the stash or is ineligible for promotion.": [
+   "invalid_item"
+  ],
+  "The item or stash changed. Close and reopen the workshop.": [
+   "stale"
+  ],
+  "The keeper places two charts beside the bed and points toward the old orders. Medicine and grain will stay with the wounded at the lighthouse.": [
+   "Text"
+  ],
+  "The keeper repaired an external signal cable. He thought he was restoring the light. Instead, he woke the fortress oath.": [
+   "Text"
+  ],
+  "The keyboardist of Ave Mujica shapes her stage with calm resolve. Beyond moonlit curtains, her music brings scattered footsteps into rhythm, giving every companion a vital part in the ensemble.": [
+   "BackgroundDescription"
+  ],
+  "The keys are genuine. Whoever gave them to us really wants us inside.": [
+   "Text"
+  ],
+  "The last White Priestess of Land's End. She bears the Blight through prayer while twenty-six purified spirits wield their strength in her stead.": [
+   "BackgroundDescription"
+  ],
+  "The last ancient shield fell on the causeway. Freed from his cell, the keeper clutched an unlit lantern and kept apologizing.": [
+   "Text"
+  ],
+  "The last crest binding the clock breaks. Es crosses the fading lightning curtain and takes Rachel's hand. The company answers from outside.": [
+   "Text"
+  ],
+  "The last gallery guard fell. Color followed the names back into living bodies: not only the three traders, but travelers never entered in any ledger.": [
+   "Text"
+  ],
+  "The last king never returned. The order still demands that everyone wait.": [
+   "Text"
+  ],
+  "The last light sinks into the cracked bell. Kaguya sits against the steps and pushes the oath chest within reach.": [
+   "Text"
+  ],
+  "The last line of the soul array is severed, releasing the light trapped over the altar. Ye Shunguang does not reach for the core at once. She first helps up a captive lying below the steps.": [
+   "Text"
+  ],
+  "The last old inscription fades. For the first time, staff and sword shine along the same orbit. Back at camp, you move the table beside the window. She no longer calls your seat temporary. Under the lamp, the shadows of the two chairs touch.": [
+   "VictoryText"
+  ],
+  "The last reflector comes down, and the observation chart steadies. The Herta removes several redundant checks from her staff’s formula; False Premise becomes easier to cast. When you reach the tent, she has brewed fresh tea. “Sit here.” She points to the same chair.": [
+   "VictoryText"
+  ],
+  "The last resident reaches the refuge. The captain distributes medicine and assigns guards to the outer route.": [
+   "Text"
+  ],
+  "The last wagon stops at the kiln. Guards lie beside the shafts. Bolts stud the cart, but most of the grain sacks are intact.": [
+   "Text"
+  ],
+  "The latest result could not be confirmed. Refresh and check your stash and brothers. Synthesis is paused until then.": [],
+  "The ledger named Evan, the lantern keeper, as recipient. His old home stood beneath the clocktower.": [
+   "Text"
+  ],
+  "The light dies. The dead guards collapse, helmets striking stone. The violet veil over the palace gate finally breaks.": [
+   "Text"
+  ],
+  "The line, ropes and residents' evacuation route are confirmed. The stage is ready. They will sing the last passage on their own terms.": [
+   "Text"
+  ],
+  "The lining keeps the warmth; the plates turn the blade. Once her coat is fastened, she checks your buttons too.": [
+   "Description"
+  ],
+  "The listed companions and recipe materials will be consumed to create the result. The first companion supplies the retained name. Donors are not returned.": [],
+  "The loadout was recorded, but runtime skill reconstruction failed.": [
+   "Message"
+  ],
+  "The logs finally agree: the mine overseer has been interpreting distress signals as intrusions.": [
+   "Text"
+  ],
+  "The long darkness did not take her mercy; it showed her the light she must reach with her own hands.": [
+   "Description"
+  ],
+  "The longer we delay, the less stable the exit becomes. Do you understand that cost?": [
+   "Text"
+  ],
+  "The main and secondary strikes do not make hit-chance rolls.": [
+   "text"
+  ],
+  "The main gate is a lure. An old spillway leads to the bridge winch room. Ten tools will clear the rusted grate and repair its broken axle.": [
+   "Text"
+  ],
+  "The main road is exposed. Survey the quarry road. The evacuation cannot wait here while we improvise.": [
+   "Text"
+  ],
+  "The main strike deals 100% weapon damage and 125% armor damage.": [
+   "text"
+  ],
+  "The map reveals the main roots' course. Rather than press deeper immediately, you bring the legible names back.": [
+   "Text"
+  ],
+  "The map they revise together finally holds a way home for both.": [
+   "Caption"
+  ],
+  "The marking Enterprise’s next airstrike containing this target gains +10 accuracy and ×1.20 base damage against it, consuming this lock even on a miss. Other units gain no benefit. Expires at Enterprise’s next normal turn.": [
+   "Description"
+  ],
+  "The meal is still warm when you return. Wearing her repaired coat, Hu Tao finally hands the watch lamp to the next shift and sits down to finish dinner.": [
+   "VictoryText"
+  ],
+  "The memory item could not be created. No resources were deducted.": [
+   "item_create_failed"
+  ],
+  "The memory shop has no keepsakes available yet.": [
+   "MemoryShopEmpty"
+  ],
+  "The merchant says his drivers found the casket outside the northern ruins. They were due back two days ago. A searcher found an overturned wagon yesterday and saw several people walking into the mist. None answered his calls.": [
+   "Text"
+  ],
+  "The momentum of Shinobi Bachi accelerates Mai Shiranui's offense, defense, and breath control.": [
+   "Description"
+  ],
+  "The money exists. Someone merely expected us never to collect it.": [
+   "Text"
+  ],
+  "The money is counted. You kept your word. I will sign.": [
+   "Text"
+  ],
+  "The mountain mist parts. Bells, festival drums and the smell of roasted dumplings drift from an academy absent from your maps.": [
+   "Text"
+  ],
+  "The nameplates and cemetery map are matched, and the care book passes to its new keeper. Mare writes down unfinished tasks: which pot needs less water, which window should open in the afternoon.": [
+   "Text"
+  ],
+  "The narrow stair only works for me. Keep this freight route for the whole company.": [
+   "Text"
+  ],
+  "The near side is clear. Take the stretchers slowly; your relief is below the slope.": [
+   "Text"
+  ],
+  "The new notice outside the tollhouse is still wet. The keeper sees our old travel token and shuts the window.": [
+   "Text"
+  ],
+  "The next Condemning Draw this turn makes two cuts for 85% weapon damage each. Consumed on use.": [],
+  "The next Thunderous Wheel this turn gains +15 accuracy. Consumed on use.": [],
+  "The next allied direct attack gains +35 chance to hit, ignores shield defense, and consumes this omen after hit or miss.": [
+   "text"
+  ],
+  "The next direct attack deals 40% less hitpoint and armor damage, then consumes this ward. Expires at the caster Mei's next normal turn. Uses the stronger reduction with Thunder Parry. Multiple wards do not reduce the same hit repeatedly.": [
+   "Description"
+  ],
+  "The next dried harvest will arrive in three days. Tonight, everyone on the roster can sit together and finish this meal at their own pace.": [
+   "Text"
+  ],
+  "The next manually initiated dagger attack this turn gains +20 accuracy and 30% damage for the whole action. Consumed on initiation. Free follow-ups and counters neither consume nor benefit from this effect.": [
+   "Description"
+  ],
+  "The next watch... someone has taken it, haven’t they?": [
+   "Text"
+  ],
+  "The nightmare has left the tomb. Breaking the bell won't stop it. It was made to ward off nightmares. Once cleansed, it can wake the people under its influence.": [
+   "Text"
+  ],
+  "The nursery's branch roots are cleared. Castorice retrieves a crystal from a root knot; Hyacine checks it can be purified before sealing it away.": [
+   "Text"
+  ],
+  "The officer carried a different order: no living person or old ledger was to leave the pass. A prisoner said his briefing had mentioned only disease.": [
+   "Text"
+  ],
+  "The old gardener Mare loads grain and ordinary flower seeds onto the cart. He can afford half a deposit for an escort to Whiteflower Waystation.": [
+   "Text"
+  ],
+  "The old interval would have made you turn to find me. I chose one you could enter directly.": [
+   "Text"
+  ],
+  "The old oath is ended and the lighthouse returned to its people. Beneath the royal banner, the tide welcomes those who return.": [
+   "Ending"
+  ],
+  "The old one caught your sleeve. Bring it back after the battle.": [
+   "Text"
+  ],
+  "The one facing my blade held firm; the flank did not rush. You earned a steady victory.": [
+   "Text"
+  ],
+  "The one from rehearsal. Let him give the first beat.": [
+   "Text"
+  ],
+  "The original attack resolves first. No follow-up is made if its primary target is dead or removed; counters, attacks of opportunity, and follow-ups cannot trigger it.": [
+   "text"
+  ],
+  "The original contract, appropriation book and paid receipt. All three are here. Sign now.": [
+   "Text"
+  ],
+  "The original deeds and the witness are across. Kafka withdraws to the bridge’s center, where the cargo lever jams behind her.": [
+   "Text"
+  ],
+  "The original deeds lie under the press. Rutt identifies their owners. Silver Wolf copies the corrupt internal accounts for the display case; the witness keeps the originals.": [
+   "Text"
+  ],
+  "The original petitions asked for missing relatives. The Executor copied every name into a death warrant.": [
+   "Text"
+  ],
+  "The originals ask for missing relatives to be found. None asks for an execution. Their signatures and dates can be checked against the verdicts.": [
+   "Text"
+  ],
+  "The outer ring sustains the repetition. Sever it, and the tower can no longer draw memories from here.": [
+   "Text"
+  ],
+  "The overseer reveals its aim while charging. Clear the marked area and deal with the relay guards protecting it.": [
+   "Text"
+  ],
+  "The painted creature tears at an adjacent target with pigment-soaked arms.": [
+   "Description"
+  ],
+  "The painted exit now matches the real shore. The blank space belongs to tomorrow rather than becoming another prison built from memories.": [
+   "Text"
+  ],
+  "The painted harbor has faded and the living have returned home. A Human Brushstroke and Homeward Prayer are unlocked, with four character CGs in the gallery.": [
+   "Ending"
+  ],
+  "The palace and homes share a circuit. Cutting it would darken the shelters as well; the connections must first be separated.": [
+   "Text"
+  ],
+  "The passive boosts throwing while the entry requires a melee weapon and a legal straight path. Swapping costs AP and two weapon sets raise startup investment.": [
+   "Analysis"
+  ],
+  "The pending Valkyrie recruit has joined your company.": [],
+  "The penitential chair’s chains snapped. The transferred pain ceased with the machinery.": [
+   "Text"
+  ],
+  "The personal challenge remains unfinished.": [],
+  "The pike and shield line bunches around the wagons. The crossbowmen cannot reach a second rank. When the fight ends, the clerk still clutches a key with a broken tooth.": [
+   "Text"
+  ],
+  "The platform loads and escape lines are measured. Fifteen tools and one spider silk will secure them away from the fractures that amplify the hum.": [
+   "Text"
+  ],
+  "The plum fragrance lingers; her journey is not over. Hu Tao returns from the brink of death and grips her spear once more.": [],
+  "The portraits and names identify those who must return, and the surveyed coordinates anchor the threshold. Abigail sees something beyond it waiting for her to call its name.": [
+   "Text"
+  ],
+  "The primary enemy is Dazed for 1 turn.": [
+   "Text",
+   "text"
+  ],
+  "The primary target gains +30 percentage points armor penetration and, if it survives a hit, takes 40 fixed Hitpoint damage.": [
+   "Text",
+   "text"
+  ],
+  "The prisoner sits on a captured grain chest, a waterskin within reach. Whenever violet light pulses from the palace tower, she looks up.": [
+   "Text"
+  ],
+  "The public concert must wait. We and the company will handle the dangerous performance.": [
+   "Text"
+  ],
+  "The pudding has returned. The person who ate it no longer remembers its taste.": [
+   "Text"
+  ],
+  "The pursuers were defeated. Hermann could no longer close the pass with an order. Each wounded survivor crossed the receiving line and had their name checked by both teams.": [
+   "Text"
+  ],
+  "The pursuing vanguard blocked the exit. While the company engaged it, Ronne led the walking soldiers in clearing rubble and lowering the first stretcher.": [
+   "Text"
+  ],
+  "The queen strengthens nearby allies and restores the action points and fatigue of one ally or herself.": [
+   "Description"
+  ],
+  "The queen won’t surrender because I lost.": [
+   "Text"
+  ],
+  "The quiet student council president from Angel Beats! turns her arms into sonic blades and shields her companions from arrows. She remembers a past farewell while learning to share tomorrow with new companions.": [
+   "BackgroundDescription"
+  ],
+  "The rebuilt battlement bears your banner. Asked to undergo the strictest drills again, Claudia answers before anyone else.": [
+   "Text"
+  ],
+  "The recorder projects the outline of another city. Tio pauses, then tightens her grip on her staff.": [
+   "Text"
+  ],
+  "The records show evacuation was authorized, while the core repeats an obsolete order. The plans reveal its sole outward relay.": [
+   "Text"
+  ],
+  "The recovered core part no longer transmits commands. Hysilens confirms it can repair the oathblade; the tools are reserved for that work.": [
+   "Text"
+  ],
+  "The recovered order authorizes withdrawal. The quarry road avoids the blockade, but two sections must be reinforced.": [
+   "Text"
+  ],
+  "The recovered quartz is sorted. Clear stash space to claim the rest; pending rewards survive later expeditions.": [
+   "Text"
+  ],
+  "The recovered worker sketches the route he remembers: behind the shrine stands a stone gate guarded by dead men in armor. The other drivers were taken through it.": [
+   "Text"
+  ],
+  "The register is matched to personal keepsakes. With their wounds treated, the residents can finally speak their names.": [
+   "Text"
+  ],
+  "The relay broadcasts faulty orders. Guards gather beneath flashing warning lights.": [
+   "Text"
+  ],
+  "The remaining guards have withdrawn behind the portcullis. She does not look back, but her ears follow every retreating footstep.": [
+   "Text"
+  ],
+  "The remnants of an old order haunt its oath hall. One final battle will end her belief that allegiance must follow birth.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "The repaired sign points out of the city. Three residents tell the same story, with exactly the same pauses.": [
+   "Text"
+  ],
+  "The repaired stove no longer leaks smoke. An old belt is set aside, and soup made from the first ration delivery passes down the table.": [
+   "Text"
+  ],
+  "The repaired tower rings once in the distance. Es looks at the other cup.": [
+   "Text"
+  ],
+  "The replacement circuit is stable. Shutting this down will not hurt the city.": [
+   "Text"
+  ],
+  "The residents took the lighthouse keys. At dawn, the two changed out of their sea-soaked battle clothes and returned to the seawall. No one interrupted their promised half hour.": [
+   "Text"
+  ],
+  "The resin is ready and the tools will secure the clasps. The wounded and retreat route are checked; the sword heart must still be recovered from the array.": [
+   "Text"
+  ],
+  "The resonance platform and escape ropes are checked. There is no audience for this rehearsal; everyone practices the stop signal first.": [
+   "Text"
+  ],
+  "The restart needs a full cycle. I will connect the Star Reader to the main circuit.": [
+   "Text"
+  ],
+  "The rewards could not be settled safely. Nothing has been lost; leave this contract open and try again.": [],
+  "The river wind catches their evening clothes. They stand on the same bank, without invitations but with a real road ahead.": [
+   "Text"
+  ],
+  "The road ahead will be harder. Be certain.": [
+   "Text"
+  ],
+  "The road to Fortress Six passes through this gate.": [
+   "Text"
+  ],
+  "The road traveled together becomes a home she chooses for herself. Gain 4 bond when she participates and survives a victory. Rewards follow completed challenges.": [
+   "Description"
+  ],
+  "The root-bound guards fall. You lift each nameplate from the mud beside the sluice and wrap it separately.": [
+   "Text"
+  ],
+  "The roots did not grow from the flower seeds. A storm broke the old battlefield cemetery's drainage wall and carried them here.": [
+   "Text"
+  ],
+  "The roster changed. The list has been refreshed; please try again.": [],
+  "The roster is full. Free one slot to recruit; an existing Valkyrie can still be completed.": [],
+  "The royal banner stirred behind them. Side by side, they listened to the returning tide until the first boat of the living left the harbor.": [
+   "Caption",
+   "Text"
+  ],
+  "The sacred banner grants direct-attack invulnerability for 2 normal turns, using the same timer as Holy Maiden's Blessing.": [
+   "Description"
+  ],
+  "The sacred chains of the scales tighten around the target while awaiting final judgment.": [
+   "Description"
+  ],
+  "The saint's prayer grants defense and healing for 2 normal turns, using the same timer as Holy Flag Protection.": [
+   "Description"
+  ],
+  "The savior saint of France, summoned in the Ruler class. She bears the sacred banner she carried in life, judges friend and foe amid the chaos of battle, inspires her companions, and turns steadfast faith into a light that shelters them from despair.": [
+   "BackgroundDescription"
+  ],
+  "The seal is intact. Bring out the copy you witnessed.": [
+   "Text"
+  ],
+  "The seal is unbroken. He came to deliver a letter, not collect compensation for his own death.": [
+   "Text"
+  ],
+  "The sealed chest went to the auditors. Survivors would recover their names and unpaid wages. The fallen remained on the roll, with compensation due to their families after verification. The investigation continued.": [
+   "Text"
+  ],
+  "The seals come from the same city, but the titles contradict one another. The refugees recognize the gate depicted on the paper.": [
+   "Text"
+  ],
+  "The second messenger never returned. The third was turned away at Fortress One with an embargo: no town may sell provisions to the company.": [
+   "Text"
+  ],
+  "The second wave will arrive near the marked lantern shadows next round.": [],
+  "The selected Valkyrie is already in your company.": [],
+  "The selected Valkyrie is no longer available.": [],
+  "The shield cannot be destroyed; immune to stun, daze and stagger.": [],
+  "The shrine defenders hold behind the bell platform while crossbows fire between pillars. Kaguya's spell lights the steps again and again until we occupy the space between her and her guards.": [
+   "Text"
+  ],
+  "The shrine maiden who guards the boundary of Gensokyo. Guided by effortless intuition, Reimu casts homing amulets, raises sacred barriers, and seals disturbances before they can upset the balance.": [
+   "BackgroundDescription"
+  ],
+  "The shrine maiden, composed in bearing and steady in her gaze.": [
+   "Description"
+  ],
+  "The shrine's line is broken. Two conflicting receipts bear the same seal. For the first time, Kaguya demands an account of the papers her own allies supplied.": [
+   "Caption"
+  ],
+  "The silver and violet ring she placed on your hand. You are the exception she chooses to keep. A keepsake with no equipment slot or stat bonuses; it cannot be consumed, sold or discarded.": [
+   "Description"
+  ],
+  "The silver can be reforged, but she kept the red cord. The knot is not beautiful; its fit is exactly right.": [
+   "Description"
+  ],
+  "The skill is on cooldown.": [],
+  "The smith sets the purified crystal into the prepared scythe frame. Hyacine tunes the energy along the blade and ties a green ribbon in place.": [
+   "Text"
+  ],
+  "The smugglers fell, and the pale figures slumped like wet paper. The first missing trader huddled beside crates that cast no shadows.": [
+   "Text"
+  ],
+  "The song improves accuracy, morale and recovery immediately. Allied attacks build Harmony for extra actions; these do not refresh cooldowns or ammunition.": [
+   "Analysis"
+  ],
+  "The staff strikes a step. The black flame flashes one last time. Olga falls against the foot of her throne, trying to rise on an arm that no longer obeys her.": [
+   "Text"
+  ],
+  "The stage grants +10 Melee and Ranged Skill, +15 Resolve and 5 Fatigue recovery at normal turn start once per round. Piano improves penetration, Organ improves defense and endurance. Fever grants both and discounts the first two active weapon attacks of normal turns by 2 AP, minimum 2 AP.": [
+   "Description"
+  ],
+  "The stage, its skills and maximum Action Points have been synchronized.": [],
+  "The stalls grow quiet, and for the first time you can hear the bamboo leaves.": [
+   "Text"
+  ],
+  "The starting reset is once per battle and restores allied AP, HP and armor. It supplies no constant team offense; full-bond upgrades are part of mature strength.": [
+   "Analysis"
+  ],
+  "The stash contains no enchanted item eligible for further promotion.": [
+   "researchEmpty"
+  ],
+  "The stash could not accept all test items.": [],
+  "The stash has no room for the exchanged item.": [
+   "stash_full"
+  ],
+  "The stash is full.": [],
+  "The stash is full. Make room for the armor reward; delivery will retry and survives loading.": [],
+  "The stash is full. Make room to collect the rice; earned grain stays safe and its freshness begins on delivery.": [],
+  "The stash is full. Your sword entitlement is saved and delivery will retry when space is available.": [],
+  "The stash is unavailable. Inscription was cancelled to prevent equipment loss.": [
+   "stash_unavailable"
+  ],
+  "The stash lacks enough empty slots for all of this brother's equipment. Inscription was cancelled.": [
+   "stash_full"
+  ],
+  "The summon could not be completed. Your choice has not been committed. Please retry or choose another character.": [
+   "failure"
+  ],
+  "The summon failed.": [],
+  "The supply wagons bypass the Black Bridge. They change teams at the eastern kiln.": [
+   "Text"
+  ],
+  "The survivors answer the roll, and the retreat order passes to the escorts. Roen takes down the old banner, folds it carefully and places it in his pack.": [
+   "Text"
+  ],
+  "The table, accounts and empty plinth agree: twelve registered guests, fourteen place settings, and one unnamed lot.": [
+   "Text"
+  ],
+  "The target deals +25% damage until the end of their next action.": [
+   "text"
+  ],
+  "The target is slowed and dazed by three Glacio Bites.": [
+   "Description"
+  ],
+  "The theater, tower and old drain. Three routes meet beside the mine.": [
+   "Text"
+  ],
+  "The ticket fits a gap in the painting, but the tide sounds from behind the paper. Hokusai marks the damage that needs cloth backing.": [
+   "Text"
+  ],
+  "The tide washed an old command seal into camp. Its banner belonged to no living sovereign, yet the distant lighthouse still flashed its orders.": [
+   "Text"
+  ],
+  "The toll ledger is clear: Fortress Two assembled the expedition bounty and transferred it to the church. The money left the treasury while we were still bleeding in the Black City.": [
+   "Text"
+  ],
+  "The tools become temporary lightning frames. Es inscribes crests along them, allowing two anchors to hold the exit in turn.": [
+   "Text"
+  ],
+  "The tower guards broke and the pigment channels stopped. For the first time, the festival music failed to begin on cue.": [
+   "Text"
+  ],
+  "The tower’s glare contracts, revealing the mountain road in morning light. The Herta checks that every companion is clear of the array before putting away her weapons. She turns the ring on her left hand, and a gentle, steady point remains in the star chart beneath her feet. “Some answers I am willing to keep for you.” Two lamps glow beside the new table when you return.": [
+   "VictoryText"
+  ],
+  "The town gates are at the end of this road. Once we reach them, we can exchange names.": [
+   "Text"
+  ],
+  "The transformation reverts automatically after battle.": [
+   "text"
+  ],
+  "The tunnels are sealed. Residents may sing, applaud, or simply listen. Three chapter CGs and completed dialogue remain available for replay.": [
+   "Ending"
+  ],
+  "The unique Four Oaths Grail, four traveler skins, and the ending CG.": [
+   "Special"
+  ],
+  "The unique passive Newbud grants Hitpoints +48. Cocoon Drain grants Newbud; Netherwing Descent consumes full Newbud.": [
+   "TraitTooltip"
+  ],
+  "The unique unclaimed Grail. Use on the world map or open its chapter to inspect three wishes. Consumed only on confirmation; cancel to keep it. Cannot be sold, discarded or equipped.": [
+   "Description"
+  ],
+  "The vault guards are defeated. Three keys open three locks, but Silver Wolf stops at the threshold and lifts the alarm wires behind them.": [
+   "Text"
+  ],
+  "The villagers raise their recovered banner. She stays among them, giving her first obedience a human reason.": [
+   "Description",
+   "VictoryText"
+  ],
+  "The war against the Seven Shields is over. From the Black City to the White City, we have finally collected what the contract promised.": [
+   "Text"
+  ],
+  "The ward patrol uses the old armory passage. The guard holds the keys.": [
+   "Text"
+  ],
+  "The ward stays until dawn. If you force entry, the shrine will defend itself.": [
+   "Text"
+  ],
+  "The warehouse plans identify the broken key mechanism. The recovered parts fit it, and Noel finally hears a complete phrase.": [
+   "Text"
+  ],
+  "The waterline, the footholds, the distance to our support. All marked here.": [
+   "Text"
+  ],
+  "The waterway is open. I will bring clean water and medicine back first.": [
+   "Text"
+  ],
+  "The way home is open.": [
+   "Text"
+  ],
+  "The weapon deals 110–140 damage, 175% armor damage, and 45% direct damage.": [
+   "text"
+  ],
+  "The western path is open. Your people are through.": [
+   "Text"
+  ],
+  "The wheel is stuck. Stay any longer, and none of us gets out.": [
+   "Text"
+  ],
+  "The white-and-blue pilot attire of the Digital Ghost.": [
+   "Description"
+  ],
+  "The wind you left carried them farther.": [
+   "Text"
+  ],
+  "The window frame leaks and diseased roots reach the healthy beds. The repair points and quarantine boundary are marked for the tools.": [
+   "Text"
+  ],
+  "The witness crosses first. Then hold your companion’s hand.": [
+   "Caption"
+  ],
+  "The witness is at the shelter. Different people hold the originals and two copies, allowing the rescue to follow the true register.": [
+   "Text"
+  ],
+  "The witness takes the originals. Copy these internal accounts for their most conspicuous display case.": [
+   "Text"
+  ],
+  "The witnesses are ready to speak. We will take the originals home.": [
+   "Text"
+  ],
+  "The workshop is restored. Orbments cannot be crafted; quartz can be recovered from the Septium Mine.": [
+   "Ending"
+  ],
+  "The workshop is safe. Seven districts preserve different quartz veins. Choose a district and depth.": [
+   "Text"
+  ],
+  "The workshop is unavailable.": [
+   "unavailable"
+  ],
+  "The workshop table is neatly arranged. Ryza records the expedition's finds in her journal and makes room for the next synthesis.": [
+   "Text"
+  ],
+  "The world is not ready to issue a bounty.": [
+   "Message",
+   "world_unavailable"
+  ],
+  "The wound hasn't reached the bone. We'll dress it first. Xiaoguang, the water.": [
+   "Text"
+  ],
+  "The wounded and their families are accounted for, and shelter is ready. Medicine and bread will let the relief work begin.": [
+   "Text"
+  ],
+  "The wounded can stay here. I will dress their wounds. No one must suffer to prove their faith.": [
+   "Text"
+  ],
+  "The wounded give names and units matching the casualty register. Bread and medicine will go to these living people.": [
+   "Text"
+  ],
+  "The wounded go with the message. We hold the bridge.": [
+   "Text"
+  ],
+  "The wounded list reaches the captain. Medicine will be issued when this stage is submitted.": [
+   "Text"
+  ],
+  "The wounded soldier tumbled down the snowy slope and asked whether the grain was for the pass. The captain found the name he had just given on the casualty roll.": [
+   "Text"
+  ],
+  "Their colors are back. Abby, now we open their door.": [
+   "Text"
+  ],
+  "Their memories are still connected to that ring. If we cut it now, they will disappear with it.": [
+   "Text"
+  ],
+  "Their timing aligns, with pauses left for each other to enter. The rehearsal draws no new audience.": [
+   "Text"
+  ],
+  "Then I watch her, and she watches you. Someone must always see the next step.": [
+   "Text"
+  ],
+  "Then I will come too. I signed the account. I have to see this through.": [
+   "Text"
+  ],
+  "Then I will keep using this space.": [
+   "RevealOption"
+  ],
+  "Then I will open it only for the journey home. No bargain. Nobody left behind.": [
+   "Text"
+  ],
+  "Then I'll carry it like this for now. Bear with me, Qingming.": [
+   "Text"
+  ],
+  "Then I'll stay where you can see me. And if you need help with the people behind us, call me. Don't try to take care of everything yourself.": [
+   "Text"
+  ],
+  "Then I'll watch the path ahead. Qingming has settled too. Did the bell suppress the taint in the casket?": [
+   "Text"
+  ],
+  "Then deals 25 fixed hitpoint damage that ignores armor to each affected enemy.": [
+   "text"
+  ],
+  "Then draw its answer outside town, into open ground with escape routes and visible lines.": [
+   "Text"
+  ],
+  "Then eat it before it spoils. Must I teach you something so simple?": [
+   "Text"
+  ],
+  "Then keep this cup for me.": [
+   "RevealOption"
+  ],
+  "Then lead the way, Captain.": [
+   "Text"
+  ],
+  "Then leave yourself a little room for the next change of tone too.": [
+   "Text"
+  ],
+  "Then let us note who expects payment. Keep the light still. One lock left.": [
+   "Text"
+  ],
+  "Then let us see what he intends to sell. Bring the company, and a way out.": [
+   "Text"
+  ],
+  "Then please choose a plan that needs no concealment.": [
+   "Text"
+  ],
+  "Then put it away safely for now. You'll have plenty of time with it. You don't need to say everything today.": [
+   "Text"
+  ],
+  "Then see the account through. Whoever withheld the wages must also face the names of the dead.": [
+   "Text"
+  ],
+  "Then show your people the contract. Let them see more than the arrest order.": [
+   "Text"
+  ],
+  "Then sit a little longer, Sword-Banner Duke. Today the tide calls no one to war.": [
+   "Text"
+  ],
+  "Then take a flower with your seal. Smile a little; the festival is only halfway through.": [
+   "Text"
+  ],
+  "Then tell her why, to her face. I want a living queen and a living guard.": [
+   "Text"
+  ],
+  "Then this rain must continue. Nago, cover her back.": [
+   "Text"
+  ],
+  "Then tomorrow, we find our first contract. Raise the banner again, and begin a new account.": [
+   "Text"
+  ],
+  "Then wait for the bell to fade.": [
+   "Text"
+  ],
+  "Then wake me for the late watch. Promise, Master. Don't stay up until dawn on your own again.": [
+   "Text"
+  ],
+  "Then watch closely. The guard of the Black Bridge will not stand aside.": [
+   "Text"
+  ],
+  "Then we follow your chart. Sword-Banner Duke, lead on.": [
+   "Text"
+  ],
+  "Then we must find their colors too. Every last one.": [
+   "Text"
+  ],
+  "Then we must not go in with a broken casket. Commander, prepare ten tools. We can gather hardened resin by the old tree, seal the cracks and secure the clasps before seeking the sword heart.": [
+   "Text"
+  ],
+  "Then we shall see whether your wind passes through before our formation closes.": [
+   "Text"
+  ],
+  "Then you know we are not inventing this debt.": [
+   "Text"
+  ],
+  "There are no eligible ordinary brothers. Fallen brothers, Valkyries, special heroes, origin protagonists, and temporary units never appear here.": [
+   "MemoryEmptyCandidates"
+  ],
+  "There are not enough memory resources for this exchange.": [
+   "insufficient_resources"
+  ],
+  "There are things in this soil that do not belong in a garden. The roots follow the old waterway.": [
+   "Text"
+  ],
+  "There are two. One says paid. One says suspended. Written on the same day.": [
+   "Text"
+  ],
+  "There had better be a hot meal when we return. Four portions. No exceptions.": [
+   "Text"
+  ],
+  "There is a return route missing here.": [
+   "Text"
+  ],
+  "There is no fatigue to recover.": [],
+  "There is no suitable battlefield nearby. Move to open land and continue from the bond menu. Your story progress is preserved.": [
+   "Text"
+  ],
+  "There is no suitable nearby land for the challenge camp. Progress is preserved; travel a little and try again.": [
+   "Text"
+  ],
+  "There was no distance left for awaiting orders. Hysilens drew her chair closer, and Cerydra moved the lamp where both could see.": [
+   "Caption",
+   "Text"
+  ],
+  "There will be an instant when I cannot sustain the lightning curtain. That step is yours.": [
+   "Text"
+  ],
+  "There you are. Master, could you take a look? Is the sword damaged?": [
+   "Text"
+  ],
+  "There's nothing to fear. Come with us, if you like. You'll have somewhere safe to rest.": [
+   "Text"
+  ],
+  "These are not drains. They carry low notes to the tower, then into the rock.": [
+   "Text"
+  ],
+  "These blades are not a prize for one person. They belong to the company that completed all five trials.": [
+   "Text"
+  ],
+  "These names must not be thrown away. When we find the cemetery, I will take them home.": [
+   "Text"
+  ],
+  "These supplies are ready. I'll keep anything you cannot carry safely here.": [
+   "Text"
+  ],
+  "They agree on a new bridge signal. No one is disarmed, and a forged paper makes no one merchandise.": [
+   "Text"
+  ],
+  "They are burning the accounts. Once the fire dies, anyone can deny the debt.": [
+   "Text"
+  ],
+  "They are no longer just waiting for reinforcements. Someone stepped forward for every stretcher.": [
+   "Text"
+  ],
+  "They are not carrying bodies. I will retrieve what is in that coffin.": [
+   "Text"
+  ],
+  "They are selling people as pigments. Even a perfect painted exit cannot return what has been stolen.": [
+   "Text"
+  ],
+  "They are still alive. Keep pushing. I will hold this side.": [
+   "Text"
+  ],
+  "They are waiting to be relieved. The roll below has already declared them dead.": [
+   "Text"
+  ],
+  "They came through here. The blood on the cloth is still wet. They can't be far ahead.": [
+   "Text"
+  ],
+  "They charged the missing grain and relief funds to the pass, then planned to erase the witnesses.": [
+   "Text"
+  ],
+  "They finish the final checks and mark the road back to the waystation. Their promise to return is settled; Liuchun needs only its final seal.": [
+   "Text"
+  ],
+  "They followed every duty precisely, yet never knew why. The keeper chose poor successors.": [
+   "Text"
+  ],
+  "They gathered here, not by the cash box. This note attracted them.": [
+   "Text"
+  ],
+  "They left through the north gate. She checked every wounded soldier herself.": [
+   "Text"
+  ],
+  "They need not rise again. We have heard them.": [
+   "Text"
+  ],
+  "They review the evacuation map beside the chapel pew. This time, Rachel places the entire plan before Es.": [
+   "Text"
+  ],
+  "They rewrote the accounts and forgot to pay the craftsman. Better than a password.": [
+   "Text"
+  ],
+  "They sat beside the stove. M4 removed her wet gloves and Enterprise moved the bowl closer. Nobody insisted she eat; the place simply belonged to her.": [
+   "Text"
+  ],
+  "They sat together at the tent opening, moonlight catching their boots. The tide came and went; half an hour in the future now belonged to them both.": [
+   "Caption",
+   "Text"
+  ],
+  "They wanted an eternal fuel source. I will give them lamps ordinary people can maintain.": [
+   "Text"
+  ],
+  "They will not hear quiet instructions out here.": [
+   "Text"
+  ],
+  "Thick Earth": [],
+  "Thick Earth, Evergreen and Bountiful Harvest": [
+   "Name"
+  ],
+  "Third awakening completed. Unlocks Neo: Battle Mage, Ancient War Spirit and Ancient Starfall, permanently grants one AP, and completes the signature equipment upgrades.": [
+   "RewardText"
+  ],
+  "Third awakening, once per battle. 7 AP, 40 fatigue, range 1–3. Consumes 4–8 Chasers. Primary base damage is 300% skill base damage plus 15 per Chaser; adjacent enemies take half. Returns two Chasers after resolution if the caster survives.": [
+   "Description"
+  ],
+  "Third awakening: +1 maximum AP, stacking with other sources.": [
+   "text"
+  ],
+  "Third camp victory reward: Homeward Vestment.": [
+   "RewardText"
+  ],
+  "Thirty-Six Views of Mount Fuji": [
+   "Name"
+  ],
+  "This Auction Is Closed": [
+   "Name",
+   "Title"
+  ],
+  "This Banner Stands With You": [
+   "Title"
+  ],
+  "This Chaser mode is already active.": [],
+  "This Move Is Yours": [
+   "Name",
+   "Title"
+  ],
+  "This Sword, in Humanity's Name": [
+   "Name"
+  ],
+  "This Time, I Listen": [],
+  "This Valkyrie does not exist.": [],
+  "This Valkyrie has no skin configured.": [],
+  "This Valkyrie is already in your company.": [],
+  "This Valkyrie template does not exist.": [],
+  "This action is available only in the Battle Valkyries test origin.": [],
+  "This action is unavailable.": [
+   "invalid"
+  ],
+  "This ally has already received Cerydra's direct command this round.": [
+   "Description"
+  ],
+  "This ally has been decorated by Cerydra and is earning the next royal title.": [
+   "Description"
+  ],
+  "This attack builds no Fatigue.": [
+   "text"
+  ],
+  "This auction is closed.": [
+   "Text"
+  ],
+  "This batch is safe. If your stash has no room yet, that is all right. We will keep it on the ledger until there is space.": [
+   "Text"
+  ],
+  "This bond camp has been revealed and remains permanently highlighted like a contract objective until defeated.": [
+   "text"
+  ],
+  "This bounty has already been completed.": [
+   "Message",
+   "already_completed"
+  ],
+  "This bounty is no longer valid.": [
+   "Message",
+   "invalid_bounty"
+  ],
+  "This brother will be permanently consumed and leave the company. All equipment and bag items return to the stash.": [],
+  "This brother will permanently leave the company and the action cannot be undone. Equipment returns to the stash first; inscription is blocked if space is insufficient.": [
+   "MemoryConfirmWarning"
+  ],
+  "This chair can stay here for whoever needs it afterward.": [
+   "Text"
+  ],
+  "This character is already in your company, or the roster is full.": [],
+  "This character is anchored to the first page of tomorrow.": [
+   "Description"
+  ],
+  "This character is sponsored by @雾子.": [
+   "Description"
+  ],
+  "This circuit catches the escaping power. It needs neither your blood nor anyone else's life.": [
+   "Text"
+  ],
+  "This companion is absent or cannot receive the blessing. Return with them alive and refresh.": [],
+  "This company pays against the muster roll. The living collect in person. The dead have named beneficiaries.": [
+   "Text"
+  ],
+  "This distance is enough. We need not spend all our strength merely to be louder.": [
+   "Text"
+  ],
+  "This effect is currently inactive.": [],
+  "This enemy is being hollowed out by Hysilens' corrosive tide.": [
+   "Description"
+  ],
+  "This enemy is slipping into Evernight's frozen oblivion.": [
+   "Description"
+  ],
+  "This enemy survived a foretold death and is now being driven toward the ending Yuno has already seen.": [
+   "Description"
+  ],
+  "This entered encounter has lost its location. Abandon this cycle to start afresh. Old locations cannot award another harvest.": [],
+  "This expedition's site is missing. Enemies will not be restored. You may abandon this cycle and depart again in three days.": [],
+  "This identity trait grants no additional attributes. Enterprise’s managed skills provide the air wing, Lucky E and combat resources.": [
+   "TraitTooltip"
+  ],
+  "This is a visual-only trait and does not grant attributes, skills, or equipment effects.": [
+   "text"
+  ],
+  "This is not revenge. It is murder signed with someone else’s name. I will not light its fire.": [
+   "Text"
+  ],
+  "This is the exit. Ugly or incomplete, it must lead somewhere that truly exists.": [
+   "Text"
+  ],
+  "This item is already at maximum rarity.": [
+   "max_rarity"
+  ],
+  "This lantern is warm. But none of the street lanterns can light my hand.": [
+   "Text"
+  ],
+  "This loadout has unsaved changes": [
+   "spiritsUnsaved"
+  ],
+  "This member cannot deploy right now.": [
+   "unavailable"
+  ],
+  "This memory has already been inscribed and cannot grant rewards twice.": [
+   "already_archived"
+  ],
+  "This normal turn's Neo orb opportunity has been consumed. Refreshes next normal turn; waiting and extra activations do not refresh it.": [],
+  "This one is for you. A piece of railing is missing and the sky is uneven. You will have to forgive the artist.": [
+   "Text"
+  ],
+  "This orbment is no longer in the stash.": [
+   "missing"
+  ],
+  "This path leads to the nursery. Before we return, let me check everyone's injuries.": [
+   "Text"
+  ],
+  "This pending recruit is no longer available.": [],
+  "This player does not support the video": [
+   "unsupported"
+  ],
+  "This pudding will not return to how it was.": [
+   "Text"
+  ],
+  "This raindrop has returned to the top of the envelope three times. Such careless concealment is irritating.": [
+   "Text"
+  ],
+  "This remained from our arrival here. It can answer one more call. Keep it until you need it.": [
+   "Text"
+  ],
+  "This route is slower, but nobody has to stay behind.": [
+   "Text"
+  ],
+  "This skill is cooling down.": [],
+  "This skill is currently unavailable.": [],
+  "This skill is on cooldown.": [],
+  "This skill is still cooling down.": [
+   "text"
+  ],
+  "This skill requires a different form.": [],
+  "This skin is sponsored by @雾子": [
+   "Description"
+  ],
+  "This slot cannot be summoned.": [
+   "Unavailable"
+  ],
+  "This stage has awarded its techniques, 1 freely assignable perk point, and any associated signature equipment. Equipment is delivered to the company stash.": [],
+  "This stage's abilities are unlocked.": [],
+  "This stage's armor reward has been placed in the stash.": [],
+  "This stage's crowns and supplies have been awarded.": [],
+  "This stage's growth and equipment upgrades are active. Lost equipment can be replaced through the recovery dialogue; the final stage unlocks the commemorative dress.": [],
+  "This stage's perk point and ability upgrade have been granted. Wedding keepsakes follow the final story.": [],
+  "This stage's permanent upgrade and supplies have been claimed.": [],
+  "This story begins when Olga joins the company. Her battles and choices determine the stages that follow.": [
+   "bondUnavailableDescription"
+  ],
+  "This target is at the center of Sparkle's camera. When a player-roster unit actively hits it, Sparkle sends an Audience Gift after the original action fully ends, provided the guest is still alive.": [
+   "Description"
+  ],
+  "This time no patron marks the enemy positions for us. Seven fortresses, seven shield banners. The road to payment is longer than the road to war.": [
+   "Text"
+  ],
+  "This time you leave through that door with us.": [
+   "Text"
+  ],
+  "This time, I will listen to you.": [
+   "Text"
+  ],
+  "This time, the clerk does not enter their names under suspended.": [
+   "Text"
+  ],
+  "This time, there are places for both of us.": [
+   "Text"
+  ],
+  "This time, we are both going back.": [
+   "Text"
+  ],
+  "This time, we sing for those who choose to stay.": [
+   "Text"
+  ],
+  "This type of enemy cannot be controlled.": [],
+  "This unit retains its original behavior and uses independent enemy tier modifiers.": [
+   "Description"
+  ],
+  "This visual trait displays": [
+   "TraitDescription"
+  ],
+  "This was not about who could endure longest. Everyone carried their part.": [
+   "Text"
+  ],
+  "This will buy food and repairs. There's enough to give you two something for the road as well. Thank you.": [
+   "Text"
+  ],
+  "Thorn Ambusher [T2.5]": [
+   "Name"
+  ],
+  "Thornback Lindwurm [T4]": [
+   "Name"
+  ],
+  "Thornfire Goblin Camp": [],
+  "Thornhide Stalker": [
+   "Name"
+  ],
+  "Thornscale Serpent [T4]": [
+   "Name"
+  ],
+  "Those Who Return, Words Unfinished": [
+   "Name",
+   "Title"
+  ],
+  "Those Who Stayed": [
+   "Title"
+  ],
+  "Those hurt by the parasite can begin to recover. Their existing illnesses still need care and medicine.": [
+   "Text"
+  ],
+  "Those in reserve are waiting for a meal too. Do not worry; they will have their share.": [
+   "Text"
+  ],
+  "Those scrape marks are too high. The creatures we fought were not the largest.": [
+   "Text"
+  ],
+  "Those two extra places are not for late arrivals.": [
+   "Text"
+  ],
+  "Though her eyes are covered, her mind senses killing intent before sight ever could.": [
+   "Description"
+  ],
+  "Thousand Petals guard ready: not yet triggered this battle.": [],
+  "Thousand Petals has triggered and its damage reduction has resolved. Cannot trigger again this battle; refreshes next battle.": [],
+  "Thousand-Petal Dance": [
+   "Name",
+   "petals"
+  ],
+  "Thousand-Petal Heartguard Robe": [
+   "robe"
+  ],
+  "Three Chill stacks freeze a foe for its next normal turn. The first paid direct allied hit shatters it for 80 HP damage, once per freeze. Two rounds of freeze resistance follow. Freeze-immune foes instead take 100 HP ice damage.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Three Dark Lamps Extinguished": [
+   "Name",
+   "Title"
+  ],
+  "Three Headed Flail": [
+   "Label"
+  ],
+  "Three bolts left. Whether that's enough depends on what they believe.": [
+   "Text"
+  ],
+  "Three clues, and a pastry saved for the way home.": [
+   "Caption"
+  ],
+  "Three guard shifts cover the provision gate beside the stores. Even food wagons must lose their wheels at a shift change. Negotiations linger at the front gate while ropes tighten at the rear.": [
+   "Text"
+  ],
+  "Three messengers brought back no payment. This time I travel with the standard.": [
+   "Text"
+  ],
+  "Three of a kind": [
+   "triple"
+  ],
+  "Three stacks freeze; cannot freeze again during the subsequent two rounds.": [
+   "chill"
+  ],
+  "Three ward lamps feed the court. The main gate is sealed. Bring another company and you’ll only crowd the road.": [
+   "Text"
+  ],
+  "Three-round Burst": [
+   "Name"
+  ],
+  "Threefold Insight": [
+   "Name"
+  ],
+  "Threehead Spirit Vulture": [
+   "Name"
+  ],
+  "Threshold or preceding stage incomplete": [],
+  "Through Wind and Snow": [
+   "Name"
+  ],
+  "Throw Stone": [],
+  "Throwing Axe": [
+   "Label"
+  ]
+ }
+}

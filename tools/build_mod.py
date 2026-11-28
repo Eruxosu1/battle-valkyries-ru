@@ -2,12 +2,20 @@
 """
 build_mod.py - собирает русскую версию мода и кладёт её в папку игры.
 
-Исходники мода (D:\\battle-valkyries) не меняются: всё делается в папке build\\.
+Исходники мода (D:\\battle-valkyries) не меняются: всё делается в папке build\\
+рядом с репозиторием.
 
 Использование (из папки репозитория):
   py tools\\build_mod.py --src D:\\battle-valkyries --game "D:\\game2\\2\\Battle Brothers (2017)\\Battle Brothers"
+
+Что делает:
+  1. Копирует из --src только папки мода (scripts, battle-valkyries, ui, gfx, sounds, brushes).
+  2. Применяет словари dict\\ru_dict_batch*.json через tools\\apply_dict.py.
+  3. Если в отчёте есть ОШИБКИ, останавливается и игру не трогает.
+  4. Собирает zip и кладёт его в <игра>\\data\\.
 """
 import argparse
+import json
 import shutil
 import subprocess
 import sys
@@ -15,10 +23,37 @@ import zipfile
 from pathlib import Path
 
 MOD_DIRS = ["scripts", "battle-valkyries", "ui", "gfx", "sounds", "brushes"]
+SKIP_SUFFIXES = {".bak", ".py"}
 
 HERE = Path(__file__).resolve().parent.parent
-DICTS = sorted((HERE / "dict").glob("ru_dict_batch*.json"))
+DICTS = sorted((HERE / "dict").glob("ru_dict_batch*.json")) + sorted((HERE / "dict" / "chunks").glob("chunk_*.json"))
 APPLY = HERE / "tools" / "apply_dict.py"
+KEEP = HERE / "dict" / "keep_english.json"
+TEXT_EXT = {".nut", ".js", ".html", ".htm", ".json"}
+
+
+def revert_keep(build):
+    """Возвращает английский текст для строк, которые код сравнивает по-английски."""
+    if not KEEP.exists():
+        return 0
+    keep = json.loads(KEEP.read_text(encoding="utf-8"))["entries"]
+    changed = 0
+    for f in build.rglob("*"):
+        if not f.is_file() or f.suffix.lower() not in TEXT_EXT:
+            continue
+        try:
+            with open(f, encoding="utf-8", newline="") as fh:
+                text = fh.read()
+        except UnicodeDecodeError:
+            continue
+        new = text
+        for en, ru in keep.items():
+            new = new.replace('"' + ru + '"', '"' + en + '"')
+        if new != text:
+            with open(f, "w", encoding="utf-8", newline="") as fh:
+                fh.write(new)
+            changed += 1
+    return changed
 
 
 def main():
@@ -44,6 +79,8 @@ def main():
             shutil.copytree(src / d, build / d,
                             ignore=shutil.ignore_patterns("*.bak", "*.py", "__pycache__"))
     print("Скопировано папок мода:", [d for d in MOD_DIRS if (build / d).exists()])
+    n = revert_keep(build)
+    print(f"Возвращено английского текста в файлах: {n}")
 
     cmd = [sys.executable, str(APPLY), "--root", str(build)]
     for d in DICTS:

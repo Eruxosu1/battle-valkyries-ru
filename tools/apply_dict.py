@@ -30,6 +30,7 @@ SCAN_EXT = {".nut", ".js", ".html", ".htm", ".json"}
 SKIP_FILES = {"ru_dict.json"}
 NUM_RE = re.compile(r"\d+(?:\.\d+)?")
 PH_RE = re.compile(r"%[sdif%]")
+TAGS = ["[p]", "[/p]", "[", "]", "{", "}", "\\n"]
 CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 
 
@@ -49,6 +50,8 @@ def main():
             print("catalog_skills.json нужен только для translate_catalog.py.")
             sys.exit(1)
         for en, ru in data["entries"].items():
+            if not ru:          # пустая строка = ещё не переведено
+                continue
             if en in entries and entries[en] != ru:
                 print(f"Конфликт в словаре: '{en}' -> '{entries[en]}' и '{ru}'")
                 sys.exit(1)
@@ -91,6 +94,10 @@ def main():
                 if Counter(PH_RE.findall(value)) != Counter(PH_RE.findall(new)):
                     errors.append(f"{rel}: расходятся %s/%d в '{value}'")
                     return m.group(0)
+                for t in TAGS:
+                    if value.count(t) != new.count(t):
+                        errors.append(f"{rel}: расходятся теги {t} в '{value[:60]}...'")
+                        return m.group(0)
                 if '"' in new or "\\" in new:
                     errors.append(f"{rel}: недопустимый символ в переводе '{value}'")
                     return m.group(0)

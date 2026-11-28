@@ -1,0 +1,3209 @@
+{
+ "chunk": "02",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "At 3 Charge, the next eligible allied attack can call one follow-up.": "",
+  "At 3 points, Endless Talisman Suppression becomes available.": "",
+  "At 3 stacks, Jingliu gains +10 chance to hit and restores 4 AP whenever she kills an enemy.": "",
+  "At 6 Incandescence, Illuminous Epiphany becomes available.": "",
+  "At 6 stacks, Illuminous Epiphany is ready.": "",
+  "At 6 stacks, Terrasplit can be used.": "",
+  "At battle start, marks the living enemy with the highest current hitpoints. Ties choose the enemy closest to Cipher.": "",
+  "At command start, AP is refilled and Fatigue is reduced by 15.": "",
+  "At dawn, Alicia brings her sword in both hands. Every argument had demanded proof of your worth; she needs no further excuse.": "",
+  "At dusk they change into lighter clothes in the clean courtyard. A lamp glows by the window. Lya sets down the watering can; tomorrow has work of its own.": "",
+  "At each normal turn start, heal up to 3 injured roster allies within 3 tiles (including self), lowest HP ratio first, for 8 + 4% of current Resolve HP. Resolve scaling is capped at 150 current Resolve.": "",
+  "At first, this banner sheltered a wagon. Now it shelters a place we can all return to.": "",
+  "At four Enflamement layers, Changli unleashes a melee weapon attack against every adjacent enemy, then consumes all layers.": "",
+  "At full Incandescence, Jinhsi calls Sentinel Jue to strike a distant target and nearby enemies.": "",
+  "At full Moonlight, attacks gain +10 chance to hit.": "",
+  "At full Moonlight, killing an enemy restores 4 AP.": "",
+  "At half health or less, summons three puppets on its next normal turn. Once per battle.": "",
+  "At her desk she adds your tactical marks to a seal. Corrections no longer feel like insults; she wants her rites to serve the formation.": "",
+  "At last she places the keys on the chest. You mark the short route between tower and armory, post men at the well, and leave room for the wounded to withdraw.": "",
+  "At last, I can show you my practice stage! Keep my company position in reserve today, Captain. Knowing me is no excuse to leave your flank open.": "",
+  "At last, the wheel turns. Between banner and arrows, you retreat together, leaving no living soul behind.": "",
+  "At most 3 Incandescence can be gained from allies per combat round; contributor records reset at the next round, and the maximum is 6.": "",
+  "At most 6 alchemy traits, including at most 1 core trait": "",
+  "At range 1-2, deal 80 + 35% of current Resolve damage with +20 melee accuracy, 175% armor damage and 25% penetration. On hit reduce initiative by 30 through the target next normal turn end. Uses fixed base damage, independent of weapon or actual offhand shield. Resolve scaling is capped at 150 current Resolve.": "",
+  "At the campfire Luu Luu listens through the whole plan. Waiting no longer frightens her when it protects those beside her.": "",
+  "At the cargo bridge, secure the evidence and evacuate the witness. There is no timer; resupply whenever needed.": "",
+  "At the first normal turn each round, take 5 fire health damage per stack, ignoring armor but subject to applicable damage reduction. Cap 6; lasts until consumed or combat ends.": "",
+  "At the forge you review every hammer strike, remembering each sheltered soldier as carefully as the damage to the wall.": "",
+  "At the inn, Kafka unfolds the napkin. The pastry is crushed, but she divides it carefully beside the chessboard.": "",
+  "At the memorial she stops calling every loss divine will. She asks how to protect the living and accepts harder battlefield training.": "",
+  "At the moonlit rite she places your banner within her seal circle. She is no longer merely observing the company's beliefs; she officiates them.": "",
+  "At the next normal turn after reaching half health, stop bidding and gain +15% weapon damage and -10 Melee Defense for this battle. No health or armor is restored.": "",
+  "At the outpost debrief Maia admits fearing another lost position. You ask her to put that fear into the defense plan instead of hiding it in laughter.": "",
+  "At the return ward, Yixuan rings the cleansed bell and draws the nightmare taint from the sword heart with talisman ink. Ye Shunguang steadies the casket, waiting for the signal before sending power into its broken pattern.": "",
+  "At the riverside inn, choose aliases and inspect the company’s alternative exit. Aliases only change later forms of address.": "",
+  "At the start of battle, Cipher marks the living enemy with the highest current hitpoints as her Old Patron.": "",
+  "At the start of each normal turn, choose a living Tide-Oath Guard within 2 tiles as anchor. While the anchor remains within 2 tiles, gain 20 melee and ranged defense. Killing or drawing away the anchor removes the bonus; replacement waits for the Regent’s next normal turn. No reinforcements or invulnerability.": "",
+  "At the start of the commanded action, the target refills AP, reduces Fatigue by 15, and deals +15% damage for that action.": "",
+  "At the underground workshop, help Rutt, recover the original pages and plan a route an injured witness can use.": "",
+  "At the white steps she kneels over her hammer, accepting you as her leader and belief. The city she protects will travel with your banner.": "",
+  "At turn end, takes 5 fixed hitpoint damage that ignores armor.": "",
+  "At turn start, remove one Net, Web, or Root effect. If one is removed, recover 2 Action Points.": "",
+  "At your turn start, recover 6 + 4% maximum health, once per global round. Field benefits end immediately when you leave the active paddies.": "",
+  "Attaches a crow for four turns; each turn it strikes the nearest enemy within 6 for 50% Spirit Power. Two uses per battle.": "",
+  "Attaches for four turns; the first spirit hit each turn follows up on the same target within 4 for 60% Spirit Power. Two uses per battle.": "",
+  "Attack adjacent enemies and stun on hit for1 turn. Stun immunity does not prevent damage; immune targets do not receive success feedback.": "",
+  "Attack adjacent enemies in2 packets. Listed damage is the total per target. Costs5 AP after second awakening.": "",
+  "Attack blessing ready": "",
+  "Attack blessing spent; recovery remains": "",
+  "Attack income this round:": "",
+  "Attack, Defense, and Speed Vulnerability share one successful rewrite each Silver Wolf turn. Persistent vulnerabilities are removed when she rewrites again, leaves combat, or combat ends.": "",
+  "Attacks against Seam Stitch targets deal 20 more additional hitpoint damage.": "",
+  "Attacks against this target gain 25 percentage points of armor penetration.": "",
+  "Attacks all enemies within 2 tiles at +25 chance to hit and ignores shield defense.": "",
+  "Attacks every visible enemy within 6 tiles for 80% weapon damage and 125% armor damage.": "",
+  "Attacks with the signature orbal bow gain +10 accuracy, require no arrows and can be fired while engaged. Other range, terrain, defense and accuracy modifiers still apply.": "",
+  "Attempts a stun at each of the next two normal turn starts, never immediately on application. Ends after one successful stun; Erosion remains independent. All Abigails share a limit of one successful Terror stun per target per battle. The chance below uses current target Resolve; native status resistance may further resist it.": "",
+  "Auction Backstage": "",
+  "Audience Gifts remaining:": "",
+  "Aun Stance": "",
+  "Aun by Lantern Light": "",
+  "Aun form: melee weapon attacks deal 50% more damage on even global rounds, with an additional 20% armor-damage multiplier. Odd rounds offer a safer opening.": "",
+  "Auric Ink Shock": "",
+  "Automatic-hit weapon damage needs gear and healing.": "",
+  "Automatically deals 80 fixed armor damage to each affected enemy.": "",
+  "Automatically hits all other enemies within 1 tile for 80–110 damage, 100% armor damage, and 25% armor penetration. Allies are never hit.": "",
+  "Automatically hits one enemy’s body for 120 + 0.5 × current Resolve. Armor damage 150%, armor penetration 60%. Costs 4 AP and 18 Fatigue; range 1–8.": "",
+  "Automatically hits the primary target for 150–190 damage, 125% armor damage, and 40% armor penetration.": "",
+  "Available after %d more normal turn starts.": "",
+  "Available as your starting commander. Later chapters will not recruit her again.": "",
+  "Available clone spaces:": "",
+  "Available for exchange.": "",
+  "Available in": "",
+  "Available in battle only.": "",
+  "Available in combat; start with 1 Inspiration and no initial tactical cooldowns.": "",
+  "Available nullifications:": "",
+  "Available only during Aemeath's combat actions.": "",
+  "Available quartz": "",
+  "Available stage:": "",
+  "Available while wearing Flowing Cloud Nen Gloves. Restore2 Nen and remove12 fatigue, respecting the Nen cap. Re-equipping does not reset its cooldown.": "",
+  "Awaken the AI-controlled Trailblazer on an adjacent empty tile. The summoner can deploy only once per battle, even if the mech is destroyed.": "",
+  "Awakened ancient dead guard the final oath altar of the former court.": "",
+  "Awakened the Trailblazer Summoner.": "",
+  "Awakening Transformation": "",
+  "Awakening duration: %d normal turn(s) remaining.": "",
+  "Azure Gate Guardian Uniform": "",
+  "Azure Guardian Circlet": "",
+  "Azure Harmonics": "",
+  "BATTLE APPEARANCE": "",
+  "Back at camp, Yixuan changes out of the scorched coat into the dark outfit she brought with her. Beside the fire, Ye Shunguang cleans Qingming and carefully wraps the repaired casket.": "",
+  "Back at the old tree, the driver recognizes his companions and tries to stand. Yixuan settles him down. Ye Shunguang crouches beside him and counts off the news: everyone found, the cargo list recovered, even the missing packhorse brought back.": "",
+  "Back to Ryza": "",
+  "Back to Valkyries Hall": "",
+  "Back to chapters": "",
+  "Back to character": "",
+  "Back to stories": "",
+  "Back! I have no room to swing!": "",
+  "Backstage Sleight": "",
+  "Bad luck for you. Not much better for me. This time I am the one guarding the gate.": "",
+  "Baden-Baden Lily": "",
+  "Balance Blade: Condemnation": "",
+  "Balance Blade: Condemnation has already been used this turn.": "",
+  "Balance Blade: Final Judgment": "",
+  "Balance Blade: Final Judgment has already been used this battle.": "",
+  "Bandit Heater Shield": "",
+  "Bandit Kite Shield": "",
+  "Bandits hold a relic needed for the pact. Win this camp battle to complete the first awakening, with no other special requirements. The objective remains highlighted.": "",
+  "Bandits threaten the collection point. Defeat all enemies to earn this batch. Shu may remain in reserve; surviving enemies persist after retreat.": "",
+  "Banner Cleanse": "",
+  "Banner Command": "",
+  "Banner Thrust": "",
+  "Banner bearer": "",
+  "Banner command gives an established carry extra turns.": "",
+  "Banner support; replace the supplied one-hand spear and shield.": "",
+  "Barbarians hang broken standards above an ancient altar while war drums drain the last strength from their prisoners.": "",
+  "Bardiche Arts": "",
+  "Barrier remaining:": "",
+  "Basalt Mane Mauler": "",
+  "Base bonuses of the physically socketed quartz.": "",
+  "Base damage:": "",
+  "Base heal + target maximum health percentage:": "",
+  "Base stats before inherited training; multi-head damage is scaled per hit as described.": "",
+  "Base total per target: %d–%d; %d packets; Nen cost: %d": "",
+  "Basic Orbal Staff": "",
+  "Battle Return": "",
+  "Battle Standard, Polearm, Two-Handed, Legendary": "",
+  "Battle Valkyries": "",
+  "Battle Valkyries Test Company": "",
+  "Battle Whip": "",
+  "Battle allocation: 12 standard rounds loaded, 36 standard and 24 AP in reserve. Equipment swaps, waiting and skill reconstruction never refill it. Switching either ammunition type requires a paid reload.": "",
+  "Battle continuation has been spent this battle.": "",
+  "Battle continuation: direct attack damage received is reduced by 50%.": "",
+  "Battle entered; this difficulty and reward are locked:": "",
+  "Beam Zanber": "",
+  "Bear strike: 100–120 ordinary physical damage, 130% armor damage, 15% penetration and owner melee attack minus 10; excludes equipment and damage perks. A hit grants +15 accuracy to the sword strike. Stop if the bear kills the target.": "",
+  "Beastbone Warrior [T2.5]": "",
+  "Beautiful work. But if a painting refuses to let its visitors leave, we should have a word with its painter.": "",
+  "Because I can revise my judgment too. You would do well to remember that.": "",
+  "Before Root Extermination unlocks, a kill refunds 3 Action Points and removes 10 Fatigue.": "",
+  "Before We Depart": "",
+  "Before battle, difficulty may be changed. The reward is recalculated and locked when combat is first entered.": "",
+  "Before dawn, Jeanne cleans the mud from her banner. Enterprise lays an old cloth bundle before you. Inside rests a faintly glowing crystal.": "",
+  "Before dawn, the wagon axles are greased. The Black City is only a spot of ink on the map. Bringing it to heel will take more than a single charge.": "",
+  "Before leaving with Rutt, Mia gives Silver Wolf a repaired finger guard. She asks only that the books they bind from now on be honest.": "",
+  "Before the Holy Iris Gate": "",
+  "Before the Rain Stops": "",
+  "Before the company she raises the banner and embraces your ideals as her faith. What once represented a family now carries her wholehearted devotion.": "",
+  "Before the restart": "",
+  "Begin Promotion": "",
+  "Begin each battle with 1 Spirit Power. Maximum 4; it does not decay. At 4, Spirit Sign: Fantasy Seal becomes available.": "",
+  "Begin each battle with 2 Serpent's Subtlety, up to 6. Active melee weapon attacks that hit grant 1 point, at most twice per round.": "",
+  "Begin on This Beat": "",
+  "Begin with Crest Arts, Breunor and Galahad. Complete bond challenges to unlock advancing strikes, a parry, heavy slashes, enhancements and the final art. A usable Murakumo is required.": "",
+  "Behind the curtain are two empty name frames. A service-contract registration number is engraved on the base.": "",
+  "Being able to sit down for supper after victory is worth protecting too.": "",
+  "Being here to listen is enough. You need not respond as anyone expects.": "",
+  "Bell preparation site": "",
+  "Bell recovered from the shrine": "",
+  "Bellatrix Clasps": "",
+  "Bellatrix Spear": "",
+  "Bellatrix Weave": "",
+  "Bellspring Auditorium": "",
+  "Below Tier": "",
+  "Beneath an old oak, Luu Luu describes the future she wants to protect. Your ideals can give a home to the strength she once could not govern.": "",
+  "Beneath the blue-gold banner she places a hand over her heart. Your ideals become the rule of her sword and the foundation of her faith.": "",
+  "Beneath the eclipse diadem, her gaze is colder than the night over her court.": "",
+  "Beside an open cage, Ryza waits for a new companion to take its first step.": "",
+  "Beside the fire, one companion cleans a weapon; another sets aside half a loaf for tomorrow. You enter the earnings in your ledger. The name beneath the banner begins to carry weight in this land.": "",
+  "Better change it now than when you cannot breathe. If you miss the entry, look at me. We stop together.": "",
+  "Between the charred ferry posts, lantern light revealed a street that should not exist. A sweet seller repeated the same greeting, again and again.": "",
+  "Beyond Prayer": "",
+  "Beyond Warp": "",
+  "Beyond the Closed Loop": "",
+  "Beyond the Gate": "",
+  "Beyond the Loop": "",
+  "Beyond the Pass": "",
+  "Beyond the Spearpoint": "",
+  "Beyond the Stone Gate": "",
+  "Beyond the paper lies a tomorrow they can share.": "",
+  "Beyond the ridge, Fortress Four's flagpoles come into view. Old mercenary banners hang from the walls, bleached almost beyond recognition.": "",
+  "Big Sis Louise": "",
+  "Binding Assists": "",
+  "Binding your fate…": "",
+  "Black And Gold Armor": "",
+  "Black Beast Techniques": "",
+  "Black Beast starter equipment failed:": "",
+  "Black Bridge Culvert": "",
+  "Black City Crossbowman": "",
+  "Black City Guard": "",
+  "Black Coffin Sentinel [T5]": "",
+  "Black Contract Camp": "",
+  "Black Flag Camp": "",
+  "Black Flash": "",
+  "Black Knight Sandor": "",
+  "Black Leather Armor": "",
+  "Black Mist": "",
+  "Black Moon Court": "",
+  "Black satin, crimson panels and white frills befit the head of House Alucard. A legendary item. Rachel gains 10 maximum Hitpoints while wearing it.": "",
+  "Blackcloth Brigand [T2.5]": "",
+  "Blackcrown Lindwurm [T5]": "",
+  "Blackfang Overlord [T5]": "",
+  "Blackgold Banquet Hall": "",
+  "Blackgold Cargo Yard": "",
+  "Blackmoon Slash": "",
+  "Blacksteel Knight [T5]": "",
+  "Blade hits burn for 20 HP at each of the next two normal turn ends. Blade damage +25% against burning foes. Start with 4 Power, cap 6. Paid non-finisher blade hit: +1 twice per round; a burning foe dying grants +1 once per round.": "",
+  "Blade of the Howling Squall": "",
+  "Bladed Pike": "",
+  "Blades Beneath the Moon": "",
+  "Blades await free stash slots; refresh the chapter to continue delivery.": "",
+  "Blank invitations, exactly two places. Too convenient. I dislike it.": "",
+  "Blazing Wing": "",
+  "Blazing Wing Orbal Bow": "",
+  "Blessing of Faith": "",
+  "Blighted Lily": "",
+  "Blink has already been used this turn, or the actor is rooted.": "",
+  "Blink into range and deliver high-penetration, head-focused single-target attacks. Bank up to 18 AP, then release it in full to exceed the character's normal Action Point limit.": "",
+  "Blink to a visible unoccupied standable tile within 5 tiles, ignoring intervening units and zones of control. Once per normal turn; waiting and extra actions do not refresh it. Gain Afterimage: the next manually initiated dagger attack this turn gains +20 accuracy and 30% damage for the whole action. Consumed on initiation, including misses.": "",
+  "Blockade Billman": "",
+  "Blockade Checkpoint": "",
+  "Blockade Shield Guard": "",
+  "Blocked by an active contract": "",
+  "Blood Banner Warlord": "",
+  "Blood Fang Stronghold": "",
+  "Blood Oath Executioner [T5]": "",
+  "Blood Slash": "",
+  "Bloodfang Triwolf": "",
+  "Bloodhunter Circulation": "",
+  "Bloodmoon Alpha": "",
+  "Blue Studded Mail Armor": "",
+  "Body hits only. Ignores shields, distance penalties and cover, with no projectile diversion; preserves base defense, elevation and hit-chance limits. Targets must be visible, within range and in line of sight. Does not borrow weapon damage, penetration or on-hit effects. Generic damage modifiers apply once.": "",
+  "Boil the water first, and store medicine separately from food. Keep away from these flowers for now.": "",
+  "Boilflow II": "",
+  "Bond Item": "",
+  "Bond Memory Shard": "",
+  "Bond has reached its final stage.": "",
+  "Bond has reached its final stage. The oath will not fade.": "",
+  "Bond is at the highest stage.": "",
+  "Bond is complete. Beneath this banner, no one must walk alone again.": "",
+  "Bond story": "",
+  "Bond upgrade: the first successful Divine Judgment hit in each normal turn refunds 1 Revelation.": "",
+  "Bond upgrade: the first time each aura ally begins a normal turn below Steady morale in a battle, their morale rises by one level.": "",
+  "Bond: +20% damage, morale guards left": "",
+  "Bone Constitution": "",
+  "Bone Mastiff": "",
+  "Bone guard: takes 10% less HP damage; movement costs +1 AP.": "",
+  "Boneface Nachzehrer [T2.5]": "",
+  "Bonemane Hyena [T4]": "",
+  "Bonewhite Matriarch [T5]": "",
+  "Borrowed Shadow": "",
+  "Borrowed light cannot cast a living shadow. Abby, stay near our lantern.": "",
+  "Bors is already ready or Percival is active.": "",
+  "Bors: the next attack or parry gains +50% to its crest damage coefficient. This charge is saved while Percival is active.": "",
+  "Boss Arrival": "",
+  "Boss cores": "",
+  "Both Sonic Rotation uses have been spent this battle.": "",
+  "Both anchor positions are calibrated. The frames can be built once tools are submitted.": "",
+  "Both attacks use Melee Skill and gain +20 chance to hit without distance penalties.": "",
+  "Both companions must defeat the Last Oath Regent and his finite garrison and survive to stop the core. A fallen anchor can only be replaced on the Regent’s next normal turn.": "",
+  "Both companions must fight and survive at the nursery; recover a crystal for purification.": "",
+  "Both companions must fight and survive in the cemetery; recover the nameplates and grounds map.": "",
+  "Both companions must fight and survive in the muster courtyard to recover withdrawal records and plans of the oath core.": "",
+  "Both companions must fight and survive in the signal corridor to sever the outward command circuit. There is no split party or tide timer.": "",
+  "Both companions must fight and survive the Carrion Bloom Mother; bury the remains and sow new seeds.": "",
+  "Both dashes have been used this round.": "",
+  "Both finishers: AP 6→5. Dahlia: fatigue 28→24, damage 90→120. Baden-Baden Lily: fatigue 30→25, body strike 80→100, source strike 60→80. Lightning armor damage 100%→150%.": "",
+  "Both seals have been cast this battle.": "",
+  "Both sides are secured. Come over on three.": "",
+  "Boundary Train": "",
+  "Boundary of Life and Death": "",
+  "Bountiful Harvest": "",
+  "Bounty Elite": "",
+  "Bounty Hunters": "",
+  "Bounty accepted. Destroy the marked camp within seven days to claim your reward.": "",
+  "Bounty elites: a no-DLC substitute; they do not use or drop Named champion equipment.": "",
+  "Bounty fulfilled": "",
+  "Bowstring Memory": "",
+  "Brace your shield beside the wagon. I'll push. If you can still draw a string, save your last shots.": "",
+  "Bramble Hound": "",
+  "Bread (whole item)": "",
+  "Break Vines": "",
+  "Break the Black Bridge guard. Chloe uses sword, shield, and rotation. Break her shield or flank; don’t spend every attack against her shieldwall.": "",
+  "Break the ancient shield and polearm formation to reopen the escape route. Rachel must take part and survive.": "",
+  "Break the blockade. All four companions must fight and survive.": "",
+  "Break the four effigies and defeat their Wishforged Guards. All four must fight and survive.": "",
+  "Break the outer clocks to weaken the curtain. Watch the floor marks before the toll, and do not stand where it assigns you.": "",
+  "Break the palace guards and crossbows and defeat Prim. Her spear fights behind the guard shield line; concentrate on one flank to open the formation.": "",
+  "Break the service-contract trap": "",
+  "Break the stone gate formation with both companions alive": "",
+  "Break through Hermann and his pursuers. Suppress the crossbowmen or kill the commander to end Focus Fire. Both protagonists must fight and survive.": "",
+  "Breaking the Soul Array": "",
+  "Breath plus great cut costs only 5 AP, leaving a 4 AP basic attack. The first damaging paid enemy attack each round deals 40% less damage. Hasso separately enables counters and protects adjacent allies.": "",
+  "Breeze by the Window": "",
+  "Briar Hexe [T2.5]": "",
+  "Bridge drills require her to surrender control of timing. Your coordination sharpens the seals and relieves her of carrying everything alone.": "",
+  "Brigand Champions' Proving Ground": "",
+  "Brigand Thug": "",
+  "Brigands fight over glimmering shards fallen from a fracture in memory. The objective remains highlighted until the company destroys it.": "",
+  "Brigands have piled Glamoth relics and engraved tags inside this palisade. The objective remains permanently highlighted until Liuying reclaims those names.": "",
+  "Brigands keep a long case engraved with constellation rails among their spoils.": "",
+  "Brigands occupy a burned chapel, hiding refugees and stolen keepsakes behind its ashes.": "",
+  "Brightsky II": "",
+  "Bring five seals to the dais. If your stash is full, earned blades remain available for later delivery.": "",
+  "Bring one nachzehrer teeth item and one spider silk. Ground teeth will anchor the talismans, and silk will link them. If supplies are short, check the driver's crate rather than keeping the wounded waiting.": "",
+  "Bring the bell and sword heart to the return ward. The bell will reveal the remaining taint, and the ward will help remove it. You will take up the sword while I hold the formation.": "",
+  "Bring tools. We take the bell platform first, then the oath chest.": "",
+  "Broadcast source:": "",
+  "Broken Bell Courtyard": "",
+  "Broken Crest Guard [T2.5]": "",
+  "Broken stairs forced a change of route in the signal corridor. Hysilens raised the agreed signal and turned west without going back for permission.": "",
+  "Broken-Loop Orc Camp": "",
+  "Bronze Armor": "",
+  "Bronze Guard [T2.5]": "",
+  "Brother Fusion": "",
+  "Brother inheritance": "",
+  "Brothers cannot be inscribed while combat is active.": "",
+  "Brown Coat Of Plates Armor": "",
+  "Browse purified spirits and arrange the six combat slots.": "",
+  "Brush IDs must contain Pack ID": "",
+  "Brush, Landscape, Sanctuary and Dragon": "",
+  "Buckler Shield": "",
+  "Buff a carry or turn a regular enemy against its allies.": "",
+  "Build Heat with slashes and blade waves, then use Galahad or Artorius for powerful attacks and stronger crests. Bors enhances the next art; Percival provides sustained enhancement. Artorius crests extend an extra ring, making them effective against clustered foes. Crests burst on your next regular turn, so anticipate enemy positions.": "",
+  "Build Moonlight for kill-based AP recovery.": "",
+  "Build Qingming Sword Stance through hits and evasion; in Enlightened State it becomes flowing-light economy and a block.": "",
+  "Build a repeatable summoned front line within limited command capacity; three awakenings open the full roster.": "",
+  "Build up 25% less Fatigue.": "",
+  "Bulk Orbment Gems": "",
+  "Bull King Charge": "",
+  "Burn the Borrowed Oaths": "",
+  "Burned away by Ignite the Sea": "",
+  "Burning Scales": "",
+  "But everyone is in it, and there is a road beyond. This is my favorite.": "",
+  "But you will see my signal. Caesar, leave that stretch to me.": "",
+  "Butterflies close around Hu Tao to turn aside the next blow. Reduce the next enemy attack’s health and armor damage by 90%, then fade; expires at the start of her next turn. Blocks one hit per round, including only one hit of a repeated attack. Does not stop bleeding, poison, ground damage or disabling effects.": "",
+  "Butterfly Guard": "",
+  "Butterfly Homecoming": "",
+  "Butterfly flames coil around her, setting her spear alight. Her spear attacks deal fire damage while the strength bought with her vitality endures.": "",
+  "By Her Own Will": "",
+  "By the campfire, the little octopus refused to leave the soup pot. Dawn lit the blank space on the paper. Nobody needed to be painted exactly the same ever again.": "",
+  "By the fire, they set aside their dusty cloaks. No ritual bound them here, yet four hands rested on the same map.": "",
+  "By the moonlit window, Hokusai leaves a blank corner for tomorrow.": "",
+  "C.C. Original Attire": "",
+  "COMPANION SYNTHESIS": "",
+  "CURRENT BOND": "",
+  "CURRENT SKIN": "",
+  "Caesar, spears block the main causeway. The abandoned watercourse will take us to the cells first.": "",
+  "Caesar, take the western stairs. The outer circuit is cut. I will meet you at the next landing.": "",
+  "Caesar, the signals at White Tide Fortress have never stopped. Someone is asking the sea for help, while someone else calls every departing ship a deserter.": "",
+  "Caesar, the wind is rising again.": "",
+  "Calamity Projection": "",
+  "Calamity Projection and offensive orbment arts add one mark on hit, up to 3, lasting 3 natural rounds. Innate scythe hits consume this Renne's marks for +15% damage per stack (+25% for Annihilation Angel). Each action applies or detonates marks once per target; misses preserve marks.": "",
+  "Calamity Waltz": "",
+  "Calculation: False Premise": "",
+  "Calendar advanced but no valid spawn tile or faction was found. Move and retry.": "",
+  "Calibrate the twin lightning anchors": "",
+  "Call down orbital fire on an enemy and every enemy adjacent to it.": "",
+  "Call forth a spirit to sweep away nearby foes and turn their vitality into a light for the journey home. Attack visible, unobstructed enemies within two tiles. Usable again after two of her turns.": "",
+  "Call forth the scales' sacred chains to bind the guilty and record the judgment owed at the other end.": "",
+  "Call her by the name Liuying.": "",
+  "Call her name clearly once more.": "",
+  "Call her name.": "",
+  "Call my name": "",
+  "Calm Reload": "",
+  "Camelot: 6 AP, 40 Fatigue, 6 mana, once per round. Range 2–7, radius 2 around an enemy, separate rolls at +40 hit chance. Center and inner ring: 160 + 60% Resolve damage; outer ring 70%; 200% armor damage, 40% penetration, no friendly fire. Hits inflict Endless Winter and 15 fixed HP curse damage over each of 2 normal turns.": "",
+  "Camp challenge active": "",
+  "Camp challenge pending": "",
+  "Campfire Travelwear": "",
+  "Can be used 2 times per battle and costs no AP or Fatigue.": "",
+  "Can be used 3 times per battle. Costs no AP or Fatigue.": "",
+  "Can be used once per battle and costs no AP or Fatigue.": "",
+  "Can be used once per battle and costs no AP or Fatigue; if the selected enemy survives the strikes and is not immune to stun, it is stunned for 1 turn. Each successful strike can apply Weakness Implant.": "",
+  "Can be used once per battle. Costs no AP or Fatigue.": "",
+  "Can target Xilian herself after the final bond challenge.": "",
+  "Can target any living enemy on the battlefield, with no range limit.": "",
+  "Can wait": "",
+  "Cancel expedition": "",
+  "Cancel the next hostile direct-damage attack action that would hit Enterprise, including subsequent hits of that action and hit-dependent effects. Natural misses do not consume protection. Does not block damage over time or independent control. Expires at Enterprise’s next normal turn.": "",
+  "Cancel without spending resources. Right-click or Esc to close.": "",
+  "Cannot act for one normal turn.": "",
+  "Cannot act in the current state.": "",
+  "Cannot act now, or no active battle state exists.": "",
+  "Cannot act now, or not in combat.": "",
+  "Cannot act now.": "",
+  "Cannot act or combat has not started.": "",
+  "Cannot act right now.": "",
+  "Cannot be targeted by Royal Edict: Next Move again until the round ends.": "",
+  "Cannot be used while in an enemy Zone of Control.": "",
+  "Cannot be used while rooted.": "",
+  "Cannot bind clone skill": "",
+  "Cannot cast Photon Lancer while engaged.": "",
+  "Cannot cast now.": "",
+  "Cannot command: Enterprise must be alive, able to act, not fleeing or busy, and outside enemy zones of control.": "",
+  "Cannot control the last enemy.": "",
+  "Cannot dash while rooted.": "",
+  "Cannot insert output": "",
+  "Cannot move, but can attack and use skills. Expires at the end of this actor’s next normal action.": "",
+  "Cannot move, initiative -15%. Spend 4 AP to break free; no defense penalty.": "",
+  "Cannot remove input": "",
+  "Cannot use Sonic Move while rooted.": "",
+  "Cannot use active movement skills such as Rotation, Footwork, Charge or Teleport.": "",
+  "Cannot use weapon attacks, Divine Judgment, or any other attack skill.": "",
+  "Captain, bring shield bearers to the storehouse. We are collecting plans, not testing sounds on the townspeople.": "",
+  "Captain, let us take a real lantern inside. Then we will know the way home.": "",
+  "Captain, may I have your hand? Thank you for taking the time to care for the wounded, and for looking after Xiaoguang.": "",
+  "Captain, please arrange the supplies and keep watch on the road. If you hear someone calling from the mist, stay with the company.": "",
+  "Captain, this is the academy I protect. Today I stand as an examiner. Keep my company position in reserve, and show me what our travels have taught your blades.": "",
+  "Captain, welcome to my western court. Friendship earns no favors in this trial. Keep my company position in reserve while I lead the academy side.": "",
+  "Captain, where are we going tomorrow? I will take good care of the lantern.": "",
+  "Capture the dusk depot": "",
+  "Capture the dusk supply depot. Shieldmen cover the wagons and crossbowmen fire from behind them. Flank the shields and suppress the shooters.": "",
+  "Caravan ruins occupied by bandits. Defeat the camp to complete the first Chaser trial.": "",
+  "Care complete. Companion state updated.": "",
+  "Cargo Bridge": "",
+  "Carnival of Me has already been broadcast this battle.": "",
+  "Carnival of Me, Keep the Camera Rolling": "",
+  "Carrier Strafing Run": "",
+  "Carries a company member through the last experience needed for the current level and resolves one normal level-up.": "",
+  "Carrion Bloom Mother": "",
+  "Carrion Feast Tyrant [T5]": "",
+  "Carrion Throat Howler": "",
+  "Carry this strength forward.": "",
+  "Cart Wreck": "",
+  "Cartethyia Skin": "",
+  "Cartethyia is Rinascita's Blessed Maiden, a Resonator tied to the Sentinel Imperator, with another self connected to Fleurdelys. Gentle and sacred without being fragile, she answers heavier fate with the bearing of a gathering storm.": "",
+  "Cartethyia's blessed storm grants Hitpoints +20, Melee Skill +10, Ranged Skill +10, Initiative +20, and Resolve +10.": "",
+  "Casket Swordlight": "",
+  "Casket accuracy increases to +10": "",
+  "Casket damage increases to 80–100": "",
+  "Casket damage increases to 90–110": "",
+  "Caster normal turns remaining:": "",
+  "Castle Town Maiden": "",
+  "Castorice Skin": "",
+  "Castorice and Hyacine escort an old gardener to Whiteflower Waystation, learning to care, to say goodbye, and to return together.": "",
+  "Castorice and Hyacine remove the remaining blight. The stable crystal can be used for Liuchun without taking another life.": "",
+  "Castorice drains one enemy within 6 tiles, dealing current weapon damage, 150% armor damage, and fixed hitpoint damage while gathering Newbud.": "",
+  "Castorice spends full Newbud to call the dead dragon onto one enemy and nearby foes while healing allies around her. Castorice cannot heal herself.": "",
+  "Castorice tests the new scythe; petal-like light spills along its edge. Hyacine withdraws her hand and insists she finish the warm tea first.": "",
+  "Castorice walks at the edge of life and death, sending pale butterflies and a shadowed dragon to gather the final bloom from the battlefield.": "",
+  "Castorice's life-and-death bloom. Cocoon Drain feeds Newbud, and full Newbud unlocks Netherwing Descent.": "",
+  "Castorice's life-and-death mechanic is carried by her unique passive, Newbud: that passive grants Hitpoints +48 and collects Newbud through Cocoon Drain. At full Newbud, she can call Netherwing Descent.": "",
+  "Cave Survivor": "",
+  "Cease fighting. All of you, lay down your weapons.": "",
+  "Celebrate this awakening.": "",
+  "Celestial Judgment": "",
+  "Celestine is captured while evacuating a sanctuary. Expecting destruction from mercenaries, she is instead assigned to heal both sides and record every spell. She obeys quietly while reserving judgment.": "",
+  "Cemetery Courtyard": "",
+  "Centered Breath": "",
+  "Centered on Jeanne, affects Jeanne and all roster allies within": "",
+  "Cerydra Skin": "",
+  "Cerydra carries the law of a fallen court into battle, turning one chosen ally from decorated soldier into titled blade.": "",
+  "Cerydra cleared the western stairs with the relief party. Their blades met the same line at the landing as the last command lamp on the wall went dark.": "",
+  "Cerydra commands through banners, military merit, and royal edicts. Her chosen piece can be promoted, cleansed, and ordered to act again.": "",
+  "Cerydra has already used this command this round.": "",
+  "Cerydra has raised this ally to noble command, purging hostile states and authorizing decisive force.": "",
+  "Cerydra marks one allied character within 6 tiles with Military Merit, clearing her previous Merit or Peerage target and gaining 1 Edict.": "",
+  "Cerydra projects a command aura and gathers Edicts through the ally marked with Military Merit. At 4 Edicts, that ally is promoted to Peerage.": "",
+  "Cerydra spends 4 Edicts to command her current Peerage target into a Royal Command activation followed immediately by a normal turn, then downgrades them back to Military Merit.": "",
+  "Cerydra studied her, then left the mark where Hysilens had placed it. Beyond the curtains, the tide sounded closer than it had by day.": "",
+  "Cerydra's banner steadies this ally and sharpens their place in the battle line.": "",
+  "Cerydra's order has pulled this ally into an immediate commanded action.": "",
+  "Chain Enflamement into weapon-based area attacks.": "",
+  "Challenge active": "",
+  "Challenge camp revealed": "",
+  "Challenge cleared; reward pending": "",
+  "Challenge complete, but some rewards are still pending. Make room in the stash and talk again. Techniques and perk points already awarded will not be duplicated.": "",
+  "Challenge complete; entitlement pending": "",
+  "Challenge completion is saved. Stage entitlements will be retried at a safe opportunity.": "",
+  "Challenge lindwurms for bones and scales used in the highest-tier alchemy.": "",
+  "Challenge progress is saved. Reward delivery is pending and will retry during a later event check.": "",
+  "Challenge revealed": "",
+  "Challenge the valley's unholds for advancement and augmentation ingredients.": "",
+  "Champion Bonus": "",
+  "Champion policy:": "",
+  "Change Equipment": "",
+  "Changing form: consecutive attacks on one target build up to two reads, each adding 15% regular and armor damage to later attacks. Misses count. Switching the defender breaks the sequence.": "",
+  "Changli Skin": "",
+  "Changli gathers controlled flame through successful melee weapon attacks.": "",
+  "Changli is counselor and mentor to Jinzhou's Magistrate, wearing a relaxed smile over a mind built for strategy. She knows the cost of fire and of reading people's hearts, and is willing to make even herself a piece on the board for Jinzhou and Jinhsi.": "",
+  "Changli's clear-sighted command grants Melee Skill +15, Melee Defense +10, Resolve +15, and Initiative +15.": "",
+  "Chapter attire earned by completing An Encore for the Silent City. Cosmetic only.": "",
+  "Chapter complete": "",
+  "Chapter controller needs a two-handed spear or polearm.": "",
+  "Chapter evidence": "",
+  "Chapter healer with armor repair and automatic magic.": "",
+  "Chapter material script returned a different item:": "",
+  "Chapter progress": "",
+  "Chapter progress has changed. Refresh and try again.": "",
+  "Chapter recruit with automatic-hit penetrating magic.": "",
+  "Chapter recruit; innate abilities do not require an orbment or a specific weapon.": "",
+  "Chapter recruitment": "",
+  "Chapter skin items await delivery. Free stash space and refresh to collect them.": "",
+  "Chapter supplies added: %d items, %d medicine and %d tools. Only deficits were replenished, subject to storage limits; use again after consumption. Chapter evidence and investigation progress are unchanged.": "",
+  "Chapter sword-and-shield recruit with offense and defense.": "",
+  "Chapter swordswoman; starts with a shortsword and no offhand item.": "",
+  "Chapter tank protects nearby allies with supplied gear.": "",
+  "Chapter two-handed axe fighter converts fatigue into damage.": "",
+  "Character Trait": "",
+  "Character Traits": "",
+  "Character trait": "",
+  "Charge mana and weaken foes with lances, restore AP and strengthen allies with the lake's grace, then break enemy formations with an area Noble Phantasm. Spells require no weapon.": "",
+  "Charged Gawain": "",
+  "Charges to an adjacent tile, then deals 100% current melee weapon damage with +10% chance to hit.": "",
+  "Charging! Leave the marked original tile and its adjacent tiles, or interrupt with stun or daze.": "",
+  "Charging; distinct attackers:": "",
+  "Chaser Clasps": "",
+  "Chaser Fire": "",
+  "Chaser Press": "",
+  "Chaser Reserve": "",
+  "Chaser mode has already been changed this normal turn.": "",
+  "Chasers and Firing Mode": "",
+  "Cheap ink attacks amplify later hits.": "",
+  "Check Qingming and the return ward": "",
+  "Check evacuation routes and reserve lamps": "",
+  "Check positions and the route out": "",
+  "Check the evacuation list and final plan; supply 5 medicine for the refuge.": "",
+  "Check the recovered retreat order, survey the quarry road and submit 15 tools to reinforce the evacuation route.": "",
+  "Check the retreat order and quarry road": "",
+  "Check the twelve registered guests": "",
+  "Chief Guardian": "",
+  "Children ask about Liyue. Hu Tao describes the harbor, plum blossoms and the wind at Wangsheng, then falls quiet. You retie her loose hat ribbon without promising a road you cannot find. She begins asking where each companion hopes to return.": "",
+  "Chilling Slow": "",
+  "Chisaki Skin": "",
+  "Chisaki commits to a decisive adjacent melee strike that cuts deep and vents her fatigue on a kill.": "",
+  "Chisaki's black-shore edge grants Melee Skill +15, Initiative +20, Fatigue +10, and Resolve +10.": "",
+  "Chisaki, born Kuchiba Chisaki, is a composed Ashihara student of the Stellareum Academy who was once rescued by the Rover from Honami City. Her ties to the Black Shores and the late flower-bearer Sumika leave quiet memories of loss and responsibility beneath her calm.": "",
+  "Chloe and Olga are waiting to join the company. Free enough roster slots, then click Refresh.": "",
+  "Chloe and Olga join the company upon chapter completion.": "",
+  "Chloe falls at the Black Bridge. The captain takes the winch and halts pursuit of her retreating guard.": "",
+  "Chloe joins your planning table but speaks only of routes and casualties. One night she realizes her first marks identify dangers to you.": "",
+  "Chloe keeps her former insignia beneath the new banner. Loyalty now means the promises she sees you fulfill each day.": "",
+  "Chloe returns the empty waterskin. She no longer asks whether you will hunt down the wounded. She asks when the palace doors will open.": "",
+  "Chloe stayed behind to cover a retreat. Captured after her guard was defeated, she lays her sword on your desk but refuses a new allegiance. At every drill, her shield still faces the old city.": "",
+  "Chloe, Captain of the Black Bridge": "",
+  "Chloe? We’re here for the queen’s surrender. You still have time to withdraw.": "",
+  "Chloe’s sword skids over the stone and stops at your boots. She falls to her knees, still reaching for it, but can no longer raise her shield.": "",
+  "Choice progress": "",
+  "Choice progress is full. Select a Valkyrie on her detail page first.": "",
+  "Choose 4, 6, 8 or 10 days. The next countdown begins after the current pursuit ends. Hosts do not stack.": "",
+  "Choose Equipment": "",
+  "Choose Research Equipment": "",
+  "Choose a brother to consume": "",
+  "Choose a center within 2; two strikes deal 110% Spirit Power total around it. Three uses per battle.": "",
+  "Choose a direction. Deal %s damage in a 6-tile-long, 3-tile-wide barrage, then recover 2 Wind. No rods required.": "",
+  "Choose a pair of aliases": "",
+  "Choose a test action.": "",
+  "Choose again": "",
+  "Choose an ally to grant damage immunity according to the standard rank. Costs 2 AP and 15 fatigue. Shared once per battle. Protection lasts for 3 battle rounds, including the casting round and the following two rounds.": "",
+  "Choose an available Valkyrie and summon her into your company.": "",
+  "Choose an enchanted item from the stash, then retain the existing conclusion or rerun every affix from scratch.": "",
+  "Choose equipment type": "",
+  "Choose expedition": "",
+  "Choose the destination. Selection resets after moving or at your next normal turn.": "",
+  "Choose your avatar from every Valkyrie. She and three ordinary brothers will found your company.": "",
+  "Chose to rebuild the company together": "",
+  "Chou Hissatsu Shinobi Bachi: Flame Dance": "",
+  "Chou Hissatsu Shinobi Bachi: Flame Dance has already been used this battle.": "",
+  "Cipher Skin": "",
+  "Cipher blinks to an empty tile within 6 tiles. Killing her Old Patron refreshes this skill for the current turn.": "",
+  "Cipher fights by marking an Old Patron, building Kickback from allied attacks, and blinking across the field to collect the final debt.": "",
+  "Cipher has marked this enemy as the customer whose debt will be collected first.": "",
+  "Cipher names any enemy on the battlefield as her new Old Patron, clearing the previous mark and its Kickback.": "",
+  "Cipher slips through the fight like a smiling thief under moonlight, turning every marked enemy into a ledger entry waiting to be collected.": "",
+  "Cipher's attacks do not remove this mark or consume Kickback.": "",
+  "Cipher's current bonus fixed hitpoint damage against this target:": "",
+  "Circuits rekindled": "",
+  "Cirno joins the company with her unique battlefield abilities.": "",
+  "Claim Recruit": "",
+  "Claim Valkyrie Recruit": "",
+  "Claim rewards": "",
+  "Claim the bounty rewards": "",
+  "Claimed by Netherwing Descent": "",
+  "Classic original outfit": "",
+  "Claudia criticizes every gap in your defenses. Made responsible for closing them, she turns arguments into workable plans.": "",
+  "Claudia is captured at a breach in the wall. She asks only how many defenders survived. Assigned camp fortifications and daily inspections, she treats your discipline as another siege.": "",
+  "Claudia is silent for a long time. Then she sends the final civilian wagons to Fortress Seven and takes her place on Fortress Six's sluice bridge.": "",
+  "Claudia polishes the old city insignia. Stone alone is not a city; the will that lets people live together deserves lifelong defense.": "",
+  "Claudia withdraws with the wounded into Fortress Seven. The Dawn Knights' outer line is broken. Their inner line has not surrendered.": "",
+  "Clay pots warm on the repaired windowsill. Raised beds with fresh soil stand apart from the contaminated drains; the seeds are stored dry.": "",
+  "Clear Artoria's 100 Bond challenge to unlock.": "",
+  "Clear Broken Bridge Bastion and open the road home.": "",
+  "Clear Current": "",
+  "Clear Reedlight Camp and bring them back to the light.": "",
+  "Clear every affix and generate the full target set. Red can roll legendary affixes; prismatic guarantees at least one prismatic affix.": "",
+  "Clear fallen trees from the western path": "",
+  "Clear the danger first, then gather the ingredients. If we find a captive wolf, give it time to trust us.": "",
+  "Clear the passage with her.": "",
+  "Clear the pursuers from the outpost.": "",
+  "Clear the scattered bandit positions to open an evacuation route. Rachel must take part and survive.": "",
+  "Clear the spider-infested woods and collect silk and poison glands.": "",
+  "Clear the storehouse and recover plans and instruments. Robin and Sakiko must fight and survive.": "",
+  "Clear the tunnels and trace the pipes to the mine. Both protagonists must fight and survive.": "",
+  "Clear the ward tower": "",
+  "Clear the western path and escort Luu Luu's clan out before approaching the armory.": "",
+  "Clear this socket": "",
+  "Clearflow II": "",
+  "Cleft by Starlight": "",
+  "Cliffside Hamlet Elder": "",
+  "Cliffside Hamlet Youth": "",
+  "Clock Patrol": "",
+  "Clock-City Arbalist": "",
+  "Clones: %d present, %d with potential follow-ups": "",
+  "Close dialogue": "",
+  "Close story": "",
+  "Closed-Loop Echo Camp": "",
+  "Cloth rolls (whole item)": "",
+  "Cloth supports the damaged paper, and the ticket fits the entrance pattern. Hokusai smooths the final crease, and the landing settles firmly behind you.": "",
+  "Clownish Calendula": "",
+  "Club Strike": "",
+  "Cobalt sword rain has opened weak seams in the target's armor.": "",
+  "Cocoon Drain": "",
+  "Codex Milestones": "",
+  "Cold Burst": "",
+  "Cold Moon Sword Heart": "",
+  "Cold Prefect": "",
+  "Cold Ray": "",
+  "Cold cuts accumulating toward Frostbind.": "",
+  "Cold-weather attire kept after the Grey Falcon evacuation. Cosmetic only.": "",
+  "Collect Pending Rewards": "",
+  "Collect rewards": "",
+  "Collect rice": "",
+  "Combat Alchemy": "",
+  "Combat abilities": "",
+  "Combat abilities belong to Si’s identity. Ink and paintings exist only for the current battle.": "",
+  "Combat begins with 3 Flying Aureus. Every 2 qualifying attacks grant 1 stack, up to 2 stacks per round and 6 total.": "",
+  "Combat deployment limit": "",
+  "Combat limit follows Legends origin and renown": "",
+  "Combat limit follows your origin": "",
+  "Combat limit uses your selected setting": "",
+  "Combat skills": "",
+  "Combat starts with 1 Dedication. Successful active melee weapon actions gain 1, up to twice each round; 3 enters Foreclaimed Self.": "",
+  "Come closer. You wanted my command, didn’t you?": "",
+  "Come on, then. I'll go with you.": "",
+  "Come warm yourself by the fire.": "",
+  "Come with me. The others are waiting too.": "",
+  "Command Crossbowman": "",
+  "Commanded by:": "",
+  "Commander construction failed:": "",
+  "Commander identity could not be saved": "",
+  "Companion Care": "",
+  "Companions and ingredients awaiting collection": "",
+  "Company Limits": "",
+  "Company Origin": "",
+  "Company Pillar": "",
+  "Company formation": "",
+  "Company resources": "",
+  "Company roster capacity": "",
+  "Company rules. Your equipment stays yours. Spoils go to the company. If you’re wounded, you get treatment.": "",
+  "Compare accounts, examine the repeating tea, and spend 10 tools to repair evacuation signs.": "",
+  "Compare all three originals, survey the galleries and furnace vents, and prepare tools and medicine for the final assault.": "",
+  "Compare evacuation records and core plans": "",
+  "Compare the contract against the toll ledger": "",
+  "Compare the contract, appropriation book and paid receipt": "",
+  "Compare the embargo with the appropriation records and trace the army-fund convoy.": "",
+  "Compare the evacuation records and core plans, then mark the signal corridor cutoff. No supplies are consumed.": "",
+  "Compare the forged verdicts": "",
+  "Compare the four invitations": "",
+  "Compare the invitations and register the wounded outside the city. Submit 10 medical supplies and one whole bread item to shelter them.": "",
+  "Compare the old painting and fire records": "",
+  "Compare the ticket and painted entrance. Submit one cloth-roll item to back the damaged paper and stabilize the entrance.": "",
+  "Compare three accounts": "",
+  "Complete 'A Seat for Tomorrow' to unlock; usable twice per battle.": "",
+  "Complete Combustion": "",
+  "Complete Combustion Echo Camp": "",
+  "Complete Invitation to the West Court": "",
+  "Complete Liuchun and the promise to return": "",
+  "Complete Neo awakening; unlock the Neo appearance, Return to Nen, Thunder Doppelganger Step, Nen Dragons, +1 maximum AP, and final skill and equipment improvements.": "",
+  "Complete Preparing the Flower Walk": "",
+  "Complete Preparing the Main Court": "",
+  "Complete Swords in the Mirror Gallery": "",
+  "Complete The Herta’s stage-100 bond challenge to unlock.": "",
+  "Complete Waiting for the Moon Bell": "",
+  "Complete all 8 stages of The Orbal Workshop first": "",
+  "Complete all 8 stages of The Orbal Workshop to unlock upgrading and recycling. The cards above socket gems; the list below selects a gem for processing from your stash. Upgrade: 2 matching rank I gems + 10 crystal sand + 300 crowns produce 1 rank II gem. Recycle: consumes 1 gem for 2 sand (rank I) or 6 sand (rank II), with no crown cost. Save or reset any configuration changes first.": "",
+  "Complete first awakening; unlock Blazing Flower appearance, Thousand-Petal Dance, Nen Flower, and first-awakening skill and equipment improvements.": "",
+  "Complete first:": "",
+  "Complete normal turns remaining:": "",
+  "Complete preparation and advance the story.": "",
+  "Complete second awakening; unlock Nen Empress appearance, Intent of Nen, Skybreak, and second-awakening skill and equipment improvements.": "",
+  "Complete the Septium Workshop chapter to recruit Tio. Unavailable for summoning.": "",
+  "Complete the corresponding awakening challenge.": "",
+  "Complete the corresponding awakening story and camp trial to unlock.": "",
+  "Complete the corresponding bond challenge first.": "",
+  "Complete the corresponding companion story and challenge to unlock.": "",
+  "Complete the final chapter of Yunki Demon Chronicle to unlock": "",
+  "Complete the required awakening challenge first.": "",
+  "Complete the workshop chapter first.": "",
+  "Complete this character's corresponding corruption challenge to unlock.": "",
+  "Completed and claimed": "",
+  "Completed and delivered": "",
+  "Completed; delivery pending": "",
+  "Completion directly recruits Alicia, Prim and Kaguya.": "",
+  "Completion directly recruits Maia, Luu Luu, Claudia and Celestine.": "",
+  "Compressed wind conceals Excalibur's reach while Saber gathers Mana through direct offense and defense.": "",
+  "Condemned by the balance blade": "",
+  "Condemning Draw": "",
+  "Conditional pick": "",
+  "Configuration saved": "",
+  "Confirm Exchange": "",
+  "Confirm Experiment": "",
+  "Confirm Inscription": "",
+  "Confirm Summon": "",
+  "Confirm action": "",
+  "Confirm alchemy": "",
+  "Confirm all residents have evacuated": "",
+  "Confirm and consume Grail (final)": "",
+  "Confirm cast": "",
+  "Confirm challenge": "",
+  "Confirm commander and begin": "",
+  "Confirm the final trial at the moon court. Company members sharing the examiner’s identity cannot fight on the challenger side.": "",
+  "Confirm to reveal a nearby camp with a persistent highlight. Ye Shunguang must participate and survive victory; she need not land the killing blow.": "",
+  "Conflicting chapter material scripts:": "",
+  "Conic Helmet With Faceguard": "",
+  "Conjure a holy lance against one enemy, inflicting Endless Winter and building mana.": "",
+  "Conqueror Cut": "",
+  "Conqueror Kasijas": "",
+  "Constant mitigation and one self-reset stabilize the front.": "",
+  "Consume 6 Flying Aureus to deliver six adaptive strikes, then a final execution blow.": "",
+  "Consume maximum Spirit Power to unleash an unavoidable sealing barrage on a target and nearby enemies.": "",
+  "Consume the selected pet and materials, grant the permanent trait and start adaptation.": "",
+  "Consumed companion": "",
+  "Consumed when lethal damage would kill the bearer. Survive with 50% of maximum HP, set current fatigue to 50% of maximum fatigue, lose all AP and end the current turn; remove bleeding and poison. Each bearer can trigger this once per battle. Cannot revive someone already dead.": "",
+  "Consumes all 3 Technique Points on formal use before the first attack. Misses never refund points, and this skill cannot generate points.": "",
+  "Consumes all 4 Revelation; currently": "",
+  "Continue later.": "",
+  "Continue the journey": "",
+  "Continue the waystation's care and investigation": "",
+  "Contract Bolt": "",
+  "Contract active at any distance": "",
+  "Contract completed. Companions accounted for. A beginning worth continuing.": "",
+  "Contract paused or no longer valid": "",
+  "Contracts and Memories": "",
+  "Control support": "",
+  "Cooldown (normal turns):": "",
+  "Cooldown remaining: %d global round(s).": "",
+  "Cooldown rounds remaining:": "",
+  "Cooldown: %d normal owner turns": "",
+  "Cooldown: %d normal turns": "",
+  "Cooldown: %d normal turns remaining.": "",
+  "Cooldown: 3 rounds. For example, used in round 1, available again in round 4.": "",
+  "Coordinated Thrust: Armament Fusion": "",
+  "Coordinated Thrust: Dawn Chorus": "",
+  "Copy of the toll station's appropriation ledger": "",
+  "Copy the embargo and its issuing seal": "",
+  "Core Crystal": "",
+  "Core Drive": "",
+  "Core charge:": "",
+  "Core in the Rain": "",
+  "Core trait": "",
+  "Core. Maximum hitpoints increased by 35%.": "",
+  "Core. Once per battle, survive lethal damage at 25% maximum hitpoints and clear poison and bleeding. No armor or extra actions. Existing protections such as Nine Lives trigger first.": "",
+  "Core. Weapon attack damage increased by 15%.": "",
+  "Corpse Cantor": "",
+  "Corpse Guzzler [T4]": "",
+  "Corruption story": "",
+  "Cost: %d AP, %d fatigue | %d-round cooldown": "",
+  "Costs 0 AP and 0 Fatigue. 2-3 layers release stage 2, 4-5 layers release stage 4, and 6 layers release stage 6; release clears Flyflower.": "",
+  "Costs 0 AP and 0 Fatigue. Can be used once per battle.": "",
+  "Costs 1 Frostharden Iai. On resolution, gains 1 Snowforged Blade and 1 Mushin; hits apply Glacio Bite.": "",
+  "Costs 2 AP and 10 Fatigue. The stance does not spend a resource itself; each empowered weapon attack spends 1.": "",
+  "Costs 2 AP and 10 fatigue. Requires a shield. Taunt one enemy within 5 tiles to make it prioritize Maia. This does not give control of the target; some special enemies may be unaffected.": "",
+  "Costs 2 AP and 10 fatigue. Works inside or outside Enlightened State; preserves spent stance and the current block limit. Its use is independent of Qingming Unsheathed. Deals no damage.": "",
+  "Costs 2 AP and 12 fatigue. Bless yourself or an ally within 8 tiles: +15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +20 Resolve and Initiative. From III, grant +20 skills and defenses and +30 Resolve and Initiative. Lasts two normal turns; recasting refreshes duration without stacking.": "",
+  "Costs 2 AP and 6 Fatigue. No Wind or Heat cost.": "",
+  "Costs 2 AP and builds 10 Fatigue.": "",
+  "Costs 2 AP and builds 10 Fatigue. Can be used once during each of Cipher's turns; killing her Old Patron refreshes it during that turn.": "",
+  "Costs 2 AP and builds 30 Fatigue. Targets one visible enemy 2 to 6 tiles away.": "",
+  "Costs 3 AP and 10 Fatigue. Range 1-7. Clears Silver Wolf's persistent vulnerability and applies the vanilla 1-turn Stunned effect.": "",
+  "Costs 3 AP and 10 Fatigue. Range 1-7. Persists until Silver Wolf rewrites again; not an attack.": "",
+  "Costs 3 AP and 8 fatigue. Heals a visible ally or Shu within 3 tiles for 25 + 15% of target maximum health. Usable once per global round. Seeds the target tile for 3 global rounds, granting Evergreen regeneration and 15% attack damage reduction.": "",
+  "Costs 4 AP and 15 fatigue. Immediately heals Shu and adjacent allies for 20 + 10% of each target's maximum health. For 2 global rounds Shu takes 50% less attack damage and gains +15 melee defense; adjacent allies take 25% less attack damage. Her first-hit 60% reduction takes priority and she can act normally. Cooldown: 3 global rounds. Available at combat start.": "",
+  "Costs 4 AP and 24 fatigue, once per round. Requires a shield. Taunt eligible enemies within 5 tiles and activate Covering Shieldwall: +30 Melee and Ranged Defense for Maia; other allies within 2 tiles take 50% less direct attack damage, or 65% at stage V. Lasts until your first normal turn next round, with no additional wall cost or stacking.": "",
+  "Costs 4 AP and builds 15 Fatigue.": "",
+  "Costs 4 AP, builds 15 Fatigue, and consumes 10 hitpoints; Castorice must keep at least 1 hitpoint.": "",
+  "Costs 4 AP, builds 15 Fatigue, and consumes 100 Newbud.": "",
+  "Costs 4 AP, builds 20 Fatigue, consumes 100 Memory, and spends 15% of Evernight's current hitpoints without reducing her below 1.": "",
+  "Costs 5 AP and 30 Fatigue. Each target takes a separate attack with +30 hit chance, 150% weapon damage, and 200% armor damage.": "",
+  "Costs 5 AP and 30 fatigue, once per battle. Targets without Black Flame at the snapshot take 200% weapon damage, 200% armor damage and +30 accuracy.": "",
+  "Costs 5 AP and builds 25 Fatigue. The Peerage target acts next, then immediately receives their restored normal turn; Peerage is downgraded only after that normal turn ends. Royal Edict can be used once per battle round; extra turns do not refresh it.": "",
+  "Costs 6 AP and builds 20 Fatigue.": "",
+  "Costs 6 AP and builds 30 Fatigue. Targets one visible enemy 2 to 6 tiles away, once per battle.": "",
+  "Costs 7 AP and builds 30 Fatigue. Requires a ranged weapon and targets one visible enemy 2 to 7 tiles away. It can be reused whenever AP and Fatigue allow.": "",
+  "Could not create the skin item.": "",
+  "Could not enable enemy scaling. Check whether the MSU setting is locked.": "",
+  "Count fourteen place settings": "",
+  "Counting the last payment, and what each of you can offer.": "",
+  "Countless corrections live in its spine; bringing it down requires only one choice. She lets you take part, and remembers to check your wounds first.": "",
+  "Counts as a true battle standard: enables Jeanne's Holy Banner abilities and extends Holy Banner Aura and Luminosité Eternelle to 5 tiles.": "",
+  "Court Antechamber": "",
+  "Court Breaker": "",
+  "Courtesy means respecting your opponent, not letting them win.": "",
+  "Covenant Vulture": "",
+  "Covering Reload": "",
+  "Covering Shieldwall": "",
+  "Covering Shieldwall is currently strengthening this protection.": "",
+  "Cracks in the Royal Ledger": "",
+  "Craftable now": "",
+  "Crash one visible enemy's action program and stun it for 1 turn.": "",
+  "Create a stationary radius-2 realm within 3 tiles for 2 normal turns. Heal roster allies inside for 20 HP immediately. While inside: +20% paid direct attack damage and -20% ordinary damage taken. Replaces the previous realm. Cooldown 4; suspended while the caster is incapacitated.": "",
+  "Create a stationary radius-3 palace within 4 tiles for 2 normal turns and refill reflections to 3. If both alternating allies are inside, follow-up damage becomes 1.5x and the round cap rises to 3. Each follow-up still costs 1 reflection. Cooldown 4.": "",
+  "Create three-skull brigand contract": "",
+  "Creates a stationary radius-4 domain for 3 rounds and extends all current Seeds by 1 round.": "",
+  "Crescent Echo: Fever": "",
+  "Crescent Flash": "",
+  "Crest Arts": "",
+  "Crest Swordsmanship": "",
+  "Crest damage: %d–%d (%.0f%% weapon damage). Accuracy +10, armor damage 130%%, armor penetration 25%%; before hit location, armor and damage reduction.": "",
+  "Crests awaiting detonation: %d groups. Hover over marked ground to see their damage.": "",
+  "Crime Ballet A+": "",
+  "Crimson Wings": "",
+  "Crimson spellcloth beneath reinforced black leather, its golden seals carrying the weight that cloth alone could never bear. Only the Summoner can equip it.": "",
+  "Cross one tile with the balance blade and deliver an inescapable judgment, especially deadly to goblins.": "",
+  "Crossbowmen, spread out. Keep the doorway clear. The wounded stay outside.": "",
+  "Crossbows cover the caster. Shields take the court. Once the vault opens, no one throws fire inside.": "",
+  "Crossed Blades": "",
+  "Crown cost:": "",
+  "Crude Bomb": "",
+  "Crushed by Molten Drive": "",
+  "Crypt Cleaver": "",
+  "Crypt Executioner [T4]": "",
+  "Crystal Tide": "",
+  "Crystal Tier": "",
+  "Current AP is reduced by 2 when Oblivion is applied or refreshed.": "",
+  "Current AP, available Fatigue capacity, or hitpoints are insufficient for the final warp.": "",
+  "Current Affixes": "",
+  "Current Blight:": "",
+  "Current Charge:": "",
+  "Current Corruption": "",
+  "Current Dedication:": "",
+  "Current Edicts:": "",
+  "Current Enflamement bonuses apply to all attacks; after all targets resolve, Enflamement becomes 4 even if every attack misses.": "",
+  "Current Flyflower layers:": "",
+  "Current Flying Aureus:": "",
+  "Current Glacio Bite:": "",
+  "Current Harmony:": "",
+  "Current Incandescence:": "",
+  "Current Kickback:": "",
+  "Current Leader": "",
+  "Current Mana cost:": "",
+  "Current Mana:": "",
+  "Current Melody:": "",
+  "Current Memory:": "",
+  "Current Moonlight stacks:": "",
+  "Current Newbud:": "",
+  "Current Old Patron:": "",
+  "Current Peerage target:": "",
+  "Current Research Sample": "",
+  "Current Revelation:": "",
+  "Current Serpent's Subtlety:": "",
+  "Current Snowforged Blade:": "",
+  "Current Spirit Power:": "",
+  "Current Stance:": "",
+  "Current Sword Momentum: %d of %d stacks. While holding a one-handed sword with an empty offhand: +%d Melee Skill and Melee Defense, +%d%% weapon damage.": "",
+  "Current Technique Points:": "",
+  "Current anchor:": "",
+  "Current base body damage:": "",
+  "Current decorated ally:": ""
+ },
+ "ctx": {
+  "At 3 Charge, the next eligible allied attack can call one follow-up.": [
+   "text"
+  ],
+  "At 3 points, Endless Talisman Suppression becomes available.": [
+   "text"
+  ],
+  "At 3 stacks, Jingliu gains +10 chance to hit and restores 4 AP whenever she kills an enemy.": [
+   "Text",
+   "text"
+  ],
+  "At 6 Incandescence, Illuminous Epiphany becomes available.": [
+   "Text",
+   "text"
+  ],
+  "At 6 stacks, Illuminous Epiphany is ready.": [
+   "text"
+  ],
+  "At 6 stacks, Terrasplit can be used.": [
+   "text"
+  ],
+  "At battle start, marks the living enemy with the highest current hitpoints. Ties choose the enemy closest to Cipher.": [
+   "Text",
+   "text"
+  ],
+  "At command start, AP is refilled and Fatigue is reduced by 15.": [
+   "text"
+  ],
+  "At dawn, Alicia brings her sword in both hands. Every argument had demanded proof of your worth; she needs no further excuse.": [
+   "Text"
+  ],
+  "At dusk they change into lighter clothes in the clean courtyard. A lamp glows by the window. Lya sets down the watering can; tomorrow has work of its own.": [
+   "Text"
+  ],
+  "At each normal turn start, heal up to 3 injured roster allies within 3 tiles (including self), lowest HP ratio first, for 8 + 4% of current Resolve HP. Resolve scaling is capped at 150 current Resolve.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "At first, this banner sheltered a wagon. Now it shelters a place we can all return to.": [
+   "Text"
+  ],
+  "At four Enflamement layers, Changli unleashes a melee weapon attack against every adjacent enemy, then consumes all layers.": [
+   "Description"
+  ],
+  "At full Incandescence, Jinhsi calls Sentinel Jue to strike a distant target and nearby enemies.": [
+   "Description"
+  ],
+  "At full Moonlight, attacks gain +10 chance to hit.": [
+   "text"
+  ],
+  "At full Moonlight, killing an enemy restores 4 AP.": [
+   "text"
+  ],
+  "At half health or less, summons three puppets on its next normal turn. Once per battle.": [],
+  "At her desk she adds your tactical marks to a seal. Corrections no longer feel like insults; she wants her rites to serve the formation.": [
+   "Text"
+  ],
+  "At last she places the keys on the chest. You mark the short route between tower and armory, post men at the well, and leave room for the wounded to withdraw.": [
+   "Text"
+  ],
+  "At last, I can show you my practice stage! Keep my company position in reserve today, Captain. Knowing me is no excuse to leave your flank open.": [
+   "hanasaka_warabi"
+  ],
+  "At last, the wheel turns. Between banner and arrows, you retreat together, leaving no living soul behind.": [
+   "Text"
+  ],
+  "At most 3 Incandescence can be gained from allies per combat round; contributor records reset at the next round, and the maximum is 6.": [
+   "Text",
+   "text"
+  ],
+  "At most 6 alchemy traits, including at most 1 core trait": [],
+  "At range 1-2, deal 80 + 35% of current Resolve damage with +20 melee accuracy, 175% armor damage and 25% penetration. On hit reduce initiative by 30 through the target next normal turn end. Uses fixed base damage, independent of weapon or actual offhand shield. Resolve scaling is capped at 150 current Resolve.": [
+   "Description"
+  ],
+  "At the campfire Luu Luu listens through the whole plan. Waiting no longer frightens her when it protects those beside her.": [
+   "Text"
+  ],
+  "At the cargo bridge, secure the evidence and evacuate the witness. There is no timer; resupply whenever needed.": [
+   "Brief"
+  ],
+  "At the first normal turn each round, take 5 fire health damage per stack, ignoring armor but subject to applicable damage reduction. Cap 6; lasts until consumed or combat ends.": [],
+  "At the forge you review every hammer strike, remembering each sheltered soldier as carefully as the damage to the wall.": [
+   "Text"
+  ],
+  "At the inn, Kafka unfolds the napkin. The pastry is crushed, but she divides it carefully beside the chessboard.": [
+   "Text"
+  ],
+  "At the memorial she stops calling every loss divine will. She asks how to protect the living and accepts harder battlefield training.": [
+   "Text"
+  ],
+  "At the moonlit rite she places your banner within her seal circle. She is no longer merely observing the company's beliefs; she officiates them.": [
+   "Text"
+  ],
+  "At the next normal turn after reaching half health, stop bidding and gain +15% weapon damage and -10 Melee Defense for this battle. No health or armor is restored.": [
+   "Description"
+  ],
+  "At the outpost debrief Maia admits fearing another lost position. You ask her to put that fear into the defense plan instead of hiding it in laughter.": [
+   "Text"
+  ],
+  "At the return ward, Yixuan rings the cleansed bell and draws the nightmare taint from the sword heart with talisman ink. Ye Shunguang steadies the casket, waiting for the signal before sending power into its broken pattern.": [
+   "Text"
+  ],
+  "At the riverside inn, choose aliases and inspect the company’s alternative exit. Aliases only change later forms of address.": [
+   "Brief"
+  ],
+  "At the start of battle, Cipher marks the living enemy with the highest current hitpoints as her Old Patron.": [
+   "Description"
+  ],
+  "At the start of each normal turn, choose a living Tide-Oath Guard within 2 tiles as anchor. While the anchor remains within 2 tiles, gain 20 melee and ranged defense. Killing or drawing away the anchor removes the bonus; replacement waits for the Regent’s next normal turn. No reinforcements or invulnerability.": [
+   "Description"
+  ],
+  "At the start of the commanded action, the target refills AP, reduces Fatigue by 15, and deals +15% damage for that action.": [
+   "Text",
+   "text"
+  ],
+  "At the underground workshop, help Rutt, recover the original pages and plan a route an injured witness can use.": [
+   "Brief"
+  ],
+  "At the white steps she kneels over her hammer, accepting you as her leader and belief. The city she protects will travel with your banner.": [
+   "Description",
+   "VictoryText"
+  ],
+  "At turn end, takes 5 fixed hitpoint damage that ignores armor.": [],
+  "At turn start, remove one Net, Web, or Root effect. If one is removed, recover 2 Action Points.": [
+   "Text",
+   "text"
+  ],
+  "At your turn start, recover 6 + 4% maximum health, once per global round. Field benefits end immediately when you leave the active paddies.": [
+   "Description"
+  ],
+  "Attaches a crow for four turns; each turn it strikes the nearest enemy within 6 for 50% Spirit Power. Two uses per battle.": [
+   "Description"
+  ],
+  "Attaches for four turns; the first spirit hit each turn follows up on the same target within 4 for 60% Spirit Power. Two uses per battle.": [
+   "Description"
+  ],
+  "Attack adjacent enemies and stun on hit for1 turn. Stun immunity does not prevent damage; immune targets do not receive success feedback.": [
+   "Description"
+  ],
+  "Attack adjacent enemies in2 packets. Listed damage is the total per target. Costs5 AP after second awakening.": [
+   "Description"
+  ],
+  "Attack blessing ready": [],
+  "Attack blessing spent; recovery remains": [],
+  "Attack income this round:": [],
+  "Attack, Defense, and Speed Vulnerability share one successful rewrite each Silver Wolf turn. Persistent vulnerabilities are removed when she rewrites again, leaves combat, or combat ends.": [
+   "Text",
+   "text"
+  ],
+  "Attacks against Seam Stitch targets deal 20 more additional hitpoint damage.": [
+   "text"
+  ],
+  "Attacks against this target gain 25 percentage points of armor penetration.": [],
+  "Attacks all enemies within 2 tiles at +25 chance to hit and ignores shield defense.": [
+   "Text",
+   "text"
+  ],
+  "Attacks every visible enemy within 6 tiles for 80% weapon damage and 125% armor damage.": [
+   "Text",
+   "text"
+  ],
+  "Attacks with the signature orbal bow gain +10 accuracy, require no arrows and can be fired while engaged. Other range, terrain, defense and accuracy modifiers still apply.": [
+   "Description"
+  ],
+  "Attempts a stun at each of the next two normal turn starts, never immediately on application. Ends after one successful stun; Erosion remains independent. All Abigails share a limit of one successful Terror stun per target per battle. The chance below uses current target Resolve; native status resistance may further resist it.": [
+   "terror"
+  ],
+  "Auction Backstage": [
+   "Name"
+  ],
+  "Audience Gifts remaining:": [
+   "text"
+  ],
+  "Aun Stance": [
+   "Name"
+  ],
+  "Aun by Lantern Light": [
+   "Title"
+  ],
+  "Aun form: melee weapon attacks deal 50% more damage on even global rounds, with an additional 20% armor-damage multiplier. Odd rounds offer a safer opening.": [
+   "onigawara_rin"
+  ],
+  "Auric Ink Shock": [
+   "Name",
+   "Text"
+  ],
+  "Automatic-hit weapon damage needs gear and healing.": [
+   "Summary"
+  ],
+  "Automatically deals 80 fixed armor damage to each affected enemy.": [
+   "text"
+  ],
+  "Automatically hits all other enemies within 1 tile for 80–110 damage, 100% armor damage, and 25% armor penetration. Allies are never hit.": [
+   "Text",
+   "text"
+  ],
+  "Automatically hits one enemy’s body for 120 + 0.5 × current Resolve. Armor damage 150%, armor penetration 60%. Costs 4 AP and 18 Fatigue; range 1–8.": [
+   "Description"
+  ],
+  "Automatically hits the primary target for 150–190 damage, 125% armor damage, and 40% armor penetration.": [
+   "Text",
+   "text"
+  ],
+  "Available after %d more normal turn starts.": [],
+  "Available as your starting commander. Later chapters will not recruit her again.": [
+   "chapter"
+  ],
+  "Available clone spaces:": [
+   "text"
+  ],
+  "Available for exchange.": [],
+  "Available in": [
+   "text"
+  ],
+  "Available in battle only.": [],
+  "Available in combat; start with 1 Inspiration and no initial tactical cooldowns.": [],
+  "Available nullifications:": [
+   "text"
+  ],
+  "Available only during Aemeath's combat actions.": [],
+  "Available quartz": [
+   "quartz"
+  ],
+  "Available stage:": [
+   "text"
+  ],
+  "Available while wearing Flowing Cloud Nen Gloves. Restore2 Nen and remove12 fatigue, respecting the Nen cap. Re-equipping does not reset its cooldown.": [
+   "Description"
+  ],
+  "Awaken the AI-controlled Trailblazer on an adjacent empty tile. The summoner can deploy only once per battle, even if the mech is destroyed.": [
+   "Description"
+  ],
+  "Awakened ancient dead guard the final oath altar of the former court.": [
+   "LocationDescription"
+  ],
+  "Awakened the Trailblazer Summoner.": [
+   "text"
+  ],
+  "Awakening Transformation": [
+   "transform"
+  ],
+  "Awakening duration: %d normal turn(s) remaining.": [],
+  "Azure Gate Guardian Uniform": [
+   "Name"
+  ],
+  "Azure Guardian Circlet": [
+   "Name"
+  ],
+  "Azure Harmonics": [],
+  "BATTLE APPEARANCE": [
+   "skins"
+  ],
+  "Back at camp, Yixuan changes out of the scorched coat into the dark outfit she brought with her. Beside the fire, Ye Shunguang cleans Qingming and carefully wraps the repaired casket.": [
+   "Text"
+  ],
+  "Back at the old tree, the driver recognizes his companions and tries to stand. Yixuan settles him down. Ye Shunguang crouches beside him and counts off the news: everyone found, the cargo list recovered, even the missing packhorse brought back.": [
+   "Text"
+  ],
+  "Back to Ryza": [],
+  "Back to Valkyries Hall": [
+   "workshopBackLabel"
+  ],
+  "Back to chapters": [
+   "back"
+  ],
+  "Back to character": [
+   "close"
+  ],
+  "Back to stories": [
+   "storyClose"
+  ],
+  "Back! I have no room to swing!": [
+   "Text"
+  ],
+  "Backstage Sleight": [
+   "Name"
+  ],
+  "Bad luck for you. Not much better for me. This time I am the one guarding the gate.": [
+   "Text"
+  ],
+  "Baden-Baden Lily": [
+   "Name"
+  ],
+  "Balance Blade: Condemnation": [
+   "Name"
+  ],
+  "Balance Blade: Condemnation has already been used this turn.": [
+   "text"
+  ],
+  "Balance Blade: Final Judgment": [
+   "Name"
+  ],
+  "Balance Blade: Final Judgment has already been used this battle.": [
+   "text"
+  ],
+  "Bandit Heater Shield": [
+   "Label"
+  ],
+  "Bandit Kite Shield": [
+   "Label"
+  ],
+  "Bandits hold a relic needed for the pact. Win this camp battle to complete the first awakening, with no other special requirements. The objective remains highlighted.": [
+   "Description"
+  ],
+  "Bandits threaten the collection point. Defeat all enemies to earn this batch. Shu may remain in reserve; surviving enemies persist after retreat.": [
+   "Description"
+  ],
+  "Banner Cleanse": [
+   "Name"
+  ],
+  "Banner Command": [
+   "Name"
+  ],
+  "Banner Thrust": [
+   "Name"
+  ],
+  "Banner bearer": [
+   "banner"
+  ],
+  "Banner command gives an established carry extra turns.": [
+   "Summary"
+  ],
+  "Banner support; replace the supplied one-hand spear and shield.": [
+   "Summary"
+  ],
+  "Barbarians hang broken standards above an ancient altar while war drums drain the last strength from their prisoners.": [],
+  "Bardiche Arts": [
+   "Name"
+  ],
+  "Barrier remaining:": [
+   "text"
+  ],
+  "Basalt Mane Mauler": [
+   "Name"
+  ],
+  "Base bonuses of the physically socketed quartz.": [
+   "Description"
+  ],
+  "Base damage:": [
+   "text"
+  ],
+  "Base heal + target maximum health percentage:": [
+   "text"
+  ],
+  "Base stats before inherited training; multi-head damage is scaled per hit as described.": [],
+  "Base total per target: %d–%d; %d packets; Nen cost: %d": [],
+  "Basic Orbal Staff": [
+   "Name"
+  ],
+  "Battle Return": [
+   "Name"
+  ],
+  "Battle Standard, Polearm, Two-Handed, Legendary": [
+   "Categories"
+  ],
+  "Battle Valkyries": [
+   "ButtonTitle",
+   "Name",
+   "Title"
+  ],
+  "Battle Valkyries Test Company": [
+   "Name"
+  ],
+  "Battle Whip": [
+   "Label"
+  ],
+  "Battle allocation: 12 standard rounds loaded, 36 standard and 24 AP in reserve. Equipment swaps, waiting and skill reconstruction never refill it. Switching either ammunition type requires a paid reload.": [
+   "Description"
+  ],
+  "Battle continuation has been spent this battle.": [
+   "text"
+  ],
+  "Battle continuation: direct attack damage received is reduced by 50%.": [
+   "text"
+  ],
+  "Battle entered; this difficulty and reward are locked:": [],
+  "Beam Zanber": [
+   "Name"
+  ],
+  "Bear strike: 100–120 ordinary physical damage, 130% armor damage, 15% penetration and owner melee attack minus 10; excludes equipment and damage perks. A hit grants +15 accuracy to the sword strike. Stop if the bear kills the target.": [
+   "hanasaka_warabi_bear"
+  ],
+  "Beastbone Warrior [T2.5]": [
+   "Name"
+  ],
+  "Beautiful work. But if a painting refuses to let its visitors leave, we should have a word with its painter.": [
+   "Text"
+  ],
+  "Because I can revise my judgment too. You would do well to remember that.": [
+   "Text"
+  ],
+  "Before Root Extermination unlocks, a kill refunds 3 Action Points and removes 10 Fatigue.": [
+   "Text",
+   "text"
+  ],
+  "Before We Depart": [
+   "Title"
+  ],
+  "Before battle, difficulty may be changed. The reward is recalculated and locked when combat is first entered.": [],
+  "Before dawn, Jeanne cleans the mud from her banner. Enterprise lays an old cloth bundle before you. Inside rests a faintly glowing crystal.": [
+   "Text"
+  ],
+  "Before dawn, the wagon axles are greased. The Black City is only a spot of ink on the map. Bringing it to heel will take more than a single charge.": [
+   "Text"
+  ],
+  "Before leaving with Rutt, Mia gives Silver Wolf a repaired finger guard. She asks only that the books they bind from now on be honest.": [
+   "Text"
+  ],
+  "Before the Holy Iris Gate": [
+   "Name",
+   "Title"
+  ],
+  "Before the Rain Stops": [
+   "Title"
+  ],
+  "Before the company she raises the banner and embraces your ideals as her faith. What once represented a family now carries her wholehearted devotion.": [
+   "Description",
+   "VictoryText"
+  ],
+  "Before the restart": [
+   "Name",
+   "Title"
+  ],
+  "Begin Promotion": [
+   "researchUpgrade"
+  ],
+  "Begin each battle with 1 Spirit Power. Maximum 4; it does not decay. At 4, Spirit Sign: Fantasy Seal becomes available.": [
+   "Text",
+   "text"
+  ],
+  "Begin each battle with 2 Serpent's Subtlety, up to 6. Active melee weapon attacks that hit grant 1 point, at most twice per round.": [
+   "Description"
+  ],
+  "Begin on This Beat": [],
+  "Begin with Crest Arts, Breunor and Galahad. Complete bond challenges to unlock advancing strikes, a parry, heavy slashes, enhancements and the final art. A usable Murakumo is required.": [
+   "Description"
+  ],
+  "Behind the curtain are two empty name frames. A service-contract registration number is engraved on the base.": [
+   "Text"
+  ],
+  "Being able to sit down for supper after victory is worth protecting too.": [
+   "Text"
+  ],
+  "Being here to listen is enough. You need not respond as anyone expects.": [
+   "Text"
+  ],
+  "Bell preparation site": [
+   "Name"
+  ],
+  "Bell recovered from the shrine": [
+   "Name"
+  ],
+  "Bellatrix Clasps": [],
+  "Bellatrix Spear": [],
+  "Bellatrix Weave": [],
+  "Bellspring Auditorium": [
+   "Name"
+  ],
+  "Below Tier": [
+   "MemoryTierNone"
+  ],
+  "Beneath an old oak, Luu Luu describes the future she wants to protect. Your ideals can give a home to the strength she once could not govern.": [
+   "Text"
+  ],
+  "Beneath the blue-gold banner she places a hand over her heart. Your ideals become the rule of her sword and the foundation of her faith.": [
+   "Description",
+   "VictoryText"
+  ],
+  "Beneath the eclipse diadem, her gaze is colder than the night over her court.": [
+   "Description"
+  ],
+  "Beside an open cage, Ryza waits for a new companion to take its first step.": [
+   "Caption"
+  ],
+  "Beside the fire, one companion cleans a weapon; another sets aside half a loaf for tomorrow. You enter the earnings in your ledger. The name beneath the banner begins to carry weight in this land.": [
+   "Text"
+  ],
+  "Better change it now than when you cannot breathe. If you miss the entry, look at me. We stop together.": [
+   "Text"
+  ],
+  "Between the charred ferry posts, lantern light revealed a street that should not exist. A sweet seller repeated the same greeting, again and again.": [
+   "Text"
+  ],
+  "Beyond Prayer": [
+   "Name"
+  ],
+  "Beyond Warp": [
+   "Name"
+  ],
+  "Beyond the Closed Loop": [
+   "Name"
+  ],
+  "Beyond the Gate": [
+   "Name"
+  ],
+  "Beyond the Loop": [
+   "Name"
+  ],
+  "Beyond the Pass": [
+   "Name",
+   "Title"
+  ],
+  "Beyond the Spearpoint": [
+   "Title"
+  ],
+  "Beyond the Stone Gate": [
+   "Name",
+   "Title"
+  ],
+  "Beyond the paper lies a tomorrow they can share.": [
+   "Caption"
+  ],
+  "Beyond the ridge, Fortress Four's flagpoles come into view. Old mercenary banners hang from the walls, bleached almost beyond recognition.": [
+   "Text"
+  ],
+  "Big Sis Louise": [],
+  "Binding Assists": [
+   "huntAssists"
+  ],
+  "Binding your fate…": [
+   "working"
+  ],
+  "Black And Gold Armor": [
+   "Label"
+  ],
+  "Black Beast Techniques": [
+   "Name"
+  ],
+  "Black Beast starter equipment failed:": [],
+  "Black Bridge Culvert": [
+   "Name"
+  ],
+  "Black City Crossbowman": [],
+  "Black City Guard": [],
+  "Black Coffin Sentinel [T5]": [
+   "Name"
+  ],
+  "Black Contract Camp": [],
+  "Black Flag Camp": [],
+  "Black Flash": [
+   "Name"
+  ],
+  "Black Knight Sandor": [],
+  "Black Leather Armor": [
+   "Label"
+  ],
+  "Black Mist": [
+   "weaken"
+  ],
+  "Black Moon Court": [
+   "Name"
+  ],
+  "Black satin, crimson panels and white frills befit the head of House Alucard. A legendary item. Rachel gains 10 maximum Hitpoints while wearing it.": [
+   "Description"
+  ],
+  "Blackcloth Brigand [T2.5]": [
+   "Name"
+  ],
+  "Blackcrown Lindwurm [T5]": [
+   "Name"
+  ],
+  "Blackfang Overlord [T5]": [
+   "Name"
+  ],
+  "Blackgold Banquet Hall": [
+   "Name"
+  ],
+  "Blackgold Cargo Yard": [
+   "Name"
+  ],
+  "Blackmoon Slash": [
+   "Name"
+  ],
+  "Blacksteel Knight [T5]": [
+   "Name"
+  ],
+  "Blade hits burn for 20 HP at each of the next two normal turn ends. Blade damage +25% against burning foes. Start with 4 Power, cap 6. Paid non-finisher blade hit: +1 twice per round; a burning foe dying grants +1 once per round.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Blade of the Howling Squall": [
+   "Name"
+  ],
+  "Bladed Pike": [
+   "Label"
+  ],
+  "Blades Beneath the Moon": [
+   "Title"
+  ],
+  "Blades await free stash slots; refresh the chapter to continue delivery.": [],
+  "Blank invitations, exactly two places. Too convenient. I dislike it.": [
+   "Text"
+  ],
+  "Blazing Wing": [
+   "Name"
+  ],
+  "Blazing Wing Orbal Bow": [
+   "Name"
+  ],
+  "Blessing of Faith": [
+   "prayer"
+  ],
+  "Blighted Lily": [
+   "Name"
+  ],
+  "Blink has already been used this turn, or the actor is rooted.": [],
+  "Blink into range and deliver high-penetration, head-focused single-target attacks. Bank up to 18 AP, then release it in full to exceed the character's normal Action Point limit.": [
+   "Description"
+  ],
+  "Blink to a visible unoccupied standable tile within 5 tiles, ignoring intervening units and zones of control. Once per normal turn; waiting and extra actions do not refresh it. Gain Afterimage: the next manually initiated dagger attack this turn gains +20 accuracy and 30% damage for the whole action. Consumed on initiation, including misses.": [
+   "blink"
+  ],
+  "Blockade Billman": [
+   "Name"
+  ],
+  "Blockade Checkpoint": [
+   "Name"
+  ],
+  "Blockade Shield Guard": [
+   "Name"
+  ],
+  "Blocked by an active contract": [
+   "blocked"
+  ],
+  "Blood Banner Warlord": [
+   "Name"
+  ],
+  "Blood Fang Stronghold": [],
+  "Blood Oath Executioner [T5]": [
+   "Name"
+  ],
+  "Blood Slash": [
+   "Name"
+  ],
+  "Bloodfang Triwolf": [
+   "Name"
+  ],
+  "Bloodhunter Circulation": [
+   "Name"
+  ],
+  "Bloodmoon Alpha": [
+   "Name"
+  ],
+  "Blue Studded Mail Armor": [
+   "Label"
+  ],
+  "Body hits only. Ignores shields, distance penalties and cover, with no projectile diversion; preserves base defense, elevation and hit-chance limits. Targets must be visible, within range and in line of sight. Does not borrow weapon damage, penetration or on-hit effects. Generic damage modifiers apply once.": [
+   "text"
+  ],
+  "Boil the water first, and store medicine separately from food. Keep away from these flowers for now.": [
+   "Text"
+  ],
+  "Boilflow II": [
+   "Name"
+  ],
+  "Bond Item": [
+   "Categories"
+  ],
+  "Bond Memory Shard": [
+   "Name"
+  ],
+  "Bond has reached its final stage.": [
+   "bondAllComplete"
+  ],
+  "Bond has reached its final stage. The oath will not fade.": [],
+  "Bond is at the highest stage.": [
+   "text"
+  ],
+  "Bond is complete. Beneath this banner, no one must walk alone again.": [],
+  "Bond story": [
+   "storyTypeBond"
+  ],
+  "Bond upgrade: the first successful Divine Judgment hit in each normal turn refunds 1 Revelation.": [
+   "text"
+  ],
+  "Bond upgrade: the first time each aura ally begins a normal turn below Steady morale in a battle, their morale rises by one level.": [
+   "text"
+  ],
+  "Bond: +20% damage, morale guards left": [],
+  "Bone Constitution": [
+   "Name"
+  ],
+  "Bone Mastiff": [
+   "Name"
+  ],
+  "Bone guard: takes 10% less HP damage; movement costs +1 AP.": [
+   "Description"
+  ],
+  "Boneface Nachzehrer [T2.5]": [
+   "Name"
+  ],
+  "Bonemane Hyena [T4]": [
+   "Name"
+  ],
+  "Bonewhite Matriarch [T5]": [
+   "Name"
+  ],
+  "Borrowed Shadow": [
+   "Name"
+  ],
+  "Borrowed light cannot cast a living shadow. Abby, stay near our lantern.": [
+   "Text"
+  ],
+  "Bors is already ready or Percival is active.": [],
+  "Bors: the next attack or parry gains +50% to its crest damage coefficient. This charge is saved while Percival is active.": [
+   "text"
+  ],
+  "Boss Arrival": [],
+  "Boss cores": [
+   "core"
+  ],
+  "Both Sonic Rotation uses have been spent this battle.": [],
+  "Both anchor positions are calibrated. The frames can be built once tools are submitted.": [
+   "Text"
+  ],
+  "Both attacks use Melee Skill and gain +20 chance to hit without distance penalties.": [
+   "text"
+  ],
+  "Both companions must defeat the Last Oath Regent and his finite garrison and survive to stop the core. A fallen anchor can only be replaced on the Regent’s next normal turn.": [
+   "Brief"
+  ],
+  "Both companions must fight and survive at the nursery; recover a crystal for purification.": [
+   "Brief"
+  ],
+  "Both companions must fight and survive in the cemetery; recover the nameplates and grounds map.": [
+   "Brief"
+  ],
+  "Both companions must fight and survive in the muster courtyard to recover withdrawal records and plans of the oath core.": [
+   "Brief"
+  ],
+  "Both companions must fight and survive in the signal corridor to sever the outward command circuit. There is no split party or tide timer.": [
+   "Brief"
+  ],
+  "Both companions must fight and survive the Carrion Bloom Mother; bury the remains and sow new seeds.": [
+   "Brief"
+  ],
+  "Both dashes have been used this round.": [],
+  "Both finishers: AP 6→5. Dahlia: fatigue 28→24, damage 90→120. Baden-Baden Lily: fatigue 30→25, body strike 80→100, source strike 60→80. Lightning armor damage 100%→150%.": [
+   "RewardText"
+  ],
+  "Both seals have been cast this battle.": [],
+  "Both sides are secured. Come over on three.": [
+   "Text"
+  ],
+  "Boundary Train": [
+   "Name"
+  ],
+  "Boundary of Life and Death": [
+   "Name"
+  ],
+  "Bountiful Harvest": [],
+  "Bounty Elite": [
+   "Name"
+  ],
+  "Bounty Hunters": [
+   "Label"
+  ],
+  "Bounty accepted. Destroy the marked camp within seven days to claim your reward.": [
+   "Message"
+  ],
+  "Bounty elites: a no-DLC substitute; they do not use or drop Named champion equipment.": [],
+  "Bounty fulfilled": [
+   "Title"
+  ],
+  "Bowstring Memory": [
+   "Name"
+  ],
+  "Brace your shield beside the wagon. I'll push. If you can still draw a string, save your last shots.": [
+   "Text"
+  ],
+  "Bramble Hound": [
+   "Name"
+  ],
+  "Bread (whole item)": [
+   "Name"
+  ],
+  "Break Vines": [],
+  "Break the Black Bridge guard. Chloe uses sword, shield, and rotation. Break her shield or flank; don’t spend every attack against her shieldwall.": [
+   "Brief"
+  ],
+  "Break the ancient shield and polearm formation to reopen the escape route. Rachel must take part and survive.": [
+   "LocationDescription"
+  ],
+  "Break the blockade. All four companions must fight and survive.": [
+   "Brief"
+  ],
+  "Break the four effigies and defeat their Wishforged Guards. All four must fight and survive.": [
+   "Brief"
+  ],
+  "Break the outer clocks to weaken the curtain. Watch the floor marks before the toll, and do not stand where it assigns you.": [
+   "Text"
+  ],
+  "Break the palace guards and crossbows and defeat Prim. Her spear fights behind the guard shield line; concentrate on one flank to open the formation.": [
+   "Brief"
+  ],
+  "Break the service-contract trap": [
+   "Name"
+  ],
+  "Break the stone gate formation with both companions alive": [
+   "Name"
+  ],
+  "Break through Hermann and his pursuers. Suppress the crossbowmen or kill the commander to end Focus Fire. Both protagonists must fight and survive.": [
+   "Brief"
+  ],
+  "Breaking the Soul Array": [
+   "Name",
+   "Title"
+  ],
+  "Breath plus great cut costs only 5 AP, leaving a 4 AP basic attack. The first damaging paid enemy attack each round deals 40% less damage. Hasso separately enables counters and protects adjacent allies.": [
+   "onigawara_rin_heavy"
+  ],
+  "Breeze by the Window": [
+   "Title"
+  ],
+  "Briar Hexe [T2.5]": [
+   "Name"
+  ],
+  "Bridge drills require her to surrender control of timing. Your coordination sharpens the seals and relieves her of carrying everything alone.": [
+   "Text"
+  ],
+  "Brigand Champions' Proving Ground": [
+   "Name"
+  ],
+  "Brigand Thug": [
+   "Name"
+  ],
+  "Brigands fight over glimmering shards fallen from a fracture in memory. The objective remains highlighted until the company destroys it.": [],
+  "Brigands have piled Glamoth relics and engraved tags inside this palisade. The objective remains permanently highlighted until Liuying reclaims those names.": [],
+  "Brigands keep a long case engraved with constellation rails among their spoils.": [],
+  "Brigands occupy a burned chapel, hiding refugees and stolen keepsakes behind its ashes.": [],
+  "Brightsky II": [
+   "Name"
+  ],
+  "Bring five seals to the dais. If your stash is full, earned blades remain available for later delivery.": [
+   "Brief"
+  ],
+  "Bring one nachzehrer teeth item and one spider silk. Ground teeth will anchor the talismans, and silk will link them. If supplies are short, check the driver's crate rather than keeping the wounded waiting.": [
+   "Text"
+  ],
+  "Bring the bell and sword heart to the return ward. The bell will reveal the remaining taint, and the ward will help remove it. You will take up the sword while I hold the formation.": [
+   "Text"
+  ],
+  "Bring tools. We take the bell platform first, then the oath chest.": [
+   "Text"
+  ],
+  "Broadcast source:": [
+   "text"
+  ],
+  "Broken Bell Courtyard": [
+   "Name"
+  ],
+  "Broken Crest Guard [T2.5]": [
+   "Name"
+  ],
+  "Broken stairs forced a change of route in the signal corridor. Hysilens raised the agreed signal and turned west without going back for permission.": [
+   "Text"
+  ],
+  "Broken-Loop Orc Camp": [],
+  "Bronze Armor": [
+   "Label"
+  ],
+  "Bronze Guard [T2.5]": [
+   "Name"
+  ],
+  "Brother Fusion": [
+   "brother"
+  ],
+  "Brother inheritance": [],
+  "Brothers cannot be inscribed while combat is active.": [
+   "in_combat"
+  ],
+  "Brown Coat Of Plates Armor": [
+   "Label"
+  ],
+  "Browse purified spirits and arrange the six combat slots.": [
+   "spiritsManagerHint"
+  ],
+  "Brush IDs must contain Pack ID": [],
+  "Brush, Landscape, Sanctuary and Dragon": [
+   "Name"
+  ],
+  "Buckler Shield": [
+   "Label"
+  ],
+  "Buff a carry or turn a regular enemy against its allies.": [
+   "Summary"
+  ],
+  "Build Heat with slashes and blade waves, then use Galahad or Artorius for powerful attacks and stronger crests. Bors enhances the next art; Percival provides sustained enhancement. Artorius crests extend an extra ring, making them effective against clustered foes. Crests burst on your next regular turn, so anticipate enemy positions.": [
+   "Analysis"
+  ],
+  "Build Moonlight for kill-based AP recovery.": [
+   "Summary"
+  ],
+  "Build Qingming Sword Stance through hits and evasion; in Enlightened State it becomes flowing-light economy and a block.": [
+   "Description"
+  ],
+  "Build a repeatable summoned front line within limited command capacity; three awakenings open the full roster.": [],
+  "Build up 25% less Fatigue.": [
+   "text"
+  ],
+  "Bulk Orbment Gems": [],
+  "Bull King Charge": [],
+  "Burn the Borrowed Oaths": [
+   "Name",
+   "Title"
+  ],
+  "Burned away by Ignite the Sea": [
+   "KilledString"
+  ],
+  "Burning Scales": [
+   "Name"
+  ],
+  "But everyone is in it, and there is a road beyond. This is my favorite.": [
+   "Text"
+  ],
+  "But you will see my signal. Caesar, leave that stretch to me.": [
+   "Text"
+  ],
+  "Butterflies close around Hu Tao to turn aside the next blow. Reduce the next enemy attack’s health and armor damage by 90%, then fade; expires at the start of her next turn. Blocks one hit per round, including only one hit of a repeated attack. Does not stop bleeding, poison, ground damage or disabling effects.": [],
+  "Butterfly Guard": [],
+  "Butterfly Homecoming": [
+   "Name"
+  ],
+  "Butterfly flames coil around her, setting her spear alight. Her spear attacks deal fire damage while the strength bought with her vitality endures.": [],
+  "By Her Own Will": [
+   "Name",
+   "Title"
+  ],
+  "By the campfire, the little octopus refused to leave the soup pot. Dawn lit the blank space on the paper. Nobody needed to be painted exactly the same ever again.": [
+   "Text"
+  ],
+  "By the fire, they set aside their dusty cloaks. No ritual bound them here, yet four hands rested on the same map.": [
+   "Caption",
+   "Text"
+  ],
+  "By the moonlit window, Hokusai leaves a blank corner for tomorrow.": [
+   "Caption"
+  ],
+  "C.C. Original Attire": [
+   "Name"
+  ],
+  "COMPANION SYNTHESIS": [],
+  "CURRENT BOND": [
+   "bondCurrent"
+  ],
+  "CURRENT SKIN": [
+   "currentSkin"
+  ],
+  "Caesar, spears block the main causeway. The abandoned watercourse will take us to the cells first.": [
+   "Text"
+  ],
+  "Caesar, take the western stairs. The outer circuit is cut. I will meet you at the next landing.": [
+   "Text"
+  ],
+  "Caesar, the signals at White Tide Fortress have never stopped. Someone is asking the sea for help, while someone else calls every departing ship a deserter.": [
+   "Text"
+  ],
+  "Caesar, the wind is rising again.": [
+   "Text"
+  ],
+  "Calamity Projection": [
+   "Name"
+  ],
+  "Calamity Projection and offensive orbment arts add one mark on hit, up to 3, lasting 3 natural rounds. Innate scythe hits consume this Renne's marks for +15% damage per stack (+25% for Annihilation Angel). Each action applies or detonates marks once per target; misses preserve marks.": [
+   "Analysis",
+   "Description"
+  ],
+  "Calamity Waltz": [
+   "Name"
+  ],
+  "Calculation: False Premise": [
+   "Name"
+  ],
+  "Calendar advanced but no valid spawn tile or faction was found. Move and retry.": [],
+  "Calibrate the twin lightning anchors": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Call down orbital fire on an enemy and every enemy adjacent to it.": [
+   "Description"
+  ],
+  "Call forth a spirit to sweep away nearby foes and turn their vitality into a light for the journey home. Attack visible, unobstructed enemies within two tiles. Usable again after two of her turns.": [
+   "Description"
+  ],
+  "Call forth the scales' sacred chains to bind the guilty and record the judgment owed at the other end.": [
+   "Description"
+  ],
+  "Call her by the name Liuying.": [
+   "RevealOption"
+  ],
+  "Call her name clearly once more.": [
+   "RevealOption"
+  ],
+  "Call her name.": [
+   "RevealOption"
+  ],
+  "Call my name": [
+   "enter"
+  ],
+  "Calm Reload": [
+   "Name"
+  ],
+  "Camelot: 6 AP, 40 Fatigue, 6 mana, once per round. Range 2–7, radius 2 around an enemy, separate rolls at +40 hit chance. Center and inner ring: 160 + 60% Resolve damage; outer ring 70%; 200% armor damage, 40% penetration, no friendly fire. Hits inflict Endless Winter and 15 fixed HP curse damage over each of 2 normal turns.": [
+   "Text"
+  ],
+  "Camp challenge active": [],
+  "Camp challenge pending": [],
+  "Campfire Travelwear": [],
+  "Can be used 2 times per battle and costs no AP or Fatigue.": [],
+  "Can be used 3 times per battle. Costs no AP or Fatigue.": [],
+  "Can be used once per battle and costs no AP or Fatigue.": [
+   "Text",
+   "text"
+  ],
+  "Can be used once per battle and costs no AP or Fatigue; if the selected enemy survives the strikes and is not immune to stun, it is stunned for 1 turn. Each successful strike can apply Weakness Implant.": [
+   "text"
+  ],
+  "Can be used once per battle. Costs no AP or Fatigue.": [],
+  "Can target Xilian herself after the final bond challenge.": [
+   "text"
+  ],
+  "Can target any living enemy on the battlefield, with no range limit.": [
+   "Text",
+   "text"
+  ],
+  "Can wait": [],
+  "Cancel expedition": [],
+  "Cancel the next hostile direct-damage attack action that would hit Enterprise, including subsequent hits of that action and hit-dependent effects. Natural misses do not consume protection. Does not block damage over time or independent control. Expires at Enterprise’s next normal turn.": [
+   "Description"
+  ],
+  "Cancel without spending resources. Right-click or Esc to close.": [
+   "Hint"
+  ],
+  "Cannot act for one normal turn.": [
+   "stun"
+  ],
+  "Cannot act in the current state.": [],
+  "Cannot act now, or no active battle state exists.": [],
+  "Cannot act now, or not in combat.": [],
+  "Cannot act now.": [],
+  "Cannot act or combat has not started.": [],
+  "Cannot act right now.": [],
+  "Cannot be targeted by Royal Edict: Next Move again until the round ends.": [
+   "text"
+  ],
+  "Cannot be used while in an enemy Zone of Control.": [
+   "text"
+  ],
+  "Cannot be used while rooted.": [
+   "text"
+  ],
+  "Cannot bind clone skill": [],
+  "Cannot cast Photon Lancer while engaged.": [],
+  "Cannot cast now.": [],
+  "Cannot command: Enterprise must be alive, able to act, not fleeing or busy, and outside enemy zones of control.": [
+   "text"
+  ],
+  "Cannot control the last enemy.": [
+   "null"
+  ],
+  "Cannot dash while rooted.": [],
+  "Cannot insert output": [],
+  "Cannot move, but can attack and use skills. Expires at the end of this actor’s next normal action.": [
+   "root"
+  ],
+  "Cannot move, initiative -15%. Spend 4 AP to break free; no defense penalty.": [
+   "root"
+  ],
+  "Cannot remove input": [],
+  "Cannot use Sonic Move while rooted.": [],
+  "Cannot use active movement skills such as Rotation, Footwork, Charge or Teleport.": [],
+  "Cannot use weapon attacks, Divine Judgment, or any other attack skill.": [
+   "text"
+  ],
+  "Captain, bring shield bearers to the storehouse. We are collecting plans, not testing sounds on the townspeople.": [
+   "Text"
+  ],
+  "Captain, let us take a real lantern inside. Then we will know the way home.": [
+   "Text"
+  ],
+  "Captain, may I have your hand? Thank you for taking the time to care for the wounded, and for looking after Xiaoguang.": [
+   "Text"
+  ],
+  "Captain, please arrange the supplies and keep watch on the road. If you hear someone calling from the mist, stay with the company.": [
+   "Text"
+  ],
+  "Captain, this is the academy I protect. Today I stand as an examiner. Keep my company position in reserve, and show me what our travels have taught your blades.": [
+   "onigawara_rin"
+  ],
+  "Captain, welcome to my western court. Friendship earns no favors in this trial. Keep my company position in reserve while I lead the academy side.": [
+   "kikakujo_mary"
+  ],
+  "Captain, where are we going tomorrow? I will take good care of the lantern.": [
+   "Text"
+  ],
+  "Capture the dusk depot": [
+   "Name"
+  ],
+  "Capture the dusk supply depot. Shieldmen cover the wagons and crossbowmen fire from behind them. Flank the shields and suppress the shooters.": [
+   "Brief"
+  ],
+  "Caravan ruins occupied by bandits. Defeat the camp to complete the first Chaser trial.": [
+   "Description"
+  ],
+  "Care complete. Companion state updated.": [
+   "Message"
+  ],
+  "Cargo Bridge": [
+   "Name"
+  ],
+  "Carnival of Me has already been broadcast this battle.": [
+   "text"
+  ],
+  "Carnival of Me, Keep the Camera Rolling": [
+   "Name"
+  ],
+  "Carrier Strafing Run": [
+   "Name"
+  ],
+  "Carries a company member through the last experience needed for the current level and resolves one normal level-up.": [
+   "Description"
+  ],
+  "Carrion Bloom Mother": [
+   "Name"
+  ],
+  "Carrion Feast Tyrant [T5]": [
+   "Name"
+  ],
+  "Carrion Throat Howler": [
+   "Name"
+  ],
+  "Carry this strength forward.": [
+   "Text"
+  ],
+  "Cart Wreck": [
+   "Name"
+  ],
+  "Cartethyia Skin": [
+   "Name"
+  ],
+  "Cartethyia is Rinascita's Blessed Maiden, a Resonator tied to the Sentinel Imperator, with another self connected to Fleurdelys. Gentle and sacred without being fragile, she answers heavier fate with the bearing of a gathering storm.": [
+   "BackgroundDescription"
+  ],
+  "Cartethyia's blessed storm grants Hitpoints +20, Melee Skill +10, Ranged Skill +10, Initiative +20, and Resolve +10.": [
+   "TraitDescription"
+  ],
+  "Casket Swordlight": [
+   "Name"
+  ],
+  "Casket accuracy increases to +10": [
+   "Special"
+  ],
+  "Casket damage increases to 80–100": [
+   "Special"
+  ],
+  "Casket damage increases to 90–110": [
+   "Special"
+  ],
+  "Caster normal turns remaining:": [
+   "text"
+  ],
+  "Castle Town Maiden": [
+   "Name"
+  ],
+  "Castorice Skin": [
+   "Name"
+  ],
+  "Castorice and Hyacine escort an old gardener to Whiteflower Waystation, learning to care, to say goodbye, and to return together.": [
+   "Description"
+  ],
+  "Castorice and Hyacine remove the remaining blight. The stable crystal can be used for Liuchun without taking another life.": [
+   "Text"
+  ],
+  "Castorice drains one enemy within 6 tiles, dealing current weapon damage, 150% armor damage, and fixed hitpoint damage while gathering Newbud.": [
+   "Description"
+  ],
+  "Castorice spends full Newbud to call the dead dragon onto one enemy and nearby foes while healing allies around her. Castorice cannot heal herself.": [
+   "Description"
+  ],
+  "Castorice tests the new scythe; petal-like light spills along its edge. Hyacine withdraws her hand and insists she finish the warm tea first.": [
+   "Text"
+  ],
+  "Castorice walks at the edge of life and death, sending pale butterflies and a shadowed dragon to gather the final bloom from the battlefield.": [
+   "BackgroundDescription"
+  ],
+  "Castorice's life-and-death bloom. Cocoon Drain feeds Newbud, and full Newbud unlocks Netherwing Descent.": [
+   "Description"
+  ],
+  "Castorice's life-and-death mechanic is carried by her unique passive, Newbud: that passive grants Hitpoints +48 and collects Newbud through Cocoon Drain. At full Newbud, she can call Netherwing Descent.": [
+   "TraitDescription"
+  ],
+  "Cave Survivor": [
+   "Name"
+  ],
+  "Cease fighting. All of you, lay down your weapons.": [
+   "Text"
+  ],
+  "Celebrate this awakening.": [
+   "Text"
+  ],
+  "Celestial Judgment": [
+   "Name"
+  ],
+  "Celestine is captured while evacuating a sanctuary. Expecting destruction from mercenaries, she is instead assigned to heal both sides and record every spell. She obeys quietly while reserving judgment.": [
+   "Description",
+   "Text"
+  ],
+  "Cemetery Courtyard": [
+   "Name"
+  ],
+  "Centered Breath": [
+   "Name"
+  ],
+  "Centered on Jeanne, affects Jeanne and all roster allies within": [
+   "text"
+  ],
+  "Cerydra Skin": [
+   "Name"
+  ],
+  "Cerydra carries the law of a fallen court into battle, turning one chosen ally from decorated soldier into titled blade.": [
+   "BackgroundDescription"
+  ],
+  "Cerydra cleared the western stairs with the relief party. Their blades met the same line at the landing as the last command lamp on the wall went dark.": [
+   "Text"
+  ],
+  "Cerydra commands through banners, military merit, and royal edicts. Her chosen piece can be promoted, cleansed, and ordered to act again.": [
+   "TraitDescription"
+  ],
+  "Cerydra has already used this command this round.": [
+   "text"
+  ],
+  "Cerydra has raised this ally to noble command, purging hostile states and authorizing decisive force.": [
+   "Description"
+  ],
+  "Cerydra marks one allied character within 6 tiles with Military Merit, clearing her previous Merit or Peerage target and gaining 1 Edict.": [
+   "Description"
+  ],
+  "Cerydra projects a command aura and gathers Edicts through the ally marked with Military Merit. At 4 Edicts, that ally is promoted to Peerage.": [
+   "Description"
+  ],
+  "Cerydra spends 4 Edicts to command her current Peerage target into a Royal Command activation followed immediately by a normal turn, then downgrades them back to Military Merit.": [
+   "Description"
+  ],
+  "Cerydra studied her, then left the mark where Hysilens had placed it. Beyond the curtains, the tide sounded closer than it had by day.": [
+   "Text"
+  ],
+  "Cerydra's banner steadies this ally and sharpens their place in the battle line.": [
+   "Description"
+  ],
+  "Cerydra's order has pulled this ally into an immediate commanded action.": [
+   "Description"
+  ],
+  "Chain Enflamement into weapon-based area attacks.": [
+   "Summary"
+  ],
+  "Challenge active": [
+   "bondChallenge"
+  ],
+  "Challenge camp revealed": [],
+  "Challenge cleared; reward pending": [],
+  "Challenge complete, but some rewards are still pending. Make room in the stash and talk again. Techniques and perk points already awarded will not be duplicated.": [],
+  "Challenge complete; entitlement pending": [],
+  "Challenge completion is saved. Stage entitlements will be retried at a safe opportunity.": [],
+  "Challenge lindwurms for bones and scales used in the highest-tier alchemy.": [
+   "Brief"
+  ],
+  "Challenge progress is saved. Reward delivery is pending and will retry during a later event check.": [],
+  "Challenge revealed": [],
+  "Challenge the valley's unholds for advancement and augmentation ingredients.": [
+   "Brief"
+  ],
+  "Champion Bonus": [
+   "Name"
+  ],
+  "Champion policy:": [
+   "BountyChampionPolicy"
+  ],
+  "Change Equipment": [
+   "researchChangeSample"
+  ],
+  "Changing form: consecutive attacks on one target build up to two reads, each adding 15% regular and armor damage to later attacks. Misses count. Switching the defender breaks the sequence.": [
+   "tamaba_satori"
+  ],
+  "Changli Skin": [
+   "Name"
+  ],
+  "Changli gathers controlled flame through successful melee weapon attacks.": [
+   "Description"
+  ],
+  "Changli is counselor and mentor to Jinzhou's Magistrate, wearing a relaxed smile over a mind built for strategy. She knows the cost of fire and of reading people's hearts, and is willing to make even herself a piece on the board for Jinzhou and Jinhsi.": [
+   "BackgroundDescription"
+  ],
+  "Changli's clear-sighted command grants Melee Skill +15, Melee Defense +10, Resolve +15, and Initiative +15.": [
+   "TraitDescription"
+  ],
+  "Chapter attire earned by completing An Encore for the Silent City. Cosmetic only.": [
+   "Description"
+  ],
+  "Chapter complete": [
+   "finish"
+  ],
+  "Chapter controller needs a two-handed spear or polearm.": [
+   "Summary"
+  ],
+  "Chapter evidence": [],
+  "Chapter healer with armor repair and automatic magic.": [
+   "Summary"
+  ],
+  "Chapter material script returned a different item:": [],
+  "Chapter progress": [
+   "progress"
+  ],
+  "Chapter progress has changed. Refresh and try again.": [
+   "stale"
+  ],
+  "Chapter recruit with automatic-hit penetrating magic.": [
+   "Summary"
+  ],
+  "Chapter recruit; innate abilities do not require an orbment or a specific weapon.": [
+   "TraitTooltip"
+  ],
+  "Chapter recruitment": [
+   "Chapter"
+  ],
+  "Chapter skin items await delivery. Free stash space and refresh to collect them.": [],
+  "Chapter supplies added: %d items, %d medicine and %d tools. Only deficits were replenished, subject to storage limits; use again after consumption. Chapter evidence and investigation progress are unchanged.": [],
+  "Chapter sword-and-shield recruit with offense and defense.": [
+   "Summary"
+  ],
+  "Chapter swordswoman; starts with a shortsword and no offhand item.": [
+   "Summary"
+  ],
+  "Chapter tank protects nearby allies with supplied gear.": [
+   "Summary"
+  ],
+  "Chapter two-handed axe fighter converts fatigue into damage.": [
+   "Summary"
+  ],
+  "Character Trait": [
+   "Label"
+  ],
+  "Character Traits": [
+   "Name"
+  ],
+  "Character trait": [
+   "trait"
+  ],
+  "Charge mana and weaken foes with lances, restore AP and strengthen allies with the lake's grace, then break enemy formations with an area Noble Phantasm. Spells require no weapon.": [],
+  "Charged Gawain": [
+   "Charge"
+  ],
+  "Charges to an adjacent tile, then deals 100% current melee weapon damage with +10% chance to hit.": [
+   "Text",
+   "text"
+  ],
+  "Charging! Leave the marked original tile and its adjacent tiles, or interrupt with stun or daze.": [],
+  "Charging; distinct attackers:": [],
+  "Chaser Clasps": [],
+  "Chaser Fire": [
+   "Name"
+  ],
+  "Chaser Press": [
+   "Name"
+  ],
+  "Chaser Reserve": [
+   "Name"
+  ],
+  "Chaser mode has already been changed this normal turn.": [],
+  "Chasers and Firing Mode": [
+   "chasers"
+  ],
+  "Cheap ink attacks amplify later hits.": [
+   "Summary"
+  ],
+  "Check Qingming and the return ward": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Check evacuation routes and reserve lamps": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Check positions and the route out": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Check the evacuation list and final plan; supply 5 medicine for the refuge.": [
+   "Brief"
+  ],
+  "Check the recovered retreat order, survey the quarry road and submit 15 tools to reinforce the evacuation route.": [
+   "Brief"
+  ],
+  "Check the retreat order and quarry road": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Check the twelve registered guests": [
+   "Name",
+   "Title"
+  ],
+  "Chief Guardian": [
+   "Name"
+  ],
+  "Children ask about Liyue. Hu Tao describes the harbor, plum blossoms and the wind at Wangsheng, then falls quiet. You retie her loose hat ribbon without promising a road you cannot find. She begins asking where each companion hopes to return.": [
+   "Text"
+  ],
+  "Chilling Slow": [
+   "slow"
+  ],
+  "Chisaki Skin": [
+   "Name"
+  ],
+  "Chisaki commits to a decisive adjacent melee strike that cuts deep and vents her fatigue on a kill.": [
+   "Description"
+  ],
+  "Chisaki's black-shore edge grants Melee Skill +15, Initiative +20, Fatigue +10, and Resolve +10.": [
+   "TraitDescription"
+  ],
+  "Chisaki, born Kuchiba Chisaki, is a composed Ashihara student of the Stellareum Academy who was once rescued by the Rover from Honami City. Her ties to the Black Shores and the late flower-bearer Sumika leave quiet memories of loss and responsibility beneath her calm.": [
+   "BackgroundDescription"
+  ],
+  "Chloe and Olga are waiting to join the company. Free enough roster slots, then click Refresh.": [],
+  "Chloe and Olga join the company upon chapter completion.": [
+   "Special"
+  ],
+  "Chloe falls at the Black Bridge. The captain takes the winch and halts pursuit of her retreating guard.": [
+   "Caption"
+  ],
+  "Chloe joins your planning table but speaks only of routes and casualties. One night she realizes her first marks identify dangers to you.": [
+   "Text"
+  ],
+  "Chloe keeps her former insignia beneath the new banner. Loyalty now means the promises she sees you fulfill each day.": [
+   "Text"
+  ],
+  "Chloe returns the empty waterskin. She no longer asks whether you will hunt down the wounded. She asks when the palace doors will open.": [
+   "Text"
+  ],
+  "Chloe stayed behind to cover a retreat. Captured after her guard was defeated, she lays her sword on your desk but refuses a new allegiance. At every drill, her shield still faces the old city.": [
+   "Description",
+   "Text"
+  ],
+  "Chloe, Captain of the Black Bridge": [
+   "Name"
+  ],
+  "Chloe? We’re here for the queen’s surrender. You still have time to withdraw.": [
+   "Text"
+  ],
+  "Chloe’s sword skids over the stone and stops at your boots. She falls to her knees, still reaching for it, but can no longer raise her shield.": [
+   "Text"
+  ],
+  "Choice progress": [
+   "GachaProgress"
+  ],
+  "Choice progress is full. Select a Valkyrie on her detail page first.": [],
+  "Choose 4, 6, 8 or 10 days. The next countdown begins after the current pursuit ends. Hosts do not stack.": [],
+  "Choose Equipment": [
+   "researchChooseSample"
+  ],
+  "Choose Research Equipment": [
+   "researchPickerTitle"
+  ],
+  "Choose a brother to consume": [],
+  "Choose a center within 2; two strikes deal 110% Spirit Power total around it. Three uses per battle.": [
+   "Description"
+  ],
+  "Choose a direction. Deal %s damage in a 6-tile-long, 3-tile-wide barrage, then recover 2 Wind. No rods required.": [],
+  "Choose a pair of aliases": [
+   "Name"
+  ],
+  "Choose a test action.": [
+   "Ready"
+  ],
+  "Choose again": [
+   "back"
+  ],
+  "Choose an ally to grant damage immunity according to the standard rank. Costs 2 AP and 15 fatigue. Shared once per battle. Protection lasts for 3 battle rounds, including the casting round and the following two rounds.": [
+   "Description"
+  ],
+  "Choose an available Valkyrie and summon her into your company.": [
+   "Body"
+  ],
+  "Choose an enchanted item from the stash, then retain the existing conclusion or rerun every affix from scratch.": [
+   "researchDescription"
+  ],
+  "Choose equipment type": [
+   "EquipmentPick"
+  ],
+  "Choose expedition": [],
+  "Choose the destination. Selection resets after moving or at your next normal turn.": [],
+  "Choose your avatar from every Valkyrie. She and three ordinary brothers will found your company.": [
+   "subtitle"
+  ],
+  "Chose to rebuild the company together": [],
+  "Chou Hissatsu Shinobi Bachi: Flame Dance": [
+   "Name"
+  ],
+  "Chou Hissatsu Shinobi Bachi: Flame Dance has already been used this battle.": [
+   "text"
+  ],
+  "Cipher Skin": [
+   "Name"
+  ],
+  "Cipher blinks to an empty tile within 6 tiles. Killing her Old Patron refreshes this skill for the current turn.": [
+   "Description"
+  ],
+  "Cipher fights by marking an Old Patron, building Kickback from allied attacks, and blinking across the field to collect the final debt.": [
+   "TraitDescription"
+  ],
+  "Cipher has marked this enemy as the customer whose debt will be collected first.": [
+   "Description"
+  ],
+  "Cipher names any enemy on the battlefield as her new Old Patron, clearing the previous mark and its Kickback.": [
+   "Description"
+  ],
+  "Cipher slips through the fight like a smiling thief under moonlight, turning every marked enemy into a ledger entry waiting to be collected.": [
+   "BackgroundDescription"
+  ],
+  "Cipher's attacks do not remove this mark or consume Kickback.": [
+   "text"
+  ],
+  "Cipher's current bonus fixed hitpoint damage against this target:": [
+   "text"
+  ],
+  "Circuits rekindled": [
+   "Name",
+   "Title"
+  ],
+  "Cirno joins the company with her unique battlefield abilities.": [
+   "BackgroundDescription"
+  ],
+  "Claim Recruit": [
+   "BountyClaim"
+  ],
+  "Claim Valkyrie Recruit": [
+   "BountyClaimTitle"
+  ],
+  "Claim rewards": [
+   "Text"
+  ],
+  "Claim the bounty rewards": [],
+  "Claimed by Netherwing Descent": [
+   "KilledString"
+  ],
+  "Classic original outfit": [
+   "Description"
+  ],
+  "Claudia criticizes every gap in your defenses. Made responsible for closing them, she turns arguments into workable plans.": [
+   "Text"
+  ],
+  "Claudia is captured at a breach in the wall. She asks only how many defenders survived. Assigned camp fortifications and daily inspections, she treats your discipline as another siege.": [
+   "Description",
+   "Text"
+  ],
+  "Claudia is silent for a long time. Then she sends the final civilian wagons to Fortress Seven and takes her place on Fortress Six's sluice bridge.": [
+   "Text"
+  ],
+  "Claudia polishes the old city insignia. Stone alone is not a city; the will that lets people live together deserves lifelong defense.": [
+   "Text"
+  ],
+  "Claudia withdraws with the wounded into Fortress Seven. The Dawn Knights' outer line is broken. Their inner line has not surrendered.": [
+   "Text"
+  ],
+  "Clay pots warm on the repaired windowsill. Raised beds with fresh soil stand apart from the contaminated drains; the seeds are stored dry.": [
+   "Text"
+  ],
+  "Clear Artoria's 100 Bond challenge to unlock.": [],
+  "Clear Broken Bridge Bastion and open the road home.": [
+   "ChallengeOption"
+  ],
+  "Clear Current": [
+   "Name"
+  ],
+  "Clear Reedlight Camp and bring them back to the light.": [
+   "ChallengeOption"
+  ],
+  "Clear every affix and generate the full target set. Red can roll legendary affixes; prismatic guarantees at least one prismatic affix.": [
+   "researchRerollDescription"
+  ],
+  "Clear fallen trees from the western path": [
+   "Action",
+   "Name"
+  ],
+  "Clear the danger first, then gather the ingredients. If we find a captive wolf, give it time to trust us.": [
+   "Text"
+  ],
+  "Clear the passage with her.": [
+   "ChallengeOption"
+  ],
+  "Clear the pursuers from the outpost.": [
+   "ChallengeOption"
+  ],
+  "Clear the scattered bandit positions to open an evacuation route. Rachel must take part and survive.": [
+   "LocationDescription"
+  ],
+  "Clear the spider-infested woods and collect silk and poison glands.": [
+   "Brief"
+  ],
+  "Clear the storehouse and recover plans and instruments. Robin and Sakiko must fight and survive.": [
+   "Brief"
+  ],
+  "Clear the tunnels and trace the pipes to the mine. Both protagonists must fight and survive.": [
+   "Brief"
+  ],
+  "Clear the ward tower": [
+   "Name"
+  ],
+  "Clear the western path and escort Luu Luu's clan out before approaching the armory.": [
+   "Brief",
+   "Source"
+  ],
+  "Clear this socket": [
+   "remove"
+  ],
+  "Clearflow II": [
+   "Name"
+  ],
+  "Cleft by Starlight": [
+   "KilledString"
+  ],
+  "Cliffside Hamlet Elder": [
+   "Name"
+  ],
+  "Cliffside Hamlet Youth": [
+   "Name"
+  ],
+  "Clock Patrol": [],
+  "Clock-City Arbalist": [],
+  "Clones: %d present, %d with potential follow-ups": [],
+  "Close dialogue": [],
+  "Close story": [
+   "closeStory"
+  ],
+  "Closed-Loop Echo Camp": [],
+  "Cloth rolls (whole item)": [
+   "Name"
+  ],
+  "Cloth supports the damaged paper, and the ticket fits the entrance pattern. Hokusai smooths the final crease, and the landing settles firmly behind you.": [
+   "Text"
+  ],
+  "Clownish Calendula": [
+   "Name"
+  ],
+  "Club Strike": [],
+  "Cobalt sword rain has opened weak seams in the target's armor.": [
+   "Description"
+  ],
+  "Cocoon Drain": [
+   "Name",
+   "Text"
+  ],
+  "Codex Milestones": [
+   "huntMilestones"
+  ],
+  "Cold Burst": [
+   "Name"
+  ],
+  "Cold Moon Sword Heart": [
+   "Name"
+  ],
+  "Cold Prefect": [
+   "Name"
+  ],
+  "Cold Ray": [],
+  "Cold cuts accumulating toward Frostbind.": [
+   "Description"
+  ],
+  "Cold-weather attire kept after the Grey Falcon evacuation. Cosmetic only.": [
+   "Description"
+  ],
+  "Collect Pending Rewards": [],
+  "Collect rewards": [],
+  "Collect rice": [],
+  "Combat Alchemy": [
+   "Name"
+  ],
+  "Combat abilities": [
+   "skill"
+  ],
+  "Combat abilities belong to Si’s identity. Ink and paintings exist only for the current battle.": [
+   "TraitTooltip"
+  ],
+  "Combat begins with 3 Flying Aureus. Every 2 qualifying attacks grant 1 stack, up to 2 stacks per round and 6 total.": [
+   "Text",
+   "text"
+  ],
+  "Combat deployment limit": [],
+  "Combat limit follows Legends origin and renown": [
+   "ruleLegends"
+  ],
+  "Combat limit follows your origin": [
+   "ruleVanilla"
+  ],
+  "Combat limit uses your selected setting": [
+   "ruleCustom"
+  ],
+  "Combat skills": [
+   "skills"
+  ],
+  "Combat starts with 1 Dedication. Successful active melee weapon actions gain 1, up to twice each round; 3 enters Foreclaimed Self.": [
+   "Text",
+   "text"
+  ],
+  "Come closer. You wanted my command, didn’t you?": [
+   "Text"
+  ],
+  "Come on, then. I'll go with you.": [
+   "Text"
+  ],
+  "Come warm yourself by the fire.": [
+   "RevealOption"
+  ],
+  "Come with me. The others are waiting too.": [
+   "Text"
+  ],
+  "Command Crossbowman": [
+   "Name"
+  ],
+  "Commanded by:": [
+   "text"
+  ],
+  "Commander construction failed:": [],
+  "Commander identity could not be saved": [],
+  "Companion Care": [],
+  "Companions and ingredients awaiting collection": [],
+  "Company Limits": [],
+  "Company Origin": [],
+  "Company Pillar": [
+   "Title"
+  ],
+  "Company formation": [
+   "title"
+  ],
+  "Company resources": [
+   "economy"
+  ],
+  "Company roster capacity": [],
+  "Company rules. Your equipment stays yours. Spoils go to the company. If you’re wounded, you get treatment.": [
+   "Text"
+  ],
+  "Compare accounts, examine the repeating tea, and spend 10 tools to repair evacuation signs.": [
+   "Brief"
+  ],
+  "Compare all three originals, survey the galleries and furnace vents, and prepare tools and medicine for the final assault.": [
+   "Brief",
+   "Source"
+  ],
+  "Compare evacuation records and core plans": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Compare the contract against the toll ledger": [
+   "Action",
+   "Name"
+  ],
+  "Compare the contract, appropriation book and paid receipt": [
+   "Action",
+   "Name"
+  ],
+  "Compare the embargo with the appropriation records and trace the army-fund convoy.": [
+   "Brief",
+   "Source"
+  ],
+  "Compare the evacuation records and core plans, then mark the signal corridor cutoff. No supplies are consumed.": [
+   "Brief"
+  ],
+  "Compare the forged verdicts": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Compare the four invitations": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Compare the invitations and register the wounded outside the city. Submit 10 medical supplies and one whole bread item to shelter them.": [
+   "Brief"
+  ],
+  "Compare the old painting and fire records": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Compare the ticket and painted entrance. Submit one cloth-roll item to back the damaged paper and stabilize the entrance.": [
+   "Brief"
+  ],
+  "Compare three accounts": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Complete 'A Seat for Tomorrow' to unlock; usable twice per battle.": [],
+  "Complete Combustion": [
+   "Name"
+  ],
+  "Complete Combustion Echo Camp": [],
+  "Complete Invitation to the West Court": [
+   "Name"
+  ],
+  "Complete Liuchun and the promise to return": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Complete Neo awakening; unlock the Neo appearance, Return to Nen, Thunder Doppelganger Step, Nen Dragons, +1 maximum AP, and final skill and equipment improvements.": [
+   "RewardText"
+  ],
+  "Complete Preparing the Flower Walk": [
+   "Name"
+  ],
+  "Complete Preparing the Main Court": [
+   "Name"
+  ],
+  "Complete Swords in the Mirror Gallery": [
+   "Name"
+  ],
+  "Complete The Herta’s stage-100 bond challenge to unlock.": [],
+  "Complete Waiting for the Moon Bell": [
+   "Name"
+  ],
+  "Complete all 8 stages of The Orbal Workshop first": [],
+  "Complete all 8 stages of The Orbal Workshop to unlock upgrading and recycling. The cards above socket gems; the list below selects a gem for processing from your stash. Upgrade: 2 matching rank I gems + 10 crystal sand + 300 crowns produce 1 rank II gem. Recycle: consumes 1 gem for 2 sand (rank I) or 6 sand (rank II), with no crown cost. Save or reset any configuration changes first.": [
+   "processHelp"
+  ],
+  "Complete first awakening; unlock Blazing Flower appearance, Thousand-Petal Dance, Nen Flower, and first-awakening skill and equipment improvements.": [
+   "RewardText"
+  ],
+  "Complete first:": [],
+  "Complete normal turns remaining:": [
+   "text"
+  ],
+  "Complete preparation and advance the story.": [
+   "Special"
+  ],
+  "Complete second awakening; unlock Nen Empress appearance, Intent of Nen, Skybreak, and second-awakening skill and equipment improvements.": [
+   "RewardText"
+  ],
+  "Complete the Septium Workshop chapter to recruit Tio. Unavailable for summoning.": [
+   "ChapterRecruitHint",
+   "Summary"
+  ],
+  "Complete the corresponding awakening challenge.": [],
+  "Complete the corresponding awakening story and camp trial to unlock.": [],
+  "Complete the corresponding bond challenge first.": [],
+  "Complete the corresponding companion story and challenge to unlock.": [],
+  "Complete the final chapter of Yunki Demon Chronicle to unlock": [],
+  "Complete the required awakening challenge first.": [],
+  "Complete the workshop chapter first.": [
+   "locked"
+  ],
+  "Complete this character's corresponding corruption challenge to unlock.": [],
+  "Completed and claimed": [],
+  "Completed and delivered": [],
+  "Completed; delivery pending": [],
+  "Completion directly recruits Alicia, Prim and Kaguya.": [
+   "Special"
+  ],
+  "Completion directly recruits Maia, Luu Luu, Claudia and Celestine.": [
+   "Special"
+  ],
+  "Compressed wind conceals Excalibur's reach while Saber gathers Mana through direct offense and defense.": [
+   "Description"
+  ],
+  "Condemned by the balance blade": [
+   "KilledString"
+  ],
+  "Condemning Draw": [
+   "condemning_draw"
+  ],
+  "Conditional pick": [
+   "conditional"
+  ],
+  "Configuration saved": [
+   "saved"
+  ],
+  "Confirm Exchange": [
+   "MemoryShopConfirmTitle"
+  ],
+  "Confirm Experiment": [
+   "researchConfirmTitle"
+  ],
+  "Confirm Inscription": [
+   "MemoryConfirmTitle"
+  ],
+  "Confirm Summon": [
+   "ConfirmTitle"
+  ],
+  "Confirm action": [
+   "Label"
+  ],
+  "Confirm alchemy": [],
+  "Confirm all residents have evacuated": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Confirm and consume Grail (final)": [],
+  "Confirm cast": [
+   "Confirm"
+  ],
+  "Confirm challenge": [],
+  "Confirm commander and begin": [
+   "begin"
+  ],
+  "Confirm the final trial at the moon court. Company members sharing the examiner’s identity cannot fight on the challenger side.": [
+   "Brief"
+  ],
+  "Confirm to reveal a nearby camp with a persistent highlight. Ye Shunguang must participate and survive victory; she need not land the killing blow.": [
+   "text"
+  ],
+  "Conflicting chapter material scripts:": [],
+  "Conic Helmet With Faceguard": [
+   "Label"
+  ],
+  "Conjure a holy lance against one enemy, inflicting Endless Winter and building mana.": [
+   "Description"
+  ],
+  "Conqueror Cut": [],
+  "Conqueror Kasijas": [],
+  "Constant mitigation and one self-reset stabilize the front.": [
+   "Summary"
+  ],
+  "Consume 6 Flying Aureus to deliver six adaptive strikes, then a final execution blow.": [
+   "Description"
+  ],
+  "Consume maximum Spirit Power to unleash an unavoidable sealing barrage on a target and nearby enemies.": [
+   "Description"
+  ],
+  "Consume the selected pet and materials, grant the permanent trait and start adaptation.": [],
+  "Consumed companion": [],
+  "Consumed when lethal damage would kill the bearer. Survive with 50% of maximum HP, set current fatigue to 50% of maximum fatigue, lose all AP and end the current turn; remove bleeding and poison. Each bearer can trigger this once per battle. Cannot revive someone already dead.": [
+   "resurrection"
+  ],
+  "Consumes all 3 Technique Points on formal use before the first attack. Misses never refund points, and this skill cannot generate points.": [
+   "Text",
+   "text"
+  ],
+  "Consumes all 4 Revelation; currently": [
+   "text"
+  ],
+  "Continue later.": [
+   "Text"
+  ],
+  "Continue the journey": [
+   "Text"
+  ],
+  "Continue the waystation's care and investigation": [
+   "Special"
+  ],
+  "Contract Bolt": [
+   "Name"
+  ],
+  "Contract active at any distance": [],
+  "Contract completed. Companions accounted for. A beginning worth continuing.": [
+   "Text"
+  ],
+  "Contract paused or no longer valid": [
+   "text"
+  ],
+  "Contracts and Memories": [
+   "Name"
+  ],
+  "Control support": [
+   "control"
+  ],
+  "Cooldown (normal turns):": [
+   "text"
+  ],
+  "Cooldown remaining: %d global round(s).": [],
+  "Cooldown rounds remaining:": [
+   "text"
+  ],
+  "Cooldown: %d normal owner turns": [],
+  "Cooldown: %d normal turns": [],
+  "Cooldown: %d normal turns remaining.": [],
+  "Cooldown: 3 rounds. For example, used in round 1, available again in round 4.": [
+   "text"
+  ],
+  "Coordinated Thrust: Armament Fusion": [
+   "Name"
+  ],
+  "Coordinated Thrust: Dawn Chorus": [
+   "Name"
+  ],
+  "Copy of the toll station's appropriation ledger": [
+   "Name"
+  ],
+  "Copy the embargo and its issuing seal": [
+   "Action",
+   "Name"
+  ],
+  "Core Crystal": [
+   "Name"
+  ],
+  "Core Drive": [
+   "Name"
+  ],
+  "Core charge:": [
+   "text"
+  ],
+  "Core in the Rain": [
+   "Title"
+  ],
+  "Core trait": [],
+  "Core. Maximum hitpoints increased by 35%.": [
+   "Description"
+  ],
+  "Core. Once per battle, survive lethal damage at 25% maximum hitpoints and clear poison and bleeding. No armor or extra actions. Existing protections such as Nine Lives trigger first.": [
+   "Description"
+  ],
+  "Core. Weapon attack damage increased by 15%.": [
+   "Description"
+  ],
+  "Corpse Cantor": [
+   "Name"
+  ],
+  "Corpse Guzzler [T4]": [
+   "Name"
+  ],
+  "Corruption story": [
+   "storyTypeBond"
+  ],
+  "Cost: %d AP, %d fatigue | %d-round cooldown": [],
+  "Costs 0 AP and 0 Fatigue. 2-3 layers release stage 2, 4-5 layers release stage 4, and 6 layers release stage 6; release clears Flyflower.": [
+   "Text",
+   "text"
+  ],
+  "Costs 0 AP and 0 Fatigue. Can be used once per battle.": [
+   "Text",
+   "text"
+  ],
+  "Costs 1 Frostharden Iai. On resolution, gains 1 Snowforged Blade and 1 Mushin; hits apply Glacio Bite.": [
+   "text"
+  ],
+  "Costs 2 AP and 10 Fatigue. The stance does not spend a resource itself; each empowered weapon attack spends 1.": [
+   "Text",
+   "text"
+  ],
+  "Costs 2 AP and 10 fatigue. Requires a shield. Taunt one enemy within 5 tiles to make it prioritize Maia. This does not give control of the target; some special enemies may be unaffected.": [
+   "Description"
+  ],
+  "Costs 2 AP and 10 fatigue. Works inside or outside Enlightened State; preserves spent stance and the current block limit. Its use is independent of Qingming Unsheathed. Deals no damage.": [
+   "text"
+  ],
+  "Costs 2 AP and 12 fatigue. Bless yourself or an ally within 8 tiles: +15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +20 Resolve and Initiative. From III, grant +20 skills and defenses and +30 Resolve and Initiative. Lasts two normal turns; recasting refreshes duration without stacking.": [
+   "Description"
+  ],
+  "Costs 2 AP and 6 Fatigue. No Wind or Heat cost.": [
+   "text"
+  ],
+  "Costs 2 AP and builds 10 Fatigue.": [
+   "text"
+  ],
+  "Costs 2 AP and builds 10 Fatigue. Can be used once during each of Cipher's turns; killing her Old Patron refreshes it during that turn.": [
+   "text"
+  ],
+  "Costs 2 AP and builds 30 Fatigue. Targets one visible enemy 2 to 6 tiles away.": [
+   "Text"
+  ],
+  "Costs 3 AP and 10 Fatigue. Range 1-7. Clears Silver Wolf's persistent vulnerability and applies the vanilla 1-turn Stunned effect.": [
+   "Text",
+   "text"
+  ],
+  "Costs 3 AP and 10 Fatigue. Range 1-7. Persists until Silver Wolf rewrites again; not an attack.": [
+   "Text",
+   "text"
+  ],
+  "Costs 3 AP and 8 fatigue. Heals a visible ally or Shu within 3 tiles for 25 + 15% of target maximum health. Usable once per global round. Seeds the target tile for 3 global rounds, granting Evergreen regeneration and 15% attack damage reduction.": [
+   "Description"
+  ],
+  "Costs 4 AP and 15 fatigue. Immediately heals Shu and adjacent allies for 20 + 10% of each target's maximum health. For 2 global rounds Shu takes 50% less attack damage and gains +15 melee defense; adjacent allies take 25% less attack damage. Her first-hit 60% reduction takes priority and she can act normally. Cooldown: 3 global rounds. Available at combat start.": [
+   "Description"
+  ],
+  "Costs 4 AP and 24 fatigue, once per round. Requires a shield. Taunt eligible enemies within 5 tiles and activate Covering Shieldwall: +30 Melee and Ranged Defense for Maia; other allies within 2 tiles take 50% less direct attack damage, or 65% at stage V. Lasts until your first normal turn next round, with no additional wall cost or stacking.": [
+   "Description"
+  ],
+  "Costs 4 AP and builds 15 Fatigue.": [
+   "text"
+  ],
+  "Costs 4 AP, builds 15 Fatigue, and consumes 10 hitpoints; Castorice must keep at least 1 hitpoint.": [],
+  "Costs 4 AP, builds 15 Fatigue, and consumes 100 Newbud.": [
+   "text"
+  ],
+  "Costs 4 AP, builds 20 Fatigue, consumes 100 Memory, and spends 15% of Evernight's current hitpoints without reducing her below 1.": [
+   "Text",
+   "text"
+  ],
+  "Costs 5 AP and 30 Fatigue. Each target takes a separate attack with +30 hit chance, 150% weapon damage, and 200% armor damage.": [
+   "Text",
+   "text"
+  ],
+  "Costs 5 AP and 30 fatigue, once per battle. Targets without Black Flame at the snapshot take 200% weapon damage, 200% armor damage and +30 accuracy.": [],
+  "Costs 5 AP and builds 25 Fatigue. The Peerage target acts next, then immediately receives their restored normal turn; Peerage is downgraded only after that normal turn ends. Royal Edict can be used once per battle round; extra turns do not refresh it.": [
+   "text"
+  ],
+  "Costs 6 AP and builds 20 Fatigue.": [
+   "text"
+  ],
+  "Costs 6 AP and builds 30 Fatigue. Targets one visible enemy 2 to 6 tiles away, once per battle.": [
+   "text"
+  ],
+  "Costs 7 AP and builds 30 Fatigue. Requires a ranged weapon and targets one visible enemy 2 to 7 tiles away. It can be reused whenever AP and Fatigue allow.": [
+   "Text"
+  ],
+  "Could not create the skin item.": [],
+  "Could not enable enemy scaling. Check whether the MSU setting is locked.": [],
+  "Count fourteen place settings": [
+   "Name",
+   "Title"
+  ],
+  "Counting the last payment, and what each of you can offer.": [
+   "Caption"
+  ],
+  "Countless corrections live in its spine; bringing it down requires only one choice. She lets you take part, and remembers to check your wounds first.": [],
+  "Counts as a true battle standard: enables Jeanne's Holy Banner abilities and extends Holy Banner Aura and Luminosité Eternelle to 5 tiles.": [
+   "text"
+  ],
+  "Court Antechamber": [
+   "Name"
+  ],
+  "Court Breaker": [
+   "Name"
+  ],
+  "Courtesy means respecting your opponent, not letting them win.": [
+   "Text"
+  ],
+  "Covenant Vulture": [
+   "Name"
+  ],
+  "Covering Reload": [],
+  "Covering Shieldwall": [
+   "Name"
+  ],
+  "Covering Shieldwall is currently strengthening this protection.": [],
+  "Cracks in the Royal Ledger": [
+   "Name",
+   "Title"
+  ],
+  "Craftable now": [],
+  "Crash one visible enemy's action program and stun it for 1 turn.": [
+   "Description"
+  ],
+  "Create a stationary radius-2 realm within 3 tiles for 2 normal turns. Heal roster allies inside for 20 HP immediately. While inside: +20% paid direct attack damage and -20% ordinary damage taken. Replaces the previous realm. Cooldown 4; suspended while the caster is incapacitated.": [
+   "Description"
+  ],
+  "Create a stationary radius-3 palace within 4 tiles for 2 normal turns and refill reflections to 3. If both alternating allies are inside, follow-up damage becomes 1.5x and the round cap rises to 3. Each follow-up still costs 1 reflection. Cooldown 4.": [
+   "Description"
+  ],
+  "Create three-skull brigand contract": [],
+  "Creates a stationary radius-4 domain for 3 rounds and extends all current Seeds by 1 round.": [
+   "Text",
+   "text"
+  ],
+  "Crescent Echo: Fever": [
+   "Name"
+  ],
+  "Crescent Flash": [
+   "Name"
+  ],
+  "Crest Arts": [],
+  "Crest Swordsmanship": [
+   "Name"
+  ],
+  "Crest damage: %d–%d (%.0f%% weapon damage). Accuracy +10, armor damage 130%%, armor penetration 25%%; before hit location, armor and damage reduction.": [],
+  "Crests awaiting detonation: %d groups. Hover over marked ground to see their damage.": [],
+  "Crime Ballet A+": [
+   "Name"
+  ],
+  "Crimson Wings": [
+   "Name"
+  ],
+  "Crimson spellcloth beneath reinforced black leather, its golden seals carrying the weight that cloth alone could never bear. Only the Summoner can equip it.": [
+   "Description"
+  ],
+  "Cross one tile with the balance blade and deliver an inescapable judgment, especially deadly to goblins.": [
+   "Description"
+  ],
+  "Crossbowmen, spread out. Keep the doorway clear. The wounded stay outside.": [
+   "Text"
+  ],
+  "Crossbows cover the caster. Shields take the court. Once the vault opens, no one throws fire inside.": [
+   "Text"
+  ],
+  "Crossed Blades": [
+   "crossed_blades"
+  ],
+  "Crown cost:": [],
+  "Crude Bomb": [],
+  "Crushed by Molten Drive": [
+   "KilledString"
+  ],
+  "Crypt Cleaver": [
+   "Label"
+  ],
+  "Crypt Executioner [T4]": [
+   "Name"
+  ],
+  "Crystal Tide": [
+   "Name"
+  ],
+  "Crystal Tier": [
+   "MemoryTierCrystal"
+  ],
+  "Current AP is reduced by 2 when Oblivion is applied or refreshed.": [
+   "text"
+  ],
+  "Current AP, available Fatigue capacity, or hitpoints are insufficient for the final warp.": [
+   "text"
+  ],
+  "Current Affixes": [
+   "researchAffixes"
+  ],
+  "Current Blight:": [
+   "text"
+  ],
+  "Current Charge:": [
+   "text"
+  ],
+  "Current Corruption": [
+   "bondCurrent"
+  ],
+  "Current Dedication:": [
+   "text"
+  ],
+  "Current Edicts:": [
+   "text"
+  ],
+  "Current Enflamement bonuses apply to all attacks; after all targets resolve, Enflamement becomes 4 even if every attack misses.": [
+   "Text",
+   "text"
+  ],
+  "Current Flyflower layers:": [
+   "text"
+  ],
+  "Current Flying Aureus:": [
+   "text"
+  ],
+  "Current Glacio Bite:": [
+   "text"
+  ],
+  "Current Harmony:": [
+   "text"
+  ],
+  "Current Incandescence:": [
+   "text"
+  ],
+  "Current Kickback:": [
+   "text"
+  ],
+  "Current Leader": [
+   "LeaderCurrentButton"
+  ],
+  "Current Mana cost:": [
+   "text"
+  ],
+  "Current Mana:": [
+   "text"
+  ],
+  "Current Melody:": [
+   "text"
+  ],
+  "Current Memory:": [
+   "text"
+  ],
+  "Current Moonlight stacks:": [
+   "text"
+  ],
+  "Current Newbud:": [
+   "text"
+  ],
+  "Current Old Patron:": [
+   "text"
+  ],
+  "Current Peerage target:": [
+   "text"
+  ],
+  "Current Research Sample": [
+   "researchSelectedSample"
+  ],
+  "Current Revelation:": [
+   "text"
+  ],
+  "Current Serpent's Subtlety:": [
+   "text"
+  ],
+  "Current Snowforged Blade:": [
+   "text"
+  ],
+  "Current Spirit Power:": [
+   "text"
+  ],
+  "Current Stance:": [
+   "text"
+  ],
+  "Current Sword Momentum: %d of %d stacks. While holding a one-handed sword with an empty offhand: +%d Melee Skill and Melee Defense, +%d%% weapon damage.": [],
+  "Current Technique Points:": [
+   "text"
+  ],
+  "Current anchor:": [],
+  "Current base body damage:": [
+   "text"
+  ],
+  "Current decorated ally:": [
+   "text"
+  ]
+ }
+}

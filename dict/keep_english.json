@@ -1,0 +1,19 @@
+{
+  "_comment": "Эти строки НЕ переводятся: код сравнивает их с английским текстом. Используется build_mod.py, чтобы вернуть уже переведённые поля обратно.",
+  "entries": {
+    "Hidden Blade": "Скрытый клинок",
+    "Olga": "Ольга",
+    "Divine Seal": "Божественная печать",
+    "Gem Workshop": "Мастерская самоцветов",
+    "Zafkiel": "Зафкиэль",
+    "Faceless Curator": "Безликий куратор",
+    "Faceless Nightmare": "Безликий кошмар",
+    "Silent Reserve": "Безмолвный резерв",
+    "Suppressed": "Подавлен",
+    "Weapon Attack": "Атака оружием",
+    "The overseer is charging. Leave the marked area!": "Надсмотрщик атакует. Покиньте отмеченную зону!",
+    "Crest Follow-up": "Добивание по гербу",
+    "I Am the Banner": "Я — знамя",
+    "Blight Purification Record": "Запись очищения порчи"
+  }
+}

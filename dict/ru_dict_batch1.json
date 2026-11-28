@@ -18,7 +18,6 @@
     "Hu Tao": "Ху Тао",
     "Kanade Tachibana": "Канаде Тачибана",
     "Lily": "Лили",
-    "Olga": "Ольга",
     "Rachel Alucard": "Рэйчел Алукард",
     "Raiden Mei": "Райдэн Мэй",
     "Ryza": "Райза",
@@ -41,16 +40,13 @@
     "Blazing Wing Archer": "Лучник Пылающего крыла",
     "Dark Elf Queen": "Королева тёмных эльфов",
     "Divine Body": "Божественное тело",
-    "Divine Seal": "Божественная печать",
     "Eagle Union Carrier": "Авианосец Орлиного союза",
     "Exostrider Synchronist": "Синхронист экзоштрайдера",
     "Flame-Haired Burning-Eyed Hunter": "Охотница с пылающими волосами и огненным взглядом",
-    "Gem Workshop": "Мастерская самоцветов",
     "Genius Before Nous": "Гений, опередивший разум",
     "Girl of Salem": "Девушка из Салема",
     "Guardian of the Azure Gate": "Страж Лазурных врат",
     "Herrscher of Thunder": "Владычица грома",
-    "Hidden Blade": "Скрытый клинок",
     "Kurken Island Alchemist": "Алхимик острова Куркен",
     "Lightning Enforcer": "Карательница молний",
     "Lumiore, Prestigious Gold": "Люмиоре, благородное золото",
@@ -111,7 +107,6 @@
     "Valkyrie Yixuan": "Валькирия Ицюань",
     "Valkyrie Yuno": "Валькирия Юно",
     "White Priestess": "Белая жрица",
-    "Youkai of Boundaries": "Ёкай границ",
-    "Zafkiel": "Зафкиэль"
+    "Youkai of Boundaries": "Ёкай границ"
   }
 }
