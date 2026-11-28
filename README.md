@@ -8,18 +8,21 @@
   - `catalog_skills.json` - названия и описания навыков Tenka Goken (для `translate_catalog.py`, не для `apply_dict.py`).
   - `ru_dict_batch1.json` - имена персонажей и предыстории (партия 1).
   - `ru_dict_batch2.json` - навыки и черты (партия 2).
+  - `ru_dict_batch3.json` - названия локаций (глав) и вкладок (наряды, облики) (партия 3).
+  - `keep_english.json` - строки, которые не переводятся (код сравнивает их с английским).
 - `tools/` - скрипты.
   - `scan_strings.py` - собирает английские строки из мода (для переводчика).
   - `translate_catalog.py` - переводит `Name`/`Description` в каталоге навыков.
   - `apply_dict.py` - применяет словарь к полям мода (`Name`, `TraitName`, `BackgroundName`, `LocationName`, `TabName`, `Title`).
+- `dict/chunks/` - куски `chunk_01`…`chunk_08` для параллельного перевода (инструкция: `docs/chunks.md`).
 - `patches/` - наборы изменённых файлов по версиям мода (`v4.16.0/` и т. д.).
-- `docs/` - правила перевода и транслитерации имён.
+- `docs/` - инструкция для переводчика (`chunks.md`), глоссарий (`glossary.md`), транслитерация имён (`names.md`).
 
 ## Как установить перевод
 1. Сделай резервную копию папки мода.
 2. Из корня мода выполни:
    ```
-   py <путь>\tools\apply_dict.py --dict <путь>\dict\ru_dict_batch1.json --dict <путь>\dict\ru_dict_batch2.json
+   py <путь>\tools\apply_dict.py --dict <путь>\dict\ru_dict_batch1.json --dict <путь>\dict\ru_dict_batch2.json --dict <путь>\dict\ru_dict_batch3.json
    ```
 3. Открой `ru_report.txt`: раздел «ОШИБКИ» должен быть пустым.
 4. Скопируй `ru_changed/` поверх мода: `robocopy ru_changed <мод> /E`.

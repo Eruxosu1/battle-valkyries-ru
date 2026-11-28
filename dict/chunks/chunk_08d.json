@@ -1,0 +1,595 @@
+{
+ "chunk": "08d",
+ "_comment": "Часть 4 из 4 куска chunk_08 (строки 642–855). Заполнить ru.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Your story awaits its first word": "",
+  "Your two old companions shoulder their packs. You put away the Guiding Pact and check the provisions and road for your new company. Morning wind unfolds the banner as the four of you pass through the gates.": "",
+  "Your victory is recorded. Return to the bond menu to collect the improvement.": "",
+  "Yud Bet: Replay": "",
+  "Yukari Yakumo": "",
+  "Yukari Yakumo joins the company with her unique battlefield abilities.": "",
+  "Yunki Oath": "",
+  "Yuno Skin": "",
+  "Yuno has already foreseen this enemy's death. The next allied attack will test the prophecy.": "",
+  "Yuno is the priestess of the Tetragon Temple in Septimont, charged with delivering prophecies to the people. Elegant and mysterious, she seems able to see endings others have not yet reached through the mist of fate.": "",
+  "Yuno plans each action through prophecy, gaining +3 maximum Action Points, +15 Resolve, +15 Initiative, and +10 Ranged Defense.": "",
+  "Zayin: Time Stop": "",
+  "Zero Field": "",
+  "[DeathFix] Applied custom skin death brush": "",
+  "[DeathFix] Cleared valkyrie custom death appearance for": "",
+  "[DeathFix] Deferred-removal death recovery": "",
+  "[DeathFix] Failed safe death fallback for": "",
+  "[DeathFix] Failed to apply valkyrie death brush:": "",
+  "[DeathFix] Failed to force valkyrie death state for": "",
+  "[DeathFix] Failed to prepare valkyrie death appearance:": "",
+  "[DeathFix] Failed to queue final valkyrie death decal:": "",
+  "[DeathFix] Failed to schedule final valkyrie death decal for": "",
+  "[DeathFix] Failed to spawn final valkyrie death decal": "",
+  "[DeathFix] Failed to spawn valkyrie death decal:": "",
+  "[DeathFix] Final death decal has no corpse tile for": "",
+  "[DeathFix] Forced death could not materialize a corpse for": "",
+  "[DeathFix] Forced valkyrie death state for": "",
+  "[DeathFix] Original corpse pipeline completed for": "",
+  "[DeathFix] Prepared custom skin death brush": "",
+  "[DeathFix] Queued final skin death decal": "",
+  "[DeathFix] Rendering decapitated valkyrie death as custom corpse for": "",
+  "[DeathFix] Scheduled final skin death decal": "",
+  "[DeathFix] Skipped death broadcast for unplaced valkyrie victim": "",
+  "[DeathFix] Spawned final skin death decal": "",
+  "[DeathFix] spawnDetail returned null for": "",
+  "[WorldParty] failed to apply world party brush": "",
+  "add additional traits": "",
+  "add background": "",
+  "add skin trait": "",
+  "add trait": "",
+  "added runtime rollback did not detach the object": "",
+  "and gains 1 at each normal turn start, up to 4.": "",
+  "and gains 1 at each normal turn start.": "",
+  "and removed": "",
+  "applies False Premise to %d enemies: -30 Initiative and maximum AP reduced by 2 (minimum 6).": "",
+  "apply appearance": "",
+  "apply base attributes": "",
+  "apply identity metadata": "",
+  "apply talents": "",
+  "armor-ignoring fixed hitpoint damage to each surviving hit target; costs 5 AP and 25 Fatigue.": "",
+  "as a skin trait. This is visual only and the item is consumed.": "",
+  "as the next guaranteed Valkyrie.": "",
+  "as the world-map leader.": "",
+  "awakening delivery": "",
+  "awakening delivery pending": "",
+  "awakening equipment pending": "",
+  "battle-valkyries-memory-detail biography-page": "",
+  "calendar did not advance": "",
+  "calendar target not reached": "",
+  "complete stage": "",
+  "configure background perk tree": "",
+  "contains unknown catalog key": "",
+  "could not spawn": "",
+  "create background": "",
+  "create player": "",
+  "create trait": "",
+  "damage to armor.": "",
+  "death broadcast skipped: victim already unplaced": "",
+  "death morale skipped: no valid death position": "",
+  "definition must be a table": "",
+  "entries must be a non-empty string": "",
+  "entries must be non-empty strings": "",
+  "entries must start with": "",
+  "equip Battle Mage starting set": "",
+  "equip Enterprise bow and arrows": "",
+  "equip Es Murakumo": "",
+  "equip Herta starting set": "",
+  "equip Kanade starting arm blades": "",
+  "equip M4A1 signature rifle": "",
+  "equip Mei starting sword": "",
+  "equip Nen Master starting set": "",
+  "equip Ninti signature dagger": "",
+  "equip Rachel starting set": "",
+  "equip Shu starter shield and spear": "",
+  "equip Summoner starting set": "",
+  "equip Supreme Five ordinary starting sword": "",
+  "equip Trails starter equipment": "",
+  "equip signature firearm": "",
+  "equipment transfer verification failed": "",
+  "field is not allowed": "",
+  "field is required": "",
+  "game hours": "",
+  "gear detach failed": "",
+  "gear return failed": "",
+  "has called reserves arriving in rounds 3 and 6, at most two waves.": "",
+  "head and body armor.": "",
+  "healing triggers remain.": "",
+  "hire character": "",
+  "host rejected test contract": "",
+  "ingredient disappeared": "",
+  "initialize background": "",
+  "input change keyup": "",
+  "is charging an attack, marking:": "",
+  "key must be a non-empty string": "",
+  "legacy loot delivery": "",
+  "level-up did not advance": "",
+  "loadedmetadata.bvMainMenu loadeddata.bvMainMenu": "",
+  "marks the next toll. Leave the marked tiles to avoid it.": "",
+  "missing Cerydra": "",
+  "missing Cipher": "",
+  "missing Hysilens": "",
+  "mousedown mouseup click wheel": "",
+  "movement reaction cancelled: navigator timeout": "",
+  "movement reaction failed:": "",
+  "must be 0 through 3": "",
+  "must be a bool": "",
+  "must be a non-empty array": "",
+  "must be a string": "",
+  "must be a string, optionally empty": "",
+  "must be a table": "",
+  "must be a two-value array": "",
+  "must be active or passive": "",
+  "must be an array": "",
+  "must be an integer": "",
+  "must be an integer of at least 1": "",
+  "must be lowercase snake_case and start with a letter": "",
+  "must be persistent or transient": "",
+  "must equal 1": "",
+  "must equal table key": "",
+  "must not be empty": "",
+  "must start with": "",
+  "must use MAJOR.MINOR.PATCH": "",
+  "next charge in {days} days": "",
+  "no calendar frame delta": "",
+  "no spawn tile for": "",
+  "no world frame delta; retry preparation": "",
+  "not enough available Valkyrie templates": "",
+  "notification cancelled: movement timeout": "",
+  "on this character. It grants no combat bonuses.": "",
+  "output stash full": "",
+  "pack is already registered": "",
+  "party is in combat": "",
+  "pay summon cost": "",
+  "persistent runtime add did not retain the prepared object": "",
+  "persistent runtime removal did not detach the object": "",
+  "personal turn start(s) remaining.": "",
+  "portions of Shu rice": "",
+  "portions. Daily budget including marching reserves:": "",
+  "quota full": "",
+  "refresh character": "",
+  "refresh strength": "",
+  "registration is closed:": "",
+  "resource balance changed": "",
+  "reward pending": "",
+  "roster removal verification failed": "",
+  "runtime binding verification failed": "",
+  "runtime script returned null": "",
+  "set character": "",
+  "set formation": "",
+  "set identity": "",
+  "set level": "",
+  "setting rejected": "",
+  "settles after battle": "",
+  "skill sync": "",
+  "skill sync:": "",
+  "skin item to your stash.": "",
+  "start stage": "",
+  "summon skill attach failed:": "",
+  "swap observation cancelled: navigator timeout": "",
+  "swap verification rejected:": "",
+  "sync managed skills": "",
+  "template is missing": "",
+  "temporary control state was not committed": "",
+  "tiles gain +10 Resolve, Melee and Ranged Skill, and Melee and Ranged Defense. A true banner extends the radius to 5.": "",
+  "tiles gain Resolve +10, Melee Skill +5, Ranged Skill +5, Melee Defense +5, and Ranged Defense +5. A banner or polearm extends the aura by 1 tile.": "",
+  "tiles, or 5 with a true banner. Recipients are snapshotted on use.": "",
+  "trait attach failed": "",
+  "transient add rollback did not detach the object": "",
+  "transient owner rollback did not detach the object": "",
+  "transient runtime add did not retain the prepared object": "",
+  "transient runtime removal did not detach the object": "",
+  "transient skills cannot be learnable": "",
+  "unknown Pack skin": "",
+  "unknown host troop cost": "",
+  "unknown or nonpersistent skill": "",
+  "unknown requirement key": "",
+  "unknown skill": "",
+  "unknown valkyrie combat action event:": "",
+  "use strict": "",
+  "valkyrie combat action dispatch depth underflow": "",
+  "valkyrie combat action reducer requires a state table": "",
+  "valkyrie combat action reducer requires an event type": "",
+  "valkyrie summon": "",
+  "values must be numeric": "",
+  "was cleared, but its reward could not be granted:": "",
+  "wheel mousewheel DOMMouseScroll": "",
+  "world calendar did not advance": "",
+  "world calendar did not reach target": "",
+  "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}": "",
+  "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}": "",
+  "{alias}. As the waiter addresses them, Kafka takes a jam pastry from the silver tray and folds it into a napkin.": "",
+  "{alias}: lot refunded. Shipping excluded.": "",
+  "{cost} disaster marks": "",
+  "{name} joined the company as {background}. He was level {level} when he departed after {company_days} days of service. On day {archive_day}, Cyrene preserved this mortal journey in the sea of memory under the title {rank}.": "",
+  "| Natural rounds remaining": "",
+  "| One recipe per stage": "",
+  "— Selected in another ingredient slot": "",
+  "“Since the clock stopped, we count the days by what is left in the pot.” The soldier clutched a sweat-soaked appeal for help.": "",
+  "“That makes it different from before,” Noel murmurs.": "",
+  "“Wounded first. Two walking men to each stretcher. Cover teams relieve on signal.” Asked about the pass, Ronne replied, “Our watch is over. Bring them down.”": "",
+  "‹  Back to gallery": "",
+  "‹  Previous image": "",
+  "↑ Enemy direction ↑": "",
+  "−10 melee and ranged defense through the next natural turn. Identical marks do not stack.": ""
+ },
+ "ctx": {
+  "Your story awaits its first word": [
+   "preview"
+  ],
+  "Your two old companions shoulder their packs. You put away the Guiding Pact and check the provisions and road for your new company. Morning wind unfolds the banner as the four of you pass through the gates.": [
+   "Text"
+  ],
+  "Your victory is recorded. Return to the bond menu to collect the improvement.": [],
+  "Yud Bet: Replay": [
+   "Name"
+  ],
+  "Yukari Yakumo": [
+   "Name"
+  ],
+  "Yukari Yakumo joins the company with her unique battlefield abilities.": [
+   "BackgroundDescription"
+  ],
+  "Yunki Oath": [
+   "Name"
+  ],
+  "Yuno Skin": [
+   "Name"
+  ],
+  "Yuno has already foreseen this enemy's death. The next allied attack will test the prophecy.": [
+   "Description"
+  ],
+  "Yuno is the priestess of the Tetragon Temple in Septimont, charged with delivering prophecies to the people. Elegant and mysterious, she seems able to see endings others have not yet reached through the mist of fate.": [
+   "BackgroundDescription"
+  ],
+  "Yuno plans each action through prophecy, gaining +3 maximum Action Points, +15 Resolve, +15 Initiative, and +10 Ranged Defense.": [
+   "TraitDescription"
+  ],
+  "Zayin: Time Stop": [
+   "Name"
+  ],
+  "Zero Field": [
+   "Name",
+   "zero"
+  ],
+  "[DeathFix] Applied custom skin death brush": [],
+  "[DeathFix] Cleared valkyrie custom death appearance for": [],
+  "[DeathFix] Deferred-removal death recovery": [],
+  "[DeathFix] Failed safe death fallback for": [],
+  "[DeathFix] Failed to apply valkyrie death brush:": [],
+  "[DeathFix] Failed to force valkyrie death state for": [],
+  "[DeathFix] Failed to prepare valkyrie death appearance:": [],
+  "[DeathFix] Failed to queue final valkyrie death decal:": [],
+  "[DeathFix] Failed to schedule final valkyrie death decal for": [],
+  "[DeathFix] Failed to spawn final valkyrie death decal": [],
+  "[DeathFix] Failed to spawn valkyrie death decal:": [],
+  "[DeathFix] Final death decal has no corpse tile for": [],
+  "[DeathFix] Forced death could not materialize a corpse for": [],
+  "[DeathFix] Forced valkyrie death state for": [],
+  "[DeathFix] Original corpse pipeline completed for": [],
+  "[DeathFix] Prepared custom skin death brush": [],
+  "[DeathFix] Queued final skin death decal": [],
+  "[DeathFix] Rendering decapitated valkyrie death as custom corpse for": [],
+  "[DeathFix] Scheduled final skin death decal": [],
+  "[DeathFix] Skipped death broadcast for unplaced valkyrie victim": [],
+  "[DeathFix] Spawned final skin death decal": [],
+  "[DeathFix] spawnDetail returned null for": [],
+  "[WorldParty] failed to apply world party brush": [],
+  "add additional traits": [
+   "step"
+  ],
+  "add background": [
+   "step"
+  ],
+  "add skin trait": [
+   "step"
+  ],
+  "add trait": [
+   "step"
+  ],
+  "added runtime rollback did not detach the object": [],
+  "and gains 1 at each normal turn start, up to 4.": [],
+  "and gains 1 at each normal turn start.": [],
+  "and removed": [],
+  "applies False Premise to %d enemies: -30 Initiative and maximum AP reduced by 2 (minimum 6).": [],
+  "apply appearance": [
+   "step"
+  ],
+  "apply base attributes": [
+   "step"
+  ],
+  "apply identity metadata": [
+   "step"
+  ],
+  "apply talents": [
+   "step"
+  ],
+  "armor-ignoring fixed hitpoint damage to each surviving hit target; costs 5 AP and 25 Fatigue.": [],
+  "as a skin trait. This is visual only and the item is consumed.": [],
+  "as the next guaranteed Valkyrie.": [],
+  "as the world-map leader.": [],
+  "awakening delivery": [],
+  "awakening delivery pending": [],
+  "awakening equipment pending": [],
+  "battle-valkyries-memory-detail biography-page": [],
+  "calendar did not advance": [],
+  "calendar target not reached": [],
+  "complete stage": [],
+  "configure background perk tree": [
+   "step"
+  ],
+  "contains unknown catalog key": [],
+  "could not spawn": [],
+  "create background": [
+   "step"
+  ],
+  "create player": [
+   "step"
+  ],
+  "create trait": [
+   "step"
+  ],
+  "damage to armor.": [],
+  "death broadcast skipped: victim already unplaced": [],
+  "death morale skipped: no valid death position": [],
+  "definition must be a table": [],
+  "entries must be a non-empty string": [],
+  "entries must be non-empty strings": [],
+  "entries must start with": [],
+  "equip Battle Mage starting set": [
+   "step"
+  ],
+  "equip Enterprise bow and arrows": [
+   "step"
+  ],
+  "equip Es Murakumo": [
+   "step"
+  ],
+  "equip Herta starting set": [
+   "step"
+  ],
+  "equip Kanade starting arm blades": [
+   "step"
+  ],
+  "equip M4A1 signature rifle": [
+   "step"
+  ],
+  "equip Mei starting sword": [
+   "step"
+  ],
+  "equip Nen Master starting set": [
+   "step"
+  ],
+  "equip Ninti signature dagger": [
+   "step"
+  ],
+  "equip Rachel starting set": [
+   "step"
+  ],
+  "equip Shu starter shield and spear": [
+   "step"
+  ],
+  "equip Summoner starting set": [
+   "step"
+  ],
+  "equip Supreme Five ordinary starting sword": [
+   "step"
+  ],
+  "equip Trails starter equipment": [
+   "step"
+  ],
+  "equip signature firearm": [
+   "step"
+  ],
+  "equipment transfer verification failed": [],
+  "field is not allowed": [],
+  "field is required": [],
+  "game hours": [],
+  "gear detach failed": [],
+  "gear return failed": [],
+  "has called reserves arriving in rounds 3 and 6, at most two waves.": [],
+  "head and body armor.": [],
+  "healing triggers remain.": [],
+  "hire character": [
+   "step"
+  ],
+  "host rejected test contract": [],
+  "ingredient disappeared": [],
+  "initialize background": [
+   "step"
+  ],
+  "input change keyup": [],
+  "is charging an attack, marking:": [],
+  "key must be a non-empty string": [],
+  "legacy loot delivery": [],
+  "level-up did not advance": [],
+  "loadedmetadata.bvMainMenu loadeddata.bvMainMenu": [],
+  "marks the next toll. Leave the marked tiles to avoid it.": [],
+  "missing Cerydra": [],
+  "missing Cipher": [],
+  "missing Hysilens": [],
+  "mousedown mouseup click wheel": [],
+  "movement reaction cancelled: navigator timeout": [],
+  "movement reaction failed:": [],
+  "must be 0 through 3": [],
+  "must be a bool": [],
+  "must be a non-empty array": [],
+  "must be a string": [],
+  "must be a string, optionally empty": [],
+  "must be a table": [],
+  "must be a two-value array": [],
+  "must be active or passive": [],
+  "must be an array": [],
+  "must be an integer": [],
+  "must be an integer of at least 1": [],
+  "must be lowercase snake_case and start with a letter": [],
+  "must be persistent or transient": [],
+  "must equal 1": [],
+  "must equal table key": [],
+  "must not be empty": [],
+  "must start with": [],
+  "must use MAJOR.MINOR.PATCH": [],
+  "next charge in {days} days": [
+   "researchQuotaDays"
+  ],
+  "no calendar frame delta": [],
+  "no spawn tile for": [],
+  "no world frame delta; retry preparation": [],
+  "not enough available Valkyrie templates": [],
+  "notification cancelled: movement timeout": [],
+  "on this character. It grants no combat bonuses.": [],
+  "output stash full": [],
+  "pack is already registered": [],
+  "party is in combat": [],
+  "pay summon cost": [
+   "step"
+  ],
+  "persistent runtime add did not retain the prepared object": [],
+  "persistent runtime removal did not detach the object": [],
+  "personal turn start(s) remaining.": [],
+  "portions of Shu rice": [],
+  "portions. Daily budget including marching reserves:": [],
+  "quota full": [
+   "researchQuotaReady"
+  ],
+  "refresh character": [
+   "step"
+  ],
+  "refresh strength": [
+   "step"
+  ],
+  "registration is closed:": [],
+  "resource balance changed": [],
+  "reward pending": [],
+  "roster removal verification failed": [],
+  "runtime binding verification failed": [],
+  "runtime script returned null": [],
+  "set character": [
+   "step"
+  ],
+  "set formation": [
+   "step"
+  ],
+  "set identity": [
+   "step"
+  ],
+  "set level": [
+   "step"
+  ],
+  "setting rejected": [],
+  "settles after battle": [
+   "huntPending"
+  ],
+  "skill sync": [],
+  "skill sync:": [],
+  "skin item to your stash.": [],
+  "start stage": [],
+  "summon skill attach failed:": [],
+  "swap observation cancelled: navigator timeout": [],
+  "swap verification rejected:": [],
+  "sync managed skills": [
+   "step"
+  ],
+  "template is missing": [],
+  "temporary control state was not committed": [],
+  "tiles gain +10 Resolve, Melee and Ranged Skill, and Melee and Ranged Defense. A true banner extends the radius to 5.": [],
+  "tiles gain Resolve +10, Melee Skill +5, Ranged Skill +5, Melee Defense +5, and Ranged Defense +5. A banner or polearm extends the aura by 1 tile.": [],
+  "tiles, or 5 with a true banner. Recipients are snapshotted on use.": [],
+  "trait attach failed": [],
+  "transient add rollback did not detach the object": [],
+  "transient owner rollback did not detach the object": [],
+  "transient runtime add did not retain the prepared object": [],
+  "transient runtime removal did not detach the object": [],
+  "transient skills cannot be learnable": [],
+  "unknown Pack skin": [],
+  "unknown host troop cost": [],
+  "unknown or nonpersistent skill": [],
+  "unknown requirement key": [],
+  "unknown skill": [],
+  "unknown valkyrie combat action event:": [],
+  "use strict": [],
+  "valkyrie combat action dispatch depth underflow": [],
+  "valkyrie combat action reducer requires a state table": [],
+  "valkyrie combat action reducer requires an event type": [],
+  "valkyrie summon": [],
+  "values must be numeric": [],
+  "was cleared, but its reward could not be granted:": [],
+  "wheel mousewheel DOMMouseScroll": [],
+  "world calendar did not advance": [],
+  "world calendar did not reach target": [],
+  "{Whatever is wrong with %name% you hope he never fixes it. A character with a particular taste for battling, whoring, gambling, singing, dogfighting, skirt chasing, weirdly dish washing, vomiting and, of course, drinking, he has always been a gift to have around. He also just happens to be an excellent fighter in his own right.}": [
+   "RawDescription"
+  ],
+  "{You saved %name%'s life in a battle against brigands, and he returned the favor in an alley ambush by thieves. Given that common criminals are a few levels beneath brigands, you often joke with him that he is still a little behind on the 'saving each other's asses' debt.}": [
+   "RawDescription"
+  ],
+  "{alias}. As the waiter addresses them, Kafka takes a jam pastry from the silver tray and folds it into a napkin.": [
+   "Text"
+  ],
+  "{alias}: lot refunded. Shipping excluded.": [
+   "Text"
+  ],
+  "{cost} disaster marks": [
+   "price"
+  ],
+  "{name} joined the company as {background}. He was level {level} when he departed after {company_days} days of service. On day {archive_day}, Cyrene preserved this mortal journey in the sea of memory under the title {rank}.": [
+   "MemoryBiographyTemplate"
+  ],
+  "| Natural rounds remaining": [],
+  "| One recipe per stage": [],
+  "— Selected in another ingredient slot": [],
+  "“Since the clock stopped, we count the days by what is left in the pot.” The soldier clutched a sweat-soaked appeal for help.": [
+   "Text"
+  ],
+  "“That makes it different from before,” Noel murmurs.": [
+   "Text"
+  ],
+  "“Wounded first. Two walking men to each stretcher. Cover teams relieve on signal.” Asked about the pass, Ronne replied, “Our watch is over. Bring them down.”": [
+   "Text"
+  ],
+  "‹  Back to gallery": [],
+  "‹  Previous image": [],
+  "↑ Enemy direction ↑": [
+   "enemy"
+  ],
+  "−10 melee and ranged defense through the next natural turn. Identical marks do not stack.": [
+   "Description"
+  ]
+ }
+}

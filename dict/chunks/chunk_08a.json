@@ -1,0 +1,837 @@
+{
+ "chunk": "08a",
+ "_comment": "Часть 1 из 4 куска chunk_08 (строки 0–213). Заполнить ru.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Throwing penetration plus a separate melee entry.": "",
+  "Thrown weapon attacks gain 25 percentage points of armor penetration. This stacks with Duelist.": "",
+  "Thrown weapons, martial arts, and weightless footwork flow together, letting her change between ranged and close combat at a moment's notice.": "",
+  "Thrust with Gungnir at range 1–2, with +20 accuracy. 3 AP, 12 fatigue. The first normal use each global round bypasses the hit roll and respects attack immunity. Re-equipping, transfer and extra turns do not refresh it.": "",
+  "Thunder Doppelganger Step": "",
+  "Thunder Flash": "",
+  "Thunder Parry": "",
+  "Thunder Rescue": "",
+  "Thunder Swordsmanship": "",
+  "Thunder for This Place": "",
+  "Thunderhunt uses Melee Skill, gains +20 chance to hit, deals 60% weapon damage and 100% armor damage.": "",
+  "Thunderous Wheel": "",
+  "Tidal Erosion reduces both defenses by 10, increases damage received by 15%, and deals 5 fixed hitpoint damage at turn end.": "",
+  "Tide Beyond the Tent": "",
+  "Tide-Oath Guard": "",
+  "Tier upgrade": "",
+  "Tiger Roar and Nen Wave can restore %d more Nen through active hits this normal turn.": "",
+  "Tiles voluntarily moved this turn:": "",
+  "Tilixibiesi Skin": "",
+  "Tilixibiesi carries a blue coordinate book said to map the shore between life and the far bank. On the battlefield she reads those sacred coordinates aloud, folding distance itself to place ally or enemy exactly where fate opens.": "",
+  "Tilixibiesi locks on to any living combatant, then folds the battlefield to move that target to any legal empty tile.": "",
+  "Tilixibiesi marks the battlefield with underworld coordinates, acting before the line can settle.": "",
+  "Tilixibiesi's Underworld Coordinates grant Initiative +40.": "",
+  "Time Delay": "",
+  "Time Stopped": "",
+  "Timesand II": "",
+  "Tiny Lobelia": "",
+  "Tio construction failed": "",
+  "Tio lays seven crystals on the table. Threads of light awaken inside the metal frame.": "",
+  "Tio skill initialization pending": "",
+  "Tio starter equipment pending": "",
+  "Tio’s prototype staff. Fires short-range orbal pulses without ammunition.": "",
+  "To Where Light Shines": "",
+  "Today it belongs to whoever can stop the fighting. The terms for what comes next go in the surrender.": "",
+  "Togawa Sakiko only. The first successful tone switch each battle costs 1 less AP. Fatigue, once-per-round switching and Fever rules are unchanged. Cost previews do not consume it; rebuilding skills does not reset it.": "",
+  "Together they mark the cutoff and route back. The next objective is clear; no further supplies are needed to settle the order.": "",
+  "Together with the one who carries it.": "",
+  "Together, you brought the last wagon out of the ambush.": "",
+  "Tolls mark fixed tiles one normal round ahead: the keeper deals 28 HP damage, other casters 18. Move away or kill the caster to avoid them. Each living outer clock reduces the keeper's damage taken by 15%, up to 45%. The observer takes 35% less damage within 2 tiles of the gatekeeper.": "",
+  "Tomb Court Phalanx": "",
+  "Tomb Linebreaker [T4]": "",
+  "Too many members to disable expansion safely. First reduce your company to this capacity or fewer:": "",
+  "Tools and medicine use company resources; other supplies consume whole items from the stash.": "",
+  "Tools and supplies": "",
+  "Tools for opening the gate; supplies were recovered from the convoy.": "",
+  "Tools for repairing winches and siege mechanisms. Consumed when preparations are completed; available at settlements.": "",
+  "Tools repair the damaged road, and the stretcher teams follow the authorized route. The commander spreads out two deployment maps and finds different names beside the final defensive line.": "",
+  "Tools secure the loose stage supports, and chalk marks the vibrating floorboards. The investigation can finally proceed under guard.": "",
+  "Top up every Ryza alchemy material to 100 and basic wardogs, warhounds, wolves and falcons to 20 each for pet synthesis, upgrades and human transmutation tests. Existing stock counts toward these totals; expand the stash as needed and replenish again after use. Use the test panel's money button for crafting crowns.": "",
+  "Top up physical items, medicine and tools to the current total requirements of every chapter, including materials obtainable at chapter sites. Existing stock counts toward the total; expand the stash if needed and respect company resource limits. Evidence and investigations must still be completed in their chapters.": "",
+  "Torrential Sword Rain": "",
+  "Touch of the Qliphoth": "",
+  "Toward the Same Tomorrow": "",
+  "Town Watch Captain [T5]": "",
+  "Trace an orbal distress signal and repair the mine with Tio. Complete the chapter to recruit her and recover a finite set of orbments.": "",
+  "Trace the circuit shared by homes and the palace, plan independent lighting, and submit 15 tools for the conversion.": "",
+  "Trace the grain wagons": "",
+  "Trace the power conduits": "",
+  "Trace the shrine conduits and restore the grounding stakes before confronting Kaguya.": "",
+  "Trace the ward conduits along the channel": "",
+  "Trace the ward feeds and passage": "",
+  "Track direwolves and hyenas for pelts, fur and adrenaline glands.": "",
+  "Tracks the bond Liuying builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Liuying dies and is summoned again, the bond starts over.": "",
+  "Tracks the bond Xilian builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Xilian dies and is summoned again, the bond starts over.": "",
+  "Trade League Iron Guard [T4]": "",
+  "Trailblazer Body Plating": "",
+  "Trailblazer Hangar": "",
+  "Trailblazer Head Plating": "",
+  "Trailblazer Summoner": "",
+  "Trailblazer extends a wing-blade along its astral rail, delivering a physical melee cleave across the battlefield.": "",
+  "Trailblazer has 600 Hitpoints.": "",
+  "Trailblazer has already been deployed this battle.": "",
+  "Trailblazer: 600 Hitpoints, 800 head and body armor, and 100 in all four attack and defense skills.": "",
+  "Train Precision": "",
+  "Train Vitality": "",
+  "Training is full or the focus differs. Reset to change focus.": "",
+  "Trait Transmutation": "",
+  "Trait transmutation complete:": "",
+  "Transformation active: +%d melee accuracy, %d%% less damage received. Dragon Fang and Sky Assault each cost 2 less Fatigue. %d normal turns remain, including the current turn. Expires at the next normal turn start after the last protected turn; waiting and extra activations do not shorten it.": "",
+  "Travel to the marked location first.": "",
+  "Travel with Artoria to The Counterfeit Holy Forge.": "",
+  "Travel with Artoria to The Gilded Counting House.": "",
+  "Travel with Artoria to The Last Dealer.": "",
+  "Travel with Artoria to The Stolen Provision Wagon.": "",
+  "Travel with Artoria to The Unlit Private Lounge.": "",
+  "Traveler's Restored Page": "",
+  "Treat the wounded before entering the court; medicine was recovered in earlier battles.": "",
+  "Tri-Karma Purification": "",
+  "Trial of Aun": "",
+  "Trial of Changing Forms": "",
+  "Trial of the Dancing Blossom": "",
+  "Trial of the Rose": "",
+  "Tribe Defender": "",
+  "Triggered this round. Only further strikes of the attack that triggered it retain the reduction; subsequent attacks are not reduced. Refreshes next round for 50% damage reduction against one direct attack.": "",
+  "Trinity Breach": "",
+  "Triple Cleaver": "",
+  "Triple bite: 6 AP, three hits against one target, each dealing 40% normal damage; stops immediately on death.": "",
+  "Triskelion Orbment": "",
+  "Trouble on the Mountain Road": "",
+  "True Name Discernment — Divine Judgment": "",
+  "True Sight has already triggered this turn.": "",
+  "True Sight: Enflamement": "",
+  "True morning falls over the ruins and the tea table. The residents remember yesterday and begin to discuss tomorrow.": "",
+  "Trust the choice she made herself.": "",
+  "Trust those who travel beside you. Yixuan gains +20 maximum hitpoints and +10 resolve.": "",
+  "Try again.": "",
+  "Tsukuyo Inaba": "",
+  "Tsukuyo Inaba's signature blade. Grants an equipment technique, with additional resonance for its owner.": "",
+  "Tsukuyo Inaba, one of the Supreme Five Swords, practices Yakumaru Jigen-ryu. Her swordsmanship combines footwork, defense and decisive attacks.": "",
+  "Tsukuyo presents the blades while the other four witness their departure from the academy.": "",
+  "Tsukuyo’s trial seal": "",
+  "Turn Stance spent in this Enlightened State into a sweeping sword light, then end the state.": "",
+  "Twelve Years at the Window": "",
+  "Twin Blades": "",
+  "Twin Guardian": "",
+  "Twin Star Thrust": "",
+  "Twin Stars on the Ridge": "",
+  "Twin-Anchor Diagram": "",
+  "Twinwing Orbment": "",
+  "Two Extra Place Settings": "",
+  "Two Handed Flail": "",
+  "Two Handed Hammer": "",
+  "Two Handed Mace": "",
+  "Two Handed Scimitar": "",
+  "Two Handed Spiked Mace": "",
+  "Two People's Judgment": "",
+  "Two blade strikes; apply Burn after both strikes resolve.": "",
+  "Two commemorative skins and the ending gallery": "",
+  "Two pieces: +10 melee and ranged defense. Four pieces: if worn at battle start and still equipped, survive one enemy direct lethal attack per battle at 35% maximum HP; halve subsequent enemy direct attack damage until the next normal turn.": "",
+  "Two plans become one, with a relief assigned for everyone.": "",
+  "Two sacred layers deflect attacks and blunt the first wound.": "",
+  "Two shots; any hit restores 1 Time, at most twice per round.": "",
+  "Two strikes at 0.80x damage each. Satori gains +10 extra accuracy on the second strike. The whole technique builds only one chain stack.": "",
+  "Two-Handed Battle Spear": "",
+  "Two-Handed Carrier Bow": "",
+  "Two-Handed Contract Staff": "",
+  "Two-Handed Scythe": "",
+  "Two-Handed Sword": "",
+  "Two-handed Firearm": "",
+  "Two-handed Nen Gloves": "",
+  "Type: Slasher “Charged Gawain”": "",
+  "Type: Slasher “Normal Gawain”": "",
+  "Umbral Knight": "",
+  "Unable to act until the end of the next normal turn.": "",
+  "Unable to act, or outside a valid combat turn.": "",
+  "Unable to process this action. Refresh and try again.": "",
+  "Unavailable in the current form.": "",
+  "Unceasing Heart": "",
+  "Uncrowned Consul": "",
+  "Uncrowned Legend": "",
+  "Undead Heater Shield": "",
+  "Undead Kite Shield": "",
+  "Undead Tide": "",
+  "Under a lamp, Kanade crosses out a sentence and writes it again. When you return the repaired silver box, she asks whether there is someone you have not seen for a long time. She speaks about Otonashi, the life she received, and the thanks she already expressed at graduation. You brighten the lamp. Beside her folded letter she leaves a new blank note.": "",
+  "Under the Parasol": "",
+  "Under the lamp, two charts became a single route. Steam rose from the cup; the end of the bandage still rested in Cerydra’s palm.": "",
+  "Under the old tree, you pass resin and tools to Ye Shunguang. She holds the casket closed while Yixuan redraws its broken seals. Together you secure the clasps until light stops leaking from the cracks.": "",
+  "Underground Bindery": "",
+  "Understood, Master. And don't spend all your strength protecting us. Call me to switch places if you need to.": "",
+  "Understood, Master. I'll find something to support his leg.": "",
+  "Understood. Afterward, I will return.": "",
+  "Understood. I will leave room for you, and name the next relief.": "",
+  "Understood. We brought the skills that keep us alive on the road.": "",
+  "Undo formation change": "",
+  "Undying Command": "",
+  "Undying Standard": "",
+  "Unending Inquiry": "",
+  "Unequip into the stash first": "",
+  "Unexpected Grail equipment:": "",
+  "Unexpected Ryza material item:": "",
+  "Unexpected Tenka Goken weapon:": "",
+  "Unexpected orbment gem:": "",
+  "Unfinished Calculation: the first Starlit Query hit each normal turn restores 3 fatigue. After the stage-40 challenge, False Premise costs 15 base fatigue instead of 20. After stage 20, recovery increases to 5.": "",
+  "Unfinished Tea": "",
+  "Unfinished Tea: first damaging active lightning grants 10 extra Heat.": "",
+  "Unhold Bones": "",
+  "Unhold Den": "",
+  "Unhold Heart": "",
+  "Unhold Hide": "",
+  "Unified Thought": "",
+  "Unknown Black Beast recruit:": "",
+  "Unknown Origin": "",
+  "Unknown orbment form": "",
+  "Unknown test action.": "",
+  "Unleash a rose cross on one enemy within 1–4 tiles. Always hits for 1200 damage, increasing to 1600 at bond stage III and 2400 at stage V. 150% armor damage and 40% armor penetration. Once per battle.": "",
+  "Unleash a wide barrage in the chosen direction, then recover 2 Wind. Useful when there is no time to prepare rods.": "",
+  "Unlock Dawn Tea and Homeward Watch outfits.": "",
+  "Unlock Wind and Azure Promise.": "",
+  "Unlock all four disaster relics at rank III with mastery, without spending cores. Keeps the currently enabled relic and works with the wheel disabled. Test origin only; unavailable during combat.": "",
+  "Unlock both chapter skins and the encore CG; skin delivery waits if the stash is full.": "",
+  "Unlock this chapter’s character CG in the Gallery.": "",
+  "Unlock: Hear Your Breath and Begin on This Beat.": "",
+  "Unlocked A Banner for Two: aura Fatigue recovery increases to 8.": "",
+  "Unlocked Ashes Still Have Voices: each aura ally receives one morale rescue per battle on their first low-morale normal turn.": "",
+  "Unlocked The Name Beyond the Saint: the first Divine Judgment hit each normal turn refunds 1 Revelation.": "",
+  "Unlocked This Banner Stands With You: Luminosite retains 1 Revelation and each Blessing heal restores 15 Hitpoints.": "",
+  "Unlocked after stage:": "",
+  "Unlocked all %d disaster relics at rank III with mastery.": "",
+  "Unlocked at stage 1. Automatically hits the body for 60 + 0.5 × current Resolve; armor damage 100%, penetration 50%. Ordinary enemies lose all AP and are stunned for 1 normal turn. Special or multi-tile enemies instead lose 4 AP (minimum 0) and are dazed for 1 normal turn. Costs 4 AP and 22 Fatigue; range 1–8.": "",
+  "Unlocked at stage 2. Hits enemies only within 1 tile of a visible center, automatically dealing 110 + 0.6 × current Resolve to the body; armor damage 110%, penetration 50%. Costs 6 AP and 28 Fatigue; range 2–7.": "",
+  "Unlocked at stage 3. Automatically hits one enemy’s body for 240 + 0.8 × current Resolve; armor damage 200%, penetration 80%. Once per round. Costs 6 AP and 32 Fatigue; range 1–7.": "",
+  "Unlocked at stage 5. Automatically hits enemies within 2 tiles of a visible center for 220 + current Resolve body damage; armor damage 200%, penetration 75%. Survivors receive Queen’s Curse and webs, respecting root immunity. Cooldown: 3 rounds. Costs 8 AP and 45 Fatigue; range 2–8.": "",
+  "Unlocked by Neo awakening. Dash to a reachable empty tile within2 tiles and attack up to3 adjacent enemies. This move avoids opportunity attacks and may pass allies, but not walls or invalid height transitions.": "",
+  "Unlocked by Neo awakening. Twin dragons converge on up to5 enemies within1 tile of the target. Listed damage is the3-packet total. Armor multiplier2.0, armor penetration55%.": "",
+  "Unlocked by completing the workshop. Seven districts and three depths share a 72-hour cooldown after victory.": "",
+  "Unlocked by first awakening. Attack up to7 enemies within1 tile of the target in3 blossom packets; listed damage is the total per target. Armor multiplier1.6, armor penetration40%.": "",
+  "Unlocked by rank two. The first two distinct direct martial skills that hit in a round grant one extra Chaser, once per round. A Meteor Assault hit reduces the next Full Swing that turn by one AP, once per round.": "",
+  "Unlocked by second awakening. Attack up to7 enemies within2 tiles of the caster in3 packets; listed damage is the total. Armor multiplier1.8, armor penetration45%.": "",
+  "Unlocked by the first awakening. 6 AP, 30 fatigue, range 1–2. Three separate strikes, each dealing 50% skill base damage; the last successful hit adds a 60% sweep. Three-round cooldown. Rechecks life each strike; at most one generation and follow-up for the whole action.": "",
+  "Unlocked the final bond skill We Are Trailblaze, replacing Victory Rush.": "",
+  "Unlocks after Seven Shields Part I.": "",
+  "Unlocks after The Fall of the Black City.": "",
+  "Unlocks after the corresponding stage event.": "",
+  "Unlocks when Olga reaches Stage V.": ""
+ },
+ "ctx": {
+  "Throwing penetration plus a separate melee entry.": [
+   "Summary"
+  ],
+  "Thrown weapon attacks gain 25 percentage points of armor penetration. This stacks with Duelist.": [
+   "Text",
+   "text"
+  ],
+  "Thrown weapons, martial arts, and weightless footwork flow together, letting her change between ranged and close combat at a moment's notice.": [
+   "TraitDescription"
+  ],
+  "Thrust with Gungnir at range 1–2, with +20 accuracy. 3 AP, 12 fatigue. The first normal use each global round bypasses the hit roll and respects attack immunity. Re-equipping, transfer and extra turns do not refresh it.": [
+   "Description"
+  ],
+  "Thunder Doppelganger Step": [
+   "Name"
+  ],
+  "Thunder Flash": [
+   "thunder_flash"
+  ],
+  "Thunder Parry": [
+   "parry",
+   "thunder_parry"
+  ],
+  "Thunder Rescue": [
+   "thunder_rescue"
+  ],
+  "Thunder Swordsmanship": [
+   "Name"
+  ],
+  "Thunder for This Place": [
+   "Name",
+   "Title"
+  ],
+  "Thunderhunt uses Melee Skill, gains +20 chance to hit, deals 60% weapon damage and 100% armor damage.": [
+   "text"
+  ],
+  "Thunderous Wheel": [
+   "thunder_round"
+  ],
+  "Tidal Erosion reduces both defenses by 10, increases damage received by 15%, and deals 5 fixed hitpoint damage at turn end.": [
+   "Text",
+   "text"
+  ],
+  "Tide Beyond the Tent": [
+   "Title"
+  ],
+  "Tide-Oath Guard": [
+   "Name"
+  ],
+  "Tier upgrade": [
+   "upgrade"
+  ],
+  "Tiger Roar and Nen Wave can restore %d more Nen through active hits this normal turn.": [],
+  "Tiles voluntarily moved this turn:": [],
+  "Tilixibiesi Skin": [
+   "Name"
+  ],
+  "Tilixibiesi carries a blue coordinate book said to map the shore between life and the far bank. On the battlefield she reads those sacred coordinates aloud, folding distance itself to place ally or enemy exactly where fate opens.": [
+   "BackgroundDescription"
+  ],
+  "Tilixibiesi locks on to any living combatant, then folds the battlefield to move that target to any legal empty tile.": [
+   "Description"
+  ],
+  "Tilixibiesi marks the battlefield with underworld coordinates, acting before the line can settle.": [
+   "Description"
+  ],
+  "Tilixibiesi's Underworld Coordinates grant Initiative +40.": [
+   "TraitDescription"
+  ],
+  "Time Delay": [
+   "slow"
+  ],
+  "Time Stopped": [
+   "stop"
+  ],
+  "Timesand II": [
+   "Name"
+  ],
+  "Tiny Lobelia": [
+   "Name"
+  ],
+  "Tio construction failed": [],
+  "Tio lays seven crystals on the table. Threads of light awaken inside the metal frame.": [
+   "Text"
+  ],
+  "Tio skill initialization pending": [],
+  "Tio starter equipment pending": [],
+  "Tio’s prototype staff. Fires short-range orbal pulses without ammunition.": [
+   "Description"
+  ],
+  "To Where Light Shines": [
+   "Name"
+  ],
+  "Today it belongs to whoever can stop the fighting. The terms for what comes next go in the surrender.": [
+   "Text"
+  ],
+  "Togawa Sakiko only. The first successful tone switch each battle costs 1 less AP. Fatigue, once-per-round switching and Fever rules are unchanged. Cost previews do not consume it; rebuilding skills does not reset it.": [],
+  "Together they mark the cutoff and route back. The next objective is clear; no further supplies are needed to settle the order.": [
+   "Text"
+  ],
+  "Together with the one who carries it.": [
+   "Text"
+  ],
+  "Together, you brought the last wagon out of the ambush.": [
+   "Caption"
+  ],
+  "Tolls mark fixed tiles one normal round ahead: the keeper deals 28 HP damage, other casters 18. Move away or kill the caster to avoid them. Each living outer clock reduces the keeper's damage taken by 15%, up to 45%. The observer takes 35% less damage within 2 tiles of the gatekeeper.": [
+   "Description"
+  ],
+  "Tomb Court Phalanx": [
+   "Name"
+  ],
+  "Tomb Linebreaker [T4]": [
+   "Name"
+  ],
+  "Too many members to disable expansion safely. First reduce your company to this capacity or fewer:": [],
+  "Tools and medicine use company resources; other supplies consume whole items from the stash.": [
+   "Source"
+  ],
+  "Tools and supplies": [
+   "Name",
+   "tools"
+  ],
+  "Tools for opening the gate; supplies were recovered from the convoy.": [
+   "Source"
+  ],
+  "Tools for repairing winches and siege mechanisms. Consumed when preparations are completed; available at settlements.": [
+   "Source"
+  ],
+  "Tools repair the damaged road, and the stretcher teams follow the authorized route. The commander spreads out two deployment maps and finds different names beside the final defensive line.": [
+   "Text"
+  ],
+  "Tools secure the loose stage supports, and chalk marks the vibrating floorboards. The investigation can finally proceed under guard.": [
+   "Text"
+  ],
+  "Top up every Ryza alchemy material to 100 and basic wardogs, warhounds, wolves and falcons to 20 each for pet synthesis, upgrades and human transmutation tests. Existing stock counts toward these totals; expand the stash as needed and replenish again after use. Use the test panel's money button for crafting crowns.": [],
+  "Top up physical items, medicine and tools to the current total requirements of every chapter, including materials obtainable at chapter sites. Existing stock counts toward the total; expand the stash if needed and respect company resource limits. Evidence and investigations must still be completed in their chapters.": [],
+  "Torrential Sword Rain": [
+   "Name"
+  ],
+  "Touch of the Qliphoth": [
+   "Name"
+  ],
+  "Toward the Same Tomorrow": [
+   "Title"
+  ],
+  "Town Watch Captain [T5]": [
+   "Name"
+  ],
+  "Trace an orbal distress signal and repair the mine with Tio. Complete the chapter to recruit her and recover a finite set of orbments.": [
+   "Description"
+  ],
+  "Trace the circuit shared by homes and the palace, plan independent lighting, and submit 15 tools for the conversion.": [
+   "Brief"
+  ],
+  "Trace the grain wagons": [
+   "Name"
+  ],
+  "Trace the power conduits": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Trace the shrine conduits and restore the grounding stakes before confronting Kaguya.": [
+   "Brief",
+   "Source"
+  ],
+  "Trace the ward conduits along the channel": [
+   "Action",
+   "Name"
+  ],
+  "Trace the ward feeds and passage": [
+   "Name"
+  ],
+  "Track direwolves and hyenas for pelts, fur and adrenaline glands.": [
+   "Brief"
+  ],
+  "Tracks the bond Liuying builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Liuying dies and is summoned again, the bond starts over.": [
+   "Description"
+  ],
+  "Tracks the bond Xilian builds while fighting beside you. Each victory grants 4 Bond. Special events trigger at 20, 40, 60, 80, and 100 bond; if Xilian dies and is summoned again, the bond starts over.": [
+   "Description"
+  ],
+  "Trade League Iron Guard [T4]": [
+   "Name"
+  ],
+  "Trailblazer Body Plating": [
+   "Name"
+  ],
+  "Trailblazer Hangar": [],
+  "Trailblazer Head Plating": [
+   "Name"
+  ],
+  "Trailblazer Summoner": [
+   "Name"
+  ],
+  "Trailblazer extends a wing-blade along its astral rail, delivering a physical melee cleave across the battlefield.": [
+   "Description"
+  ],
+  "Trailblazer has 600 Hitpoints.": [
+   "text"
+  ],
+  "Trailblazer has already been deployed this battle.": [
+   "text"
+  ],
+  "Trailblazer: 600 Hitpoints, 800 head and body armor, and 100 in all four attack and defense skills.": [
+   "text"
+  ],
+  "Train Precision": [],
+  "Train Vitality": [],
+  "Training is full or the focus differs. Reset to change focus.": [],
+  "Trait Transmutation": [
+   "augment"
+  ],
+  "Trait transmutation complete:": [],
+  "Transformation active: +%d melee accuracy, %d%% less damage received. Dragon Fang and Sky Assault each cost 2 less Fatigue. %d normal turns remain, including the current turn. Expires at the next normal turn start after the last protected turn; waiting and extra activations do not shorten it.": [],
+  "Travel to the marked location first.": [
+   "far"
+  ],
+  "Travel with Artoria to The Counterfeit Holy Forge.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Gilded Counting House.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Last Dealer.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Stolen Provision Wagon.": [
+   "ChallengeOption"
+  ],
+  "Travel with Artoria to The Unlit Private Lounge.": [
+   "ChallengeOption"
+  ],
+  "Traveler's Restored Page": [
+   "Name"
+  ],
+  "Treat the wounded before entering the court; medicine was recovered in earlier battles.": [
+   "Source"
+  ],
+  "Tri-Karma Purification": [
+   "Name"
+  ],
+  "Trial of Aun": [
+   "Name",
+   "Title"
+  ],
+  "Trial of Changing Forms": [
+   "Name",
+   "Title"
+  ],
+  "Trial of the Dancing Blossom": [
+   "Name",
+   "Title"
+  ],
+  "Trial of the Rose": [
+   "Name",
+   "Title"
+  ],
+  "Tribe Defender": [
+   "Name"
+  ],
+  "Triggered this round. Only further strikes of the attack that triggered it retain the reduction; subsequent attacks are not reduced. Refreshes next round for 50% damage reduction against one direct attack.": [],
+  "Trinity Breach": [
+   "Name"
+  ],
+  "Triple Cleaver": [
+   "Name"
+  ],
+  "Triple bite: 6 AP, three hits against one target, each dealing 40% normal damage; stops immediately on death.": [
+   "Description"
+  ],
+  "Triskelion Orbment": [
+   "Name"
+  ],
+  "Trouble on the Mountain Road": [
+   "Title"
+  ],
+  "True Name Discernment — Divine Judgment": [
+   "Name"
+  ],
+  "True Sight has already triggered this turn.": [
+   "text"
+  ],
+  "True Sight: Enflamement": [
+   "Name"
+  ],
+  "True morning falls over the ruins and the tea table. The residents remember yesterday and begin to discuss tomorrow.": [
+   "Text"
+  ],
+  "Trust the choice she made herself.": [
+   "RevealOption"
+  ],
+  "Trust those who travel beside you. Yixuan gains +20 maximum hitpoints and +10 resolve.": [
+   "Description"
+  ],
+  "Try again.": [
+   "Text"
+  ],
+  "Tsukuyo Inaba": [
+   "Name"
+  ],
+  "Tsukuyo Inaba's signature blade. Grants an equipment technique, with additional resonance for its owner.": [
+   "Description"
+  ],
+  "Tsukuyo Inaba, one of the Supreme Five Swords, practices Yakumaru Jigen-ryu. Her swordsmanship combines footwork, defense and decisive attacks.": [
+   "BackgroundDescription"
+  ],
+  "Tsukuyo presents the blades while the other four witness their departure from the academy.": [
+   "Caption"
+  ],
+  "Tsukuyo’s trial seal": [
+   "Name"
+  ],
+  "Turn Stance spent in this Enlightened State into a sweeping sword light, then end the state.": [
+   "Description"
+  ],
+  "Twelve Years at the Window": [
+   "Name",
+   "Title"
+  ],
+  "Twin Blades": [
+   "fate_blade"
+  ],
+  "Twin Guardian": [
+   "Name"
+  ],
+  "Twin Star Thrust": [
+   "Name"
+  ],
+  "Twin Stars on the Ridge": [
+   "Name"
+  ],
+  "Twin-Anchor Diagram": [
+   "Name"
+  ],
+  "Twinwing Orbment": [
+   "Name"
+  ],
+  "Two Extra Place Settings": [
+   "Name",
+   "Title"
+  ],
+  "Two Handed Flail": [
+   "Label"
+  ],
+  "Two Handed Hammer": [
+   "Label"
+  ],
+  "Two Handed Mace": [
+   "Label"
+  ],
+  "Two Handed Scimitar": [
+   "Label"
+  ],
+  "Two Handed Spiked Mace": [
+   "Label"
+  ],
+  "Two People's Judgment": [
+   "Title"
+  ],
+  "Two blade strikes; apply Burn after both strikes resolve.": [
+   "Description"
+  ],
+  "Two commemorative skins and the ending gallery": [
+   "Special"
+  ],
+  "Two pieces: +10 melee and ranged defense. Four pieces: if worn at battle start and still equipped, survive one enemy direct lethal attack per battle at 35% maximum HP; halve subsequent enemy direct attack damage until the next normal turn.": [
+   "Description"
+  ],
+  "Two plans become one, with a relief assigned for everyone.": [
+   "Caption"
+  ],
+  "Two sacred layers deflect attacks and blunt the first wound.": [
+   "Description"
+  ],
+  "Two shots; any hit restores 1 Time, at most twice per round.": [
+   "Description"
+  ],
+  "Two strikes at 0.80x damage each. Satori gains +10 extra accuracy on the second strike. The whole technique builds only one chain stack.": [
+   "tamaba_satori_weapon"
+  ],
+  "Two-Handed Battle Spear": [
+   "Categories"
+  ],
+  "Two-Handed Carrier Bow": [
+   "Categories"
+  ],
+  "Two-Handed Contract Staff": [
+   "Categories"
+  ],
+  "Two-Handed Scythe": [
+   "Categories"
+  ],
+  "Two-Handed Sword": [
+   "Categories"
+  ],
+  "Two-handed Firearm": [
+   "Categories"
+  ],
+  "Two-handed Nen Gloves": [
+   "Categories"
+  ],
+  "Type: Slasher “Charged Gawain”": [],
+  "Type: Slasher “Normal Gawain”": [],
+  "Umbral Knight": [
+   "Name"
+  ],
+  "Unable to act until the end of the next normal turn.": [
+   "stun"
+  ],
+  "Unable to act, or outside a valid combat turn.": [],
+  "Unable to process this action. Refresh and try again.": [
+   "Message",
+   "unavailable"
+  ],
+  "Unavailable in the current form.": [],
+  "Unceasing Heart": [
+   "Name"
+  ],
+  "Uncrowned Consul": [
+   "Boss",
+   "Name"
+  ],
+  "Uncrowned Legend": [
+   "Title"
+  ],
+  "Undead Heater Shield": [
+   "Label"
+  ],
+  "Undead Kite Shield": [
+   "Label"
+  ],
+  "Undead Tide": [
+   "Name"
+  ],
+  "Under a lamp, Kanade crosses out a sentence and writes it again. When you return the repaired silver box, she asks whether there is someone you have not seen for a long time. She speaks about Otonashi, the life she received, and the thanks she already expressed at graduation. You brighten the lamp. Beside her folded letter she leaves a new blank note.": [
+   "Text"
+  ],
+  "Under the Parasol": [
+   "Name"
+  ],
+  "Under the lamp, two charts became a single route. Steam rose from the cup; the end of the bandage still rested in Cerydra’s palm.": [
+   "Caption",
+   "Text"
+  ],
+  "Under the old tree, you pass resin and tools to Ye Shunguang. She holds the casket closed while Yixuan redraws its broken seals. Together you secure the clasps until light stops leaking from the cracks.": [
+   "Text"
+  ],
+  "Underground Bindery": [
+   "Name"
+  ],
+  "Understood, Master. And don't spend all your strength protecting us. Call me to switch places if you need to.": [
+   "Text"
+  ],
+  "Understood, Master. I'll find something to support his leg.": [
+   "Text"
+  ],
+  "Understood. Afterward, I will return.": [
+   "Text"
+  ],
+  "Understood. I will leave room for you, and name the next relief.": [
+   "Text"
+  ],
+  "Understood. We brought the skills that keep us alive on the road.": [
+   "Text"
+  ],
+  "Undo formation change": [
+   "undo"
+  ],
+  "Undying Command": [
+   "Name"
+  ],
+  "Undying Standard": [
+   "Name"
+  ],
+  "Unending Inquiry": [],
+  "Unequip into the stash first": [],
+  "Unexpected Grail equipment:": [],
+  "Unexpected Ryza material item:": [],
+  "Unexpected Tenka Goken weapon:": [],
+  "Unexpected orbment gem:": [],
+  "Unfinished Calculation: the first Starlit Query hit each normal turn restores 3 fatigue. After the stage-40 challenge, False Premise costs 15 base fatigue instead of 20. After stage 20, recovery increases to 5.": [],
+  "Unfinished Tea": [],
+  "Unfinished Tea: first damaging active lightning grants 10 extra Heat.": [
+   "Special"
+  ],
+  "Unhold Bones": [
+   "Name"
+  ],
+  "Unhold Den": [],
+  "Unhold Heart": [
+   "Name"
+  ],
+  "Unhold Hide": [
+   "Name"
+  ],
+  "Unified Thought": [
+   "Name"
+  ],
+  "Unknown Black Beast recruit:": [],
+  "Unknown Origin": [],
+  "Unknown orbment form": [],
+  "Unknown test action.": [],
+  "Unleash a rose cross on one enemy within 1–4 tiles. Always hits for 1200 damage, increasing to 1600 at bond stage III and 2400 at stage V. 150% armor damage and 40% armor penetration. Once per battle.": [
+   "Description"
+  ],
+  "Unleash a wide barrage in the chosen direction, then recover 2 Wind. Useful when there is no time to prepare rods.": [
+   "Description"
+  ],
+  "Unlock Dawn Tea and Homeward Watch outfits.": [
+   "Special"
+  ],
+  "Unlock Wind and Azure Promise.": [
+   "Special"
+  ],
+  "Unlock all four disaster relics at rank III with mastery, without spending cores. Keeps the currently enabled relic and works with the wheel disabled. Test origin only; unavailable during combat.": [],
+  "Unlock both chapter skins and the encore CG; skin delivery waits if the stash is full.": [
+   "Special"
+  ],
+  "Unlock this chapter’s character CG in the Gallery.": [
+   "Special"
+  ],
+  "Unlock: Hear Your Breath and Begin on This Beat.": [
+   "Special"
+  ],
+  "Unlocked A Banner for Two: aura Fatigue recovery increases to 8.": [
+   "text"
+  ],
+  "Unlocked Ashes Still Have Voices: each aura ally receives one morale rescue per battle on their first low-morale normal turn.": [
+   "text"
+  ],
+  "Unlocked The Name Beyond the Saint: the first Divine Judgment hit each normal turn refunds 1 Revelation.": [
+   "text"
+  ],
+  "Unlocked This Banner Stands With You: Luminosite retains 1 Revelation and each Blessing heal restores 15 Hitpoints.": [
+   "text"
+  ],
+  "Unlocked after stage:": [
+   "Caption"
+  ],
+  "Unlocked all %d disaster relics at rank III with mastery.": [],
+  "Unlocked at stage 1. Automatically hits the body for 60 + 0.5 × current Resolve; armor damage 100%, penetration 50%. Ordinary enemies lose all AP and are stunned for 1 normal turn. Special or multi-tile enemies instead lose 4 AP (minimum 0) and are dazed for 1 normal turn. Costs 4 AP and 22 Fatigue; range 1–8.": [
+   "Description"
+  ],
+  "Unlocked at stage 2. Hits enemies only within 1 tile of a visible center, automatically dealing 110 + 0.6 × current Resolve to the body; armor damage 110%, penetration 50%. Costs 6 AP and 28 Fatigue; range 2–7.": [
+   "Description"
+  ],
+  "Unlocked at stage 3. Automatically hits one enemy’s body for 240 + 0.8 × current Resolve; armor damage 200%, penetration 80%. Once per round. Costs 6 AP and 32 Fatigue; range 1–7.": [
+   "Description"
+  ],
+  "Unlocked at stage 5. Automatically hits enemies within 2 tiles of a visible center for 220 + current Resolve body damage; armor damage 200%, penetration 75%. Survivors receive Queen’s Curse and webs, respecting root immunity. Cooldown: 3 rounds. Costs 8 AP and 45 Fatigue; range 2–8.": [
+   "Description"
+  ],
+  "Unlocked by Neo awakening. Dash to a reachable empty tile within2 tiles and attack up to3 adjacent enemies. This move avoids opportunity attacks and may pass allies, but not walls or invalid height transitions.": [
+   "Description"
+  ],
+  "Unlocked by Neo awakening. Twin dragons converge on up to5 enemies within1 tile of the target. Listed damage is the3-packet total. Armor multiplier2.0, armor penetration55%.": [
+   "Description"
+  ],
+  "Unlocked by completing the workshop. Seven districts and three depths share a 72-hour cooldown after victory.": [
+   "Description"
+  ],
+  "Unlocked by first awakening. Attack up to7 enemies within1 tile of the target in3 blossom packets; listed damage is the total per target. Armor multiplier1.6, armor penetration40%.": [
+   "Description"
+  ],
+  "Unlocked by rank two. The first two distinct direct martial skills that hit in a round grant one extra Chaser, once per round. A Meteor Assault hit reduces the next Full Swing that turn by one AP, once per round.": [
+   "Description",
+   "text"
+  ],
+  "Unlocked by second awakening. Attack up to7 enemies within2 tiles of the caster in3 packets; listed damage is the total. Armor multiplier1.8, armor penetration45%.": [
+   "Description"
+  ],
+  "Unlocked by the first awakening. 6 AP, 30 fatigue, range 1–2. Three separate strikes, each dealing 50% skill base damage; the last successful hit adds a 60% sweep. Three-round cooldown. Rechecks life each strike; at most one generation and follow-up for the whole action.": [
+   "Description"
+  ],
+  "Unlocked the final bond skill We Are Trailblaze, replacing Victory Rush.": [
+   "text"
+  ],
+  "Unlocks after Seven Shields Part I.": [],
+  "Unlocks after The Fall of the Black City.": [],
+  "Unlocks after the corresponding stage event.": [],
+  "Unlocks when Olga reaches Stage V.": []
+ }
+}

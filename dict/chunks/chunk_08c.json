@@ -1,0 +1,863 @@
+{
+ "chunk": "08c",
+ "_comment": "Часть 3 из 4 куска chunk_08 (строки 428–641). Заполнить ru.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "White Feather Homecoming Dress": "",
+  "White Flower in Rain": "",
+  "White Flowers off the Manifest": "",
+  "White Oath Executioner [T5]": "",
+  "White Priestess Lily": "",
+  "White Tide Ancient Crossbowman": "",
+  "White Tide Ancient Spearman": "",
+  "White Tide Muster Courtyard": "",
+  "White Tide Ruins": "",
+  "White Tide Seawall": "",
+  "White Wing Battle Dress": "",
+  "White flowers have spread from the drains into the courtyard, while the listed seeds remain sealed. Lya moves the new patients away from the flowers.": "",
+  "White, crimson, and gold armor Himeko redesigned for a shared journey. Star-silver layers fold heavy protection into a silhouette nearly as light as formal wear.": "",
+  "White-and-blue armor manifested by Armament Fusion; a temporary combat appearance.": "",
+  "Whiteflower Waystation": "",
+  "Who Decides Who Is Worthy?": "",
+  "Who asked you to keep both?": "",
+  "Who the Fire Fights For": "",
+  "Who will raise this banner?": "",
+  "Whoever chooses to answer will be a new companion. Once you know whom you wish to invite, let this light guide her.": "",
+  "Why did the last company fail to return?": "",
+  "Wielder of Question and Answer": "",
+  "Wild Hunt": "",
+  "Wild Wolf Den": "",
+  "Wildland Hunting Grounds": "",
+  "Will a calming talisman help? I'll get things ready.": "",
+  "Will that disturb the original entry?": "",
+  "Will there be another tomorrow?": "",
+  "Will wear off in": "",
+  "Will you still defend that contract?": "",
+  "Will you take this city as the money you are owed?": "",
+  "Will your employer agree?": "",
+  "Win Final Trial of Unyo": "",
+  "Win Trial of Aun": "",
+  "Win Trial of Changing Forms": "",
+  "Win Trial of the Dancing Blossom": "",
+  "Win Trial of the Rose": "",
+  "Win and submit the corresponding trial.": "",
+  "Win the camp battle to claim rewards; fleeing enemies do not need to be killed": "",
+  "Wind Blade": "",
+  "Wind and Azure Promise": "",
+  "Wind and Heat": "",
+  "Wind arrow: range 5, effective against lightly armored targets; accuracy penalty in melee.": "",
+  "Wind recovery each turn 1→2; fatigue recovery +5; Iris fatigue 12→10.": "",
+  "Windarrow Hawk": "",
+  "Wing Shield": "",
+  "Wings Held by Another": "",
+  "Wings at Rest": "",
+  "Winter Brushstroke": "",
+  "Wish Executor": "",
+  "Wishforged Guard": "",
+  "Witch Trial": "",
+  "With Kitsune Thunder this has +40 total chance to hit and deals 30 fixed Hitpoint damage if the target survives. A miss still spends its once-per-battle use.": "",
+  "With a legal banner or polearm, Jeanne maintains a permanent command aura and gathers renewable Revelation at the start of normal turns.": "",
+  "With peace restored, she leaves the place of honor for you. Shared promises now guide the interpretation of her old rules.": "",
+  "With the bridgehead secured, her shield remains between you and the arrows. She admits the company's commands have become an order she can rely on.": "",
+  "With the builders safe, she offers her hammer for inspection. Accepting guidance now means saving lives rather than surrendering dignity.": "",
+  "With the court lost, the defeated queen and her guard sit below the steps. A new contract awaits them.": "",
+  "With the courtyard roots cut, an old register emerges beneath a lifted slab. You match remains to names and mark burial places.": "",
+  "With the evidence beyond the pass, the pursuers cannot burn every trace in one battle.": "",
+  "With the pass open, she says she can finally hear both her blade and your commands. She wants to perfect that accord, not leave.": "",
+  "With the patrol defeated, the register stops turning its pages. Crossed-out names bear numbers from the old chapel.": "",
+  "With the patrol safe she quietly takes your watch beside the fire. Relying on command no longer feels like cowardice.": "",
+  "With the portable keyboard repaired, Sakiko verifies that the room is disconnected. The captain guards the door for a brief rehearsal.": "",
+  "With the refuge safe, her evening prayer becomes a blessing for the company. Your promises become the measure by which she understands faith.": "",
+  "With the road open she rests the axe on her shoulder instead of seeking another opponent. You may decide when her strength is released.": "",
+  "With the road safe, she pledges allegiance in a noble salute. The standing she wants is now that of a bearer trusted by her captain.": "",
+  "With the wagons recovered she heals through the night. She admits her reliance on you has outgrown a temporary alliance.": "",
+  "With the wards broken and her guard defeated, Olga orders a ceasefire beneath her throne.": "",
+  "Withered Crown Hexe [T5]": "",
+  "Withered by Cocoon Drain": "",
+  "Within 2 tiles of Kanade. Visible enemies only; no elevation limit or friendly fire.": "",
+  "Wiš'adel Skin": "",
+  "Wiš'adel fires an overloaded round into the enemy line, engulfing the target and its surroundings in a blast like dawn breaking over Kazdel.": "",
+  "Wiš'adel judges explosives, trajectories, and dangerous distances almost by instinct. The more chaotic the battlefield becomes, the more comfortably she fights.": "",
+  "Wiš'adel treats every shot as a souvenir left for the enemy, tearing open the line with heavier fire and upsetting their footing with the first blast.": "",
+  "Wolf Fang Bash": "",
+  "Wolf Helmet": "",
+  "Wolf Pelt": "",
+  "Words on paper will not bring back the dead.": "",
+  "Worldly Form": "",
+  "Wounded Traveler": "",
+  "Write Down What Remains": "",
+  "Write the Return into the Order": "",
+  "Wyrmshed Canyon": "",
+  "XHET 1.0.16 Dig target validation repair installed": "",
+  "XHET Dig repair not applied to unaudited version": "",
+  "Xiaoguang, show me your hand.": "",
+  "Xilian Skin": "",
+  "Xilian erases the ending of every enemy on the current battlefield. This skill is exclusive to the test origin.": "",
+  "Xilian helps one ally within 5 tiles step beyond the current loop, restoring AP, hitpoints, and armor to maximum, and removing all temporary and permanent injuries.": "",
+  "Xilian is a central figure of the Amphoreus tale, once accompanying the Trailblazer as the memosprite Mem and preserving the world's memories through countless cycles. Gentle yet unbreakable, she turns love and remembrance into the force that can break a closed loop.": "",
+  "Xilian shelters herself in preserved memories, steadying both melee and ranged defenses.": "",
+  "Xilian surveys the entire battlefield, lifting the fog of war as if releasing a falcon. This skill is exclusive to the test origin.": "",
+  "Xilian writes a new beginning for one ally or herself within 6 tiles, restoring AP, hitpoints, and armor to maximum, removing injuries, and granting Tomorrow Anchor for 3 turns.": "",
+  "Xilian's watch over memory grants Resolve +20, Hitpoints +10, Ranged Defense +10, and Initiative +10.": "",
+  "Yae Miko": "",
+  "Yae Miko Skin": "",
+  "Yae Miko calls down a focused lightning strike against one enemy 2 to 6 tiles away.": "",
+  "Yae Miko empowers every direct attack with piercing kitsune thunder.": "",
+  "Yae Miko is the Guuji of the Grand Narukami Shrine, familiar of the Electro Archon, and editor-in-chief of Yae Publishing House. Clever, playful, and fond of schemes, she hides a kitsune's thousand-year insight behind teasing smiles.": "",
+  "Yae Miko's kitsune wit grants Ranged Skill +5, Initiative +20, Resolve +10, and Ranged Defense +5.": "",
+  "Yakumaru Jigen-ryu Master": "",
+  "Ye Shunguang": "",
+  "Ye Shunguang Enlightened Mind": "",
+  "Ye Shunguang Skin": "",
+  "Ye Shunguang is a disciple of Yunkui Summit and Ye Shiyuan's younger sister, bearer of the Qingming Sword that can sever filth at the cost of memory. After the battle with the Creator, she was named Void Hunter, carrying a gentle face and a will strong enough to forget herself for family.": "",
+  "Ye Shunguang pulls the casket from beneath a broken plank. The familiar notch remains, but the clasp has been chiseled open. She wipes it with her sleeve and rests a hand on it. A brief metallic note answers from inside.": "",
+  "Ye Shunguang sets her feet and lifts the casket. This time, the light travels the length of its channels instead of scattering at the cracks. She exhales and secures it on her back.": "",
+  "Ye Shunguang smiles, fastens her bracer and gets up to serve the meal. She gives Yixuan the first bowl, then brings another portion to the injured driver.": "",
+  "Ye Shunguang steadies the bell with wooden tongs. Yixuan washes away the grime and applies freshly drawn talismans. The final rinse reveals the bronze beneath.": "",
+  "Ye Shunguang tests the blade and sheathes it with her usual sure movement. You lay out the scouts' report: three dark lamps stand inside the deepest chamber, with the captives trapped behind them.": "",
+  "Ye Shunguang's Qingming sword discipline grants Melee Skill +15, Melee Defense +15, Resolve +20, and Initiative +15.": "",
+  "Ye Shunguang: A Heart at Home": "",
+  "Ye Shunguang: A Knot in Red": "",
+  "Ye Shunguang: A Promise for Tomorrow": "",
+  "Ye Shunguang: Leave a Light": "",
+  "Ye Shunguang: Through Wind and Snow": "",
+  "Yes, Caesar. And tonight, I will stay until we finish the chart.": "",
+  "Yes, Master. I'll watch the flank, you watch our rear, and the captain can support us from the middle.": "",
+  "Yes. And I see the openings my companions leave for one another.": "",
+  "Yes. Have the merchant write down everyone's name and how many were on the wagons. We'll need to account for them. The sword isn't all we're looking for.": "",
+  "Yes. It's a Formless Nightmare. It uses familiar voices and faces to control people. The bandits delivered captives to it, along with Qingming's core.": "",
+  "Yes. Move all wounded into the side galleries.": "",
+  "Yes. Until we have the core, another split could damage the blade inside. There's shelter beneath that old tree ahead. We'll stop there.": "",
+  "Yes. We are rehearsing this time.": "",
+  "Yes. Write when things are hard, and save us a little time in the window seats.": "",
+  "Yixuan - Inkform Shadow": "",
+  "Yixuan Skin": "",
+  "Yixuan agrees and passes her the empty bowl. On the back of the cargo list, you record the recovered people and goods. Only after the wounded are settled does the camp finally grow quiet.": "",
+  "Yixuan converts her own maximum vitality into armor-ignoring Life Piercing damage and gathers Technique Points through successful followups.": "",
+  "Yixuan gathers arcane momentum for Endless Talisman Suppression.": "",
+  "Yixuan glances at the driver and fastens the waterskin without hurrying her. The repaired casket now holds steady under Ye Shunguang's grip. The path behind you has been marked for those bringing up the rear.": "",
+  "Yixuan locates the binding mist while Ye Shunguang hears breathing beneath the wagon. Once the ritual supplies are ready, the driver can be freed.": "",
+  "Yixuan pauses briefly, then loosens the wounded man's collar and asks you to support him.": "",
+  "Yixuan pins the wavering talisman with two fingers. The final channel lights up, and this time the light holds. Ye Shunguang takes the hilt and slowly draws the complete Qingming blade.": "",
+  "Yixuan shares out the remaining warm water. The rescued driver can now sit against the tree. He asks after his companions by name and only accepts a bowl once he hears that some of them are safe.": "",
+  "Yixuan spends all 3 Technique Points before raining talismans upon a distant enemy and every enemy adjacent to it.": "",
+  "Yixuan takes the bell and rings it gently. A worker who has been clutching his coat looks up and finally recognizes his companion. Until that moment, he says, he thought he was sitting outside his own home.": "",
+  "Yixuan uses the bell to identify the remaining nightmare taint. Ye Shunguang holds the return ward as the sword's clear note rises above the noise.": "",
+  "Yixuan wraps the bronze bell in cloth. Fresh chisel marks score its rim, and a scrap of rotten sealing paper is caught beneath it. She lays the scrap beside the excavation notes found in the shrine.": "",
+  "Yixuan's mastery of Yunkui Mountain grants Hitpoints +25, Melee Skill +10, Melee Defense +10, and Resolve +15.": "",
+  "You already have this Valkyrie.": "",
+  "You already own this Valkyrie. The stale pending reward has been cleared.": "",
+  "You are getting wet too.": "",
+  "You are taking that now?": "",
+  "You can also open your stash and right-click the Guiding Pact to recruit one eligible Valkyrie of your choice for free.": "",
+  "You can keep her portrait. You cannot fill her yesterday with other people's tomorrows.": "",
+  "You can still fight with it enclosed. Avoid taking heavy blows on it, especially along this edge.": "",
+  "You cannot choose a commander now, or this campaign already has one.": "",
+  "You carry spoils and force an armed company onto an Alliance road. I cannot let this army pass my walls.": "",
+  "You check off the newly rescued people. A few are still missing, taken into the deepest burial chamber. Mist continues to flow from its stone doorway. The Formless Nightmare is still there.": "",
+  "You choose the company's defensive positions. Shu may support the fighters or stay behind to manage the grain. Defeating this band is all the battle requires.": "",
+  "You could have let go a while ago. Didn't you hear me ask for fresh water?": "",
+  "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek.": "",
+  "You deliver grain and medicine and mark the unsafe ground. Lya recognizes the sign for the old watermill.": "",
+  "You demand that she prove leadership by protecting comrades. She accepts the hard assignment as temporary cooperation. Responsibilities beyond a city wall will change her judgment.": "",
+  "You did not play it wrong. Something underground was listening. We must investigate it.": "",
+  "You do not have to prove you are brave. Wait for our news.": "",
+  "You don’t have to like them. Follow them under fire. We can argue in camp.": "",
+  "You draw your weapon. Chloe moves to the side door, where the corridor leads the wounded out. This time, she does not raise her shield against you.": "",
+  "You follow the tracks to an old lime kiln. The wagons entering the city carried heavy grain sacks. Those returning were light, their rims stained with violet ash.": "",
+  "You have inspected that route?": "",
+  "You have left such a large empty space here.": "",
+  "You have not said who remains inside the tower at the end.": "",
+  "You have overcome three schools. A festival is no reason to take the last two lightly.": "",
+  "You heard her. She said no. Stop pretending you cannot understand.": "",
+  "You intend to enter with a traitor's help?": "",
+  "You keep that promise. Discovering mercy within military orders, she first speaks your name in her evening prayer.": "",
+  "You mark damaged signs and the tools needed. The escape route will open when preparation supplies are submitted.": "",
+  "You may switch before the first battle. Entry locks this expedition. Retreat preserves enemy losses and grants no reward.": "",
+  "You mean they didn't resist? They just went with them?": "",
+  "You need %d free roster slots to recruit the missing Black Beast characters. Make room first.": "",
+  "You need not keep them forever. Boil the water when we return.": "",
+  "You order her to protect the comrades beside her rather than forget her old sovereign. She calls this a temporary truce. Her instincts as a guard will gradually change what those words mean.": "",
+  "You permit her knightly customs but demand that results give her oath meaning. She joins the company temporarily, still intending to challenge you after a victory.": "",
+  "You read the names together as the belongings are returned. Hu Tao says she has already been paid: someone remembers them, and someone chose to walk beside her.": "",
+  "You remembered after one match?": "",
+  "You reverse a captured signpost at the fork. Crossbowmen take the low wall; the horses are led out of the wind. Tonight you wait for wagons, not a queen.": "",
+  "You secure the bell at your waist and wait until the company is ready before opening the burial chamber. Ye Shunguang and Yixuan enter on either side of you. Qingming's light reaches the last of the missing drivers.": "",
+  "You send the cores back to the bridge with the military map. The way into the city is open. The way out remains secure.": "",
+  "You slide over the new roster. Chloe checks the daily wage, then Olga’s name. Only after finding both on the same page does she take the pen.": "",
+  "You take half a step back and put your shieldmen at the exit. The bridge is narrow enough for her to block you, and narrow enough that she cannot flank you.": "",
+  "You take me away and think the city becomes yours?": "",
+  "You take the list and lead the company along the wagon tracks. At a fork, half a wheel emerges from the mist. A faint scratching comes from beneath the wagon, nearly drowned out by a distant bell.": "",
+  "You think a hired contract gives you the right to decide the fate of my city?": "",
+  "You took the lantern and helped her turn the key toward home. Hokusai added a stroke to the threshold. Real waves sounded beyond the paper.": "",
+  "You were waiting for me.": "",
+  "Your Majesty, the ward is broken. There is no second supply road.": "",
+  "Your Turn": "",
+  "Your Turn and Listen to Me share one directive use each round.": "",
+  "Your Turn and Listen to Me share one use each round. Extra turns and replacing or losing the target do not refresh it.": "",
+  "Your ammunition is finite too. Leave that position to me.": "",
+  "Your banner, your surrender, and your order for the remaining troops to lay down their arms.": "",
+  "Your bear coordinates better than some of our recruits.": "",
+  "Your casket is reserved. Free one stash slot, then refresh to collect it.": "",
+  "Your chosen wish:": "",
+  "Your company is unavailable. Return to the world map and try again.": "",
+  "Your estimate missed two wounded people. Next time, include those who cannot walk.": "",
+  "Your fate is chosen. Your journey with three brothers begins.": "",
+  "Your fencing is harder to face than the rumors suggested.": "",
+  "Your first-contract story is unlocked. Replay Names on the Banner below, or return to the world map to take contracts, recruit companions, and build your company.": "",
+  "Your gate was open while he forged the accounts. Only now does he become a traitor?": "",
+  "Your next Sarasvati Meltout has a 450% base multiplier, consumed on casting. Expires at the end of your next turn after casting Melt Virus.": "",
+  "Your old company's banner falls among the trees. Someone shouts that the commander is dead; footsteps fade into the forest. The last wagon is stuck in the mud, carrying two wounded men who cannot walk.": "",
+  "Your own direct attack damage reduction is currently %d%%; activating Shieldwall does not increase it.": "",
+  "Your place is waiting. Come back for supper.": "",
+  "Your road lies beyond the mist. May every drawn blade return safely to its sheath.": "",
+  "Your roster is full.": "",
+  "Your roster is full. Make room before claiming this recruit.": "",
+  "Your signature weapons grant their fighting styles only while equipped in your main hand.": "",
+  "Your stash is full.": "",
+  "Your stash is full. Free some space first.": "",
+  "Your stash is full. Make room to collect items in batches; remaining rewards are retained.": ""
+ },
+ "ctx": {
+  "White Feather Homecoming Dress": [],
+  "White Flower in Rain": [
+   "Title"
+  ],
+  "White Flowers off the Manifest": [
+   "Name",
+   "Title"
+  ],
+  "White Oath Executioner [T5]": [
+   "Name"
+  ],
+  "White Priestess Lily": [
+   "Name"
+  ],
+  "White Tide Ancient Crossbowman": [
+   "Name"
+  ],
+  "White Tide Ancient Spearman": [],
+  "White Tide Muster Courtyard": [
+   "Name"
+  ],
+  "White Tide Ruins": [
+   "Name"
+  ],
+  "White Tide Seawall": [
+   "Name"
+  ],
+  "White Wing Battle Dress": [],
+  "White flowers have spread from the drains into the courtyard, while the listed seeds remain sealed. Lya moves the new patients away from the flowers.": [
+   "Text"
+  ],
+  "White, crimson, and gold armor Himeko redesigned for a shared journey. Star-silver layers fold heavy protection into a silhouette nearly as light as formal wear.": [
+   "Description"
+  ],
+  "White-and-blue armor manifested by Armament Fusion; a temporary combat appearance.": [
+   "Description"
+  ],
+  "Whiteflower Waystation": [
+   "Name"
+  ],
+  "Who Decides Who Is Worthy?": [
+   "Name",
+   "Title"
+  ],
+  "Who asked you to keep both?": [
+   "Text"
+  ],
+  "Who the Fire Fights For": [
+   "Title"
+  ],
+  "Who will raise this banner?": [
+   "choose"
+  ],
+  "Whoever chooses to answer will be a new companion. Once you know whom you wish to invite, let this light guide her.": [
+   "Text"
+  ],
+  "Why did the last company fail to return?": [
+   "Text"
+  ],
+  "Wielder of Question and Answer": [
+   "Name"
+  ],
+  "Wild Hunt": [
+   "Name"
+  ],
+  "Wild Wolf Den": [],
+  "Wildland Hunting Grounds": [
+   "Name"
+  ],
+  "Will a calming talisman help? I'll get things ready.": [
+   "Text"
+  ],
+  "Will that disturb the original entry?": [
+   "Text"
+  ],
+  "Will there be another tomorrow?": [
+   "Text"
+  ],
+  "Will wear off in": [],
+  "Will you still defend that contract?": [
+   "Text"
+  ],
+  "Will you take this city as the money you are owed?": [
+   "Text"
+  ],
+  "Will your employer agree?": [
+   "Text"
+  ],
+  "Win Final Trial of Unyo": [
+   "Name"
+  ],
+  "Win Trial of Aun": [
+   "Name"
+  ],
+  "Win Trial of Changing Forms": [
+   "Name"
+  ],
+  "Win Trial of the Dancing Blossom": [
+   "Name"
+  ],
+  "Win Trial of the Rose": [
+   "Name"
+  ],
+  "Win and submit the corresponding trial.": [
+   "Source"
+  ],
+  "Win the camp battle to claim rewards; fleeing enemies do not need to be killed": [],
+  "Wind Blade": [
+   "Name"
+  ],
+  "Wind and Azure Promise": [],
+  "Wind and Heat": [
+   "Name"
+  ],
+  "Wind arrow: range 5, effective against lightly armored targets; accuracy penalty in melee.": [
+   "Description"
+  ],
+  "Wind recovery each turn 1→2; fatigue recovery +5; Iris fatigue 12→10.": [
+   "RewardText"
+  ],
+  "Windarrow Hawk": [
+   "Name"
+  ],
+  "Wing Shield": [
+   "Label"
+  ],
+  "Wings Held by Another": [],
+  "Wings at Rest": [
+   "Title"
+  ],
+  "Winter Brushstroke": [
+   "si_brush"
+  ],
+  "Wish Executor": [
+   "Name"
+  ],
+  "Wishforged Guard": [
+   "Name"
+  ],
+  "Witch Trial": [
+   "Name",
+   "trial"
+  ],
+  "With Kitsune Thunder this has +40 total chance to hit and deals 30 fixed Hitpoint damage if the target survives. A miss still spends its once-per-battle use.": [
+   "Text"
+  ],
+  "With a legal banner or polearm, Jeanne maintains a permanent command aura and gathers renewable Revelation at the start of normal turns.": [
+   "Description"
+  ],
+  "With peace restored, she leaves the place of honor for you. Shared promises now guide the interpretation of her old rules.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the bridgehead secured, her shield remains between you and the arrows. She admits the company's commands have become an order she can rely on.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the builders safe, she offers her hammer for inspection. Accepting guidance now means saving lives rather than surrendering dignity.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the court lost, the defeated queen and her guard sit below the steps. A new contract awaits them.": [
+   "Caption"
+  ],
+  "With the courtyard roots cut, an old register emerges beneath a lifted slab. You match remains to names and mark burial places.": [
+   "Text"
+  ],
+  "With the evidence beyond the pass, the pursuers cannot burn every trace in one battle.": [
+   "Text"
+  ],
+  "With the pass open, she says she can finally hear both her blade and your commands. She wants to perfect that accord, not leave.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the patrol defeated, the register stops turning its pages. Crossed-out names bear numbers from the old chapel.": [
+   "Text"
+  ],
+  "With the patrol safe she quietly takes your watch beside the fire. Relying on command no longer feels like cowardice.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the portable keyboard repaired, Sakiko verifies that the room is disconnected. The captain guards the door for a brief rehearsal.": [
+   "Text"
+  ],
+  "With the refuge safe, her evening prayer becomes a blessing for the company. Your promises become the measure by which she understands faith.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the road open she rests the axe on her shoulder instead of seeking another opponent. You may decide when her strength is released.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the road safe, she pledges allegiance in a noble salute. The standing she wants is now that of a bearer trusted by her captain.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the wagons recovered she heals through the night. She admits her reliance on you has outgrown a temporary alliance.": [
+   "Description",
+   "VictoryText"
+  ],
+  "With the wards broken and her guard defeated, Olga orders a ceasefire beneath her throne.": [
+   "Caption"
+  ],
+  "Withered Crown Hexe [T5]": [
+   "Name"
+  ],
+  "Withered by Cocoon Drain": [
+   "KilledString"
+  ],
+  "Within 2 tiles of Kanade. Visible enemies only; no elevation limit or friendly fire.": [
+   "Range"
+  ],
+  "Wiš'adel Skin": [
+   "Name"
+  ],
+  "Wiš'adel fires an overloaded round into the enemy line, engulfing the target and its surroundings in a blast like dawn breaking over Kazdel.": [
+   "Description"
+  ],
+  "Wiš'adel judges explosives, trajectories, and dangerous distances almost by instinct. The more chaotic the battlefield becomes, the more comfortably she fights.": [
+   "TraitDescription"
+  ],
+  "Wiš'adel treats every shot as a souvenir left for the enemy, tearing open the line with heavier fire and upsetting their footing with the first blast.": [
+   "Description"
+  ],
+  "Wolf Fang Bash": [
+   "Name"
+  ],
+  "Wolf Helmet": [
+   "Label"
+  ],
+  "Wolf Pelt": [
+   "Name"
+  ],
+  "Words on paper will not bring back the dead.": [
+   "Text"
+  ],
+  "Worldly Form": [
+   "Name"
+  ],
+  "Wounded Traveler": [
+   "wounded"
+  ],
+  "Write Down What Remains": [
+   "Name",
+   "Title"
+  ],
+  "Write the Return into the Order": [
+   "Title"
+  ],
+  "Wyrmshed Canyon": [
+   "Name"
+  ],
+  "XHET 1.0.16 Dig target validation repair installed": [],
+  "XHET Dig repair not applied to unaudited version": [],
+  "Xiaoguang, show me your hand.": [
+   "Text"
+  ],
+  "Xilian Skin": [
+   "Name"
+  ],
+  "Xilian erases the ending of every enemy on the current battlefield. This skill is exclusive to the test origin.": [
+   "Description"
+  ],
+  "Xilian helps one ally within 5 tiles step beyond the current loop, restoring AP, hitpoints, and armor to maximum, and removing all temporary and permanent injuries.": [
+   "Description"
+  ],
+  "Xilian is a central figure of the Amphoreus tale, once accompanying the Trailblazer as the memosprite Mem and preserving the world's memories through countless cycles. Gentle yet unbreakable, she turns love and remembrance into the force that can break a closed loop.": [
+   "BackgroundDescription"
+  ],
+  "Xilian shelters herself in preserved memories, steadying both melee and ranged defenses.": [
+   "Description"
+  ],
+  "Xilian surveys the entire battlefield, lifting the fog of war as if releasing a falcon. This skill is exclusive to the test origin.": [
+   "Description"
+  ],
+  "Xilian writes a new beginning for one ally or herself within 6 tiles, restoring AP, hitpoints, and armor to maximum, removing injuries, and granting Tomorrow Anchor for 3 turns.": [],
+  "Xilian's watch over memory grants Resolve +20, Hitpoints +10, Ranged Defense +10, and Initiative +10.": [
+   "TraitDescription"
+  ],
+  "Yae Miko": [
+   "Name"
+  ],
+  "Yae Miko Skin": [
+   "Name"
+  ],
+  "Yae Miko calls down a focused lightning strike against one enemy 2 to 6 tiles away.": [
+   "Description"
+  ],
+  "Yae Miko empowers every direct attack with piercing kitsune thunder.": [
+   "Description"
+  ],
+  "Yae Miko is the Guuji of the Grand Narukami Shrine, familiar of the Electro Archon, and editor-in-chief of Yae Publishing House. Clever, playful, and fond of schemes, she hides a kitsune's thousand-year insight behind teasing smiles.": [
+   "BackgroundDescription"
+  ],
+  "Yae Miko's kitsune wit grants Ranged Skill +5, Initiative +20, Resolve +10, and Ranged Defense +5.": [
+   "TraitDescription"
+  ],
+  "Yakumaru Jigen-ryu Master": [
+   "Name"
+  ],
+  "Ye Shunguang": [
+   "Name"
+  ],
+  "Ye Shunguang Enlightened Mind": [
+   "Name"
+  ],
+  "Ye Shunguang Skin": [
+   "Name"
+  ],
+  "Ye Shunguang is a disciple of Yunkui Summit and Ye Shiyuan's younger sister, bearer of the Qingming Sword that can sever filth at the cost of memory. After the battle with the Creator, she was named Void Hunter, carrying a gentle face and a will strong enough to forget herself for family.": [
+   "BackgroundDescription"
+  ],
+  "Ye Shunguang pulls the casket from beneath a broken plank. The familiar notch remains, but the clasp has been chiseled open. She wipes it with her sleeve and rests a hand on it. A brief metallic note answers from inside.": [
+   "Text"
+  ],
+  "Ye Shunguang sets her feet and lifts the casket. This time, the light travels the length of its channels instead of scattering at the cracks. She exhales and secures it on her back.": [
+   "Text"
+  ],
+  "Ye Shunguang smiles, fastens her bracer and gets up to serve the meal. She gives Yixuan the first bowl, then brings another portion to the injured driver.": [
+   "Text"
+  ],
+  "Ye Shunguang steadies the bell with wooden tongs. Yixuan washes away the grime and applies freshly drawn talismans. The final rinse reveals the bronze beneath.": [
+   "Text"
+  ],
+  "Ye Shunguang tests the blade and sheathes it with her usual sure movement. You lay out the scouts' report: three dark lamps stand inside the deepest chamber, with the captives trapped behind them.": [
+   "Text"
+  ],
+  "Ye Shunguang's Qingming sword discipline grants Melee Skill +15, Melee Defense +15, Resolve +20, and Initiative +15.": [
+   "TraitDescription"
+  ],
+  "Ye Shunguang: A Heart at Home": [
+   "Title"
+  ],
+  "Ye Shunguang: A Knot in Red": [
+   "Title"
+  ],
+  "Ye Shunguang: A Promise for Tomorrow": [
+   "Title"
+  ],
+  "Ye Shunguang: Leave a Light": [
+   "Title"
+  ],
+  "Ye Shunguang: Through Wind and Snow": [
+   "Title"
+  ],
+  "Yes, Caesar. And tonight, I will stay until we finish the chart.": [
+   "Text"
+  ],
+  "Yes, Master. I'll watch the flank, you watch our rear, and the captain can support us from the middle.": [
+   "Text"
+  ],
+  "Yes. And I see the openings my companions leave for one another.": [
+   "Text"
+  ],
+  "Yes. Have the merchant write down everyone's name and how many were on the wagons. We'll need to account for them. The sword isn't all we're looking for.": [
+   "Text"
+  ],
+  "Yes. It's a Formless Nightmare. It uses familiar voices and faces to control people. The bandits delivered captives to it, along with Qingming's core.": [
+   "Text"
+  ],
+  "Yes. Move all wounded into the side galleries.": [
+   "Text"
+  ],
+  "Yes. Until we have the core, another split could damage the blade inside. There's shelter beneath that old tree ahead. We'll stop there.": [
+   "Text"
+  ],
+  "Yes. We are rehearsing this time.": [
+   "Text"
+  ],
+  "Yes. Write when things are hard, and save us a little time in the window seats.": [
+   "Text"
+  ],
+  "Yixuan - Inkform Shadow": [
+   "Name"
+  ],
+  "Yixuan Skin": [
+   "Name"
+  ],
+  "Yixuan agrees and passes her the empty bowl. On the back of the cargo list, you record the recovered people and goods. Only after the wounded are settled does the camp finally grow quiet.": [
+   "Text"
+  ],
+  "Yixuan converts her own maximum vitality into armor-ignoring Life Piercing damage and gathers Technique Points through successful followups.": [
+   "Description"
+  ],
+  "Yixuan gathers arcane momentum for Endless Talisman Suppression.": [
+   "Description"
+  ],
+  "Yixuan glances at the driver and fastens the waterskin without hurrying her. The repaired casket now holds steady under Ye Shunguang's grip. The path behind you has been marked for those bringing up the rear.": [
+   "Text"
+  ],
+  "Yixuan locates the binding mist while Ye Shunguang hears breathing beneath the wagon. Once the ritual supplies are ready, the driver can be freed.": [
+   "Text"
+  ],
+  "Yixuan pauses briefly, then loosens the wounded man's collar and asks you to support him.": [
+   "Text"
+  ],
+  "Yixuan pins the wavering talisman with two fingers. The final channel lights up, and this time the light holds. Ye Shunguang takes the hilt and slowly draws the complete Qingming blade.": [
+   "Text"
+  ],
+  "Yixuan shares out the remaining warm water. The rescued driver can now sit against the tree. He asks after his companions by name and only accepts a bowl once he hears that some of them are safe.": [
+   "Text"
+  ],
+  "Yixuan spends all 3 Technique Points before raining talismans upon a distant enemy and every enemy adjacent to it.": [
+   "Description"
+  ],
+  "Yixuan takes the bell and rings it gently. A worker who has been clutching his coat looks up and finally recognizes his companion. Until that moment, he says, he thought he was sitting outside his own home.": [
+   "Text"
+  ],
+  "Yixuan uses the bell to identify the remaining nightmare taint. Ye Shunguang holds the return ward as the sword's clear note rises above the noise.": [
+   "Text"
+  ],
+  "Yixuan wraps the bronze bell in cloth. Fresh chisel marks score its rim, and a scrap of rotten sealing paper is caught beneath it. She lays the scrap beside the excavation notes found in the shrine.": [
+   "Text"
+  ],
+  "Yixuan's mastery of Yunkui Mountain grants Hitpoints +25, Melee Skill +10, Melee Defense +10, and Resolve +15.": [
+   "TraitDescription"
+  ],
+  "You already have this Valkyrie.": [
+   "Message",
+   "already_owned"
+  ],
+  "You already own this Valkyrie. The stale pending reward has been cleared.": [],
+  "You are getting wet too.": [
+   "Text"
+  ],
+  "You are taking that now?": [
+   "Text"
+  ],
+  "You can also open your stash and right-click the Guiding Pact to recruit one eligible Valkyrie of your choice for free.": [],
+  "You can keep her portrait. You cannot fill her yesterday with other people's tomorrows.": [
+   "Text"
+  ],
+  "You can still fight with it enclosed. Avoid taking heavy blows on it, especially along this edge.": [
+   "Text"
+  ],
+  "You cannot choose a commander now, or this campaign already has one.": [],
+  "You carry spoils and force an armed company onto an Alliance road. I cannot let this army pass my walls.": [
+   "Text"
+  ],
+  "You check off the newly rescued people. A few are still missing, taken into the deepest burial chamber. Mist continues to flow from its stone doorway. The Formless Nightmare is still there.": [
+   "Text"
+  ],
+  "You choose the company's defensive positions. Shu may support the fighters or stay behind to manage the grain. Defeating this band is all the battle requires.": [
+   "Text"
+  ],
+  "You could have let go a while ago. Didn't you hear me ask for fresh water?": [
+   "Text"
+  ],
+  "You crossed paths with %name% a number of times prior to his joining the company. First time you were both simple laborers. The second time you were sellswords. And now is the third go of it with him joining your company. If all goes well, he'll finally stick around this time and you'll both find the riches you seek.": [
+   "RawDescription"
+  ],
+  "You deliver grain and medicine and mark the unsafe ground. Lya recognizes the sign for the old watermill.": [
+   "Text"
+  ],
+  "You demand that she prove leadership by protecting comrades. She accepts the hard assignment as temporary cooperation. Responsibilities beyond a city wall will change her judgment.": [
+   "Reveal"
+  ],
+  "You did not play it wrong. Something underground was listening. We must investigate it.": [
+   "Text"
+  ],
+  "You do not have to prove you are brave. Wait for our news.": [
+   "Text"
+  ],
+  "You don’t have to like them. Follow them under fire. We can argue in camp.": [
+   "Text"
+  ],
+  "You draw your weapon. Chloe moves to the side door, where the corridor leads the wounded out. This time, she does not raise her shield against you.": [
+   "Text"
+  ],
+  "You follow the tracks to an old lime kiln. The wagons entering the city carried heavy grain sacks. Those returning were light, their rims stained with violet ash.": [
+   "Text"
+  ],
+  "You have inspected that route?": [
+   "Text"
+  ],
+  "You have left such a large empty space here.": [
+   "Text"
+  ],
+  "You have not said who remains inside the tower at the end.": [
+   "Text"
+  ],
+  "You have overcome three schools. A festival is no reason to take the last two lightly.": [
+   "Text"
+  ],
+  "You heard her. She said no. Stop pretending you cannot understand.": [
+   "Text"
+  ],
+  "You intend to enter with a traitor's help?": [
+   "Text"
+  ],
+  "You keep that promise. Discovering mercy within military orders, she first speaks your name in her evening prayer.": [
+   "Description",
+   "VictoryText"
+  ],
+  "You mark damaged signs and the tools needed. The escape route will open when preparation supplies are submitted.": [
+   "Text"
+  ],
+  "You may switch before the first battle. Entry locks this expedition. Retreat preserves enemy losses and grants no reward.": [
+   "SelectedName"
+  ],
+  "You mean they didn't resist? They just went with them?": [
+   "Text"
+  ],
+  "You need %d free roster slots to recruit the missing Black Beast characters. Make room first.": [],
+  "You need not keep them forever. Boil the water when we return.": [
+   "Text"
+  ],
+  "You order her to protect the comrades beside her rather than forget her old sovereign. She calls this a temporary truce. Her instincts as a guard will gradually change what those words mean.": [
+   "Reveal"
+  ],
+  "You permit her knightly customs but demand that results give her oath meaning. She joins the company temporarily, still intending to challenge you after a victory.": [
+   "Reveal"
+  ],
+  "You read the names together as the belongings are returned. Hu Tao says she has already been paid: someone remembers them, and someone chose to walk beside her.": [
+   "VictoryText"
+  ],
+  "You remembered after one match?": [
+   "Text"
+  ],
+  "You reverse a captured signpost at the fork. Crossbowmen take the low wall; the horses are led out of the wind. Tonight you wait for wagons, not a queen.": [
+   "Text"
+  ],
+  "You secure the bell at your waist and wait until the company is ready before opening the burial chamber. Ye Shunguang and Yixuan enter on either side of you. Qingming's light reaches the last of the missing drivers.": [
+   "Text"
+  ],
+  "You send the cores back to the bridge with the military map. The way into the city is open. The way out remains secure.": [
+   "Text"
+  ],
+  "You slide over the new roster. Chloe checks the daily wage, then Olga’s name. Only after finding both on the same page does she take the pen.": [
+   "Text"
+  ],
+  "You take half a step back and put your shieldmen at the exit. The bridge is narrow enough for her to block you, and narrow enough that she cannot flank you.": [
+   "Text"
+  ],
+  "You take me away and think the city becomes yours?": [
+   "Text"
+  ],
+  "You take the list and lead the company along the wagon tracks. At a fork, half a wheel emerges from the mist. A faint scratching comes from beneath the wagon, nearly drowned out by a distant bell.": [
+   "Text"
+  ],
+  "You think a hired contract gives you the right to decide the fate of my city?": [
+   "Text"
+  ],
+  "You took the lantern and helped her turn the key toward home. Hokusai added a stroke to the threshold. Real waves sounded beyond the paper.": [
+   "Text"
+  ],
+  "You were waiting for me.": [
+   "Text"
+  ],
+  "Your Majesty, the ward is broken. There is no second supply road.": [
+   "Text"
+  ],
+  "Your Turn": [
+   "Name",
+   "Text"
+  ],
+  "Your Turn and Listen to Me share one directive use each round.": [
+   "Text"
+  ],
+  "Your Turn and Listen to Me share one use each round. Extra turns and replacing or losing the target do not refresh it.": [
+   "Text",
+   "text"
+  ],
+  "Your ammunition is finite too. Leave that position to me.": [
+   "Text"
+  ],
+  "Your banner, your surrender, and your order for the remaining troops to lay down their arms.": [
+   "Text"
+  ],
+  "Your bear coordinates better than some of our recruits.": [
+   "Text"
+  ],
+  "Your casket is reserved. Free one stash slot, then refresh to collect it.": [
+   "pending"
+  ],
+  "Your chosen wish:": [],
+  "Your company is unavailable. Return to the world map and try again.": [],
+  "Your estimate missed two wounded people. Next time, include those who cannot walk.": [
+   "Text"
+  ],
+  "Your fate is chosen. Your journey with three brothers begins.": [],
+  "Your fencing is harder to face than the rumors suggested.": [
+   "Text"
+  ],
+  "Your first-contract story is unlocked. Replay Names on the Banner below, or return to the world map to take contracts, recruit companions, and build your company.": [],
+  "Your gate was open while he forged the accounts. Only now does he become a traitor?": [
+   "Text"
+  ],
+  "Your next Sarasvati Meltout has a 450% base multiplier, consumed on casting. Expires at the end of your next turn after casting Melt Virus.": [
+   "Description"
+  ],
+  "Your old company's banner falls among the trees. Someone shouts that the commander is dead; footsteps fade into the forest. The last wagon is stuck in the mud, carrying two wounded men who cannot walk.": [
+   "Text"
+  ],
+  "Your own direct attack damage reduction is currently %d%%; activating Shieldwall does not increase it.": [],
+  "Your place is waiting. Come back for supper.": [],
+  "Your road lies beyond the mist. May every drawn blade return safely to its sheath.": [
+   "Text"
+  ],
+  "Your roster is full.": [],
+  "Your roster is full. Make room before claiming this recruit.": [],
+  "Your signature weapons grant their fighting styles only while equipped in your main hand.": [
+   "Description"
+  ],
+  "Your stash is full.": [],
+  "Your stash is full. Free some space first.": [
+   "stash"
+  ],
+  "Your stash is full. Make room to collect items in batches; remaining rewards are retained.": []
+ }
+}
