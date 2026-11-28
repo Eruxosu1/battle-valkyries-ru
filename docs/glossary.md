@@ -44,3 +44,26 @@
 
 Имена персонажей, навыков и черт: см. словари `ru_dict_batch1.json`, `ru_dict_batch2.json`, `ru_dict_batch3.json`. Если имя уже есть в словаре, используй то же написание.
 Строки, которые не переводятся: см. `keep_english.json`.
+
+## Дополнения (патч 1: согласовано по кускам 02, 03 и 01)
+
+| English | Русский |
+|---|---|
+| Stagger | Пошатывание |
+| Edict | Указ |
+| Cut-in | Врезание |
+| Stance | Стойка |
+| Memory | Память |
+| Attack Income | Приток атаки |
+| Kickback | Откат |
+| Blink | Мерцание |
+| Newbud | Новый бутон |
+| Netherwing Descent | Спуск Подкрылья бездны |
+| Trailblazer | Первопроходец |
+| Bounty | Заказ |
+| Steady | Устойчивая мораль |
+| Current Blight | Текущая скверна |
+| Complete normal turns remaining | Осталось полных обычных ходов |
+| Battle Valkyries | оставить английским (название мода) |
+
+Кодовые слова оставлять как есть: `onResumeTurn`, `SAM`, `Trails`, `M4A1`, `Code Geass`, теги `[T1]`…`[T5]`.

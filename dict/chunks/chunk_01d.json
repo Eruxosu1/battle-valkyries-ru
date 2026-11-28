@@ -1,0 +1,585 @@
+{
+ "chunk": "01d",
+ "_comment": "Часть 4 куска chunk_01 (строки 350–499). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "A mysterious painter affiliated with Hongshan Academy of Sciences. She binds enemies within one painting, conducts damage through ink souls, and shelters allies with painted lotus waters.": "Таинственная художница, связанная с Академией наук Хуншань. Она связывает врагов внутри одной картины, пропускает урон через чернильные души и укрывает союзников нарисованными лотосовыми водами.",
+  "A name is a beginning. First provisions, then repairs. Everyone gets a hot meal tonight.": "Имя — это начало. Сначала припасы, потом ремонт. Сегодня вечером горячая еда для всех.",
+  "A name may leave the roster, but its story does not vanish from the sea of memory. Each page preserves a brother's life and attributes at inscription.": "Имя может покинуть состав, но его история не исчезнет в море памяти. Каждая страница сохраняет жизнь и характеристики брата на момент надписи.",
+  "A navy dress, orange bows and flowing golden hair. Cosmetic only.": "Тёмно-синее платье, оранжевые банты и струящиеся золотые волосы. Только косметика.",
+  "A navy guardian uniform tailored for Es, with flexible protective layers beneath its white front and secure gold clasps. It leaves her free to turn with Murakumo. Awarded after completing the 40-bond challenge.": "Тёмно-синяя форма стражи, сшитая для Эс: гибкие защитные слои под белой лицевой частью и надёжные золотые застёжки. Она позволяет свободно разворачиваться с Муракумо. Выдаётся после выполнения испытания связи на 40.",
+  "A new exclusive location is permanently highlighted on the map. Defeat its guards to claim this stage's reward.": "Новая эксклюзивная локация навсегда отмечена на карте. Победите её стражу, чтобы получить награду этой стадии.",
+  "A new journey together": "Новое общее путешествие",
+  "A noble visitor from another world, accompanied by Nago, Gii, and her own sharp judgment. She commands wind, lightning conduits, and familiars, and learns to trust companions with the way home.": "Благородная гостья из другого мира, сопровождаемая Наго, Гии и собственным острым суждением. Она управляет ветром, молниевыми проводниками и фамильярами и учится доверять спутникам путь домой.",
+  "A normal adjacent melee attack dealing 100% weapon damage, 150% armor damage and 25% armor penetration.": "Обычная атака ближнего боя по соседней цели: 100% урона оружием, 150% урона по броне и 25% пробития брони.",
+  "A pair of devoted artists who weaken foes with ink and gather inspiration for the waves of Mount Fuji.": "Пара преданных художниц, которые ослабляют врагов тушью и черпают вдохновение для волн горы Фудзи.",
+  "A pale swordswoman in a white-and-crimson kimono, Scarlet Shadow counts each cut as a falling petal. Her sword art blooms at the second, fourth, and sixth strokes.": "Бледная мечница в бело-багровом кимоно, Алая тень считает каждый удар опадающим лепестком. Её искусство меча расцветает на втором, четвёртом и шестом ударах.",
+  "A pale violet bow shaped from preserved memory. Its string hums like a promise that refuses to be erased.": "Бледный фиолетовый лук, выкованный из сохранённой памяти. Его тетива гудит, как обещание, которое отказывается стираться.",
+  "A pale-haired dark elf stands at the far end of the bridge, shield pressed to the parapet. She counts the men behind you, then notices the watch tally in your hand.": "Тёмная эльфийка с бледными волосами стоит в дальнем конце моста, прижав щит к парапету. Она считает людей за вашей спиной, потом замечает список дозора у вас в руке.",
+  "A palm-sized stellar core holding Trailblazer's coordinates and awakening oath. Himeko can deploy the mech to an adjacent empty tile once each battle.": "Звёздное ядро размером с ладонь, хранящее координаты Первопроходца и клятву пробуждения. Химэко может развернуть мех на соседней свободной клетке один раз за бой.",
+  "A pause is not failure. Wait for her hand, then enter the next beat together.": "Пауза — не поражение. Дождитесь её руки, затем вместе перейдите к следующему такту.",
+  "A permanent single-layer wind mark for this battle.": "Постоянная метка ветра одного слоя на этот бой.",
+  "A persistent Abyssal stance that converts Serpent's Subtlety into empowered melee weapon attacks.": "Постоянная глубинная стойка, которая превращает Хитрость змея в усиленные атаки оружием ближнего боя.",
+  "A personal objective is now permanently visible and highlighted on the map. Defeat its defenders to earn this stage's Holy Banner upgrade.": "Личная цель теперь постоянно видна и отмечена на карте. Победите её защитников, чтобы получить улучшение Священного знамени за эту стадию.",
+  "A petite dagger assassin specializing in blinking, head strikes and stored action points. Abilities belong to her identity; skins only change appearance.": "Миниатюрная убийца-кинжальщица, специализирующаяся на мерцании, ударах в голову и накопленных очках действий. Способности принадлежат её личности; скины меняют только внешний вид.",
+  "A precise thrust in the Wangsheng tradition. Strike an enemy 1–2 tiles away with an intact polearm.": "Точный выпад в традиции Ванъшэн. Ударьте врага на расстоянии 1–2 клетки неповреждённым древковым оружием.",
+  "A princess without her court learns to carry the battle banner and accept responsibility for the company's courage.": "Принцесса без двора учится нести боевое знамя и принимать ответственность за храбрость отряда.",
+  "A purified spirit attached to Lily that makes follow-up attacks by its own rules.": "Очищенный дух, привязанный к Лили, который делает последующие атаки по собственным правилам.",
+  "A queen is not a tool to be consumed and discarded.": "Королева — не инструмент, который можно израсходовать и выбросить.",
+  "A queen teaching people to replace a wick. Better than the Grail’s hymns.": "Королева учит людей менять фитиль. Лучше гимнов Грааля.",
+  "A quiet girl who meets her enemies with sonic blades and shields her companions behind a barrier. Holding unspoken thanks close to her heart, she hopes to share tomorrow with those beside her.": "Тихая девушка, которая встречает врагов звуковыми клинками и прикрывает спутников барьером. Храня невысказанную благодарность близко к сердцу, она надеется разделить завтрашний день с теми, кто рядом.",
+  "A quiet observer who supports the company with analysis, an orbal staff and protective fields.": "Тихий наблюдатель, который поддерживает отряд анализом, орбальным посохом и защитными полями.",
+  "A quiet young girl with a dagger beneath her white coat. She studies her target, then closes the distance for a precise, sudden strike.": "Молчаливая юная девушка с кинжалом под белым пальто. Она изучает цель, а затем сокращает дистанцию для точного внезапного удара.",
+  "A ranged focus-fire support for a developed team.": "Дальняя поддержка сосредоточенного огня для развитой команды.",
+  "A ranged invocation cast by a defending commander. Melee pressure prevents casting.": "Дальнее призывание, которое колдует защищающий командир. Ближний натиск не даёт его применить.",
+  "A ranged weapon and allied active weapon hits on the guest are required. Each broadcast caps gifts at three and team damage at 12%, favoring later supplementary recruitment.": "Дальнее оружие и активные попадания союзного оружия по гостю обязательны. Каждая трансляция ограничивает подарки тремя, а урон по команде 12%, что выгодно для более позднего дополнительного найма.",
+  "A real banner or polearm is required. The five-stat aura and recovery help accuracy and morale; protection cancels direct attacks but does not cover every damage source.": "Нужны настоящее знамя или древковое оружие. Аура из пяти характеристик и восстановление помогают точности и морали; защита отменяет прямые атаки, но не все источники урона.",
+  "A rear-gate quartermaster privately offers to open the sluice at night in exchange for a pardon. His name appears on several false receipts.": "Тыловой интендант у заднего ворот тайно предлагает открыть шлюз ночью в обмен на помилование. Его имя стоит на нескольких поддельных расписках.",
+  "A red-haired mercenary whose leather armor and fur collar have followed her from battlefield to battlefield.": "Рыжеволосая наёмница, чья кожаная броня и меховой воротник следуют за ней с поля боя на поле боя.",
+  "A required original unit template is missing. No party was spawned.": "Не найден обязательный шаблон исходного юнита. Группа не появилась.",
+  "A reserved future draw-cut.": "Зарезервированный будущий рисунок-удар.",
+  "A reserved swordswoman from BlazBlue who bears Murakumo. Once guardian of the Azure Gate, she now chooses whom to protect in an unfamiliar world.": "Зарезервированная мечница из BlazBlue, которая несёт Муракумо. Когда-то хранительница Лазурных врат, теперь она сама выбирает, кого защищать в незнакомом мире.",
+  "A resolute queen who defends her realm through sorcery and command.": "Решительная королева, защищающая своё царство колдовством и приказами.",
+  "A road home named by no Grail. Complete The Unclaimed Grail and Four Oaths.": "Дорога домой, которую не назвал ни один Грааль. Выполните «Невостребованный Грааль» и «Четыре клятвы».",
+  "A royal banner should not hold everyone in the past. Those who can return, go home. Those whose journey is over, rest.": "Королевское знамя не должно удерживать всех в прошлом. Те, кто может вернуться, — домой. Те, чей путь окончен, — отдыхайте.",
+  "A seven-socket orbment. Prepare active and passive skills from circuit elements. Not craftable; obtained from chapters and the first acquisition of Trails characters.": "Орбмент с семью гнёздами. Подготовьте активные и пассивные навыки из элементов контура. Нельзя создать; получается из глав и при первом получении персонажей Trails.",
+  "A severed supply route": "Перерезанный путь снабжения",
+  "A shallow cut. I can still hold my sword.": "Неглубокий порез. Я всё ещё могу держать меч.",
+  "A silent executor from the wolf packs of Siracusa. Her twin blades cut through disorder as she appears at the enemy formation's fatal point; the first foe to fall awakens the Texas tradition and calls down a sword rain that should already have ended.": "Безмолвный исполнитель из волчьих стай Сиракузы. Её два клинка рассекают беспорядок, когда она появляется в смертельной точке вражеского строя; первый павший враг пробуждает традицию Техаса и призывает ливень мечей, который уже должен был закончиться.",
+  "A singer from a stage among the stars. Robin does not claim the spotlight with a blade; she makes every ally the protagonist of the song, soothing exhaustion, restoring action, and building the whole company toward a battle-turning finale.": "Певица со сцены среди звёзд. Робин не берёт внимание клинком; она делает каждого союзника героем песни, снимая усталость, восстанавливая действия и подводя весь отряд к финалу, переломившему битву.",
+  "A site marked in Ryza's journal. Return to the chapter after victory to collect companions or ingredients. All five expeditions share a three-day cooldown.": "Место, отмеченное в дневнике Райзы. После победы вернитесь в главу, чтобы забрать спутников или ингредиенты. Все пять экспедиций имеют общую перезарядку три дня.",
+  "A site you are investigating with The Herta. She must participate in the battle and survive your victory to complete this bond challenge.": "Место, которое вы исследуете вместе с Гертой. Она должна участвовать в бою и выжить в вашей победе, чтобы выполнить это испытание связи.",
+  "A spark of life rekindled through countless wounds.": "Искра жизни, вновь зажжённая сквозь бесчисленные раны.",
+  "A starting bow and 75 Ranged Skill lower startup costs. Sortie points, the round limit and adjacent enemies restrict airstrikes; Lucky E is probabilistic.": "Стартовый лук и 75 к дальнему бою снижают стартовые затраты. Очки вылазки, лимит раундов и соседние враги ограничивают воздушные удары; «Везучий E» вероятностен.",
+  "A steadfast carrier commander who marks enemies with her bow and seizes the decisive moment with Lucky E.": "Стойкий командир-носитель, который метит врагов луком и хватает решающий момент с помощью «Везучего E».",
+  "A story to unfold, a journey to share. Open a chapter and write your own account along the road.": "История, которая должна разворачиваться, путешествие, которым нужно поделиться. Откройте главу и запишите свою историю на пути.",
+  "A successful melee weapon hit applies or refreshes Black Flame.": "Успешное попадание атакой оружием ближнего боя накладывает или обновляет Чёрное пламя.",
+  "A supposedly decade-old ledger uses new thread. A wage note dates the day Rutt was forced to rebind the deeds.": "Якобы десятилетняя книга учёта написана новой нитью. Записка о жаловании датирует день, когда Рутт был вынужден перевязать документы.",
+  "A surviving target becomes the Live Guest for the current round and the following full round, with up to 3 Audience Gifts.": "Выживший враг становится Живым гостем на текущий раунд и следующий полный раунд, с до 3 подарков зрителей.",
+  "A tactical Doll developed by 16LAB and leader of Griffin's AR Team. Gentle and reserved, she puts her companions' safety first. On an unfamiliar battlefield, she searches for a way to bring everyone home. Arrives with her signature rifle, M4A1: Homecoming.": "Тактическая кукла, созданная 16LAB и возглавляющая AR-отряд Грифона. Мягкая и сдержанная, она ставит безопасность спутников на первое место. На незнакомом поле боя ищет путь вернуть всех домой. Прибывает со своей фирменной винтовкой M4A1: Возвращение.",
+  "A tactical fire-control system sustains her rifle fire; a commander's judgment directs her allies.": "Тактическая система управления огнём поддерживает её винтовочный огонь; суждение командира направляет союзников.",
+  "A target killed, removed, out of range, or attacked by a follow-up is not pursued and does not spend Charge.": "Цель, убитая, убранная, вышедшая из радиуса или атакованная продолжением, не преследуется и не тратит заряд.",
+  "A tax wagon draped in church cloth has just passed the junction. Its deep ruts follow the military road toward Fortress One.": "Налоговая повозка, укрытая церковной тканью, только что проехала перекрёсток. Глубокие колеи идут по военной дороге к Крепости Первой.",
+  "A test keepsake that returns one unrealized choice to a company member.": "Памятный сувенир испытания, который возвращает один нереализованный выбор члену отряда.",
+  "A thoughtful host. He even prepared seats for his prey.": "Внимательный хозяин. Он даже приготовил места для своей добычи.",
+  "A timed pact effect. Identical bonuses from different casters do not stack.": "Срочный эффект договора. Одинаковые бонусы от разных заклинателей не суммируются.",
+  "A torch drops onto stone instead of straw. Prim places the storehouse key on the table and takes a long moment to release it.": "Факел падает на камень, а не на солому. Прим кладёт ключ от амбара на стол и долго не решается его отпустить.",
+  "A two-handed lance restored by Himeko. Its broad blade leads like a train breaking through the stellar night, while precision rails compress red-tier force into a 3 AP attack rhythm.": "Двуручная пика, восстановленная Химэко. Её широкое лезвие идёт вперёд, как поезд, прорывающий звёздную ночь, а точные рельсы сжимают силу красного уровня в ритм атаки за 3 ОД.",
+  "A two-handed sacred standard raised together from the ashes and sewn whole again. Its silver fleur-de-lis spearhead and reinforced shaft let it guard the line—and pierce the enemy personally.": "Двуручное священное знамя, поднятое вместе из пепла и заново сшитое. Серебряный наконечник с геральдической лилией и укреплённое древко позволяют держать линию и лично пронзать врага.",
+  "A two-handed scythe forged at Whiteflower Waystation, fitted with a purified crystal and Hyacine's green ribbon. When equipped by Castorice with positive durability, Cocoon Drain costs 0 hitpoints. It neither transfers harm nor takes allies' lives.": "Двуручная коса, выкованная на станции Белоцветия, с очищенным кристаллом и зелёной лентой Гиацины. Когда Кастороис экипирует её с положительной прочностью, «Слив кокона» стоит 0 здоровья. Он не переносит вред и не забирает жизни союзников.",
+  "A victory seal toward the five-school trial.": "Печать победы для испытания пяти школ.",
+  "A wall of motionless shields is dull. Festival blades should move like the wind.": "Стена неподвижных щитов скучна. Клинки фестиваля должны двигаться, как ветер.",
+  "A wanderer from the fields of Yan. Shu pauses wherever people lack grain or need healing. An ordinary shield becomes her shelter, and a handful of rice seeds brings hope to the camp.": "Странник с полей Яня. Шу останавливается там, где людям не хватает зерна или нужна помощь. Обычный щит становится её укрытием, а горсть рисовых семян приносит надежду лагерю.",
+  "A way out for two does not work for three. I missed that.": "Выход на двоих не работает для троих. Я этого не заметила.",
+  "A waystation memory kept after chapter stage 3.": "Память станции в пути, сохранённая после стадии 3 главы.",
+  "A waystation memory kept after chapter stage 6.": "Память станции в пути, сохранённая после стадии 6 главы.",
+  "A waystation memory kept after chapter stage 7.": "Память станции в пути, сохранённая после стадии 7 главы.",
+  "A waystation memory kept after chapter stage 8.": "Память станции в пути, сохранённая после стадии 8 главы.",
+  "A weapon hit against a surviving target triggers Arcane Mastery's 15% Life Piercing and grants 1 Technique Point.": "Удар оружием по выжившей цели срабатывает «15% Пробития жизни» Тайного мастерства и даёт 1 очко техники.",
+  "A weapon-scaling, armor-piercing swordswoman with mobility, defense, area attacks and ally protection.": "Мечница с масштабированием от оружия и пробитием брони, обладающая подвижностью, защитой, атаками по области и защитой союзников.",
+  "A white banner rises above the wagon shaft and steadies beside you. Its bearer asks nothing about payment. She looks first at the wounded.": "Белое знамя поднимается над оглоблей повозки и становится рядом с вами. Её носительница не спрашивает про оплату. Сначала она смотрит на раненых.",
+  "A widow in Mistbridge produces a debt dated three days after the mayor’s burial. Mia, a bookbinder’s apprentice, recognizes her master Rutt’s old binding thread.": "Вдова в Туманном мосту приносит долг, датированный тремя днями после похорон мэра. Мия, ученица переплётчика, узнаёт старую нить переплётчика Рутта.",
+  "A witch's hat reinforced by an astrolabe frame and a metal circlet beneath its violet-black brim. Full vision for precise observation, protection for personal intervention. Only Herta can equip it. 240 head armor, -5 maximum fatigue, no vision penalty; preserves the selected skin.": "Шляпа ведьмы, усиленная каркасом астролябии и металлическим обручем под фиолетово-чёрными полями. Полный обзор для точного наблюдения, защита для личного вмешательства. Надеть может только Герта. 240 брони головы, −5 к максимальной усталости, без штрафа обзора; сохраняет выбранный скин.",
+  "AP +2, Fatigue +40, Melee Skill +20, Melee Defense +15, Initiative +20, damage +25%, armor damage received -30%, direct damage received -20%.": "ОД +2, Усталость +40, Ближний бой +20, Защита от ближнего боя +15, Инициатива +20, урон +25%, получаемый урон по броне −30%, получаемый прямой урон −20%.",
+  "AP and builds": "ОД и сборки",
+  "AP reduction resolved; will not repeat": "Снижение ОД применено; повторно не будет",
+  "AR Commander": "Командир AR",
+  "Abandon and wait three days": "Отказаться и ждать три дня",
+  "Abandon this cycle": "Отказаться в этом цикле",
+  "Abandoned Conservatory": "Заброшенная оранжерея",
+  "Abandoned Nursery": "Заброшенная детская",
+  "Abandoned Waystation": "Заброшенный форпост",
+  "Abandoning after battle entry starts a shared 72-hour cooldown immediately and grants no reward.": "Отказ после начала входа в бой запускает общую перезарядку 72 часа сразу и не даёт награды.",
+  "Abandoning clears this expedition without rewards. Only victory starts the cooldown.": "Отказ очищает эту экспедицию без наград. Только победа запускает перезарядку.",
+  "Abigail Initial Outfit": "Начальный наряд Эбигейл",
+  "Abigail and Hokusai carry a real lantern into an impossible harbor.": "Эбигейл и Хокусай несут настоящий фонарь в невозможную гавань.",
+  "Absolute Shelter": "Абсолютное укрытие",
+  "Absolute Zero": "Абсолютный ноль",
+  "Absolution Litany": "Литания отпущения",
+  "Absorb existing clones first.": "Сначала поглотите существующих клонов.",
+  "Absorbs HP damage after armor. Shields from the same caster refresh to the greater remaining amount.": "Поглощает урон здоровью после брони. Щиты одного заклинателя обновляются до большего оставшегося значения.",
+  "Absorbs hitpoint damage before health is lost. Does not protect armor. Expires when combat ends.": "Поглощает урон здоровью до потери здоровья. Не защищает броню. Истекает при окончании боя.",
+  "Absorbs ordinary post-armor HP damage. +10 melee and ranged defense while any barrier remains.": "Поглощает обычный урон здоровью после брони. +10 к защите от ближнего и дальнего боя, пока держится любой барьер.",
+  "Absorbs post-armor HP damage from ordinary attacks until the source next starts a normal turn.": "Поглощает урон здоровью после брони от обычных атак до следующего начала обычного хода источника.",
+  "Absorption left: %d; normal turns left: %d": "Осталось поглощения: %d; осталось обычных ходов: %d",
+  "Abyssal combat resource used by Skirk's Havoc techniques.": "Ресурс бездны, используемый техниками Хавока Скёрк.",
+  "Academy Sword Pupil": "Ученик академической мечи",
+  "Academy trial ground. Normal damage, death and equipment wear rules apply. Retreat is allowed; trial equipment cannot be looted.": "Учебный полигон академии. Действуют обычные правила урона, смерти и износа снаряжения. Отступление разрешено; снаряжение испытания нельзя забрать.",
+  "Accept Bounty": "Принять награду",
+  "Accept a bounty to reveal its dedicated camp. Defenders include T4 elites and T5 cores. Clear it within seven days to earn crowns and a Valkyrie; recruitment can wait if your roster is full.": "Примите награду, чтобы открыть её лагерь. Защитники включают элиты T4 и ядра T5. Очистите его за семь дней, чтобы получить кроны и валькирию; набор можно отложить, если состав полон.",
+  "Accept a mercenary contract against the dark elf queen. Cut her supplies, break the bridge guard, extinguish the wards, and take her surrender.": "Примите контракт наёмника против тёмной эльфийской королевы. Перережьте её снабжение, сломайте охрану моста, погасите оберег и примите её капитуляцию.",
+  "Accept camp bounty": "Принять награду за лагерь",
+  "Accept the Blight": "Принять отказ от Метки",
+  "Accept the acknowledgment of all five swordswomen": "Примите признание всех пяти мечниц",
+  "Accept the campaign contract to begin.": "Примите контракт кампании, чтобы начать.",
+  "Accept the key to the spear case.": "Примите ключ от футляра с копьём.",
+  "Accomplice Oath: +45% total paid direct attack damage. Rounds remaining:": "Клятва соучастника: +45% общего оплаченного урона прямых атак. Осталось раундов:",
+  "Accumulate Dedication in the present, then borrow Feixue's foreclaimed self for three Iai and a final Blade Liberation.": "Накапливайте Преданность в настоящем, затем заимствуйте самость Фэйсюэ, отвоёванную назад, для трёх Иайдо и финального Освобождения клинка.",
+  "Accumulate mana to sustain the queen's lances and Noble Phantasm, and survive one lethal hit per battle.": "Накапливайте ману, чтобы поддерживать копья королевы и Благородную фантазму, и переживите один смертельный удар за бой.",
+  "Accuracy and fatigue support for weapon teams.": "Поддержка точности и усталости для команд с оружием.",
+  "Accuracy and stacks support area weapon damage. The finisher can fast-track full stacks, but she needs contact and a good weapon rather than serving as the team's tank.": "Точность и стаки поддерживают урон оружием по области. Добивание может быстро заполнить стаки, но ей нужен контакт и хорошее оружие, а не роль танка отряда.",
+  "Accuracy marks and weapon follow-ups reward kills.": "Метки точности и продолжения оружием вознаграждают убийства.",
+  "Accurate ice attacks control groups or punish immunity.": "Точные ледяные атаки контролируют группы или наказывают за иммунитет.",
+  "Acquiring and releasing control preserves hitpoints, armor, AP, Fatigue, position, equipment, ammunition, cooldowns, uses, and turn state. The enemy never joins the roster, cannot expose its character or inventory data, and is not included in player retreat handling.": "Получение и освобождение контроля сохраняет здоровье, броню, ОД, усталость, позицию, снаряжение, боеприпасы, перезарядки, использования и состояние хода. Враг никогда не входит в состав, не раскрывает данные о персонаже или инвентаре и не учитывается при обработке отступления игрока.",
+  "Action Points granted by Robin expire after this action.": "Очки действий, полученные от Робин, истекают после этого действия.",
+  "Action failed. Check cores, unlock requirements or stash space.": "Действие не выполнено. Проверьте ядра, требования разблокировки или место на складе.",
+  "Action support": "Поддержка действий",
+  "Activate Overdrive first.": "Сначала активируйте Перегрузку.",
+  "Active Skill": "Активный навык",
+  "Active skills cost 10% less fatigue.": "Активные навыки стоят на 10% меньше усталости.",
+  "Active slots": "Активные слоты",
+  "Actual daily food for the whole roster:": "Фактическая ежедневная еда для всего состава:",
+  "Actual penetration": "Фактическое пробитие",
+  "Adaptation remaining:": "Оставшаяся адаптация:",
+  "Add 100 Stash Slots": "Добавить 100 слотов склада",
+  "Add 100 slots to the current stash capacity on each click. Repeatable and saved with the campaign.": "Добавляет 100 слотов к текущей вместимости склада при каждом нажатии. Можно повторять; сохраняется вместе с кампанией.",
+  "Add Enchantment and Removal Stones": "Добавить камни зачарования и снятия",
+  "Add him now. You find the route; I will support him.": "Добавьте его сейчас. Вы находите путь, я поддержу его.",
+  "Add it.": "Добавь.",
+  "Add one Gungnir, Grail Court armor, Grail Court helmet and Oath Ring to the stash. Automatically expands the stash if needed. Repeatable; no chapter completion required. Does not consume the Grail or change wish records.": "Добавляет на склад один Гунгнир, доспехи Двора Грааля, шлем Двора Грааля и Кольцо клятвы. Склад расширяется автоматически при необходимости. Можно повторять; глава не нужна. Не расходует Грааль и не меняет записи желаний.",
+  "Add one legendary Onimaru Aun, Odenta Rose, Juzumaru Changes, Dojigiri Dance and Mikazuki Unyo to the stash. Automatically expands the stash if needed. Repeatable; no recruitment or festival completion required.": "Добавляет на склад одну легендарную вещь каждого вида: Онимару Аун, Одента Роз, Дзюмару Перемены, Дзодзигири Танец и Микадзуки Юно. Склад расширяется автоматически при необходимости. Можно повторять; вербовка и фестиваль не нужны.",
+  "Added %d Ryza materials and basic pets. Each material now has at least 100 in stock, and each of the four basic pets has at least 20. Replenish again after use.": "Добавлено материалов Райзы: %d и базовых питомцев. Каждого материала теперь не менее 100, каждого из четырёх базовых питомцев не менее 20. Пополните снова после использования.",
+  "Added %d equipment items to the stash.": "На склад добавлено предметов снаряжения: %d.",
+  "Added 1,000 of every enchantment stone and 1,000 removal stones.": "Добавлено по 1,000 каждого камня зачарования и 1,000 камней снятия.",
+  "Added 10 Bond consumables to the stash.": "Добавлено 10 расходников связи на склад.",
+  "Added 10 level-up consumables to the stash.": "Добавлено 10 расходников повышения уровня на склад.",
+  "Added 10 perk-point consumables to the stash.": "Добавлено 10 расходников очков перков на склад.",
+  "Added 100 stash slots. Current capacity: %d.": "Добавлено 100 слотов склада. Текущая вместимость: %d.",
+  "Added all five legendary Tenka Goken swords to the stash, one of each.": "На склад добавлены все пять легендарных мечей Тенка Гокен, по одному каждого.",
+  "Added the complete Grail Valor set: one Gungnir, armor, helmet and ring.": "Добавлен полный набор доблести Грааля: один Гунгнир, доспехи, шлем и кольцо.",
+  "AdditionalTraitScripts contains an invalid script": "AdditionalTraitScripts содержит недопустимый скрипт",
+  "AdditionalTraitScripts must be an array": "AdditionalTraitScripts должен быть массивом",
+  "Additionally deals fixed 10 hitpoint damage that ignores armor.": "Дополнительно наносит фиксированный урон 10 здоровья, который игнорирует броню.",
+  "Adds %s x%d to the Memory Shop balance and consumes this entire bundle.": "Добавляет %s x%d к балансу Магазина памяти и расходует весь этот набор.",
+  "Adds +25% melee armor penetration.": "Добавляет +25% пробития брони ближнего боя.",
+  "Adds 1,000 stones of every enchantment tier and 1,000 removal stones.": "Добавляет по 1,000 камней каждого уровня зачарования и 1,000 камней снятия."
+ },
+ "ctx": {
+  "A mysterious painter affiliated with Hongshan Academy of Sciences. She binds enemies within one painting, conducts damage through ink souls, and shelters allies with painted lotus waters.": [
+   "BackgroundDescription"
+  ],
+  "A name is a beginning. First provisions, then repairs. Everyone gets a hot meal tonight.": [
+   "Text"
+  ],
+  "A name may leave the roster, but its story does not vanish from the sea of memory. Each page preserves a brother's life and attributes at inscription.": [
+   "MemoryBiographyIntro"
+  ],
+  "A navy dress, orange bows and flowing golden hair. Cosmetic only.": [
+   "Description"
+  ],
+  "A navy guardian uniform tailored for Es, with flexible protective layers beneath its white front and secure gold clasps. It leaves her free to turn with Murakumo. Awarded after completing the 40-bond challenge.": [
+   "Description"
+  ],
+  "A new exclusive location is permanently highlighted on the map. Defeat its guards to claim this stage's reward.": [
+   "text"
+  ],
+  "A new journey together": [
+   "Caption"
+  ],
+  "A noble visitor from another world, accompanied by Nago, Gii, and her own sharp judgment. She commands wind, lightning conduits, and familiars, and learns to trust companions with the way home.": [
+   "BackgroundDescription"
+  ],
+  "A normal adjacent melee attack dealing 100% weapon damage, 150% armor damage and 25% armor penetration.": [
+   "Description"
+  ],
+  "A pair of devoted artists who weaken foes with ink and gather inspiration for the waves of Mount Fuji.": [
+   "TraitDescription"
+  ],
+  "A pale swordswoman in a white-and-crimson kimono, Scarlet Shadow counts each cut as a falling petal. Her sword art blooms at the second, fourth, and sixth strokes.": [
+   "BackgroundDescription"
+  ],
+  "A pale violet bow shaped from preserved memory. Its string hums like a promise that refuses to be erased.": [
+   "Description"
+  ],
+  "A pale-haired dark elf stands at the far end of the bridge, shield pressed to the parapet. She counts the men behind you, then notices the watch tally in your hand.": [
+   "Text"
+  ],
+  "A palm-sized stellar core holding Trailblazer's coordinates and awakening oath. Himeko can deploy the mech to an adjacent empty tile once each battle.": [
+   "Description"
+  ],
+  "A pause is not failure. Wait for her hand, then enter the next beat together.": [
+   "Caption"
+  ],
+  "A permanent single-layer wind mark for this battle.": [
+   "Description"
+  ],
+  "A persistent Abyssal stance that converts Serpent's Subtlety into empowered melee weapon attacks.": [
+   "Description"
+  ],
+  "A personal objective is now permanently visible and highlighted on the map. Defeat its defenders to earn this stage's Holy Banner upgrade.": [
+   "text"
+  ],
+  "A petite dagger assassin specializing in blinking, head strikes and stored action points. Abilities belong to her identity; skins only change appearance.": [
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "A precise thrust in the Wangsheng tradition. Strike an enemy 1–2 tiles away with an intact polearm.": [
+   "Description"
+  ],
+  "A princess without her court learns to carry the battle banner and accept responsibility for the company's courage.": [
+   "BackgroundDescription"
+  ],
+  "A purified spirit attached to Lily that makes follow-up attacks by its own rules.": [
+   "Description"
+  ],
+  "A queen is not a tool to be consumed and discarded.": [
+   "Text"
+  ],
+  "A queen teaching people to replace a wick. Better than the Grail’s hymns.": [
+   "Text"
+  ],
+  "A quiet girl who meets her enemies with sonic blades and shields her companions behind a barrier. Holding unspoken thanks close to her heart, she hopes to share tomorrow with those beside her.": [
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "A quiet observer who supports the company with analysis, an orbal staff and protective fields.": [
+   "Analysis",
+   "TraitDescription"
+  ],
+  "A quiet young girl with a dagger beneath her white coat. She studies her target, then closes the distance for a precise, sudden strike.": [
+   "BackgroundDescription"
+  ],
+  "A ranged focus-fire support for a developed team.": [
+   "Summary"
+  ],
+  "A ranged invocation cast by a defending commander. Melee pressure prevents casting.": [
+   "Description"
+  ],
+  "A ranged weapon and allied active weapon hits on the guest are required. Each broadcast caps gifts at three and team damage at 12%, favoring later supplementary recruitment.": [
+   "Analysis"
+  ],
+  "A real banner or polearm is required. The five-stat aura and recovery help accuracy and morale; protection cancels direct attacks but does not cover every damage source.": [
+   "Analysis"
+  ],
+  "A rear-gate quartermaster privately offers to open the sluice at night in exchange for a pardon. His name appears on several false receipts.": [
+   "Text"
+  ],
+  "A red-haired mercenary whose leather armor and fur collar have followed her from battlefield to battlefield.": [
+   "Description"
+  ],
+  "A required original unit template is missing. No party was spawned.": [],
+  "A reserved future draw-cut.": [
+   "Description"
+  ],
+  "A reserved swordswoman from BlazBlue who bears Murakumo. Once guardian of the Azure Gate, she now chooses whom to protect in an unfamiliar world.": [
+   "BackgroundDescription"
+  ],
+  "A resolute queen who defends her realm through sorcery and command.": [
+   "TraitDescription"
+  ],
+  "A road home named by no Grail. Complete The Unclaimed Grail and Four Oaths.": [
+   "Description"
+  ],
+  "A royal banner should not hold everyone in the past. Those who can return, go home. Those whose journey is over, rest.": [
+   "Text"
+  ],
+  "A seven-socket orbment. Prepare active and passive skills from circuit elements. Not craftable; obtained from chapters and the first acquisition of Trails characters.": [
+   "Description"
+  ],
+  "A severed supply route": [
+   "Name",
+   "Title"
+  ],
+  "A shallow cut. I can still hold my sword.": [
+   "Text"
+  ],
+  "A silent executor from the wolf packs of Siracusa. Her twin blades cut through disorder as she appears at the enemy formation's fatal point; the first foe to fall awakens the Texas tradition and calls down a sword rain that should already have ended.": [
+   "BackgroundDescription"
+  ],
+  "A singer from a stage among the stars. Robin does not claim the spotlight with a blade; she makes every ally the protagonist of the song, soothing exhaustion, restoring action, and building the whole company toward a battle-turning finale.": [
+   "BackgroundDescription"
+  ],
+  "A site marked in Ryza's journal. Return to the chapter after victory to collect companions or ingredients. All five expeditions share a three-day cooldown.": [
+   "Description"
+  ],
+  "A site you are investigating with The Herta. She must participate in the battle and survive your victory to complete this bond challenge.": [
+   "LocationDescription"
+  ],
+  "A spark of life rekindled through countless wounds.": [
+   "Description"
+  ],
+  "A starting bow and 75 Ranged Skill lower startup costs. Sortie points, the round limit and adjacent enemies restrict airstrikes; Lucky E is probabilistic.": [
+   "Analysis"
+  ],
+  "A steadfast carrier commander who marks enemies with her bow and seizes the decisive moment with Lucky E.": [
+   "TraitDescription"
+  ],
+  "A story to unfold, a journey to share. Open a chapter and write your own account along the road.": [
+   "Body"
+  ],
+  "A successful melee weapon hit applies or refreshes Black Flame.": [
+   "Text",
+   "text"
+  ],
+  "A supposedly decade-old ledger uses new thread. A wage note dates the day Rutt was forced to rebind the deeds.": [
+   "Text"
+  ],
+  "A surviving target becomes the Live Guest for the current round and the following full round, with up to 3 Audience Gifts.": [
+   "Text",
+   "text"
+  ],
+  "A tactical Doll developed by 16LAB and leader of Griffin's AR Team. Gentle and reserved, she puts her companions' safety first. On an unfamiliar battlefield, she searches for a way to bring everyone home. Arrives with her signature rifle, M4A1: Homecoming.": [
+   "BackgroundDescription"
+  ],
+  "A tactical fire-control system sustains her rifle fire; a commander's judgment directs her allies.": [
+   "TraitDescription"
+  ],
+  "A target killed, removed, out of range, or attacked by a follow-up is not pursued and does not spend Charge.": [
+   "text"
+  ],
+  "A tax wagon draped in church cloth has just passed the junction. Its deep ruts follow the military road toward Fortress One.": [
+   "Text"
+  ],
+  "A test keepsake that returns one unrealized choice to a company member.": [],
+  "A thoughtful host. He even prepared seats for his prey.": [
+   "Text"
+  ],
+  "A timed pact effect. Identical bonuses from different casters do not stack.": [
+   "Description"
+  ],
+  "A torch drops onto stone instead of straw. Prim places the storehouse key on the table and takes a long moment to release it.": [
+   "Text"
+  ],
+  "A two-handed lance restored by Himeko. Its broad blade leads like a train breaking through the stellar night, while precision rails compress red-tier force into a 3 AP attack rhythm.": [
+   "Description"
+  ],
+  "A two-handed sacred standard raised together from the ashes and sewn whole again. Its silver fleur-de-lis spearhead and reinforced shaft let it guard the line—and pierce the enemy personally.": [
+   "Description"
+  ],
+  "A two-handed scythe forged at Whiteflower Waystation, fitted with a purified crystal and Hyacine's green ribbon. When equipped by Castorice with positive durability, Cocoon Drain costs 0 hitpoints. It neither transfers harm nor takes allies' lives.": [
+   "Description"
+  ],
+  "A victory seal toward the five-school trial.": [
+   "Special"
+  ],
+  "A wall of motionless shields is dull. Festival blades should move like the wind.": [
+   "Text"
+  ],
+  "A wanderer from the fields of Yan. Shu pauses wherever people lack grain or need healing. An ordinary shield becomes her shelter, and a handful of rice seeds brings hope to the camp.": [
+   "BackgroundDescription"
+  ],
+  "A way out for two does not work for three. I missed that.": [
+   "Text"
+  ],
+  "A waystation memory kept after chapter stage 3.": [
+   "Caption"
+  ],
+  "A waystation memory kept after chapter stage 6.": [
+   "Caption"
+  ],
+  "A waystation memory kept after chapter stage 7.": [
+   "Caption"
+  ],
+  "A waystation memory kept after chapter stage 8.": [
+   "Caption"
+  ],
+  "A weapon hit against a surviving target triggers Arcane Mastery's 15% Life Piercing and grants 1 Technique Point.": [
+   "Text",
+   "text"
+  ],
+  "A weapon-scaling, armor-piercing swordswoman with mobility, defense, area attacks and ally protection.": [
+   "Summary"
+  ],
+  "A white banner rises above the wagon shaft and steadies beside you. Its bearer asks nothing about payment. She looks first at the wounded.": [
+   "Text"
+  ],
+  "A widow in Mistbridge produces a debt dated three days after the mayor’s burial. Mia, a bookbinder’s apprentice, recognizes her master Rutt’s old binding thread.": [
+   "Text"
+  ],
+  "A witch's hat reinforced by an astrolabe frame and a metal circlet beneath its violet-black brim. Full vision for precise observation, protection for personal intervention. Only Herta can equip it. 240 head armor, -5 maximum fatigue, no vision penalty; preserves the selected skin.": [
+   "Description"
+  ],
+  "AP +2, Fatigue +40, Melee Skill +20, Melee Defense +15, Initiative +20, damage +25%, armor damage received -30%, direct damage received -20%.": [],
+  "AP and builds": [],
+  "AP reduction resolved; will not repeat": [],
+  "AR Commander": [
+   "Name"
+  ],
+  "Abandon and wait three days": [],
+  "Abandon this cycle": [],
+  "Abandoned Conservatory": [
+   "Name"
+  ],
+  "Abandoned Nursery": [
+   "Name"
+  ],
+  "Abandoned Waystation": [
+   "Name"
+  ],
+  "Abandoning after battle entry starts a shared 72-hour cooldown immediately and grants no reward.": [],
+  "Abandoning clears this expedition without rewards. Only victory starts the cooldown.": [],
+  "Abigail Initial Outfit": [
+   "Name"
+  ],
+  "Abigail and Hokusai carry a real lantern into an impossible harbor.": [
+   "Caption"
+  ],
+  "Absolute Shelter": [
+   "Name",
+   "protect"
+  ],
+  "Absolute Zero": [
+   "Name"
+  ],
+  "Absolution Litany": [
+   "Name"
+  ],
+  "Absorb existing clones first.": [],
+  "Absorbs HP damage after armor. Shields from the same caster refresh to the greater remaining amount.": [
+   "shield"
+  ],
+  "Absorbs hitpoint damage before health is lost. Does not protect armor. Expires when combat ends.": [
+   "Description"
+  ],
+  "Absorbs ordinary post-armor HP damage. +10 melee and ranged defense while any barrier remains.": [
+   "ward"
+  ],
+  "Absorbs post-armor HP damage from ordinary attacks until the source next starts a normal turn.": [
+   "shield"
+  ],
+  "Absorption left: %d; normal turns left: %d": [],
+  "Abyssal combat resource used by Skirk's Havoc techniques.": [
+   "Description"
+  ],
+  "Academy Sword Pupil": [
+   "Name"
+  ],
+  "Academy trial ground. Normal damage, death and equipment wear rules apply. Retreat is allowed; trial equipment cannot be looted.": [
+   "Description"
+  ],
+  "Accept Bounty": [
+   "BountyAccept"
+  ],
+  "Accept a bounty to reveal its dedicated camp. Defenders include T4 elites and T5 cores. Clear it within seven days to earn crowns and a Valkyrie; recruitment can wait if your roster is full.": [
+   "Body"
+  ],
+  "Accept a mercenary contract against the dark elf queen. Cut her supplies, break the bridge guard, extinguish the wards, and take her surrender.": [
+   "Description"
+  ],
+  "Accept camp bounty": [
+   "BountyConfirmTitle"
+  ],
+  "Accept the Blight": [
+   "Name"
+  ],
+  "Accept the acknowledgment of all five swordswomen": [
+   "Name"
+  ],
+  "Accept the campaign contract to begin.": [],
+  "Accept the key to the spear case.": [
+   "RevealOption"
+  ],
+  "Accomplice Oath: +45% total paid direct attack damage. Rounds remaining:": [
+   "text"
+  ],
+  "Accumulate Dedication in the present, then borrow Feixue's foreclaimed self for three Iai and a final Blade Liberation.": [
+   "Description"
+  ],
+  "Accumulate mana to sustain the queen's lances and Noble Phantasm, and survive one lethal hit per battle.": [
+   "Description"
+  ],
+  "Accuracy and fatigue support for weapon teams.": [
+   "Summary"
+  ],
+  "Accuracy and stacks support area weapon damage. The finisher can fast-track full stacks, but she needs contact and a good weapon rather than serving as the team's tank.": [
+   "Analysis"
+  ],
+  "Accuracy marks and weapon follow-ups reward kills.": [
+   "Summary"
+  ],
+  "Accurate ice attacks control groups or punish immunity.": [
+   "Summary"
+  ],
+  "Acquiring and releasing control preserves hitpoints, armor, AP, Fatigue, position, equipment, ammunition, cooldowns, uses, and turn state. The enemy never joins the roster, cannot expose its character or inventory data, and is not included in player retreat handling.": [
+   "text"
+  ],
+  "Action Points granted by Robin expire after this action.": [
+   "Description"
+  ],
+  "Action failed. Check cores, unlock requirements or stash space.": [
+   "error"
+  ],
+  "Action support": [
+   "ap"
+  ],
+  "Activate Overdrive first.": [],
+  "Active Skill": [],
+  "Active skills cost 10% less fatigue.": [
+   "Description"
+  ],
+  "Active slots": [
+   "active",
+   "text"
+  ],
+  "Actual daily food for the whole roster:": [],
+  "Actual penetration": [
+   "text"
+  ],
+  "Adaptation remaining:": [
+   "text"
+  ],
+  "Add 100 Stash Slots": [],
+  "Add 100 slots to the current stash capacity on each click. Repeatable and saved with the campaign.": [],
+  "Add Enchantment and Removal Stones": [],
+  "Add him now. You find the route; I will support him.": [
+   "Text"
+  ],
+  "Add it.": [
+   "Text"
+  ],
+  "Add one Gungnir, Grail Court armor, Grail Court helmet and Oath Ring to the stash. Automatically expands the stash if needed. Repeatable; no chapter completion required. Does not consume the Grail or change wish records.": [],
+  "Add one legendary Onimaru Aun, Odenta Rose, Juzumaru Changes, Dojigiri Dance and Mikazuki Unyo to the stash. Automatically expands the stash if needed. Repeatable; no recruitment or festival completion required.": [],
+  "Added %d Ryza materials and basic pets. Each material now has at least 100 in stock, and each of the four basic pets has at least 20. Replenish again after use.": [],
+  "Added %d equipment items to the stash.": [],
+  "Added 1,000 of every enchantment stone and 1,000 removal stones.": [],
+  "Added 10 Bond consumables to the stash.": [],
+  "Added 10 level-up consumables to the stash.": [],
+  "Added 10 perk-point consumables to the stash.": [],
+  "Added 100 stash slots. Current capacity: %d.": [],
+  "Added all five legendary Tenka Goken swords to the stash, one of each.": [],
+  "Added the complete Grail Valor set: one Gungnir, armor, helmet and ring.": [],
+  "AdditionalTraitScripts contains an invalid script": [],
+  "AdditionalTraitScripts must be an array": [],
+  "Additionally deals fixed 10 hitpoint damage that ignores armor.": [
+   "Text",
+   "text"
+  ],
+  "Adds %s x%d to the Memory Shop balance and consumes this entire bundle.": [],
+  "Adds +25% melee armor penetration.": [
+   "Text",
+   "text"
+  ],
+  "Adds 1,000 stones of every enchantment tier and 1,000 removal stones.": []
+ }
+}
