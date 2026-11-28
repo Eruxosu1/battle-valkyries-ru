@@ -1,0 +1,274 @@
+{
+ "chunk": "01g",
+ "_comment": "Часть 7 куска chunk_01 (строки 800–856). Заполнено вручную.",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Applies Disarmed when the target can be disarmed.": "Применяет Отключение, если цель можно обезоружить.",
+  "Applies Seam Stitch to the main enemy target.": "Накладывает Стежок шва на основную цель врага.",
+  "Applies Tomorrow Anchor for 3 turns: Melee Defense +15, Ranged Defense +15, Resolve +20.": "Накладывает Завтрашний якорь на 3 хода: +15 к защите от ближнего боя, +15 к защите от дальнего боя, +20 к решимости.",
+  "Apply 1 Chill on hit.": "При попадании накладывает 1 Холод.",
+  "Apply one analysis stack for 3 rounds: allied attacks gain +5 accuracy, +5 percentage points penetration and +10% armor damage per stack. Stacks and refreshes without a cap. Cooldown: 1 rounds. R is own ranged skill.": "Накладывает один заряд анализа на 3 раунда: атаки союзников получают +5 к точности, +5 процентных пунктов пробития и +10% урона по броне за каждый заряд. Заряды накапливаются и обновляются без ограничения. Перезарядка: 1 раунд. R — собственный навык дальнего боя.",
+  "Applying test action...": "Применяется пробный ход...",
+  "Arc Lightning": "Дуговая молния",
+  "Arcane Mastery": "Тайное мастерство",
+  "Area armor damage scales with a strong ranged weapon.": "Урон по области по броне растёт вместе с сильным оружием дальнего боя.",
+  "Area damage": "Площадь",
+  "Area sword attacks can hit allies. Check the highlighted tiles.": "Атаки мечом по области могут поразить союзников. Проверьте подсвеченные клетки.",
+  "Arena Iron Lion [T4]": "Лев из арены [T4]",
+  "Armed zealots expel villagers in a deity's name. She will examine whom their doctrine actually protects.": "Вооружённые фанатики изгоняют жителей во имя божества. Она проверит, кого на самом деле защищает их учение.",
+  "Armistice on the Army Chest": "Перемирие на армейском сундуке",
+  "Armor Shatter": "Пролом брони",
+  "Armor bypass is powerful once a melee weapon is ready.": "Пробивание брони очень сильно, когда готово оружие ближнего боя.",
+  "Armor damage": "Урон по броне",
+  "Armor damage is based on the weapon damage roll and no longer converts missing armor into extra hitpoint damage.": "Урон по броне основан на броске урона оружием и больше не переводит недостающую броню в дополнительный урон здоровью.",
+  "Armor for the Voyage Home": "Броня для возвращения домой",
+  "Armor penetration": "Пробитие брони",
+  "Armor-Piercing Kitsune Thunder": "Громы лисы, пробивающие броню",
+  "Armor-Shattering Wedge": "Клин, разрушающий броню",
+  "Armor-break follow-ups grow with a weapon team.": "Продолжения, пробивающие броню, растут вместе с командой оружия.",
+  "Armor-piercing Hunter [T4]": "Охотник, пробивающий броню [T4]",
+  "Armored raiders besiege a caravan. She asks to lead the attack and place her sword entirely within your plan.": "Вооружённые налётчики осаждают караван. Она просит возглавить атаку и вложить свой меч полностью в ваш план.",
+  "Armored raiders enter the ritual grounds. She will use the Eightfold Seal under your command to defend the new covenant.": "Вооружённые налётчики входят на ритуальную площадку. Она будет использовать Восьмикратную печать по вашему приказу, чтобы защитить новый завет.",
+  "Armored raiders surround the outpost. She asks you to direct the battle while she steadies the company behind the shieldwall.": "Вооружённые налётчики окружают форпост. Она просит вас руководить боем, пока она удерживает отряд за щитовой стеной.",
+  "Armored raiders threaten a refuge. She places her shelter within your plan to defend individual lives.": "Вооружённые налётчики угрожают убежищу. Она ставит своё укрытие в ваш план, чтобы защитить отдельные жизни.",
+  "Armored raiders try to crush the formation. She offers to break their line, promising every stroke will follow your commands.": "Вооружённые налётчики пытаются сломить строй. Она предлагает разорвать их строй, обещая, что каждый удар будет следовать вашим приказам.",
+  "Arrange evacuation for the clan and wounded": "Организовать эвакуацию клана и раненых",
+  "Arrange garden care and handover": "Организовать уход за садом и передачу",
+  "Artoria Bond challenge: A Special Invitation Tonight. She must participate and survive the victory.": "Испытание связи Артории: Особое приглашение сегодня вечером. Она должна участвовать и выжить в победе.",
+  "Artoria Bond challenge: A Supper Kept Warm. She must participate and survive the victory.": "Испытание связи Артории: Ужин, оставленный тёплым. Она должна участвовать и выжить в победе.",
+  "Artoria Bond challenge: The King Does Not Cheat. She must participate and survive the victory.": "Испытание связи Артории: Король не жульничает. Она должна участвовать и выжить в победе.",
+  "Artoria Bond challenge: The King at Rest, an Oath with You. She must participate and survive the victory.": "Испытание связи Артории: Король в покое, клятва с тобой. Она должна участвовать и выжить в победе.",
+  "Artoria Bond challenge: The Sword Entrusted to You. She must participate and survive the victory.": "Испытание связи Артории: Меч, доверенный тебе. Она должна участвовать и выжить в победе.",
+  "Artorius restored. Spend 100 Heat to unleash it, with no HP threshold. Gain 1 freely assignable perk point.": "Артериус восстановлен. Потратьте 100 Жара, чтобы высвободить его, без порога здоровья. Получите 1 очко перка на свободное распределение.",
+  "As for leaving, he likely has other arrangements.": "Что касается ухода, у него, вероятно, есть другие планы.",
+  "As night gives way to dawn, they remain beside each other.": "Когда ночь уступает рассвету, они остаются рядом друг с другом.",
+  "As payment for your first contract drops into the purse, the employer asks your company's name again. He tells his clerk to write it down, saying he will seek you out next time.": "Когда первый контракт падает в кошелёк, наниматель снова спрашивает название вашего отряда. Он велит писцу записать его и говорит, что найдёт вас в следующий раз.",
+  "As the bells sound, she vows with a hand over her heart. The axe remains heavy, but her heart is settled: her captain is the belief she follows faithfully.": "Когда звонят колокола, она клянётся, прижав руку к сердцу. Топор по-прежнему тяжёл, но сердце успокоилось: её капитан — та вера, которой она верно следует.",
+  "As the talismans are pinned down, the mist beneath the wagon recedes. You and Ye Shunguang lift the frame while Yixuan pulls the driver free and checks his injured leg.": "Когда талисманы прибиты, туман под повозкой отступает. Вы и Е Шуньгуан поднимаете раму, пока Ицюань вытаскивает водителя и проверяет его раненую ногу.",
+  "Ash Tusk Raider": "Рейдер с клыком пепельного кабана",
+  "Ashen Chapel": "Пепельная часовня",
+  "Assess the gardener and waystation": "Оценить садовника и станцию в пути",
+  "Assessment basis": "Основа оценки",
+  "Astarte Spear": "Копьё Астарты",
+  "Astarte Weave": "Плетение Астарты",
+  "Astral Oath": "Астральная клятва",
+  "Astral Penetration: Nen Dragons": "Астральное пробитие: нэновые драконы",
+  "Astral Pioneer Lance": "Копьё астрального пионера",
+  "Astral Rail Thrust": "Астральный выпад по рельсам",
+  "Astral Step": "Астральный шаг",
+  "Astrolabe Crown": "Корона астролябии",
+  "At 100 Newbud, Netherwing Descent becomes usable and consumes all Newbud.": "При 100 Новых бутонах Спуск Подкрылья бездны становится доступен и расходует все Новые бутоны.",
+  "At 3 Blight, freely enter Blighted form for three own turns: +15 accuracy, +30% final damage, and +20% armor penetration. Once per battle.": "При 3 Порче свободно входите в форму Порчи на три собственных хода: +15 к точности, +30% итогового урона и +20% пробития брони. Один раз за бой.",
+  "At 3 Charge, snapshot the next allied direct attack's primary target. After it resolves, spend 3 Charge for one weapon follow-up within 7 tiles.": "При 3 Заряда зафиксируйте основную цель следующей прямой атаки союзника. После её разрешения потратьте 3 Заряда на одно атаку оружием-продолжение в пределах 7 клеток."
+ },
+ "ctx": {
+  "Applies Disarmed when the target can be disarmed.": [
+   "text"
+  ],
+  "Applies Seam Stitch to the main enemy target.": [
+   "Text",
+   "text"
+  ],
+  "Applies Tomorrow Anchor for 3 turns: Melee Defense +15, Ranged Defense +15, Resolve +20.": [
+   "text"
+  ],
+  "Apply 1 Chill on hit.": [
+   "Description"
+  ],
+  "Apply one analysis stack for 3 rounds: allied attacks gain +5 accuracy, +5 percentage points penetration and +10% armor damage per stack. Stacks and refreshes without a cap. Cooldown: 1 rounds. R is own ranged skill.": [
+   "Description"
+  ],
+  "Applying test action...": [
+   "Busy"
+  ],
+  "Arc Lightning": [],
+  "Arcane Mastery": [
+   "Name"
+  ],
+  "Area armor damage scales with a strong ranged weapon.": [
+   "Summary"
+  ],
+  "Area damage": [
+   "area"
+  ],
+  "Area sword attacks can hit allies. Check the highlighted tiles.": [
+   "text"
+  ],
+  "Arena Iron Lion [T4]": [
+   "Name"
+  ],
+  "Armed zealots expel villagers in a deity's name. She will examine whom their doctrine actually protects.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Armistice on the Army Chest": [
+   "Title"
+  ],
+  "Armor Shatter": [
+   "shatter"
+  ],
+  "Armor bypass is powerful once a melee weapon is ready.": [
+   "Summary"
+  ],
+  "Armor damage": [
+   "Armor"
+  ],
+  "Armor damage is based on the weapon damage roll and no longer converts missing armor into extra hitpoint damage.": [
+   "text"
+  ],
+  "Armor for the Voyage Home": [
+   "Name"
+  ],
+  "Armor penetration": [
+   "Pierce"
+  ],
+  "Armor-Piercing Kitsune Thunder": [
+   "Name"
+  ],
+  "Armor-Shattering Wedge": [
+   "Name"
+  ],
+  "Armor-break follow-ups grow with a weapon team.": [
+   "Summary"
+  ],
+  "Armor-piercing Hunter [T4]": [
+   "Name"
+  ],
+  "Armored raiders besiege a caravan. She asks to lead the attack and place her sword entirely within your plan.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Armored raiders enter the ritual grounds. She will use the Eightfold Seal under your command to defend the new covenant.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Armored raiders surround the outpost. She asks you to direct the battle while she steadies the company behind the shieldwall.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Armored raiders threaten a refuge. She places her shelter within your plan to defend individual lives.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Armored raiders try to crush the formation. She offers to break their line, promising every stroke will follow your commands.": [
+   "LocationDescription",
+   "RevealText"
+  ],
+  "Arrange evacuation for the clan and wounded": [
+   "Action",
+   "Name"
+  ],
+  "Arrange garden care and handover": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Artoria Bond challenge: A Special Invitation Tonight. She must participate and survive the victory.": [
+   "LocationDescription"
+  ],
+  "Artoria Bond challenge: A Supper Kept Warm. She must participate and survive the victory.": [
+   "LocationDescription"
+  ],
+  "Artoria Bond challenge: The King Does Not Cheat. She must participate and survive the victory.": [
+   "LocationDescription"
+  ],
+  "Artoria Bond challenge: The King at Rest, an Oath with You. She must participate and survive the victory.": [
+   "LocationDescription"
+  ],
+  "Artoria Bond challenge: The Sword Entrusted to You. She must participate and survive the victory.": [
+   "LocationDescription"
+  ],
+  "Artorius restored. Spend 100 Heat to unleash it, with no HP threshold. Gain 1 freely assignable perk point.": [
+   "RewardText"
+  ],
+  "As for leaving, he likely has other arrangements.": [
+   "Text"
+  ],
+  "As night gives way to dawn, they remain beside each other.": [
+   "Caption"
+  ],
+  "As payment for your first contract drops into the purse, the employer asks your company's name again. He tells his clerk to write it down, saying he will seek you out next time.": [
+   "Text"
+  ],
+  "As the bells sound, she vows with a hand over her heart. The axe remains heavy, but her heart is settled: her captain is the belief she follows faithfully.": [
+   "Description",
+   "VictoryText"
+  ],
+  "As the talismans are pinned down, the mist beneath the wagon recedes. You and Ye Shunguang lift the frame while Yixuan pulls the driver free and checks his injured leg.": [
+   "Text"
+  ],
+  "Ash Tusk Raider": [
+   "Name"
+  ],
+  "Ashen Chapel": [],
+  "Assess the gardener and waystation": [
+   "Action",
+   "Name",
+   "Title"
+  ],
+  "Assessment basis": [
+   "Baseline"
+  ],
+  "Astarte Spear": [],
+  "Astarte Weave": [],
+  "Astral Oath": [
+   "Name"
+  ],
+  "Astral Penetration: Nen Dragons": [
+   "Name"
+  ],
+  "Astral Pioneer Lance": [
+   "Name"
+  ],
+  "Astral Rail Thrust": [
+   "Name"
+  ],
+  "Astral Step": [
+   "Name"
+  ],
+  "Astrolabe Crown": [
+   "Name"
+  ],
+  "At 100 Newbud, Netherwing Descent becomes usable and consumes all Newbud.": [
+   "Text",
+   "text"
+  ],
+  "At 3 Blight, freely enter Blighted form for three own turns: +15 accuracy, +30% final damage, and +20% armor penetration. Once per battle.": [
+   "Description"
+  ],
+  "At 3 Charge, snapshot the next allied direct attack's primary target. After it resolves, spend 3 Charge for one weapon follow-up within 7 tiles.": [
+   "text"
+  ]
+ }
+}
