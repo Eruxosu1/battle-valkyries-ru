@@ -253,7 +253,7 @@ def main():
                     found.add(core)
                     if reason:
                         skipped[reason].append(f"{rel}:{line_no}  {core[:80]}")
-                    elif " " not in core and not args.include_short and not core.endswith((":", ".", "!", "?")):
+                    elif " " not in core and "[" not in core and not args.include_short and not core.endswith((":", ".", "!", "?")):
                         short_skipped.append(f"{rel}:{line_no}  {core}")
                     else:
                         ru = entries[core]

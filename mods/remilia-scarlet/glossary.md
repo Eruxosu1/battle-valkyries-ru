@@ -32,3 +32,27 @@
 | Rosenberg | Розенберг |
 | Blood Hunters | Охотники на кровь |
 | Hitpoints, Fatigue, Action Points, Initiative, Melee Skill | по общему docs/glossary.md |
+
+## Новые термины (перевод Remilia Scarlet)
+
+| English | Русский |
+|---|---|
+| Septet for a Dead Princess | Септет для умершей принцессы |
+| Cerberus Scissors | Ножницы Цербера |
+| U.N. Owen Was Her? | Ю. Эн. Оуэн — это она? |
+| Refraction | Преломление |
+| Vampire Raid | Налёт вампира |
+| Vampire Fork / Vampire Sting | Вампирская вилка / Вампирское жало |
+| Forbidden Destruction Impulse | Порыв запретного разрушения |
+| Destroyer in Her Palm | Разрушительница на ладони |
+| Near-Death Response | Отклик на грани смерти |
+| Grace of the Night King | Милость Короля Ночи |
+| Pride of the Night King | Гордость Короля Ночи |
+| Bloodline Burden | Бремя родословной |
+| Give blood | Отдать кровь |
+| Phase One / Phase Two | Первая фаза / Вторая фаза |
+| Riposte | Ответный удар |
+| Pursuit | Преследование |
+| Majesty | Величие |
+| Scarlet Mist Incident | Инцидент Алого тумана |
+| Gensokyo | Генсокё |
