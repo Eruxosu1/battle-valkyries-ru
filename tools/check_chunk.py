@@ -58,7 +58,7 @@ def main():
             errors.append(f"теги/плейсхолдеры: {k[:50]!r} -> {v[:50]!r}")
         if Counter(NUM.findall(k)) != Counter(NUM.findall(v)):
             errors.append(f"числа: {k[:50]!r} -> {v[:50]!r}")
-        if '"' in v or "\\" in v:
+        if '"' in v or "\\" in v.replace("\\n", ""):
             errors.append(f"кавычка или обратный слэш: {v[:60]!r}")
         if CJK.search(v):
             warns.append(f"китайские символы: {v[:60]!r}")
