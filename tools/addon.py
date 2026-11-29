@@ -95,7 +95,12 @@ def load_known(mod):
 
 
 def run(cmd):
-    return subprocess.run([sys.executable] + [str(c) for c in cmd], capture_output=True, text=True, encoding="utf-8")
+    import os
+    env = dict(os.environ, PYTHONUTF8="1", PYTHONIOENCODING="utf-8")
+    r = subprocess.run([sys.executable, "-X", "utf8"] + [str(c) for c in cmd], capture_output=True, text=True, encoding="utf-8", errors="replace", env=env)
+    r.stdout = r.stdout or ""
+    r.stderr = r.stderr or ""
+    return r
 
 
 # ------------------------------------------------------------------ clean
