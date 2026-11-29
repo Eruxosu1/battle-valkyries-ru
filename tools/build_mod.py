@@ -102,6 +102,11 @@ def main():
                 shutil.copy2(f, target)
         shutil.rmtree(changed)
 
+    # Шаг 2: переведённые строки вне полей (интерфейс, сообщения, таблицы)
+    lit = HERE / "tools" / "apply_literals.py"
+    if lit.exists():
+        subprocess.run([sys.executable, str(lit), "--root", str(build)], check=False)
+
     zpath = build / args.zip_name
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(build.rglob("*")):

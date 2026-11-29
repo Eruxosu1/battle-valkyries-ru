@@ -1,0 +1,653 @@
+{
+ "chunk": "09d",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "The wagons return safely. Rachel finds her table waiting, with a clean spare cup beside it.\\n\\n\\\"Since you have finally learned to cooperate, there is no need to stand next time.\\\" She nudges the cup toward you. Lightning rods turn at her parasol's tip, settling into place more readily than before.": "",
+  "The weapon portion of direct attacks deals 20% more damage; fixed damage is not increased.": "",
+  "The wounded cannot cross the hills: bandits hold the junctions and archers occupy the heights. Clear their positions before the evacuation can continue.\\n\\nNago finds a sheltered approach. Gii carries it to the advance party. George waits beside Rachel. She asks you to assign the squads rather than leave every path to her familiars. \\\"Do your part. Leave the rest to them.\\\"": "",
+  "This character is sponsored by @Dr.玄.\\nA black and red ceremonial coat, hexagram hat and plum blossoms accompany her between life and death.": "",
+  "This character is sponsored by @Dr.玄.\\nA commemorative dress prepared by her companions, honoring the departed and celebrating those who return. Complete the fifth companion bond challenge to unlock.": "",
+  "This character is sponsored by @凛月香.\\nHer elegant original design: violet-black witch attire, broad hat, and the unmistakable poise of the Genius Society.": "",
+  "This character is sponsored by @凛月香.\\nSilver stars trace a white wedding gown; pale lilac veils accompany her into a life you share. Changes appearance only.": "",
+  "This character is sponsored by @席穆雅.\\nA black-and-ivory gothic tea dress with wine-red lining and a silver clock-rose brooch, commemorating a shared return. Appearance only.": "",
+  "This character is sponsored by @席穆雅.\\nA black-gold qipao and twin coiled buns reflect the Nen Empress's calm resolve. Appearance does not alter unlocked abilities.": "",
+  "This character is sponsored by @席穆雅.\\nA white-orange qipao, floral ornaments and jade wrist guards mark Blazing Flower. Appearance does not alter unlocked abilities.": "",
+  "This character is sponsored by @席穆雅.\\nAstarte’s red-black coat, white ruffles and teal star ornaments.": "",
+  "This character is sponsored by @席穆雅.\\nBellatrix’s spiked shoulder armor and golden Chasers.": "",
+  "This character is sponsored by @席穆雅.\\nBlack-and-orange training clothes and a high ponytail portray her early practice. Appearance does not alter unlocked abilities.": "",
+  "This character is sponsored by @席穆雅.\\nBlue-and-white travel attire with a short cape and silver clock-rose brooch. She has kept a place for herself tomorrow. Appearance only.": "",
+  "This character is sponsored by @席穆雅.\\nEs in her original outfit with Murakumo. Bond progression retains this appearance.": "",
+  "This character is sponsored by @席穆雅.\\nLight orange-black battlewear with red twin ponytails and simple gold clasps.": "",
+  "This character is sponsored by @席穆雅.\\nNeo: Battle Mage’s purple star crowns and burgundy-gold battle attire.": "",
+  "This character is sponsored by @席穆雅.\\nNinti's original white-and-crimson coat and black combat attire, preserving her youthful appearance and petite build.": "",
+  "This character is sponsored by @席穆雅.\\nRachel's black-and-crimson gothic attire. Appearance only.": "",
+  "This character is sponsored by @席穆雅.\\nWhite-gold martial dress, braided floral buns and dragon guards mark Neo awakening. Appearance does not alter unlocked abilities.": "",
+  "This character is sponsored by @铖.\\nPearl-white armor unfolds along golden wing frames, while icy-blue light flows quietly through six mechanical wings. Her calm golden eyes remain fixed on those she wishes to protect. This skin changes appearance only.": "",
+  "This character is sponsored by @铖.\\nSilver-white rabbit ears catch the moonlight. A crescent and blue crystal hang beneath a black bow, above an ivory dress edged in gold. Her quiet companionship accompanies every step forward. This skin changes appearance only.": "",
+  "This character is sponsored by @铖.\\nSoft white rabbit ears and ice-blue ribbons catch the moonlight. A small pocket watch rests against an ivory and navy costume, quietly keeping time spent together. This skin changes appearance only.": "",
+  "This character is sponsored by @雾子.\\nClad in a red-and-white astral uniform, Himeko raises her spear as a standard and rides the Express toward the next sea of stars.": "",
+  "Three awakening stories at 50/75/100 bond. Completing each story unlocks the next rank. Capacity 2/3/4/6. Summons are repeatable; resummoning never resets return or special-skill cooldowns.": "",
+  "Thunderhunt": "",
+  "Tilixibiesi": "",
+  "Time / Core": "",
+  "Time / Deep": "",
+  "Time / Shallow": "",
+  "Timesand": "",
+  "Timesand I": "",
+  "To approach the travelling casino buying relics, you teach Artoria a card game in a tavern. She remembers every card played and even weighs the pauses between your moves.\\n\\nAfter your fourth loss, you deliberately leave an opening. She lays down her cards and looks at you.\\n\\n“If this is something we are meant to enjoy together, please take my opponent seriously.” She pauses. “That would be yourself.”": "",
+  "Tomorrow's Tea": "",
+  "Topaz": "",
+  "Touch of the Qliphoth\\n4 AP, 12 Fatigue, range 1–4. A single-target spell with +20 Ranged Skill. Base damage: floor(55 + 0.4 × Resolve), 100% armor damage and 35% armor penetration. Hits grant a Gate Key, at most once per round. No cooldown.\\n\\nPrayer of Faith\\n3 AP, 18 Fatigue, 3-round cooldown. Gain 2 Gate Keys. Bless yourself and roster allies within 3 tiles and line of sight: recover 10 Fatigue at the start of each of their next two normal turns; their next paid direct attack gains +15% damage for the entire action, consumed even on a miss. Free attacks, counters, follow-ups and damage over time neither benefit nor consume the charge. Does not stack or add recovery charges; expires after the second subsequent normal turn.\\n\\nMass Hysteria\\n4 AP, 22 Fatigue, range 1–4, radius 1, 3-round cooldown. Visible enemies suffer Erosion: -10 Melee and Ranged Defense for two subsequent normal turns. Terror attempts a stun at each of their next two normal turn starts. Chance: clamp(45 + 0.5 × (caster Resolve at cast - current target Resolve), 15, 65)%. Terror ends after a successful stun. Respects morale, fear, stun and explicit debuff immunity; native status resistance can still reject a stun. At most one Terror stun per target per battle, shared by all Abigails. No direct damage.\\n\\nWitch Trial\\n3 AP, 18 Fatigue, range 1–5, 3-round cooldown. The target deals 20% less direct attack damage through its next two normal turns. After AP restoration on its next normal turn, remove up to 2 AP without reducing it below 6 by this skill alone. Does not remove AP immediately; waiting and extra turns do not repeat the loss. Does not stack. Gain 1 Gate Key when a debuff is applied; targets immune to both parts cannot be selected.\\n\\nQliphoth Rhizome\\n6 AP, 35 Fatigue, 6 Gate Keys, range 2–6, 3-round cooldown. First dispel Adrenaline, Killing Frenzy, Shieldwall, Spearwall and Riposte, then make one attack with +35 Ranged Skill. Base damage: floor(160 + 0.6 × Resolve), 150% armor damage and 65% armor penetration. If the target had Abigail Terror or Erosion at cast, multiply damage by 1.25 once. Remove both marks from a surviving target on hit or miss. A miss does not refund costs, cooldown or dispelled buffs.": "",
+  "Trailblazer": "",
+  "Trailblazer unfolds its wings and illuminates the outer hangar occupied by orcs. The core recognizes your joined command, then returns to Himeko's palm.\\n\\n%SPEECH_ON%I will wake it. You tell me where our next stop is. I rather like that arrangement.%SPEECH_OFF%": "",
+  "TraitDescription": "",
+  "Two blade strikes; apply Burn after both strikes resolve.\\nRush along a legal path without attacks of opportunity; your next blade skill this normal turn deals +25% damage.\\nEnemies within 2 tiles lose 15 melee/ranged skill and 30 initiative through their next normal turn end.\\nHit the primary and up to two adjacent enemies (60% splash); 180% armor damage, 50% penetration. Any kill refunds 3 AP once and grants a 50 HP barrier.": "",
+  "Two shots; any hit restores 1 Time, at most twice per round.\\nRestore 3 AP up to the maximum, once per global round.\\nOn hit, subtract 3 AP at the target next normal turn; does not stack.\\nRestore a living ally to its last normal-turn HP and fatigue snapshot; never worsen either value.\\nOn hit, skip the next normal turn; control-immune foes instead take +50% damage. Requires 40 Engravings.\\nGain one shadow, or two at 100 Engravings. Each subsequent paid shot skill consumes one for a 70% base-damage follow-up. Shadows last up to 3 normal turns.\\nOnce per battle: restore HP, fatigue, position and AP to this normal turn start. Time, cooldowns and usage counts remain spent. Keep position if the origin is occupied. Requires 180 Engravings.": "",
+  "Type: Slasher “Griflet”": "",
+  "Ukiyo-e Painter": "",
+  "Unholds": "",
+  "Unlocked A Night Without Revelation: Jeanne starts battle with 3/4 Revelation.": "",
+  "Unlocked at stage IV. Temporarily control one humanoid enemy, including champions, until the end of its next normal turn, then return it to the enemy side. Preserve its AP, fatigue, ammunition and cooldowns. Twice per battle, one controlled unit at a time. Cannot control special enemies, multi-tile creatures or the last remaining enemy. The controlled unit cannot access its inventory or retreat. Costs 6 AP and 30 fatigue; range 1–7 tiles.": "",
+  "Unyielding": "",
+  "Up to 3 allies within 3 tiles gain a 70 HP barrier and +15 melee/ranged defense until the caster next starts a normal turn.": "",
+  "Uses remaining this battle: ": "",
+  "Uses this battle ": "",
+  "Valor": "",
+  "Vitality": "",
+  "Waraxe": "",
+  "Warbow": "",
+  "Warbrand": "",
+  "Warhammer": "",
+  "Warp": "",
+  "Warscythe": "",
+  "Water / Core": "",
+  "Water / Deep": "",
+  "Water / Shallow": "",
+  "Water Fan / Spring Mountain / River Realm": "",
+  "Wealth": "",
+  "Webknechts": "",
+  "Western Fencing Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nNerve Thrust: 3 AP, 14 fatigue, cooldown 0 rounds. Range 1, 1.45x sword damage, extra 1.00x armor multiplier, +10 accuracy, +20 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFencing Lunge: 2 AP, 22 fatigue, cooldown 1 rounds. Range 4, 1.40x sword damage, extra 1.00x armor multiplier, +5 accuracy, +10 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nParry and Riposte: 1 AP, 14 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nRose through the Guard: 4 AP, 22 fatigue, cooldown 2 rounds. Range 1, 1.70x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nRose Advance: 2 AP, 20 fatigue, 2-round cooldown. Approach an enemy 2–3 tiles away along a legal path and strike for 100% weapon damage with +10 accuracy. Mary deals 120% and recovers 4 accumulated fatigue on hit. Shares the once-per-round sword movement budget.": "",
+  "When dawn reaches the camp, Himeko is waiting among flowers and star charts. Her wedding gown was made for this day: ivory layers carrying a deep crimson train, while golden rails sew the long journey into her veil.\\n\\nShe waits for no officiant. Instead she raises her left hand to her heart, making the red-star wedding ring unmistakable and leaving no shelter for hesitation.\\n\\n%SPEECH_ON%I have seen many stations, and I have said goodbye to many people. But I love you, Commander—not because you can take me to some final destination, but because every day that begins beside you makes me want to choose the next tomorrow for myself.%SPEECH_OFF%": "",
+  "When night smothers the noise after battle, Jeanne remains beside the fire, tightening a bandage around a wounded mercenary's arm. The man curses God for the comrades he lost. She offers neither rebuke nor the authority of a saint, only moves the waterskin a little closer.\\n\\nAfter he falls asleep, she studies the prayer token blackened by smoke in her palm and leaves her fingers open.\\n\\n%SPEECH_ON%People believe a saint can answer suffering. Yet so many prayers I heard were never answered. Captain, if someone can no longer believe in God, what can I give them so they may stand again?%SPEECH_OFF%\\n\\nYou tell her that perhaps an answer is not always needed. Someone willing to remain and hear the fear to its end can be an answer in itself. Firelight settles in her blue eyes, and for once she does not immediately bow her head to pray.": "",
+  "When the barricade falls, Es goes among the rescued travelers, checking that each can walk. A child asks whether she is the knight who lives at the bridge.\\n\\nShe shakes her head. “I was only passing through. Then I decided to stop.”\\n\\nOn the way back she practices the balance of her advance, adapting a familiar sword path to rough ground. An azure crest lights behind her and slowly sinks into the earth.": "",
+  "When the final enemy falls, Es turns to count the company before lowering her sword. You ask whether she is still checking the assignment. She looks at a wounded traveler supported by a companion.\\n\\n“I want to know whether they can all come back together.”\\n\\nHer dessert is cold that evening, but she sits down and finishes it carefully. In later practice, she begins using the opening of her rising slash to meet close attacks, countering within sight of her companions.": "",
+  "When the last archer falls, a fresh shieldbearer is already beside Rachel. She lowers her raised hand, letting someone else hold the line.\\n\\nTea is still warm when she returns. \\\"Since someone remembers these small matters,\\\" she says, \\\"I suppose they may occasionally be entrusted to you.\\\"": "",
+  "When the thunder ends, Rachel stays to count the wounded and gather the scattered company. She leaves only when the last companion is on the road home.\\n\\nAt the little table, Nago folds her parasol. She returns her cup to its usual place. \\\"Do not ruin tomorrow's tea.\\\" You nod. She has said enough.": "",
+  "When you return to your tent, the map has been moved beside the bed. The Herta sits in your chair with seven crystal fragments before her, half a payroll sheet trapped beneath her teacup.\\n\\n“Leave the third one alone,” she says without looking up. “If you must ask why, wait until I have secured it again.”\\n\\nYou put the cup on a wooden coaster and sort the samples by her numbers. The sixth came from a scout wounded last night. You add his name beside the number so his payment will not be forgotten.\\n\\n“The number is enough to distinguish it.”\\n\\n“His first question when he came back was whether he had broken your things.”\\n\\nShe stops writing, asks about his wounds, and retrieves a shard she had intended to discard. You trim the lampwick without questioning her.\\n\\nThe next morning, her new ledger still has neat numbers. Beside each is a small space for a name.\\n\\n“To save my temporary assistant the trouble of keeping a second book.” She hands it over. “Now tell me where that missing wagon was last seen.”": "",
+  "When you take the night watch, Es is still standing at the road. Dew has gathered on her cloak. “No abnormal approach. The entrance is secure.”\\n\\nYou explain that the company will leave tomorrow and may never pass this road again. She studies the wheel ruts. “Then how should the area of protection be defined?”\\n\\nYou point toward the last lamp in camp. “Start where the people are. You can ask what they need, too.”\\n\\nShe is quiet. When the watch changes, she follows you back to the fire for the first time.": "",
+  "While holding a shield: double its defense component, 20% less direct damage and forced-movement immunity. Adjacent other allies gain +10 defenses and 25% direct reduction, 50% during wall. I restores 15 fatigue each round and halves shield wear. III shield defense 2.5x, 35% self reduction, radius 2/+15 defenses/35% reduction; indestructible shield and stun/daze/stagger immunity. V: 50% self reduction, allies +20 defenses/50% reduction or 65% during wall and forced-movement immunity; restore 25 fatigue. Tiers replace earlier values.": "",
+  "Wiedergangers": "",
+  "Wind / Core": "",
+  "Wind / Deep": "",
+  "Wind / Shallow": "",
+  "Windcutters' Stockade": "",
+  "Winter Brushstroke: 3 AP, 12 Fatigue; range 1–5. Ranged accuracy +15. Deals 70–90 base damage, 100% armor damage and 30% penetration. A hit paints the enemy; repeated hits refresh the mark, and a fourth replaces the oldest. Uses independent skill damage, not weapon base damage.\\nShared Landscape: 4 AP, 20 Fatigue, 1 Ink; range 1–5, cooldown 2 rounds. Replace the painting with the target and up to two adjacent enemies, prioritizing higher remaining HP. Root the primary target until its next normal action ends; it can still attack or cast. No damage or accuracy roll. Root immunity does not prevent painting.\\nSanctuary in the Margin: 3 AP, 18 Fatigue, 2 Ink; range 0–4, cooldown 3 rounds. Target and adjacent roster allies gain a 40-point barrier against post-armor HP damage; armor is not protected. While the barrier remains, gain +10 melee and ranged defense until Si’s second subsequent normal turn. Defense ends immediately when depleted. Reapplication refreshes without stacking. Shared fixed HP damage bypasses barriers.\\nNo One Spoils the Fun: 6 AP, 32 Fatigue, 5 Ink; select a painted enemy at range 1–5; cooldown 4 rounds. Guaranteed hit: 180–220 base damage to the primary target and 120–160 to other painted enemies even beyond range; 125% armor damage and 40% penetration. Does not trigger ink echoes. Clears the painting. Si and roster allies within 3 tiles gain Reverberation: +20% damage for their next direct attack action, including all segments, expiring at Si’s next normal turn start.": "",
+  "With a one-handed melee weapon and shield: +15 hit chance, +50 percentage points of weapon damage and +30 percentage points of armor penetration. At stage V these become +25, +100 and +50 respectively. Recover 10 fatigue at the first normal turn each round, or 20 from stage IV. Unlock Obsidian Fortress at III; at V it remains active throughout battle. Maximum AP by stage: 9, 10, 10, 11, 11, 12. Includes Shield Expert, Steel Brow, Underdog, Pathfinder, Recover and Footwork.": "",
+  "With a one-handed sword and empty offhand: ordinary active weapon attacks cost 1 less AP, with +10 hit chance and +25 percentage points of armor penetration. Start battle with 2 Sword Momentum stacks, maximum 5; stage III starts at 3 with maximum 8, stage V at 5 with maximum 10. Each stack grants +5 Melee Skill and Defense; from III, also +5% weapon damage. Gain one stack per active attack that hits, once for a multi-hit attack; IV adds one more on the first hit each round. Without a refresh, stacks expire at the end of your turn two rounds later; at V they last through battle. From I, ignore shields and reduce a hit enemy’s Melee Defense by 10 for two normal turns.": "",
+  "With a two-handed hammer: +15 hit chance, +50 percentage points of armor damage and +15 percentage points of armor penetration. While body armor remains, take 20% less armor damage and resist forced movement. Active hammer hits apply Siegebreaker Fracture for two normal turns: -25 Melee and Ranged Defense and +50% armor damage taken. At III: -30 defenses, +100% armor damage taken, and attacks against the target gain 25 percentage points of penetration. At V, Fracture lasts through battle. From III, attacks against enemies with neither head nor body armor gain 50 percentage points of weapon damage. Recover 12 fatigue the first time each round you destroy an enemy’s head or body armor.": "",
+  "With a two-handed polearm or spear: +20 hit chance. Selecting an attack center 2 tiles away grants +50 percentage points of weapon damage, +30 percentage points of armor penetration, and ignores shields. Active weapon hits apply Divine Seal for two normal turns: -2 maximum AP, -25% direct attack damage and -10 Melee and Ranged Defense; stage I reduces defenses by 15. At III: -3 AP, -35% damage, -20 defenses, and active movement skills are disabled. At V: -4 AP, -40% damage, -30 defenses, lasting through battle. From I, recover 10 fatigue the first time each round you seal a new enemy.": "",
+  "With a two-handed polearm or standard, ordinary active weapon attacks cost 1 less AP and 5 less fatigue; gain hit chance equal to 10 + 20% of current Resolve, rounded down. Other allies within 5 tiles gain +20 Resolve, +10 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +15 Initiative. From I they recover 5 extra fatigue on their first normal turn each round. At III: radius 6, +25 Resolve, +15 skills and defenses, +25 Initiative, and 8 fatigue recovery. At V: radius 8, +35 Resolve, +20 skills and defenses, +30 Initiative, and 10 fatigue recovery; allies at Wavering morale or better also deal 15% more direct attack damage. Multiple sources do not stack.": "",
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +15 initiative, +3 fatigue recovery. After moving: +10 melee and ranged defense. First damaging paid hostile attack each round deals 25% less damage.": "",
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +3 fatigue recovery, and +10 defense against the observed enemy. Different techniques build chains even on a miss; switching targets retains one stack. First damaging paid hostile attack each round deals 25% less damage.": "",
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +3 fatigue recovery. After moving: +10 melee and ranged defense. Sword damage gains +0.15x against a target adjacent to another ally. First damaging paid hostile attack each round deals 25% less damage.": "",
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +5 fatigue recovery; the first damaging paid hostile attack each round deals 40% less damage. Breath adds +6 defense; Hasso adds +12 and protects adjacent allies.": "",
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +12 melee defense, +3 fatigue recovery. First paid single-target sword attack each round gains +0.35x damage, consumed on a miss. First damaging paid hostile attack each round deals 25% less damage.": "",
+  "With the final data filed, you ask about her next destination. Neatly stacked boxes make you think she is preparing to leave.\\n\\nThe Herta is shifting an empty shelf. You steady its other end and discover that the boxes contain a newly ordered tabletop and lamp stands.\\n\\n“Where did you put your things?”\\n\\nYou point outside. She leaves a space beside the shelf.\\n\\n“Bring them in. Going outside for a notebook every time is too far.”\\n\\nYou ask whether the research is not finished.\\n\\n“This project is finished.” She places the lamp where both of you can reach it. “I want to stay here a while. I can choose how to spend my days.”\\n\\nYou place your old map in the empty space. She watches it unroll, then smooths its creased corner.": "",
+  "Wiš'adel": "",
+  "Worldly Form / Unified Thought / Myriad Palace": "",
+  "Xilian": "",
+  "Xilian's bond reaches \\\"": "",
+  "Yakumaru Jigen-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nThunder Step: 2 AP, 22 fatigue, cooldown 1 rounds. Range 4, 1.30x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nUnyo Iaido: 5 AP, 34 fatigue, cooldown 2 rounds. Range 1, 2.35x sword damage, extra 1.10x armor multiplier, +20 accuracy, +15 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSheathed Readiness: 0 AP, 14 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReturning Crescent: 6 AP, 26 fatigue, cooldown 2 rounds. Range 1, 1.25x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nCrescent Flash: 3 AP, 18 fatigue, 2-round cooldown. Strike an adjacent target for 100% weapon damage with +10 accuracy and +10 percentage points of armor penetration. Tsukuyo gains +15 percentage points instead.": "",
+  "Yixuan": "",
+  "Yixuan bond: Yunki Oath and Life Sanctuary\\nUnlock skin: Inkform Shadow": "",
+  "Yixuan is the thirteenth High Preceptor of Yunkui Summit, a hidden master of the Outer Ring and teacher to disciples such as Ju Fufu. Wise and steady, she once shielded civilians from Hollow disaster and still enters danger herself despite ether corruption gnawing at her body.": "",
+  "You call her “Liuying.” SAM bows its head, and countless teal lights cross the ridge toward the noisy, living camp below. Watching people eat, argue, and sing, she finally smiles like one of them. %SPEECH_ON%I am not borrowing a battlefield. I am stepping into my own future.%SPEECH_OFF%\\n\\nAn old cavalry tag answers her core from a southern raider camp. Liuying means to recover it—not for the registry, but to engrave the name she chose on its reverse.": "",
+  "You climb the steps outside camp to a small observatory. She still wears her wedding gown; the evening breeze lifts her veil, and her ringed left hand stays in yours.\\n\\nThe main tower still shines in the distance. The last unmanaged array disturbs travelers on the mountain road. You have agreed to deal with it together tomorrow.\\n\\n“There is no need to call tonight a farewell before battle. I chose today because I wanted to marry you today.”\\n\\nYou say that when you return, the new table needs a better chair.\\n\\nShe raises her left hand, letting the light on her ring meet the one on yours.\\n\\n“And another lamp. You always pull yours too close when reading maps.”\\n\\nStar lines awaken slowly beneath the stone platform. Staff and sword meet in the same silver-violet orbit, then settle, holding a direction for those who will return.\\n\\nShe squeezes your hand again.\\n\\n“Tomorrow, we switch it off. Then we come back and keep living our lives.”": "",
+  "You straighten her veil. She takes your hand, then lays her ringed left hand over it upon the sacred banner. The ring flashes clearly in the morning light, illuminating both her ivory, silver, and deep-blue wedding gown and every old wound in the cloth.\\n\\n%SPEECH_ON%This is not revelation, nor a saint's promise to the world. It is the choice I make in the name of Jeanne. I love you. I wish to stand beside you, and to let you hold this banner when I grow weary.%SPEECH_OFF%\\n\\nFar across the wastes, a sanctuary guarded by ancient dead appears. Within it echoes the old command that the saint must sacrifice herself alone once more. Jeanne does not release your hand. Together, you will silence the final echo.": "",
+  "Yuno": "",
+  "[Battle Valkyries] [MovementDiag:v2] skill=meltryllis_crime_ballet stage=": "",
+  "[color=": "",
+  "[img]": "",
+  "[p]After morning drills, Olga stands by a pillar with folded arms. Her black flame always finds the target, but often half a beat before the signal. Waiting on someone else is harder for a queen than casting.[/p][p]You draw yesterday's line in the dirt and show how destroying cover early exposed the crossbowmen. “And when your judgment is wrong?” she asks. You summon the covering soldiers and record your own mistakes alongside hers.[/p][p]A scout reports that raiders, aided by deserters from the Dark City, are preparing an ambush for refugees. Olga lowers her arms. She knows that road.[/p]": "",
+  "[p]An unfamiliar resonance rides the night wind. Nume Ranka follows its direction and traces the current to an ancient ruin. It may hold a way to understand this world's Nen, perhaps even a clue leading home.[/p][p]She tells you what she has found and asks to travel alone for a while once the ruin is cleared. Together, you check her supplies, medicine, water, and return route.[/p][p]She leaves her usual tea tin on the table, its lid firmly closed.[/p][p]“I will inspect that when I return,” she says with mock severity. “If it is empty, you are buying the next batch.”[/p]": "",
+  "[p]At an abandoned altar, Olga kneels and compresses black flame between her hands until it burns only within marked lines. You keep time; the soldiers mark the ground. Nobody makes her final decision for her.[/p][p]“I will end that pact myself. Not because you ordered it, but because they keep hurting my comrades.”[/p][p]The fire reveals a restrained smile. The northern camp has been found. This time she asks to lead the assault.[/p]": "",
+  "[p]At dawn you reach the old cloister. Through its arches you can see the final stretch of the return road. The ancient court seals the pass; its dead guards still obey orders no living person remembers. The evacuation wagons must pass through it.[/p][p]Ye Shunguang still wears her wedding dress. She wanted you to see it in the morning light before returning to camp to put on her armor. She raises her ringed left hand and reaches for you.[/p][p]\\\"I cannot promise never to be hurt again, or to remember every detail perfectly.\\\" She pauses. \\\"But I know who I want beside me today, and on the road ahead.\\\"[/p][p]You promise there will be someone to leave a light for her.[/p][p]She shakes her head, smiling as she tightens her grip. \\\"We come back together this time. Whoever arrives first lights it.\\\"[/p][p]Wind passes beneath the arch. A slender thread of sword intent gathers quietly near her hand, not yet a blade. She glances at it, then at you.[/p][p]\\\"We will try the rest after we have finished this road.\\\"[/p]": "",
+  "[p]At dawn you stop beside the abandoned outer barricade. Yesterday's wheel tracks turn uphill toward the tollgate. The smith's wagon is there, along with several travelers who refused to surrender their last sack of grain.[/p][p]Ye Shunguang holds the repaired circlet against her chest. The red cord is bright, but a dangerous crack remains in the silver.[/p][p]\\\"The cord alone will not do,\\\" you say. \\\"Let us bring them back, and ask the smith to fit a new backing.\\\"[/p][p]She looks at you and smiles. \\\"So this time, saying I am fine will not settle it?\\\"[/p][p]\\\"Not this time.\\\"[/p][p]She wraps the circlet carefully and starts up the path. After two steps she looks back to make sure you are following.[/p][p]\\\"Together, then. And when we return, that cloak of yours gets finished too.\\\"[/p]": "",
+  "[p]At dawn, Nume Ranka places a bowl of water in your hands and asks you to carry it across the training ground. Two steps later, water spills over the rim.[/p][p]“With shoulders that stiff, you will exhaust yourself before the enemy even moves.” She steadies your wrist and asks you to breathe out slowly. For a moment, the water becomes still.[/p][p]A fleeing caravan arrives before the lesson can continue. She recognizes the arrow wounds as the work of the same bandits preying on the road. She fetches water and bandages, tending the last injured traveler before returning to the now-cold bowl.[/p][p]“They will stop the next caravan too.” She looks toward the mountain road. “This time, I want us to clear the way.”[/p]": "",
+  "[p]Before crossing, the carpenter gives you two silver rings set with small red stones: thanks for leaving someone a road home. Ye Shunguang meets your eyes. \\\"Keep them safe. We will choose a good day.\\\" The company receives its payment and medical supplies; the rings remain keepsakes in the story.[/p]": "",
+  "[p]Before departure, Olga sits on an obsidian seat with a small eclipse hovering in her palm. It is no new crown, only power she can finally hold with ease.[/p][p]“I thought submission meant losing one's will. Now I know that committing my strength to a direction I believe in is also a choice.” She will enter the tombs beside you and sever the last old oath herself.[/p][p]“Afterward, I will not call myself a captive without a throne. I will be your follower and your disciple.” Then she rises to check the company's preparations.[/p]": "",
+  "[p]Black flame falls along the planned line. Olga neither hesitates for the old pact nor lets her anger cross into friendly ranks.[/p][p]Afterward she tears the court's prohibitions in two. “I will answer for my own power.” She hands you the remaining plan. “And it will serve your banner.”[/p]": "",
+  "[p]Everyone has eaten before Ye Shunguang lifts her lukewarm soup. As she lowers her head, a thin silver plate falls into her lap. A blade has cut halfway through its fastening cord; the remaining threads have only just given way.[/p][p]\\\"When did that happen?\\\" you ask.[/p][p]\\\"At the pass.\\\" She turns the circlet over and tries to twist the broken threads together. \\\"It is all right. It missed my ears.\\\"[/p][p]You draw a length of red cord from the repair bag. She glances from your hands to your unfinished cloak. \\\"You have not mended yours yet.\\\"[/p][p]\\\"A cloak can be pulled over a tear. If this falls again, it will land in the fire.\\\"[/p][p]She hands it over, but does not quite withdraw her fingers. On your third turn of the cord, she gently pins the end. \\\"A little looser here. Otherwise it pulls my hair when I turn.\\\"[/p][p]You undo the knot and start again. This time she does not say that anything will do. She tests the fit twice before murmuring, \\\"That is just right.\\\"[/p]": "",
+  "[p]No suitable camp location is available nearby, or camp creation failed. The stage remains pending. Move to open land and try again.[/p]": "",
+  "[p]Olga asks for longer evening drills. She controls black flame on command now, yet still binds herself to prohibitions inherited from the court. Once symbols of sovereignty, they increasingly resemble excuses left by people unwilling to bear consequences.[/p][p]You ask which rules protect comrades and which merely protect royal dignity. The discussion lasts until the lamps burn low. She admits she has never seriously asked some of these questions.[/p][p]Northern raiders working for exiled ministers are taking supplies. They believe their old pact will stop her from using forbidden flame against them.[/p]": "",
+  "[p]Olga no longer treats the old court as the home she must eventually reclaim. She organizes drills, takes dangerous flanks and explains to recruits the signals she once disputed.[/p][p]One final letter offers her throne back if she visits the royal tombs alone and submits to ancestral judgment. She hands it to you. “They want dead kings to decide whom the living must obey.”[/p][p]The tomb guardians have awakened. She will no longer allow that throne to issue orders to the company.[/p]": "",
+  "[p]Olga now arrives at debriefs on time, though she still calls the company a temporary shelter. One quiet evening she searches a borrowed library for the names of loyal courtiers.[/p][p]The surviving records contain omissions and altered orders. Ministers she trusted sold evacuation routes and classified the civilians left behind as necessary losses. Her finger rests on the page without moving.[/p][p]The original ledgers are held by goblins. She brings copies to your tent, and for once does not begin with a command.[/p]": "",
+  "[p]Orcs have blocked the old bridge downstream. Families trying to go home crowd the near bank. A carpenter cradles a window frame and says his repaired house is just across the river. He can see the chimney, but cannot reach it.[/p][p]Ye Shunguang touches the wooden bird in her palm. She neither puts it aside nor postpones your conversation until the whole world is at peace.[/p][p]\\\"Let us clear their road first. We can look for our window along the way.\\\"[/p][p]You mark the sound sections of the broken bridge. Wind pulls a red ribbon taut. She offers her hand so you can step over a loose stone.[/p][p]Once you are steady, she still does not let go.[/p][p]\\\"What I said earlier was not just a passing thought.\\\"[/p][p]\\\"I will remember.\\\"[/p][p]She nods, and together you look toward the bastion beyond the bridge.[/p]": "",
+  "[p]Rain has delayed tonight's patrol. While you update the supply ledger by lamplight, Ye Shunguang brings two cups of hot water and slides one toward you.[/p][p]\\\"Do you write this much every day?\\\"[/p][p]\\\"Mostly money. And who mistook our last bag of salt for sugar.\\\"[/p][p]She laughs, then asks with sudden seriousness, \\\"What about that bird beside the road?\\\"[/p][p]Your pen stops. She describes how it tried to drag a piece of bread into the grass, failed, pecked off a little, then tried again. You passed the same spot together, yet you never saw it.[/p][p]\\\"You want to record things like that too?\\\"[/p][p]\\\"Yes.\\\" She shields the flame from a draft. \\\"Not only because I might forget. When I tell you about something, it feels as though today lasted a little longer.\\\"[/p][p]You turn to a blank page and ask how round the bird was. When she sees the ball you draw, she laughs too hard to drink.[/p]": "",
+  "[p]Rain lashes the terrace banners. You place a document releasing Olga from custody on the balustrade. Her actions have proved enough; the company no longer holds her as a captive.[/p][p]“You do not fear I will leave?” You point toward the soldiers repairing their gear. “Staying because you cannot leave is not loyalty.” She takes the document without answering.[/p][p]Before dawn, scouts find orcs blocking the supply road. As you prepare a detour, Olga returns with a complete assault plan.[/p]": "",
+  "[p]She proposes charging the camp. You assign her the flank and order her to seal the enemy's retreat on your signal. “You would have a queen cover mercenaries?”[/p][p]“I need the person best able to control that ground.” You entrust the withdrawal route to her. What began as the disciplining of a captive becomes a precise responsibility.[/p][p]She takes the map. “This time I follow your timing. But if you abandon the wounded, you will answer to me.” The camp is located; the company can now march.[/p]": "",
+  "[p]She understands the danger and knows another road would carry her away from your banner. She sets the release document beneath the map and indicates the strongest section of the orc defenses.[/p][p]“Leave this to me. I am tired of searching for an insult in every order. You have given us a direction. I choose to put my strength behind it.”[/p][p]She steps into the storm to muster the flank. Nobody needs to remind her to wait for the company this time.[/p]": "",
+  "[p]That night, Nume Ranka raises a Nen dome outside camp, widening it whenever she hears distant footsteps. Its walls thin, and an unfinished Nen flower dissolves in her palm.[/p][p]“I keep thinking someone might still be outside,” she says. “The harder I try to protect everyone, the less strength I can hold where it matters.”[/p][p]You assign pursuit, escort, and watch duties to different company members, then place the bandit camp's position before her. She listens to each person's task before drawing the dome back to a manageable size.[/p][p]“Then I will hold my part of the line.” She points to the mountain pass. “The Windcutters' Stockade. Once this road is quiet, let me try again.”[/p]": "",
+  "[p]The ancestral guardians fall and the old oath becomes silent. Olga leaves the royal seal on its altar and returns to your banner.[/p][p]“The Dark City taught me that everyone must look up to a throne. You showed me something worth following can walk at the head of a column.” She bows and speaks her loyalty without hesitation.[/p][p]“Captain, I will guard your path. Whatever my old court calls this fall, I choose to become your most faithful disciple.” She still wears the crescent crown when she rises, but it now belongs to a queen who has chosen her own allegiance.[/p]": "",
+  "[p]The caravan carrying the lining has been trapped outside Cold Forge Stockade. The barbarians took the cargo, sent those who could walk to carry ore, and locked the others in an old shed.[/p][p]At the mountain pass, Ye Shunguang wears the trial coat before its inner armor is complete. Wind finds a shoulder seam. She stops to tighten the collar rather than pretend she is warm, then offers you another cloak.[/p][p]\\\"That one is for you. Put it on yourself.\\\"[/p][p]You take it and ask how she knew to bring a spare.[/p][p]\\\"I can watch the weather too.\\\" She straightens the red fastening. \\\"You prepare mine; I prepare yours. Is that so difficult?\\\"[/p][p]The forge flares below. You mark the prisoners' shed and agree on the approach and retreat. Before folding the map, she checks your bandage once more.[/p][p]\\\"Bring them home. When the coat is finished, we will try it together.\\\"[/p]": "",
+  "[p]The complete inner plates and supple lining are finally sewn into the Homeward Vestment. She raises an arm, turns, and nods in satisfaction. When you say you can rest easy, she first fastens your cloak. \\\"Only when both of us are dressed properly.\\\"[/p]": "",
+  "[p]The last shield falls in the ancient court, and the wagon wheels finally pass the stone gate. Ye Shunguang makes certain that you and the others are there before resting her hand on her sword. Six clear threads of sword intent settle into place, complete, without borrowing anyone else's voice. She touches her ring. \\\"So I can call it home myself.\\\" Heart Recalled is permanently unlocked.[/p]": "",
+  "[p]The recovered ledgers confirm her fears. Olga burns the orders and preserves the signatures as evidence.[/p][p]“A title does not make someone worthy of trust,” she says. “At least you never hid the cost.” For the first time, the company takes a place once reserved for her court.[/p]": "",
+  "[p]The rescued messenger drinks beside the lantern while she redraws the bird at your side. Halfway through, she admits your round version was rather close. The escort payment and recovered tools join the company supplies.[/p]": "",
+  "[p]The resonance from the Silent Breath Court spreads across the land. Nume Ranka senses the different currents of wind, plants, and living people. When she tries to gather them all under her control, Nen lashes against her palms.[/p][p]The company gives the agreed signal. Looking at her companions in their positions, she slowly opens her hands, allowing different currents to pass through the Nen flower along their own paths.[/p][p]“I do not have to make every wind speak in my voice.” She marks the court on the map. “We follow our plan. Hold the passage, and I will let its breath flow again.”[/p][p]She folds the map and looks back at camp. The tea tin is still where she left it.[/p]": "",
+  "[p]The road opens and the company banner rises in the rain. Olga returns the release document, then takes one knee before the flag.[/p][p]“I choose to remain. Captain, from this day I accept your command.” Her pride survives, but for the first time she willingly places her orders beneath yours.[/p]": "",
+  "[p]The scouts report that orcs have occupied an old mountain courtyard, cutting off the nearby villages' escape route. Nume Ranka proposes breaking the front line herself, while leaving the flanking cover and withdrawal call to others.[/p][p]Before departure, she asks you to tighten her wrist guard. When you ask if she intends to hold everything alone again, she shakes her head.[/p][p]“Call me when it is time to change places. This time, I will listen.” She closes her hand, guiding a steady current of Nen outside the bandage.[/p][p]She marks the Broken Bell Courtyard on the map, then assigns the remaining night watch to someone else.[/p]": "",
+  "[p]The smith brings an unfinished suit of light armor. Thin plates lie beneath white cloth; the shoulders allow a free lift of the arm, and no hard buckle obstructs a turn. Ye Shunguang tries a few sword movements, then lays it beneath the lamp to inspect it.[/p][p]\\\"The soft lining is still missing,\\\" you say. \\\"Once the shipment arrives, you can wear it through winter.\\\"[/p][p]Instead of answering, she catches your wrist. Beneath the rolled sleeve is the scrape you earned moving a wagon for the wounded.[/p][p]\\\"You said this had healed.\\\"[/p][p]\\\"Almost.\\\"[/p][p]She presses a dressing against it and looks up. You remember giving her precisely that look beside the fire.[/p][p]You sit. Only after winding a clean bandage does she move the remaining cloth aside.[/p][p]\\\"This coat can wait a little,\\\" she says. \\\"You cannot keep putting yourself last.\\\"[/p]": "",
+  "[p]The smith fits a thin steel backing beneath the silver ornament, leaving the old red cord in place. Ye Shunguang puts on the finished Heartbound Circlet and touches its slightly clumsy knot. \\\"Keep this one. I know it.\\\"[/p]": "",
+  "[p]There is no suitable site nearby. The lead and your progress are preserved. Return to the world map and move to open land before arranging the operation again.[/p]": "",
+  "[p]Three short flashes appear among the reeds after nightfall. The rescued smith recognizes the road signal, but the messenger on watch has been missing for two days.[/p][p]Across the stream, a goblin palisade hides behind the lights. Captives have been tied beside the lanterns to lure rescuers into bow range.[/p][p]Ye Shunguang does not draw her sword at once. First she ties a red ribbon to a low branch on your bank and sets the lantern behind a stone.[/p][p]\\\"The wounded will need to see the way back.\\\"[/p][p]You mark the sentries; she checks the depth of the water. Before you separate to scout, she catches your sleeve.[/p][p]\\\"When we return, I will draw that bird properly for you.\\\"[/p][p]\\\"I will leave the light.\\\"[/p][p]\\\"I know.\\\" She releases your sleeve. \\\"So make sure you come back too.\\\"[/p]": "",
+  "[p]When Olga first entered your tent, she still demanded to be addressed as Queen of the Dark City. The fighting was over, her banner lay in the mud, and she was your company's captive. Yet the head beneath the crescent crown remained high.[/p][p]“You can take a city. You cannot make its queen your soldier.” You set the company rules beside the roster: no attacks on comrades, obey battlefield commands, and handle casualties and spoils by the same rules as everyone else.[/p][p]The memory ends. Outside, another muster sounds. Olga stands at the tent entrance, waiting for you to explain her place in the company.[/p]": "",
+  "[p]When the dust clears, Olga still holds her assigned flank. She has covered the last wounded soldier instead of chasing fugitives.[/p][p]“Your signals are more useful than I expected.” She returns the map. It is not submission, but for the first time she treats your orders as judgments worth following.[/p]": "",
+  "[p]When you lift the tent flap, Ye Shunguang is arranging her veil against the lamplight. An ivory skirt pools at her feet, silver thread traces its neckline, and her familiar red flowers rest beside her ears. Seeing you, her fingers tighten, but she does not pull the curtain closed.[/p][p]\\\"Do not stand there. Help me see whether the veil is pressing on my ears.\\\"[/p][p]You loosen the gauze. She opens a small box, takes out the silver rings, and gives one to you. Once hers is on, she lifts her left hand toward the lamp and studies it for a long time.[/p][p]\\\"I wondered whether we should wait until everything was settled.\\\"[/p][p]She looks at you. \\\"But there is always another stretch of road. I do not want to keep saying later.\\\"[/p][p]You take her hand. She returns your grip, her voice steadier now.[/p][p]\\\"I chose to wear this today. I chose the ring too. Not because we are going into battle, or because I am afraid there is no time left.\\\"[/p]": "",
+  "[p]You find Nume Ranka beside the fire late at night. She says she is only listening to the flow of Nen in this world, but an empty bandage roll lies on the table.[/p][p]She hid an arm injury during the last battle to keep the dome standing. With her wrist guard removed, her fingers still tremble.[/p][p]You ask her to arrange the watch. She quickly fills the most dangerous hours with her own name. Another company member offers a second roster, leaving her a full night's rest.[/p][p]She studies it for a long time, then smiles. “So I am one of the people you look after too.”[/p]": "",
+  "[p]You find Ye Shunguang outside camp, her sword against a tree and fine wood shavings at her feet.[/p][p]The round little bird has finally become a carving, although its wings do not quite match. She gives it to you, then speaks before you can. \\\"Do not say it looks like bread.\\\"[/p][p]You swallow the words. Your expression makes her laugh first.[/p][p]After a while sitting together, she asks, \\\"If one day we did not have to hurry away, what would you want to do?\\\"[/p][p]Perhaps find a roof that does not leak, you say, and sleep until you wake naturally.[/p][p]\\\"I would like to learn to cook well. Better than merely edible.\\\" She considers it. \\\"And there should be room to put things beside the window.\\\"[/p][p]She glances at the wooden bird in your hands.[/p][p]\\\"If you would like, it could sit there.\\\"[/p]": "",
+  "[p]“I need your people to recover the originals.” You agree on one condition: the entire company sees the findings. No page is to disappear to spare the court embarrassment.[/p][p]She looks into the library's old moonlit mirror, as if waiting for the queen within it to answer. Then she signs the company's operation roster herself.[/p][p]The goblin camp lies nearby. After recovering the records, she must choose between defending a royal name and trusting the imperfect people who actually stand beside her.[/p]": "",
+  "[p]“Nobody takes an extra arrow for your crown. Nor will I send you to die because you are a captive.” You lay out her drills: keep spells clear of allies, obey withdrawal signals, and account for mistakes in the same debrief as everyone else.[/p][p]Olga reads without signing. “I will see whether you follow these rules yourself.” You leave the pen on the table and let her observe the first exercise.[/p][p]She begins marching with the company. Discipline will not purchase instant loyalty. Each victory and each discovery about her old court will give her another reason to reconsider both you and her crown.[/p]": "",
+  "\\\"Infinity\\\"'s Oath": "",
+  "\\\"Yes. Whoever sits by the window will be able to see them bloom.\\\" Mare smooths the manifest without urging the cart onward.": "",
+  "id=": "",
+  "“No need to see me off! We still have to go home together.”\\nWhen battle ends, the butterflies return to Hu Tao and mend her wounds. If she survives, restore all health, clear fatigue, heal all injuries (including permanent injuries), and dispel ailments such as stun, restraints, bleeding and poison. Also works after retreat, without medical supplies. Equipment is not repaired.": ""
+ },
+ "ctx": {
+  "The wagons return safely. Rachel finds her table waiting, with a clean spare cup beside it.\\n\\n\\\"Since you have finally learned to cooperate, there is no need to stand next time.\\\" She nudges the cup toward you. Lightning rods turn at her parasol's tip, settling into place more readily than before.": [
+   "VictoryText"
+  ],
+  "The weapon portion of direct attacks deals 20% more damage; fixed damage is not increased.": [
+   "text"
+  ],
+  "The wounded cannot cross the hills: bandits hold the junctions and archers occupy the heights. Clear their positions before the evacuation can continue.\\n\\nNago finds a sheltered approach. Gii carries it to the advance party. George waits beside Rachel. She asks you to assign the squads rather than leave every path to her familiars. \\\"Do your part. Leave the rest to them.\\\"": [
+   "RevealText"
+  ],
+  "This character is sponsored by @Dr.玄.\\nA black and red ceremonial coat, hexagram hat and plum blossoms accompany her between life and death.": [
+   "Description"
+  ],
+  "This character is sponsored by @Dr.玄.\\nA commemorative dress prepared by her companions, honoring the departed and celebrating those who return. Complete the fifth companion bond challenge to unlock.": [
+   "Description"
+  ],
+  "This character is sponsored by @凛月香.\\nHer elegant original design: violet-black witch attire, broad hat, and the unmistakable poise of the Genius Society.": [
+   "Description"
+  ],
+  "This character is sponsored by @凛月香.\\nSilver stars trace a white wedding gown; pale lilac veils accompany her into a life you share. Changes appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nA black-and-ivory gothic tea dress with wine-red lining and a silver clock-rose brooch, commemorating a shared return. Appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nA black-gold qipao and twin coiled buns reflect the Nen Empress's calm resolve. Appearance does not alter unlocked abilities.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nA white-orange qipao, floral ornaments and jade wrist guards mark Blazing Flower. Appearance does not alter unlocked abilities.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nAstarte’s red-black coat, white ruffles and teal star ornaments.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nBellatrix’s spiked shoulder armor and golden Chasers.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nBlack-and-orange training clothes and a high ponytail portray her early practice. Appearance does not alter unlocked abilities.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nBlue-and-white travel attire with a short cape and silver clock-rose brooch. She has kept a place for herself tomorrow. Appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nEs in her original outfit with Murakumo. Bond progression retains this appearance.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nLight orange-black battlewear with red twin ponytails and simple gold clasps.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nNeo: Battle Mage’s purple star crowns and burgundy-gold battle attire.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nNinti's original white-and-crimson coat and black combat attire, preserving her youthful appearance and petite build.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nRachel's black-and-crimson gothic attire. Appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @席穆雅.\\nWhite-gold martial dress, braided floral buns and dragon guards mark Neo awakening. Appearance does not alter unlocked abilities.": [
+   "Description"
+  ],
+  "This character is sponsored by @铖.\\nPearl-white armor unfolds along golden wing frames, while icy-blue light flows quietly through six mechanical wings. Her calm golden eyes remain fixed on those she wishes to protect. This skin changes appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @铖.\\nSilver-white rabbit ears catch the moonlight. A crescent and blue crystal hang beneath a black bow, above an ivory dress edged in gold. Her quiet companionship accompanies every step forward. This skin changes appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @铖.\\nSoft white rabbit ears and ice-blue ribbons catch the moonlight. A small pocket watch rests against an ivory and navy costume, quietly keeping time spent together. This skin changes appearance only.": [
+   "Description"
+  ],
+  "This character is sponsored by @雾子.\\nClad in a red-and-white astral uniform, Himeko raises her spear as a standard and rides the Express toward the next sea of stars.": [
+   "Description"
+  ],
+  "Three awakening stories at 50/75/100 bond. Completing each story unlocks the next rank. Capacity 2/3/4/6. Summons are repeatable; resummoning never resets return or special-skill cooldowns.": [
+   "TraitTooltip"
+  ],
+  "Thunderhunt": [
+   "Name"
+  ],
+  "Tilixibiesi": [
+   "Name"
+  ],
+  "Time / Core": [
+   "Name"
+  ],
+  "Time / Deep": [
+   "Name"
+  ],
+  "Time / Shallow": [
+   "Name"
+  ],
+  "Timesand": [
+   "Name"
+  ],
+  "Timesand I": [
+   "Name"
+  ],
+  "To approach the travelling casino buying relics, you teach Artoria a card game in a tavern. She remembers every card played and even weighs the pauses between your moves.\\n\\nAfter your fourth loss, you deliberately leave an opening. She lays down her cards and looks at you.\\n\\n“If this is something we are meant to enjoy together, please take my opponent seriously.” She pauses. “That would be yourself.”": [
+   "Text"
+  ],
+  "Tomorrow's Tea": [
+   "Title"
+  ],
+  "Topaz": [
+   "Name"
+  ],
+  "Touch of the Qliphoth\\n4 AP, 12 Fatigue, range 1–4. A single-target spell with +20 Ranged Skill. Base damage: floor(55 + 0.4 × Resolve), 100% armor damage and 35% armor penetration. Hits grant a Gate Key, at most once per round. No cooldown.\\n\\nPrayer of Faith\\n3 AP, 18 Fatigue, 3-round cooldown. Gain 2 Gate Keys. Bless yourself and roster allies within 3 tiles and line of sight: recover 10 Fatigue at the start of each of their next two normal turns; their next paid direct attack gains +15% damage for the entire action, consumed even on a miss. Free attacks, counters, follow-ups and damage over time neither benefit nor consume the charge. Does not stack or add recovery charges; expires after the second subsequent normal turn.\\n\\nMass Hysteria\\n4 AP, 22 Fatigue, range 1–4, radius 1, 3-round cooldown. Visible enemies suffer Erosion: -10 Melee and Ranged Defense for two subsequent normal turns. Terror attempts a stun at each of their next two normal turn starts. Chance: clamp(45 + 0.5 × (caster Resolve at cast - current target Resolve), 15, 65)%. Terror ends after a successful stun. Respects morale, fear, stun and explicit debuff immunity; native status resistance can still reject a stun. At most one Terror stun per target per battle, shared by all Abigails. No direct damage.\\n\\nWitch Trial\\n3 AP, 18 Fatigue, range 1–5, 3-round cooldown. The target deals 20% less direct attack damage through its next two normal turns. After AP restoration on its next normal turn, remove up to 2 AP without reducing it below 6 by this skill alone. Does not remove AP immediately; waiting and extra turns do not repeat the loss. Does not stack. Gain 1 Gate Key when a debuff is applied; targets immune to both parts cannot be selected.\\n\\nQliphoth Rhizome\\n6 AP, 35 Fatigue, 6 Gate Keys, range 2–6, 3-round cooldown. First dispel Adrenaline, Killing Frenzy, Shieldwall, Spearwall and Riposte, then make one attack with +35 Ranged Skill. Base damage: floor(160 + 0.6 × Resolve), 150% armor damage and 65% armor penetration. If the target had Abigail Terror or Erosion at cast, multiply damage by 1.25 once. Remove both marks from a surviving target on hit or miss. A miss does not refund costs, cooldown or dispelled buffs.": [
+   "Description"
+  ],
+  "Trailblazer": [
+   "Name"
+  ],
+  "Trailblazer unfolds its wings and illuminates the outer hangar occupied by orcs. The core recognizes your joined command, then returns to Himeko's palm.\\n\\n%SPEECH_ON%I will wake it. You tell me where our next stop is. I rather like that arrangement.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "TraitDescription": [
+   "Description"
+  ],
+  "Two blade strikes; apply Burn after both strikes resolve.\\nRush along a legal path without attacks of opportunity; your next blade skill this normal turn deals +25% damage.\\nEnemies within 2 tiles lose 15 melee/ranged skill and 30 initiative through their next normal turn end.\\nHit the primary and up to two adjacent enemies (60% splash); 180% armor damage, 50% penetration. Any kill refunds 3 AP once and grants a 50 HP barrier.": [
+   "Description"
+  ],
+  "Two shots; any hit restores 1 Time, at most twice per round.\\nRestore 3 AP up to the maximum, once per global round.\\nOn hit, subtract 3 AP at the target next normal turn; does not stack.\\nRestore a living ally to its last normal-turn HP and fatigue snapshot; never worsen either value.\\nOn hit, skip the next normal turn; control-immune foes instead take +50% damage. Requires 40 Engravings.\\nGain one shadow, or two at 100 Engravings. Each subsequent paid shot skill consumes one for a 70% base-damage follow-up. Shadows last up to 3 normal turns.\\nOnce per battle: restore HP, fatigue, position and AP to this normal turn start. Time, cooldowns and usage counts remain spent. Keep position if the origin is occupied. Requires 180 Engravings.": [
+   "Description"
+  ],
+  "Type: Slasher “Griflet”": [
+   "Name"
+  ],
+  "Ukiyo-e Painter": [
+   "BackgroundName"
+  ],
+  "Unholds": [
+   "Label"
+  ],
+  "Unlocked A Night Without Revelation: Jeanne starts battle with 3/4 Revelation.": [
+   "text"
+  ],
+  "Unlocked at stage IV. Temporarily control one humanoid enemy, including champions, until the end of its next normal turn, then return it to the enemy side. Preserve its AP, fatigue, ammunition and cooldowns. Twice per battle, one controlled unit at a time. Cannot control special enemies, multi-tile creatures or the last remaining enemy. The controlled unit cannot access its inventory or retreat. Costs 6 AP and 30 fatigue; range 1–7 tiles.": [
+   "Description"
+  ],
+  "Unyielding": [
+   "Name"
+  ],
+  "Up to 3 allies within 3 tiles gain a 70 HP barrier and +15 melee/ranged defense until the caster next starts a normal turn.": [
+   "Description"
+  ],
+  "Uses remaining this battle: ": [
+   "text"
+  ],
+  "Uses this battle ": [
+   "text"
+  ],
+  "Valor": [
+   "Name"
+  ],
+  "Vitality": [
+   "Name"
+  ],
+  "Waraxe": [
+   "Name",
+   "Text"
+  ],
+  "Warbow": [
+   "Label"
+  ],
+  "Warbrand": [
+   "Label"
+  ],
+  "Warhammer": [
+   "Label"
+  ],
+  "Warp": [
+   "Name"
+  ],
+  "Warscythe": [
+   "Label"
+  ],
+  "Water / Core": [
+   "Name"
+  ],
+  "Water / Deep": [
+   "Name"
+  ],
+  "Water / Shallow": [
+   "Name"
+  ],
+  "Water Fan / Spring Mountain / River Realm": [
+   "Name"
+  ],
+  "Wealth": [
+   "Name"
+  ],
+  "Webknechts": [
+   "Label"
+  ],
+  "Western Fencing Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nNerve Thrust: 3 AP, 14 fatigue, cooldown 0 rounds. Range 1, 1.45x sword damage, extra 1.00x armor multiplier, +10 accuracy, +20 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFencing Lunge: 2 AP, 22 fatigue, cooldown 1 rounds. Range 4, 1.40x sword damage, extra 1.00x armor multiplier, +5 accuracy, +10 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nParry and Riposte: 1 AP, 14 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nRose through the Guard: 4 AP, 22 fatigue, cooldown 2 rounds. Range 1, 1.70x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nRose Advance: 2 AP, 20 fatigue, 2-round cooldown. Approach an enemy 2–3 tiles away along a legal path and strike for 100% weapon damage with +10 accuracy. Mary deals 120% and recovers 4 accumulated fatigue on hit. Shares the once-per-round sword movement budget.": [
+   "Description"
+  ],
+  "When dawn reaches the camp, Himeko is waiting among flowers and star charts. Her wedding gown was made for this day: ivory layers carrying a deep crimson train, while golden rails sew the long journey into her veil.\\n\\nShe waits for no officiant. Instead she raises her left hand to her heart, making the red-star wedding ring unmistakable and leaving no shelter for hesitation.\\n\\n%SPEECH_ON%I have seen many stations, and I have said goodbye to many people. But I love you, Commander—not because you can take me to some final destination, but because every day that begins beside you makes me want to choose the next tomorrow for myself.%SPEECH_OFF%": [
+   "Text"
+  ],
+  "When night smothers the noise after battle, Jeanne remains beside the fire, tightening a bandage around a wounded mercenary's arm. The man curses God for the comrades he lost. She offers neither rebuke nor the authority of a saint, only moves the waterskin a little closer.\\n\\nAfter he falls asleep, she studies the prayer token blackened by smoke in her palm and leaves her fingers open.\\n\\n%SPEECH_ON%People believe a saint can answer suffering. Yet so many prayers I heard were never answered. Captain, if someone can no longer believe in God, what can I give them so they may stand again?%SPEECH_OFF%\\n\\nYou tell her that perhaps an answer is not always needed. Someone willing to remain and hear the fear to its end can be an answer in itself. Firelight settles in her blue eyes, and for once she does not immediately bow her head to pray.": [
+   "Text"
+  ],
+  "When the barricade falls, Es goes among the rescued travelers, checking that each can walk. A child asks whether she is the knight who lives at the bridge.\\n\\nShe shakes her head. “I was only passing through. Then I decided to stop.”\\n\\nOn the way back she practices the balance of her advance, adapting a familiar sword path to rough ground. An azure crest lights behind her and slowly sinks into the earth.": [
+   "VictoryText"
+  ],
+  "When the final enemy falls, Es turns to count the company before lowering her sword. You ask whether she is still checking the assignment. She looks at a wounded traveler supported by a companion.\\n\\n“I want to know whether they can all come back together.”\\n\\nHer dessert is cold that evening, but she sits down and finishes it carefully. In later practice, she begins using the opening of her rising slash to meet close attacks, countering within sight of her companions.": [
+   "VictoryText"
+  ],
+  "When the last archer falls, a fresh shieldbearer is already beside Rachel. She lowers her raised hand, letting someone else hold the line.\\n\\nTea is still warm when she returns. \\\"Since someone remembers these small matters,\\\" she says, \\\"I suppose they may occasionally be entrusted to you.\\\"": [
+   "VictoryText"
+  ],
+  "When the thunder ends, Rachel stays to count the wounded and gather the scattered company. She leaves only when the last companion is on the road home.\\n\\nAt the little table, Nago folds her parasol. She returns her cup to its usual place. \\\"Do not ruin tomorrow's tea.\\\" You nod. She has said enough.": [
+   "VictoryText"
+  ],
+  "When you return to your tent, the map has been moved beside the bed. The Herta sits in your chair with seven crystal fragments before her, half a payroll sheet trapped beneath her teacup.\\n\\n“Leave the third one alone,” she says without looking up. “If you must ask why, wait until I have secured it again.”\\n\\nYou put the cup on a wooden coaster and sort the samples by her numbers. The sixth came from a scout wounded last night. You add his name beside the number so his payment will not be forgotten.\\n\\n“The number is enough to distinguish it.”\\n\\n“His first question when he came back was whether he had broken your things.”\\n\\nShe stops writing, asks about his wounds, and retrieves a shard she had intended to discard. You trim the lampwick without questioning her.\\n\\nThe next morning, her new ledger still has neat numbers. Beside each is a small space for a name.\\n\\n“To save my temporary assistant the trouble of keeping a second book.” She hands it over. “Now tell me where that missing wagon was last seen.”": [
+   "Text"
+  ],
+  "When you take the night watch, Es is still standing at the road. Dew has gathered on her cloak. “No abnormal approach. The entrance is secure.”\\n\\nYou explain that the company will leave tomorrow and may never pass this road again. She studies the wheel ruts. “Then how should the area of protection be defined?”\\n\\nYou point toward the last lamp in camp. “Start where the people are. You can ask what they need, too.”\\n\\nShe is quiet. When the watch changes, she follows you back to the fire for the first time.": [
+   "Text"
+  ],
+  "While holding a shield: double its defense component, 20% less direct damage and forced-movement immunity. Adjacent other allies gain +10 defenses and 25% direct reduction, 50% during wall. I restores 15 fatigue each round and halves shield wear. III shield defense 2.5x, 35% self reduction, radius 2/+15 defenses/35% reduction; indestructible shield and stun/daze/stagger immunity. V: 50% self reduction, allies +20 defenses/50% reduction or 65% during wall and forced-movement immunity; restore 25 fatigue. Tiers replace earlier values.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Wiedergangers": [
+   "Label"
+  ],
+  "Wind / Core": [
+   "Name"
+  ],
+  "Wind / Deep": [
+   "Name"
+  ],
+  "Wind / Shallow": [
+   "Name"
+  ],
+  "Windcutters' Stockade": [
+   "Name"
+  ],
+  "Winter Brushstroke: 3 AP, 12 Fatigue; range 1–5. Ranged accuracy +15. Deals 70–90 base damage, 100% armor damage and 30% penetration. A hit paints the enemy; repeated hits refresh the mark, and a fourth replaces the oldest. Uses independent skill damage, not weapon base damage.\\nShared Landscape: 4 AP, 20 Fatigue, 1 Ink; range 1–5, cooldown 2 rounds. Replace the painting with the target and up to two adjacent enemies, prioritizing higher remaining HP. Root the primary target until its next normal action ends; it can still attack or cast. No damage or accuracy roll. Root immunity does not prevent painting.\\nSanctuary in the Margin: 3 AP, 18 Fatigue, 2 Ink; range 0–4, cooldown 3 rounds. Target and adjacent roster allies gain a 40-point barrier against post-armor HP damage; armor is not protected. While the barrier remains, gain +10 melee and ranged defense until Si’s second subsequent normal turn. Defense ends immediately when depleted. Reapplication refreshes without stacking. Shared fixed HP damage bypasses barriers.\\nNo One Spoils the Fun: 6 AP, 32 Fatigue, 5 Ink; select a painted enemy at range 1–5; cooldown 4 rounds. Guaranteed hit: 180–220 base damage to the primary target and 120–160 to other painted enemies even beyond range; 125% armor damage and 40% penetration. Does not trigger ink echoes. Clears the painting. Si and roster allies within 3 tiles gain Reverberation: +20% damage for their next direct attack action, including all segments, expiring at Si’s next normal turn start.": [
+   "Description"
+  ],
+  "With a one-handed melee weapon and shield: +15 hit chance, +50 percentage points of weapon damage and +30 percentage points of armor penetration. At stage V these become +25, +100 and +50 respectively. Recover 10 fatigue at the first normal turn each round, or 20 from stage IV. Unlock Obsidian Fortress at III; at V it remains active throughout battle. Maximum AP by stage: 9, 10, 10, 11, 11, 12. Includes Shield Expert, Steel Brow, Underdog, Pathfinder, Recover and Footwork.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "With a one-handed sword and empty offhand: ordinary active weapon attacks cost 1 less AP, with +10 hit chance and +25 percentage points of armor penetration. Start battle with 2 Sword Momentum stacks, maximum 5; stage III starts at 3 with maximum 8, stage V at 5 with maximum 10. Each stack grants +5 Melee Skill and Defense; from III, also +5% weapon damage. Gain one stack per active attack that hits, once for a multi-hit attack; IV adds one more on the first hit each round. Without a refresh, stacks expire at the end of your turn two rounds later; at V they last through battle. From I, ignore shields and reduce a hit enemy’s Melee Defense by 10 for two normal turns.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "With a two-handed hammer: +15 hit chance, +50 percentage points of armor damage and +15 percentage points of armor penetration. While body armor remains, take 20% less armor damage and resist forced movement. Active hammer hits apply Siegebreaker Fracture for two normal turns: -25 Melee and Ranged Defense and +50% armor damage taken. At III: -30 defenses, +100% armor damage taken, and attacks against the target gain 25 percentage points of penetration. At V, Fracture lasts through battle. From III, attacks against enemies with neither head nor body armor gain 50 percentage points of weapon damage. Recover 12 fatigue the first time each round you destroy an enemy’s head or body armor.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "With a two-handed polearm or spear: +20 hit chance. Selecting an attack center 2 tiles away grants +50 percentage points of weapon damage, +30 percentage points of armor penetration, and ignores shields. Active weapon hits apply Divine Seal for two normal turns: -2 maximum AP, -25% direct attack damage and -10 Melee and Ranged Defense; stage I reduces defenses by 15. At III: -3 AP, -35% damage, -20 defenses, and active movement skills are disabled. At V: -4 AP, -40% damage, -30 defenses, lasting through battle. From I, recover 10 fatigue the first time each round you seal a new enemy.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "With a two-handed polearm or standard, ordinary active weapon attacks cost 1 less AP and 5 less fatigue; gain hit chance equal to 10 + 20% of current Resolve, rounded down. Other allies within 5 tiles gain +20 Resolve, +10 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +15 Initiative. From I they recover 5 extra fatigue on their first normal turn each round. At III: radius 6, +25 Resolve, +15 skills and defenses, +25 Initiative, and 8 fatigue recovery. At V: radius 8, +35 Resolve, +20 skills and defenses, +30 Initiative, and 10 fatigue recovery; allies at Wavering morale or better also deal 15% more direct attack damage. Multiple sources do not stack.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +15 initiative, +3 fatigue recovery. After moving: +10 melee and ranged defense. First damaging paid hostile attack each round deals 25% less damage.": [
+   "Description"
+  ],
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +3 fatigue recovery, and +10 defense against the observed enemy. Different techniques build chains even on a miss; switching targets retains one stack. First damaging paid hostile attack each round deals 25% less damage.": [
+   "Description"
+  ],
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +3 fatigue recovery. After moving: +10 melee and ranged defense. Sword damage gains +0.15x against a target adjacent to another ally. First damaging paid hostile attack each round deals 25% less damage.": [
+   "Description"
+  ],
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +10 melee defense, +5 fatigue recovery; the first damaging paid hostile attack each round deals 40% less damage. Breath adds +6 defense; Hasso adds +12 and protects adjacent allies.": [
+   "Description"
+  ],
+  "With a usable melee sword and an empty offhand: sword mastery, 4 AP basic two-handed attacks or 3 AP basic one-handed attacks. The first paid sword hit each round restores 6 fatigue.\\nWhile armed: +12 melee defense, +3 fatigue recovery. First paid single-target sword attack each round gains +0.35x damage, consumed on a miss. First damaging paid hostile attack each round deals 25% less damage.": [
+   "Description"
+  ],
+  "With the final data filed, you ask about her next destination. Neatly stacked boxes make you think she is preparing to leave.\\n\\nThe Herta is shifting an empty shelf. You steady its other end and discover that the boxes contain a newly ordered tabletop and lamp stands.\\n\\n“Where did you put your things?”\\n\\nYou point outside. She leaves a space beside the shelf.\\n\\n“Bring them in. Going outside for a notebook every time is too far.”\\n\\nYou ask whether the research is not finished.\\n\\n“This project is finished.” She places the lamp where both of you can reach it. “I want to stay here a while. I can choose how to spend my days.”\\n\\nYou place your old map in the empty space. She watches it unroll, then smooths its creased corner.": [
+   "Text"
+  ],
+  "Wiš'adel": [
+   "Name"
+  ],
+  "Worldly Form / Unified Thought / Myriad Palace": [
+   "Name"
+  ],
+  "Xilian": [
+   "Name"
+  ],
+  "Xilian's bond reaches \\\"": [
+   "text"
+  ],
+  "Yakumaru Jigen-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nThunder Step: 2 AP, 22 fatigue, cooldown 1 rounds. Range 4, 1.30x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nUnyo Iaido: 5 AP, 34 fatigue, cooldown 2 rounds. Range 1, 2.35x sword damage, extra 1.10x armor multiplier, +20 accuracy, +15 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSheathed Readiness: 0 AP, 14 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReturning Crescent: 6 AP, 26 fatigue, cooldown 2 rounds. Range 1, 1.25x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nCrescent Flash: 3 AP, 18 fatigue, 2-round cooldown. Strike an adjacent target for 100% weapon damage with +10 accuracy and +10 percentage points of armor penetration. Tsukuyo gains +15 percentage points instead.": [
+   "Description"
+  ],
+  "Yixuan": [
+   "Name"
+  ],
+  "Yixuan bond: Yunki Oath and Life Sanctuary\\nUnlock skin: Inkform Shadow": [
+   "Special"
+  ],
+  "Yixuan is the thirteenth High Preceptor of Yunkui Summit, a hidden master of the Outer Ring and teacher to disciples such as Ju Fufu. Wise and steady, she once shielded civilians from Hollow disaster and still enters danger herself despite ether corruption gnawing at her body.": [
+   "BackgroundDescription"
+  ],
+  "You call her “Liuying.” SAM bows its head, and countless teal lights cross the ridge toward the noisy, living camp below. Watching people eat, argue, and sing, she finally smiles like one of them. %SPEECH_ON%I am not borrowing a battlefield. I am stepping into my own future.%SPEECH_OFF%\\n\\nAn old cavalry tag answers her core from a southern raider camp. Liuying means to recover it—not for the registry, but to engrave the name she chose on its reverse.": [
+   "RevealText"
+  ],
+  "You climb the steps outside camp to a small observatory. She still wears her wedding gown; the evening breeze lifts her veil, and her ringed left hand stays in yours.\\n\\nThe main tower still shines in the distance. The last unmanaged array disturbs travelers on the mountain road. You have agreed to deal with it together tomorrow.\\n\\n“There is no need to call tonight a farewell before battle. I chose today because I wanted to marry you today.”\\n\\nYou say that when you return, the new table needs a better chair.\\n\\nShe raises her left hand, letting the light on her ring meet the one on yours.\\n\\n“And another lamp. You always pull yours too close when reading maps.”\\n\\nStar lines awaken slowly beneath the stone platform. Staff and sword meet in the same silver-violet orbit, then settle, holding a direction for those who will return.\\n\\nShe squeezes your hand again.\\n\\n“Tomorrow, we switch it off. Then we come back and keep living our lives.”": [
+   "RevealText"
+  ],
+  "You straighten her veil. She takes your hand, then lays her ringed left hand over it upon the sacred banner. The ring flashes clearly in the morning light, illuminating both her ivory, silver, and deep-blue wedding gown and every old wound in the cloth.\\n\\n%SPEECH_ON%This is not revelation, nor a saint's promise to the world. It is the choice I make in the name of Jeanne. I love you. I wish to stand beside you, and to let you hold this banner when I grow weary.%SPEECH_OFF%\\n\\nFar across the wastes, a sanctuary guarded by ancient dead appears. Within it echoes the old command that the saint must sacrifice herself alone once more. Jeanne does not release your hand. Together, you will silence the final echo.": [
+   "RevealText"
+  ],
+  "Yuno": [
+   "Name"
+  ],
+  "[Battle Valkyries] [MovementDiag:v2] skill=meltryllis_crime_ballet stage=": [
+   "text"
+  ],
+  "[color=": [
+   "text"
+  ],
+  "[img]": [
+   "Text"
+  ],
+  "[p]After morning drills, Olga stands by a pillar with folded arms. Her black flame always finds the target, but often half a beat before the signal. Waiting on someone else is harder for a queen than casting.[/p][p]You draw yesterday's line in the dirt and show how destroying cover early exposed the crossbowmen. “And when your judgment is wrong?” she asks. You summon the covering soldiers and record your own mistakes alongside hers.[/p][p]A scout reports that raiders, aided by deserters from the Dark City, are preparing an ambush for refugees. Olga lowers her arms. She knows that road.[/p]": [
+   "Text"
+  ],
+  "[p]An unfamiliar resonance rides the night wind. Nume Ranka follows its direction and traces the current to an ancient ruin. It may hold a way to understand this world's Nen, perhaps even a clue leading home.[/p][p]She tells you what she has found and asks to travel alone for a while once the ruin is cleared. Together, you check her supplies, medicine, water, and return route.[/p][p]She leaves her usual tea tin on the table, its lid firmly closed.[/p][p]“I will inspect that when I return,” she says with mock severity. “If it is empty, you are buying the next batch.”[/p]": [
+   "Text"
+  ],
+  "[p]At an abandoned altar, Olga kneels and compresses black flame between her hands until it burns only within marked lines. You keep time; the soldiers mark the ground. Nobody makes her final decision for her.[/p][p]“I will end that pact myself. Not because you ordered it, but because they keep hurting my comrades.”[/p][p]The fire reveals a restrained smile. The northern camp has been found. This time she asks to lead the assault.[/p]": [
+   "RevealText"
+  ],
+  "[p]At dawn you reach the old cloister. Through its arches you can see the final stretch of the return road. The ancient court seals the pass; its dead guards still obey orders no living person remembers. The evacuation wagons must pass through it.[/p][p]Ye Shunguang still wears her wedding dress. She wanted you to see it in the morning light before returning to camp to put on her armor. She raises her ringed left hand and reaches for you.[/p][p]\\\"I cannot promise never to be hurt again, or to remember every detail perfectly.\\\" She pauses. \\\"But I know who I want beside me today, and on the road ahead.\\\"[/p][p]You promise there will be someone to leave a light for her.[/p][p]She shakes her head, smiling as she tightens her grip. \\\"We come back together this time. Whoever arrives first lights it.\\\"[/p][p]Wind passes beneath the arch. A slender thread of sword intent gathers quietly near her hand, not yet a blade. She glances at it, then at you.[/p][p]\\\"We will try the rest after we have finished this road.\\\"[/p]": [
+   "RevealText"
+  ],
+  "[p]At dawn you stop beside the abandoned outer barricade. Yesterday's wheel tracks turn uphill toward the tollgate. The smith's wagon is there, along with several travelers who refused to surrender their last sack of grain.[/p][p]Ye Shunguang holds the repaired circlet against her chest. The red cord is bright, but a dangerous crack remains in the silver.[/p][p]\\\"The cord alone will not do,\\\" you say. \\\"Let us bring them back, and ask the smith to fit a new backing.\\\"[/p][p]She looks at you and smiles. \\\"So this time, saying I am fine will not settle it?\\\"[/p][p]\\\"Not this time.\\\"[/p][p]She wraps the circlet carefully and starts up the path. After two steps she looks back to make sure you are following.[/p][p]\\\"Together, then. And when we return, that cloak of yours gets finished too.\\\"[/p]": [
+   "RevealText"
+  ],
+  "[p]At dawn, Nume Ranka places a bowl of water in your hands and asks you to carry it across the training ground. Two steps later, water spills over the rim.[/p][p]“With shoulders that stiff, you will exhaust yourself before the enemy even moves.” She steadies your wrist and asks you to breathe out slowly. For a moment, the water becomes still.[/p][p]A fleeing caravan arrives before the lesson can continue. She recognizes the arrow wounds as the work of the same bandits preying on the road. She fetches water and bandages, tending the last injured traveler before returning to the now-cold bowl.[/p][p]“They will stop the next caravan too.” She looks toward the mountain road. “This time, I want us to clear the way.”[/p]": [
+   "Text"
+  ],
+  "[p]Before crossing, the carpenter gives you two silver rings set with small red stones: thanks for leaving someone a road home. Ye Shunguang meets your eyes. \\\"Keep them safe. We will choose a good day.\\\" The company receives its payment and medical supplies; the rings remain keepsakes in the story.[/p]": [
+   "VictoryText"
+  ],
+  "[p]Before departure, Olga sits on an obsidian seat with a small eclipse hovering in her palm. It is no new crown, only power she can finally hold with ease.[/p][p]“I thought submission meant losing one's will. Now I know that committing my strength to a direction I believe in is also a choice.” She will enter the tombs beside you and sever the last old oath herself.[/p][p]“Afterward, I will not call myself a captive without a throne. I will be your follower and your disciple.” Then she rises to check the company's preparations.[/p]": [
+   "RevealText"
+  ],
+  "[p]Black flame falls along the planned line. Olga neither hesitates for the old pact nor lets her anger cross into friendly ranks.[/p][p]Afterward she tears the court's prohibitions in two. “I will answer for my own power.” She hands you the remaining plan. “And it will serve your banner.”[/p]": [
+   "VictoryText"
+  ],
+  "[p]Everyone has eaten before Ye Shunguang lifts her lukewarm soup. As she lowers her head, a thin silver plate falls into her lap. A blade has cut halfway through its fastening cord; the remaining threads have only just given way.[/p][p]\\\"When did that happen?\\\" you ask.[/p][p]\\\"At the pass.\\\" She turns the circlet over and tries to twist the broken threads together. \\\"It is all right. It missed my ears.\\\"[/p][p]You draw a length of red cord from the repair bag. She glances from your hands to your unfinished cloak. \\\"You have not mended yours yet.\\\"[/p][p]\\\"A cloak can be pulled over a tear. If this falls again, it will land in the fire.\\\"[/p][p]She hands it over, but does not quite withdraw her fingers. On your third turn of the cord, she gently pins the end. \\\"A little looser here. Otherwise it pulls my hair when I turn.\\\"[/p][p]You undo the knot and start again. This time she does not say that anything will do. She tests the fit twice before murmuring, \\\"That is just right.\\\"[/p]": [
+   "Text"
+  ],
+  "[p]No suitable camp location is available nearby, or camp creation failed. The stage remains pending. Move to open land and try again.[/p]": [
+   "Text"
+  ],
+  "[p]Olga asks for longer evening drills. She controls black flame on command now, yet still binds herself to prohibitions inherited from the court. Once symbols of sovereignty, they increasingly resemble excuses left by people unwilling to bear consequences.[/p][p]You ask which rules protect comrades and which merely protect royal dignity. The discussion lasts until the lamps burn low. She admits she has never seriously asked some of these questions.[/p][p]Northern raiders working for exiled ministers are taking supplies. They believe their old pact will stop her from using forbidden flame against them.[/p]": [
+   "Text"
+  ],
+  "[p]Olga no longer treats the old court as the home she must eventually reclaim. She organizes drills, takes dangerous flanks and explains to recruits the signals she once disputed.[/p][p]One final letter offers her throne back if she visits the royal tombs alone and submits to ancestral judgment. She hands it to you. “They want dead kings to decide whom the living must obey.”[/p][p]The tomb guardians have awakened. She will no longer allow that throne to issue orders to the company.[/p]": [
+   "Text"
+  ],
+  "[p]Olga now arrives at debriefs on time, though she still calls the company a temporary shelter. One quiet evening she searches a borrowed library for the names of loyal courtiers.[/p][p]The surviving records contain omissions and altered orders. Ministers she trusted sold evacuation routes and classified the civilians left behind as necessary losses. Her finger rests on the page without moving.[/p][p]The original ledgers are held by goblins. She brings copies to your tent, and for once does not begin with a command.[/p]": [
+   "Text"
+  ],
+  "[p]Orcs have blocked the old bridge downstream. Families trying to go home crowd the near bank. A carpenter cradles a window frame and says his repaired house is just across the river. He can see the chimney, but cannot reach it.[/p][p]Ye Shunguang touches the wooden bird in her palm. She neither puts it aside nor postpones your conversation until the whole world is at peace.[/p][p]\\\"Let us clear their road first. We can look for our window along the way.\\\"[/p][p]You mark the sound sections of the broken bridge. Wind pulls a red ribbon taut. She offers her hand so you can step over a loose stone.[/p][p]Once you are steady, she still does not let go.[/p][p]\\\"What I said earlier was not just a passing thought.\\\"[/p][p]\\\"I will remember.\\\"[/p][p]She nods, and together you look toward the bastion beyond the bridge.[/p]": [
+   "RevealText"
+  ],
+  "[p]Rain has delayed tonight's patrol. While you update the supply ledger by lamplight, Ye Shunguang brings two cups of hot water and slides one toward you.[/p][p]\\\"Do you write this much every day?\\\"[/p][p]\\\"Mostly money. And who mistook our last bag of salt for sugar.\\\"[/p][p]She laughs, then asks with sudden seriousness, \\\"What about that bird beside the road?\\\"[/p][p]Your pen stops. She describes how it tried to drag a piece of bread into the grass, failed, pecked off a little, then tried again. You passed the same spot together, yet you never saw it.[/p][p]\\\"You want to record things like that too?\\\"[/p][p]\\\"Yes.\\\" She shields the flame from a draft. \\\"Not only because I might forget. When I tell you about something, it feels as though today lasted a little longer.\\\"[/p][p]You turn to a blank page and ask how round the bird was. When she sees the ball you draw, she laughs too hard to drink.[/p]": [
+   "Text"
+  ],
+  "[p]Rain lashes the terrace banners. You place a document releasing Olga from custody on the balustrade. Her actions have proved enough; the company no longer holds her as a captive.[/p][p]“You do not fear I will leave?” You point toward the soldiers repairing their gear. “Staying because you cannot leave is not loyalty.” She takes the document without answering.[/p][p]Before dawn, scouts find orcs blocking the supply road. As you prepare a detour, Olga returns with a complete assault plan.[/p]": [
+   "Text"
+  ],
+  "[p]She proposes charging the camp. You assign her the flank and order her to seal the enemy's retreat on your signal. “You would have a queen cover mercenaries?”[/p][p]“I need the person best able to control that ground.” You entrust the withdrawal route to her. What began as the disciplining of a captive becomes a precise responsibility.[/p][p]She takes the map. “This time I follow your timing. But if you abandon the wounded, you will answer to me.” The camp is located; the company can now march.[/p]": [
+   "RevealText"
+  ],
+  "[p]She understands the danger and knows another road would carry her away from your banner. She sets the release document beneath the map and indicates the strongest section of the orc defenses.[/p][p]“Leave this to me. I am tired of searching for an insult in every order. You have given us a direction. I choose to put my strength behind it.”[/p][p]She steps into the storm to muster the flank. Nobody needs to remind her to wait for the company this time.[/p]": [
+   "RevealText"
+  ],
+  "[p]That night, Nume Ranka raises a Nen dome outside camp, widening it whenever she hears distant footsteps. Its walls thin, and an unfinished Nen flower dissolves in her palm.[/p][p]“I keep thinking someone might still be outside,” she says. “The harder I try to protect everyone, the less strength I can hold where it matters.”[/p][p]You assign pursuit, escort, and watch duties to different company members, then place the bandit camp's position before her. She listens to each person's task before drawing the dome back to a manageable size.[/p][p]“Then I will hold my part of the line.” She points to the mountain pass. “The Windcutters' Stockade. Once this road is quiet, let me try again.”[/p]": [
+   "RevealText"
+  ],
+  "[p]The ancestral guardians fall and the old oath becomes silent. Olga leaves the royal seal on its altar and returns to your banner.[/p][p]“The Dark City taught me that everyone must look up to a throne. You showed me something worth following can walk at the head of a column.” She bows and speaks her loyalty without hesitation.[/p][p]“Captain, I will guard your path. Whatever my old court calls this fall, I choose to become your most faithful disciple.” She still wears the crescent crown when she rises, but it now belongs to a queen who has chosen her own allegiance.[/p]": [
+   "VictoryText"
+  ],
+  "[p]The caravan carrying the lining has been trapped outside Cold Forge Stockade. The barbarians took the cargo, sent those who could walk to carry ore, and locked the others in an old shed.[/p][p]At the mountain pass, Ye Shunguang wears the trial coat before its inner armor is complete. Wind finds a shoulder seam. She stops to tighten the collar rather than pretend she is warm, then offers you another cloak.[/p][p]\\\"That one is for you. Put it on yourself.\\\"[/p][p]You take it and ask how she knew to bring a spare.[/p][p]\\\"I can watch the weather too.\\\" She straightens the red fastening. \\\"You prepare mine; I prepare yours. Is that so difficult?\\\"[/p][p]The forge flares below. You mark the prisoners' shed and agree on the approach and retreat. Before folding the map, she checks your bandage once more.[/p][p]\\\"Bring them home. When the coat is finished, we will try it together.\\\"[/p]": [
+   "RevealText"
+  ],
+  "[p]The complete inner plates and supple lining are finally sewn into the Homeward Vestment. She raises an arm, turns, and nods in satisfaction. When you say you can rest easy, she first fastens your cloak. \\\"Only when both of us are dressed properly.\\\"[/p]": [
+   "VictoryText"
+  ],
+  "[p]The last shield falls in the ancient court, and the wagon wheels finally pass the stone gate. Ye Shunguang makes certain that you and the others are there before resting her hand on her sword. Six clear threads of sword intent settle into place, complete, without borrowing anyone else's voice. She touches her ring. \\\"So I can call it home myself.\\\" Heart Recalled is permanently unlocked.[/p]": [
+   "VictoryText"
+  ],
+  "[p]The recovered ledgers confirm her fears. Olga burns the orders and preserves the signatures as evidence.[/p][p]“A title does not make someone worthy of trust,” she says. “At least you never hid the cost.” For the first time, the company takes a place once reserved for her court.[/p]": [
+   "VictoryText"
+  ],
+  "[p]The rescued messenger drinks beside the lantern while she redraws the bird at your side. Halfway through, she admits your round version was rather close. The escort payment and recovered tools join the company supplies.[/p]": [
+   "VictoryText"
+  ],
+  "[p]The resonance from the Silent Breath Court spreads across the land. Nume Ranka senses the different currents of wind, plants, and living people. When she tries to gather them all under her control, Nen lashes against her palms.[/p][p]The company gives the agreed signal. Looking at her companions in their positions, she slowly opens her hands, allowing different currents to pass through the Nen flower along their own paths.[/p][p]“I do not have to make every wind speak in my voice.” She marks the court on the map. “We follow our plan. Hold the passage, and I will let its breath flow again.”[/p][p]She folds the map and looks back at camp. The tea tin is still where she left it.[/p]": [
+   "RevealText"
+  ],
+  "[p]The road opens and the company banner rises in the rain. Olga returns the release document, then takes one knee before the flag.[/p][p]“I choose to remain. Captain, from this day I accept your command.” Her pride survives, but for the first time she willingly places her orders beneath yours.[/p]": [
+   "VictoryText"
+  ],
+  "[p]The scouts report that orcs have occupied an old mountain courtyard, cutting off the nearby villages' escape route. Nume Ranka proposes breaking the front line herself, while leaving the flanking cover and withdrawal call to others.[/p][p]Before departure, she asks you to tighten her wrist guard. When you ask if she intends to hold everything alone again, she shakes her head.[/p][p]“Call me when it is time to change places. This time, I will listen.” She closes her hand, guiding a steady current of Nen outside the bandage.[/p][p]She marks the Broken Bell Courtyard on the map, then assigns the remaining night watch to someone else.[/p]": [
+   "RevealText"
+  ],
+  "[p]The smith brings an unfinished suit of light armor. Thin plates lie beneath white cloth; the shoulders allow a free lift of the arm, and no hard buckle obstructs a turn. Ye Shunguang tries a few sword movements, then lays it beneath the lamp to inspect it.[/p][p]\\\"The soft lining is still missing,\\\" you say. \\\"Once the shipment arrives, you can wear it through winter.\\\"[/p][p]Instead of answering, she catches your wrist. Beneath the rolled sleeve is the scrape you earned moving a wagon for the wounded.[/p][p]\\\"You said this had healed.\\\"[/p][p]\\\"Almost.\\\"[/p][p]She presses a dressing against it and looks up. You remember giving her precisely that look beside the fire.[/p][p]You sit. Only after winding a clean bandage does she move the remaining cloth aside.[/p][p]\\\"This coat can wait a little,\\\" she says. \\\"You cannot keep putting yourself last.\\\"[/p]": [
+   "Text"
+  ],
+  "[p]The smith fits a thin steel backing beneath the silver ornament, leaving the old red cord in place. Ye Shunguang puts on the finished Heartbound Circlet and touches its slightly clumsy knot. \\\"Keep this one. I know it.\\\"[/p]": [
+   "VictoryText"
+  ],
+  "[p]There is no suitable site nearby. The lead and your progress are preserved. Return to the world map and move to open land before arranging the operation again.[/p]": [
+   "Text"
+  ],
+  "[p]Three short flashes appear among the reeds after nightfall. The rescued smith recognizes the road signal, but the messenger on watch has been missing for two days.[/p][p]Across the stream, a goblin palisade hides behind the lights. Captives have been tied beside the lanterns to lure rescuers into bow range.[/p][p]Ye Shunguang does not draw her sword at once. First she ties a red ribbon to a low branch on your bank and sets the lantern behind a stone.[/p][p]\\\"The wounded will need to see the way back.\\\"[/p][p]You mark the sentries; she checks the depth of the water. Before you separate to scout, she catches your sleeve.[/p][p]\\\"When we return, I will draw that bird properly for you.\\\"[/p][p]\\\"I will leave the light.\\\"[/p][p]\\\"I know.\\\" She releases your sleeve. \\\"So make sure you come back too.\\\"[/p]": [
+   "RevealText"
+  ],
+  "[p]When Olga first entered your tent, she still demanded to be addressed as Queen of the Dark City. The fighting was over, her banner lay in the mud, and she was your company's captive. Yet the head beneath the crescent crown remained high.[/p][p]“You can take a city. You cannot make its queen your soldier.” You set the company rules beside the roster: no attacks on comrades, obey battlefield commands, and handle casualties and spoils by the same rules as everyone else.[/p][p]The memory ends. Outside, another muster sounds. Olga stands at the tent entrance, waiting for you to explain her place in the company.[/p]": [
+   "Text"
+  ],
+  "[p]When the dust clears, Olga still holds her assigned flank. She has covered the last wounded soldier instead of chasing fugitives.[/p][p]“Your signals are more useful than I expected.” She returns the map. It is not submission, but for the first time she treats your orders as judgments worth following.[/p]": [
+   "VictoryText"
+  ],
+  "[p]When you lift the tent flap, Ye Shunguang is arranging her veil against the lamplight. An ivory skirt pools at her feet, silver thread traces its neckline, and her familiar red flowers rest beside her ears. Seeing you, her fingers tighten, but she does not pull the curtain closed.[/p][p]\\\"Do not stand there. Help me see whether the veil is pressing on my ears.\\\"[/p][p]You loosen the gauze. She opens a small box, takes out the silver rings, and gives one to you. Once hers is on, she lifts her left hand toward the lamp and studies it for a long time.[/p][p]\\\"I wondered whether we should wait until everything was settled.\\\"[/p][p]She looks at you. \\\"But there is always another stretch of road. I do not want to keep saying later.\\\"[/p][p]You take her hand. She returns your grip, her voice steadier now.[/p][p]\\\"I chose to wear this today. I chose the ring too. Not because we are going into battle, or because I am afraid there is no time left.\\\"[/p]": [
+   "Text"
+  ],
+  "[p]You find Nume Ranka beside the fire late at night. She says she is only listening to the flow of Nen in this world, but an empty bandage roll lies on the table.[/p][p]She hid an arm injury during the last battle to keep the dome standing. With her wrist guard removed, her fingers still tremble.[/p][p]You ask her to arrange the watch. She quickly fills the most dangerous hours with her own name. Another company member offers a second roster, leaving her a full night's rest.[/p][p]She studies it for a long time, then smiles. “So I am one of the people you look after too.”[/p]": [
+   "Text"
+  ],
+  "[p]You find Ye Shunguang outside camp, her sword against a tree and fine wood shavings at her feet.[/p][p]The round little bird has finally become a carving, although its wings do not quite match. She gives it to you, then speaks before you can. \\\"Do not say it looks like bread.\\\"[/p][p]You swallow the words. Your expression makes her laugh first.[/p][p]After a while sitting together, she asks, \\\"If one day we did not have to hurry away, what would you want to do?\\\"[/p][p]Perhaps find a roof that does not leak, you say, and sleep until you wake naturally.[/p][p]\\\"I would like to learn to cook well. Better than merely edible.\\\" She considers it. \\\"And there should be room to put things beside the window.\\\"[/p][p]She glances at the wooden bird in your hands.[/p][p]\\\"If you would like, it could sit there.\\\"[/p]": [
+   "Text"
+  ],
+  "[p]“I need your people to recover the originals.” You agree on one condition: the entire company sees the findings. No page is to disappear to spare the court embarrassment.[/p][p]She looks into the library's old moonlit mirror, as if waiting for the queen within it to answer. Then she signs the company's operation roster herself.[/p][p]The goblin camp lies nearby. After recovering the records, she must choose between defending a royal name and trusting the imperfect people who actually stand beside her.[/p]": [
+   "RevealText"
+  ],
+  "[p]“Nobody takes an extra arrow for your crown. Nor will I send you to die because you are a captive.” You lay out her drills: keep spells clear of allies, obey withdrawal signals, and account for mistakes in the same debrief as everyone else.[/p][p]Olga reads without signing. “I will see whether you follow these rules yourself.” You leave the pen on the table and let her observe the first exercise.[/p][p]She begins marching with the company. Discipline will not purchase instant loyalty. Each victory and each discovery about her old court will give her another reason to reconsider both you and her crown.[/p]": [
+   "Text"
+  ],
+  "\\\"Infinity\\\"'s Oath": [
+   "Name"
+  ],
+  "\\\"Yes. Whoever sits by the window will be able to see them bloom.\\\" Mare smooths the manifest without urging the cart onward.": [
+   "Text"
+  ],
+  "id=": [
+   "text"
+  ],
+  "“No need to see me off! We still have to go home together.”\\nWhen battle ends, the butterflies return to Hu Tao and mend her wounds. If she survives, restore all health, clear fatigue, heal all injuries (including permanent injuries), and dispel ailments such as stun, restraints, bleeding and poison. Also works after retreat, without medical supplies. Equipment is not repaired.": [
+   "Description"
+  ]
+ }
+}

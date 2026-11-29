@@ -98,7 +98,7 @@ def main():
                     if value.count(t) != new.count(t):
                         errors.append(f"{rel}: расходятся теги {t} в '{value[:60]}...'")
                         return m.group(0)
-                if '"' in new or "\\" in new:
+                if '"' in new or "\\" in new.replace("\\n", ""):
                     errors.append(f"{rel}: недопустимый символ в переводе '{value}'")
                     return m.group(0)
                 replaced[value] += 1

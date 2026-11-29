@@ -1,0 +1,693 @@
+{
+ "chunk": "09a",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "+10 Melee Skill and +10 Melee Defense. After the first round, recover 10 additional Fatigue on the first normal turn each round. Signature attacks and parry counters inherit current melee weapon damage and penetration, including additional penetration, then add 100 percentage points of penetration. Final penetration is capped at 100%; each excess percentage point grants 1% damage to that attack. Ordinary weapon skills retain their own rules. Waiting and extra turns do not repeat recovery.": "",
+  "+10 resolve.": "",
+  "+15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +20 Resolve, +20% damage, and -25% Fatigue generated.": "",
+  "+15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +20 Resolve, and +20% damage.": "",
+  "+15 Melee/Ranged Skill, +20 Resolve, +20% paid direct attack HP and armor damage, and recover 10 Fatigue at the first normal turn each round. Unlimited maintenance range. Paused by charm; removed on death, leaving battle or switching partners.": "",
+  "+15 initiative.": "",
+  "+30 maximum HP and immunity to charm. At the first normal turn each round, heal 8% maximum HP (rounded down, minimum 1). Survive the first lethal hit each battle with 40% maximum HP (rounded up), without repairing armor or cleansing injuries. Then halve direct attack damage until the next normal turn begins; that turn loses 4 AP. Waiting and extra turns do not refresh healing or consume this protection or AP penalty.": "",
+  "+30 maximum HP and immunity to charm. At the first normal turn each round, heal 8% maximum HP (rounded down, minimum 1). Survive the first lethal hit each battle with 40% maximum HP (rounded up), without repairing armor or cleansing injuries. Then halve direct attack damage until the next normal turn begins; that turn loses 4 AP. Waiting and extra turns do not refresh healing or consume this protection or AP penalty.\\n\\nStart with 2 Seals, maximum 6. Once per round, gain 1 when the partner damages enemy HP or armor with a paid direct attack, and 1 when C.C. loses HP to an enemy paid direct attack. No Seals from DOT, follow-ups, counters, opportunity attacks, friendly fire or self-damage. An active contract works at any distance. Waiting and extra turns do not reset the limits.": "",
+  "-20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the next normal turn ends. Waiting and extra turns do not expire it.": "",
+  "...A tea party must wait until its guests arrive.": "",
+  "...Fortress Two. Prim has the original appropriation book. She is my cousin. Do not turn her into a hostage for your payment.": "",
+  "...I thought you were asking the captain.": "",
+  "...I will bring her those words. I am not pleading your case.": "",
+  "...Understood, Master. The casket needs repairing too, doesn't it?": "",
+  "12 webknechts": "",
+  "2 AP / 0 fatigue. Once per round, restore 30 fatigue, 40 from IV. Requires a one-handed sword, no separate offhand item equipped and positive current fatigue. Does not attack or add momentum.": "",
+  "2 AP / 12 fatigue. Gain +20 melee defense until the first normal turn in a later round. An active adjacent single-target melee miss triggers a free 100% counter (IV 150%), +10 accuracy/+25 weapon penetration points. Completed counters restore 5 fatigue, at most 30 per round. No counters to opportunity/ranged/area attacks or while rooted, stunned or disarmed.": "",
+  "2 AP / 12 fatigue. Gain +30 melee defense until the first normal turn in a later round. Waits and extra turns do not end it; recasts refresh. No equipment requirement; replaced by Fortress at III.": "",
+  "2 AP / 15 fatigue. Rifle damage +50% and +10 accuracy for this turn and the next normal turn. Immediately gain 1 cannon charge outside the round's gain limits. Cooldown: 4 normal turns. For example, used on normal turn 1, ready again on normal turn 5. Does not boost the cannon, replenish ammunition or restore AP.": "",
+  "2 AP / 18 fatigue. No equipment requirement: +40 defenses, 30% less direct HP/armor damage and forced-movement immunity until the first normal turn in a later round. At V this becomes permanent for the battle without an active button.": "",
+  "2 AP, 12 Fatigue, cooldown 3 global rounds. Through the end of your next normal turn: painting damage +20%; once per global round, Father adds 1 Ink Mark to one surviving Brushstroke or Alien Octopus hit target, preferring the main target. This adds no damage or Inspiration. Resist the next 2 negative morale checks originating from hostile skills, excluding allied death/fleeing cascades. No summoned unit is created.": "",
+  "3 AP / 12 fatigue. Adjacent enemy: 125% weapon damage, III 150%, sword armor ratio; +30 total accuracy and weapon penetration +40 points. IV fatigue cost becomes 10. Momentum damage applies independently.": "",
+  "3 AP / 14 fatigue. One-handed melee weapon and shield: adjacent enemy 100% damage/150% armor/30% penetration/+30 accuracy. Hit dazes/staggers and knocks one tile; if knockback is impossible, force stun for one normal turn.": "",
+  "3 AP / 15 fatigue. Adjacent shielded enemy: apply double shield damage through native shield-break handling. Only an actual break on a surviving original enemy follows at 145% weapon/100% armor/60% penetration/+35 accuracy. No body hit without break; pressure applies to the body follow-up.": "",
+  "3 AP / 15 fatigue. Once per round, self/ally within 6 and one adjacent additional ally: remove stun/daze/stagger/root/disarm/knockdown and restore 30 fatigue each. Does not clear bleeding, poison, curses or injuries.": "",
+  "3 AP / 16 fatigue. Enemy within 8 tiles: automatic hit, no damage; apply web, subtract 3 current AP once for this cast, and apply current Divine Seal.": "",
+  "3 AP / 16 fatigue. Once per round: adjacent enemy, 100% weapon/350% armor/15% penetration/+40 accuracy. After hit damage, remove 25% of remaining armor, rounded down from head and body; misses do not shave armor.": "",
+  "3 AP / 18 fatigue. Once per round, pay first then self and allies within aura recover 15 fatigue and gain one morale level; I restores 20 and two morale levels, V 30 and two. Tiers replace.": "",
+  "3 AP / 8 fatigue / 1 round. Range 1-7, 100% rifle damage, +20 accuracy. -4 accuracy per tile beyond 3 and -15 while any enemy is adjacent. Retains line of sight, cover, shields, elevation, night and ranged resistance. Misses consume ammunition.": "",
+  "3 AP / 8 fatigue / 1 round. Range 1-7, 100% rifle damage, +20 accuracy. -4 accuracy per tile beyond 3 and -15 while any enemy is adjacent. Retains line of sight, cover, shields, elevation, night and ranged resistance. Misses consume ammunition.\\n\\n4 AP / 18 fatigue; requires 3 rounds. Range 1-7, up to 3 independent shots at one target, each at 70% rifle damage and +5 accuracy. Uses Tactical Shot's distance/melee penalties. Two hits on the primary target apply Suppressed. Stop when the target dies, retaining unfired rounds without retargeting or refunding AP/fatigue. The burst is one action.\\n\\n3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 standard rounds: 100% base damage, 160% armor damage and 45% armor penetration. Unavailable with a full standard magazine or no standard reserve; supports partial reloads. Firearm mastery does not reduce reload AP.\\n\\n3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 AP rounds: 80% base damage, 220% armor damage and 70% armor penetration. These replace standard-round parameters. Unavailable with a full AP magazine or no AP reserve.\\n\\n2 AP / 15 fatigue. Rifle damage +50% and +10 accuracy for this turn and the next normal turn. Immediately gain 1 cannon charge outside the round's gain limits. Cooldown: 4 normal turns. For example, used on normal turn 1, ready again on normal turn 5. Does not boost the cannon, replenish ammunition or restore AP.\\n\\n6 AP / 30 fatigue / 3 charges, once per global round. Range 2-7; requires the signature rifle and no adjacent enemy. Center: 400% base damage / 250% armor damage / 65% penetration. Adjacent enemies: 160% / 200% / 35%. Independent of rifle ammo. Each target rolls separately with +25 accuracy, no distance penalty, ignoring shields. Splash resolves even if the center misses; no friendly fire or wall penetration. A previously marked center takes an extra x1.25 damage, alongside the mark's x1.15. Does not apply marks, consume rifle ammo or generate charges. Misses are not refunded.": "",
+  "3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 AP rounds: 80% base damage, 220% armor damage and 70% armor penetration. These replace standard-round parameters. Unavailable with a full AP magazine or no AP reserve.": "",
+  "3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 standard rounds: 100% base damage, 160% armor damage and 45% armor penetration. Unavailable with a full standard magazine or no standard reserve; supports partial reloads. Firearm mastery does not reduce reload AP.": "",
+  "3 AP, 10 Fatigue, range 1-4. Ranged Skill +15 accuracy. Base damage is floor(55 + 0.35 x current Resolve), 100% armor damage and 25% armor penetration. Shields apply. Deals damage before adding ink.\\n\\n2 AP, 12 Fatigue, cooldown 3 global rounds. Gain 2 Inspiration outside the attack-income cap and +25 to both defenses until your next normal turn starts. Does not remove control effects or guarantee evasion.\\n\\n2 AP, 12 Fatigue, cooldown 3 global rounds. Through the end of your next normal turn: painting damage +20%; once per global round, Father adds 1 Ink Mark to one surviving Brushstroke or Alien Octopus hit target, preferring the main target. This adds no damage or Inspiration. Resist the next 2 negative morale checks originating from hostile skills, excluding allied death/fleeing cascades. No summoned unit is created.\\n\\n4 AP, 18 Fatigue, cooldown 2 global rounds. Select an enemy at range 2-4; hit up to 3 enemies within radius 1, main target first, then distance from the center, with ties resolved in a fixed order. Each rolls Ranged Skill +20 and deals 40 plus 25% of current Resolve damage, rounded down, 100% armor damage, 25% penetration. Shields apply. Each surviving hit gains ink; the whole action grants at most 1 Inspiration.\\n\\n6 AP, 35 Fatigue, 6 Inspiration, cooldown 3 global rounds. Select an enemy at range 2-5, radius 1. Each rolls Ranged Skill +25, ignoring shield defense. Base damage is 110 plus 50% of current Resolve, rounded down, then +15% per pre-cast Ink Mark, rounded down; 150% armor damage, 35% penetration. Existing ink vulnerability applies. Hits consume all ink; misses preserve it. +20% damage against explicitly registered human types; orcs, goblins, undead and unregistered mod enemies do not qualify. No ink, Father assist or Inspiration gained.": "",
+  "3 AP, 12 Fatigue, cast at 1–4 tiles, 2-round cooldown. Bind one roster ally: +15 Melee/Ranged Skill, +20 Resolve, +20% HP and armor damage on paid direct attacks, and recover 10 extra Fatigue at the first normal turn each round. No maintenance range. Charm pauses the contract; death or leaving battle ends it. Switching cancels the old contract and oath without refunding resources or uses. Cannot recast on the same ally or stack contracts.": "",
+  "3 AP, 12 Fatigue, cast at 1–4 tiles, 2-round cooldown. Bind one roster ally: +15 Melee/Ranged Skill, +20 Resolve, +20% HP and armor damage on paid direct attacks, and recover 10 extra Fatigue at the first normal turn each round. No maintenance range. Charm pauses the contract; death or leaving battle ends it. Switching cancels the old contract and oath without refunding resources or uses. Cannot recast on the same ally or stack contracts.\\n\\n4 AP, 18 Fatigue, adjacent enemy, 2-round cooldown. No weapon hit roll: -20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the target finishes its next normal turn. First make one negative morale check at -10 difficulty using pre-debuff Resolve. Deals no direct damage. Undead, constructs and explicitly mind-immune targets are invalid. Does not stack; waiting and extra turns do not expire it.\\n\\n6 AP, 30 Fatigue, 4 Seals, once per battle; target the current partner within 4 tiles. Immediately recover 20 Fatigue and gain +25% paid direct attack damage, adding to the contract for +45% total. Survive one lethal hit with 30% maximum HP; C.C. pays 20% maximum HP (rounded up, cannot fall below 1). This cost triggers no damage reactions or Seals. The rescued ally then takes half direct attack damage until their next normal turn. Expires at the start of round r+2 after casting in round r. No maintenance range. Charm pauses benefits but not time; switching or leaving battle ends the oath.": "",
+  "3 AP, 18 Fatigue, 3-round cooldown. Gain 2 Gate Keys. Bless yourself and roster allies within 3 tiles and line of sight: recover 10 Fatigue at the start of each of their next two normal turns; their next paid direct attack gains +15% damage for the entire action, consumed even on a miss. Free attacks, counters, follow-ups and damage over time neither benefit nor consume the charge. Does not stack or add recovery charges; expires after the second subsequent normal turn.": "",
+  "3 AP, 18 Fatigue, range 1–5, 3-round cooldown. The target deals 20% less direct attack damage through its next two normal turns. After AP restoration on its next normal turn, remove up to 2 AP without reducing it below 6 by this skill alone. Does not remove AP immediately; waiting and extra turns do not repeat the loss. Does not stack. Gain 1 Gate Key when a debuff is applied; targets immune to both parts cannot be selected.": "",
+  "3 AP, 8 Fatigue, range 2–6. Requires a bow and one arrow. Attack for 100% bow damage with +10 accuracy, using ordinary distance, elevation, cover, diversion and applicable bow mastery rules. A surviving selected target hit receives the sole Air Lock: Enterprise’s next airstrike containing it gains +10 accuracy and ×1.20 base damage against it, consuming the lock even on a miss. Expires at Enterprise’s next normal turn. With Dauntless Wings equipped, Guidance reaches 2–7 with +5 additional bow accuracy; Air Lock becomes +15 accuracy and ×1.35 base damage, and an airstrike hitting the locked target restores 4 Fatigue once per global round.": "",
+  "3 AP, 8 Fatigue, range 2–6. Requires a bow and one arrow. Attack for 100% bow damage with +10 accuracy, using ordinary distance, elevation, cover, diversion and applicable bow mastery rules. A surviving selected target hit receives the sole Air Lock: Enterprise’s next airstrike containing it gains +10 accuracy and ×1.20 base damage against it, consuming the lock even on a miss. Expires at Enterprise’s next normal turn. With Dauntless Wings equipped, Guidance reaches 2–7 with +5 additional bow accuracy; Air Lock becomes +15 accuracy and ×1.35 base damage, and an airstrike hitting the locked target restores 4 Fatigue once per global round.\\n\\n6 AP, 20 Fatigue, 2 sortie points, range 2–7. Strike one visible enemy for 55–70 base damage, 150% armor damage, 25% armor penetration and +15 accuracy.\\n\\n6 AP, 24 Fatigue, 2 sortie points. Select a starting tile 2–7 tiles away; attack visible enemies along the three highlighted tiles extending away from Enterprise. Allies are safe. Off-map tiles and tiles farther than 7 are excluded. Each target takes 35–45 base damage, 100% armor damage, 20% armor penetration, with +10 accuracy. Roll Lucky E once for the entire action.\\n\\n7 AP, 35 Fatigue, 3 sortie points, once per battle, range 2–7. Strike a visible enemy and visible enemies on adjacent tiles, sparing allies and excluding targets farther than 7. Base damage is 60–80 at the center and 30–40 around it; 150% armor damage, 25% armor penetration and +15 accuracy. Each enemy is struck once; roll Lucky E once for the entire action.": "",
+  "4 AP / 12 fatigue. Enemy at 1-2 tiles: 140% weapon/125% armor, weapon penetration +20 points. Total accuracy +25+20% of current Resolve (rounded down), including own passive. Costs already include reductions.": "",
+  "4 AP / 16 fatigue. One enemy 1-2 tiles away: 130% damage/50% penetration at one, 180%/80% and ignores shield at two; armor 150%, +40 accuracy. Hits apply current Divine Seal.": "",
+  "4 AP / 16 fatigue. Within 8 tiles, automatically hits body for 70 + 50% of current HP, rounded down, 100% armor damage and 50% penetration. Armor and damage reduction still apply.": "",
+  "4 AP / 18 fatigue. Adjacent enemy: 190% weapon damage, IV 210%, V 260%; armor 125%, total accuracy +35 (V +45), weapon penetration +45 percentage points (V +65). Ignores shields.": "",
+  "4 AP / 18 fatigue; requires 3 rounds. Range 1-7, up to 3 independent shots at one target, each at 70% rifle damage and +5 accuracy. Uses Tactical Shot's distance/melee penalties. Two hits on the primary target apply Suppressed. Stop when the target dies, retaining unfired rounds without retargeting or refunding AP/fatigue. The burst is one action.": "",
+  "4 AP / 20 fatigue. Adjacent enemy 175% weapon/125% armor/65% penetration/+35 total accuracy. Furnace pressure on the target's first hit is separate.": "",
+  "4 AP / 20 fatigue. Adjacent enemy: 150% weapon damage, 250% armor damage, 50% penetration, +35 total accuracy; hits apply daze, stagger and shatter. III unarmored bonus is separate.": "",
+  "4 AP / 25 fatigue. Self or ally within 8 tiles takes zero HP/head/body damage, including fixed and periodic damage, until their first normal turn in a later round. Waiting does not end it; no control/debuff immunity.": "",
+  "4 AP, 15 fatigue, 0 natural rounds cooldown. Range 1–6. Orbal bow attack. Hits burn the target for 8 HP at the start of its next 2 normal turns. Refreshes without stacking; fire and debuff immunity apply. Damage 45–65 + 0.4 × current ranged skill; armor multiplier 0.9, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "",
+  "4 AP, 15 fatigue, 0 natural rounds cooldown. Range 1–6. Orbal bow attack. Hits burn the target for 8 HP at the start of its next 2 normal turns. Refreshes without stacking; fire and debuff immunity apply. Damage 45–65 + 0.4 × current ranged skill; armor multiplier 0.9, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.\\n8 AP, 42 fatigue, 4 natural rounds cooldown. Range 2–6. Attack enemies on and adjacent to the selected tile. When Radiance is consumed, restore 12 fatigue once to other allies within 3 tiles after the entire attack. Damage 95–125 + 0.65 × current ranged skill; armor multiplier 1.4, penetration 35%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "",
+  "4 AP, 16 fatigue, 0 natural rounds cooldown. Range 1–4. Ranged orbal attack; applies a mark on hit. Damage 45–60 + 0.35 × max(current melee, ranged skill); armor multiplier 0.8, penetration 30%.\\n8 AP, 45 fatigue, 4 natural rounds cooldown. Range 1–2. Strike an enemy and all adjacent enemies. Each detonated mark adds 25% damage. Damage 110–145 + 0.7 × max(current melee, ranged skill); armor multiplier 1.5, penetration 40%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "",
+  "4 AP, 18 Fatigue, adjacent enemy, 2-round cooldown. No weapon hit roll: -20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the target finishes its next normal turn. First make one negative morale check at -10 difficulty using pre-debuff Resolve. Deals no direct damage. Undead, constructs and explicitly mind-immune targets are invalid. Does not stack; waiting and extra turns do not expire it.": "",
+  "4 AP, 18 Fatigue, cooldown 2 global rounds. Select an enemy at range 2-4; hit up to 3 enemies within radius 1, main target first, then distance from the center, with ties resolved in a fixed order. Each rolls Ranged Skill +20 and deals 40 plus 25% of current Resolve damage, rounded down, 100% armor damage, 25% penetration. Shields apply. Each surviving hit gains ink; the whole action grants at most 1 Inspiration.": "",
+  "4 AP, 22 Fatigue, range 1–4, radius 1, 3-round cooldown. Visible enemies suffer Erosion: -10 Melee and Ranged Defense for two subsequent normal turns. Terror attempts a stun at each of their next two normal turn starts. Chance: clamp(45 + 0.5 × (caster Resolve at cast - current target Resolve), 15, 65)%. Terror ends after a successful stun. Respects morale, fear, stun and explicit debuff immunity; native status resistance can still reject a stun. At most one Terror stun per target per battle, shared by all Abigails. No direct damage.": "",
+  "4 AP, 25 Fatigue. Hit +20; 120% weapon and 150% armor damage. The erosion-marked primary target takes 30 armor and 15 hitpoint fixed damage. Can be used once per own turn.": "",
+  "4 AP, 25 fatigue. Strike one adjacent enemy for 135% weapon damage, with an additional 150% armor-damage multiplier. Normal accuracy, armor and shield rules; no fixed damage or follow-up attack.": "",
+  "5 AP / 22 fatigue. Two hits on one enemy at 1-2 tiles, each 90% weapon damage+25% of current Resolve (rounded down) ordinary damage; V 100%+50% of current Resolve (rounded down). Weapon armor/penetration, total accuracy +20+20% of current Resolve (rounded down). Stop on death, no retarget.": "",
+  "5 AP / 24 fatigue. Once per round, center 1-2 tiles away plus two flanks, each enemy is struck once. 120% damage (two-tile center 170%), 150% armor, 50% penetration (two 80% and ignores shields), +40 accuracy; hits apply seals.": "",
+  "5 AP / 25 fatigue. Once per round, one-handed melee weapon and shield: all adjacent enemies 100% damage/150% armor/30% penetration/+20 accuracy. Hits daze/stagger without knockback or friendly fire.": "",
+  "5 AP / 25 fatigue. Once per round, three hits on one enemy at 85% weapon damage each, V 100%; sword armor ratio, +25 accuracy/+25 penetration points plus momentum. Stop on death. V costs 4 AP only if already at 10 stacks before casting; no retroactive refund.": "",
+  "5 AP / 25 fatigue. Once per round, two separate strikes at 140%, IV 160%, V 210%; armor 125%, accuracy +35 (V +45), weapon penetration +40 points (V +60), ignore shields. II-III same target; from IV choose one target twice or two adjacent enemies. Never retargets after death.": "",
+  "5 AP / 26 fatigue. Once per round, all adjacent enemies: 120% weapon/275% armor/40% penetration/+30 accuracy. Hits apply daze, stagger and shatter. Allies are excluded.": "",
+  "5 AP / 26 fatigue. Once per round, center 2-7 tiles away and first ring: each enemy will receive web and Divine Seal without damage. Allies excluded.": "",
+  "5 AP / 28 fatigue. Once per round, all adjacent enemies 160% weapon/125% armor/55% penetration/+30 accuracy. Pressure applies once per enemy first hit; allies excluded.": "",
+  "5 AP / 30 fatigue. At most two casts per battle, each living player target triggers once, range 8. Before the first lethal hit, consume seal; set HP/fatigue to 50% maximum, zero AP and end this round's action, clear bleed/poison. Preserve armor, equipment, position and counters. Does not revive corpses.": "",
+  "6 AP / 0 fatigue. Once per round, requires an adjacent enemy. Each adjacent enemy takes 200% weapon damage+precast current fatigue ordinary damage, 125% armor/70% penetration/+40 accuracy. After all hits/misses set own fatigue to zero. No extra pressure.": "",
+  "6 AP / 30 fatigue / 3 charges, once per global round. Range 2-7; requires the signature rifle and no adjacent enemy. Center: 400% base damage / 250% armor damage / 65% penetration. Adjacent enemies: 160% / 200% / 35%. Independent of rifle ammo. Each target rolls separately with +25 accuracy, no distance penalty, ignoring shields. Splash resolves even if the center misses; no friendly fire or wall penetration. A previously marked center takes an extra x1.25 damage, alongside the mark's x1.15. Does not apply marks, consume rifle ammo or generate charges. Misses are not refunded.": "",
+  "6 AP / 30 fatigue. Once per round, center 1-3 tiles away and first ring: enemies take 140% weapon/300% armor/45% penetration/+35 accuracy. Hits daze, stagger and shatter; center attempts a stun respecting immunity.": "",
+  "6 AP / 30 fatigue. Once per round, within 8 tiles, automatically hits body for 150 + 80% of current HP, rounded down, 200% armor and 70% penetration, using normal armor/reduction rules.": "",
+  "6 AP / 32 fatigue. Once per round, three hits on one enemy at 100% weapon/100% armor/65% penetration/+35 accuracy each. Pressure once for the action; stop on original target death, no retarget.": "",
+  "6 AP / 36 fatigue. Once per round: first hit 200% weapon/550% armor/65% penetration/+45 accuracy. On hit clear remaining head/body armor; if the original target survives, follow once at 200% (includes unarmored bonus)/150% armor/100% penetration. No follow-up on miss or death.": "",
+  "6 AP, 30 Fatigue, 4 Seals, once per battle; target the current partner within 4 tiles. Immediately recover 20 Fatigue and gain +25% paid direct attack damage, adding to the contract for +45% total. Survive one lethal hit with 30% maximum HP; C.C. pays 20% maximum HP (rounded up, cannot fall below 1). This cost triggers no damage reactions or Seals. The rescued ally then takes half direct attack damage until their next normal turn. Expires at the start of round r+2 after casting in round r. No maintenance range. Charm pauses benefits but not time; switching or leaving battle ends the oath.": "",
+  "6 AP, 35 Fatigue, 6 Gate Keys, range 2–6, 3-round cooldown. First dispel Adrenaline, Killing Frenzy, Shieldwall, Spearwall and Riposte, then make one attack with +35 Ranged Skill. Base damage: floor(160 + 0.6 × Resolve), 150% armor damage and 65% armor penetration. If the target had Abigail Terror or Erosion at cast, multiply damage by 1.25 once. Remove both marks from a surviving target on hit or miss. A miss does not refund costs, cooldown or dispelled buffs.": "",
+  "6 AP, 35 Fatigue, 6 Inspiration, cooldown 3 global rounds. Select an enemy at range 2-5, radius 1. Each rolls Ranged Skill +25, ignoring shield defense. Base damage is 110 plus 50% of current Resolve, rounded down, then +15% per pre-cast Ink Mark, rounded down; 150% armor damage, 35% penetration. Existing ink vulnerability applies. Hits consume all ink; misses preserve it. +20% damage against explicitly registered human types; orcs, goblins, undead and unregistered mod enemies do not qualify. No ink, Father assist or Inspiration gained.": "",
+  "7 AP / 36 fatigue. Cooldown two rounds. Center 1-2 and first ring: 150% damage (two-tile center 200%), armor 150%, penetration 60% (two 90%, ignore shields), +50 accuracy. Regardless of hit, surviving enemies receive web/permanent seal; center forced stun for one normal turn, including bosses.": "",
+  "8 AP, 42 fatigue, 4 natural rounds cooldown. Range 2–6. Attack enemies on and adjacent to the selected tile. When Radiance is consumed, restore 12 fatigue once to other allies within 3 tiles after the entire attack. Damage 95–125 + 0.65 × current ranged skill; armor multiplier 1.4, penetration 35%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": "",
+  "A Valkyrie from 影之诗. Melee/ranged defense +10. Moving grants +15 accuracy to the next paid special attack action; does not stack. Start with 3/9 tailfire. Non-finisher special hits grant 1 tailfire, at most 2 per round. Paid ordinary movement into 2 distinct new tiles grants 2, once per round; teleports and free moves do not count. At 9 tailfire: +30 initiative.": "",
+  "A Valkyrie from 影之诗. Melee/ranged defense +15; ordinary damage taken -25%. Start with 4/6 scales, regain 1 on subsequent normal turns. Each round, 60 HP damage from paid hostile direct attacks, including own scale-shield absorption, grants 1 scale. First shield granted to another ally each round gives self 30 shield. Guarding shares a cap of 2 hostile actions and 35 transferred HP per action.": "",
+  "A Valkyrie from 影之诗. Start with 5/6 scales and 1/3 prestige; regain 2 scales on subsequent normal turns. Paid scale consumption grants equal prestige, except Golden Dragon. The first such action each round echoes after resolving: up to 3 enemies within 1 tile of the cast target position take 25 + 25% of current Resolve damage, +20 ranged accuracy, 150% armor damage, 35% penetration. No recursion. Resolve scaling is capped at 150 current Resolve.": "",
+  "A Valkyrie from 英雄传说 黎之轨迹. Melee defense +10. Gain 1 insight on your first paid melee hit each round, and 1 when your studied enemy first misses you in melee. If that enemy is adjacent, counter once per round for 1.25x melee weapon damage, +20 accuracy and 150% armor damage. Free counters do not charge insight. Start with 2/3 insight.": "",
+  "A Valkyrie from 蔚蓝档案 / Blue Archive. Signature gun hits suppress: -15 melee/ranged skill and -20 initiative through the target next normal turn end; damage against Hina is reduced by 15%. Gun accuracy +10 until Hina moves this normal turn. Heat 0-8, starting at 0; cool 1 on subsequent normal turns.": "",
+  "A Valkyrie from 蔚蓝档案 / Blue Archive. Take 20% less ordinary damage. The signature SMG can fire adjacent to enemies. Gun attacks gain +10 accuracy at range 1-2; beyond range 3, lose 5 accuracy per tile. Magazine: 3 bursts at battle start; equipment changes do not refill it.": "",
+  "A Valkyrie from 鸣潮. Other roster allies within 5 tiles record paid direct attacks that deal HP or armor damage. Alternating melee/ranged attacks from different allies consume 1 reflection to follow up for 65 + 25% of current Resolve damage: +20 ranged accuracy, 150% armor damage, 40% penetration, range 6. At most 2 per round; no free-attack recursion. Start with 2/3 reflections, regain 1 on subsequent normal turns. Resolve scaling is capped at 150 current Resolve.": "",
+  "A broken star chart awakens along the spear and points toward an old armory camp occupied by brigands. Himeko drains her coffee, puts on her coat, and places the second key to its case in your palm.\\n\\n%SPEECH_ON%If you will recover it with me, then from now on we will decide together where this spear points.%SPEECH_OFF%": "",
+  "A clerk stops you in the market. He claims that unknown stone fragments must be confiscated and asks Es to judge who is worthy to possess them.\\n\\nThat word makes her pause. He presents a red-sealed order and points to several families behind on their taxes, as though the two matters were one. Es reads the paper but does not accept the list.\\n\\n“What is the basis for this judgment?”\\n\\nThe clerk says the seal is the basis. She looks again, expression unchanged, but her hand leaves the sword hilt.": "",
+  "A crystal wrapped in old cloth, still holding a faint light. Jeanne and Enterprise entrusted it to you, hoping the next meeting will bring another companion beneath your banner.\\n\\nRight-click in the stash to turn the next summon into a free choice. Consumed only after a successful summon; cancelling, a full roster or a failed summon preserves it.": "",
+  "A damp ferry ticket. A harbor trapped in its lantern festival.\\nJoin Abigail and Hokusai to bring the people inside the painting home.": "",
+  "A device in the nearby ruins is amplifying residual harmonics into hostile echoes. Kanade offers to shut it down alone. You bring scouting reports and a duty roster showing that each concern has been heard. She listens to the copies. \\\"Together. First, let the wounded leave.\\\"": "",
+  "A fitted lining and supple martial robe hold protective Nen. Increases the wearer's Nen Guard pool by10/12/15/20%. Armor wears and repairs normally.": "",
+  "A hit restores 2 Gem Energy, at most twice per global round.\\nRadius 1, up to 4 enemies. Apply the primary gem; select it using a gem button.\\nOnce per global round, apply the primary and previous distinct gem together. Requires 100 Research.\\nRadius 2, up to 5 enemies; 160% armor damage and 50% penetration. At 180 Research, using all three equipped gems primes Resonance: next finisher +30% damage and refunds 2 Energy.": "",
+  "A medical convoy is trapped on a snowy road. Someone suggests taking only those who can walk. A badly wounded traveler silently gives a blanket to another. Kanade kneels and puts it back. \\\"We will take you home.\\\" She asks her companions to secure a route and places her copies at separate junctions.": "",
+  "A rescued merchant brings you a gold chip stamped with a lion. The raiders took old relics and provisions, leaving ordinary silver behind. Artoria feels a faint drain of mana when the chip approaches her sword.\\n\\nShe starts to rise. You put the remaining bread back into her hand. “Finish eating. We will go together.”\\n\\nThis time she does not object. Together you mark the camp holding the wagon.": "",
+  "A scout brings an ash-stained map. Ancient soldiers have left the ruins, sealing the last road used by fleeing villagers. Your company could take another route. Rachel knows it.\\n\\nShe studies that thin line for a long time. Even Nago falls silent. You tell her the company is ready; she only needs to show you where to stand. She closes the map. \\\"Then we must not be late.\\\"": "",
+  "A signal hidden in the armor leads you underground. An enormous white and crimson machine stands in the dark, wing-blades folded like sails and its stellar core cold.\\n\\nHimeko takes out a palm-sized summoner core and lays your hand over hers. Two pulses travel through the mechanism, and the first morning star ignites in the machine's chest.\\n\\n%SPEECH_ON%It is called Trailblazer. Once it obeyed only coordinates and orders. From today onward, I want it to protect the future we choose together.%SPEECH_OFF%": "",
+  "A storm drives the company into an abandoned stone tower. Its roof has long since collapsed, and the broken circular mosaic resembles a loop that can never quite close. When you spread out the map, every route Xilian has marked—no matter how it turns—ends at the same ruin, as though some unseen conclusion were patiently waiting for you to repeat it.\\n\\nXilian sits in the center of the broken ring and braces an old banner against a gap in the wall. She has witnessed too many similar dawns and evenings: fires burned cold, ledgers left unopened, banners fallen in the rain. The images resemble one another so closely that she can no longer always tell whether the choice before her leads toward tomorrow or merely becomes another note beneath the previous loop.\\n\\nThe wind snaps the edge of the banner. Looking back at you, she asks: %SPEECH_ON%If tomorrow brings us back here again, will you still believe today's choice mattered?%SPEECH_OFF%You sit beside her and tell her that the answer is not waiting at the end of the map, but in who chooses to walk the road with her this time.": "",
+  "A two-handed spear for Natya. While intact, enables adjacent opportunity attacks with Dragon Fang. Free attacks neither generate nor spend Chasers and trigger no Chaser follow-up or combo. The first direct martial hit each round generates one extra Chaser within the regular generation cap. Grants Star-Piercing Thrust at rank one. At rank three, the first skill each round to spend at least four Chasers returns one after resolution.": "",
+  "A village you saved kneels before the saint and asks for blessings. Jeanne patiently lifts each child to their feet. Only after the last lamp goes dark does she walk alone to the river and loosen her silver ornament, letting the water reflect a girl without a crown.\\n\\n%SPEECH_ON%I can discern an enemy's true name, yet I do not know whom others see when they look at me. If the banner breaks and revelation falls silent one day, will you still call me Jeanne?%SPEECH_OFF%\\n\\nYou say her name once, without saint, Ruler, or any title. She remains still for a long moment, then places the blue ribbon she carries into your palm.": "",
+  "ALUCARD'S COURT": "",
+  "AR Commander / Inheritor": "",
+  "Abigail learns Homeward Prayer: the first prayer each battle additionally removes 10 Fatigue from each eligible recipient.\\nUnlock this chapter’s character CG in the Gallery.": "",
+  "Accomplice Oath: +45% total paid direct attack damage. Rounds remaining: ": "",
+  "Active slots ": "",
+  "Actual penetration ": "",
+  "Adaptation remaining: ": "",
+  "After a long march, a narrow tear opens along the sacred banner. Jeanne sits alone beneath the lamp, forcing a needle through the heavy cloth until blood marks her fingertips. You reach for the other edge, but she reflexively draws the banner back against herself.\\n\\n%SPEECH_ON%It has carried too many people's wishes. I should repair it alone.%SPEECH_OFF%\\n\\nYou do not argue. You leave the needle and thread where she can see them. Much later, she unfolds the cloth again and gently passes half of it to you. Your two shadows rest close together across the banner.": "",
+  "After a rifle action finishes, its surviving primary target receives the sole Focus Target mark if hit. Until M4's next normal turn, roster allies including M4 gain +10 accuracy and +15% regular HP/armor damage against it, excluding fixed damage and damage over time. The triggering burst does not benefit from its new mark. Missing does not replace the mark; it expires when M4 dies or leaves combat.": "",
+  "After a rifle action finishes, its surviving primary target receives the sole Focus Target mark if hit. Until M4's next normal turn, roster allies including M4 gain +10 accuracy and +15% regular HP/armor damage against it, excluding fixed damage and damage over time. The triggering burst does not benefit from its new mark. Missing does not replace the mark; it expires when M4 dies or leaves combat.\\n\\nStart each battle with 3 cannon charges, maximum 6. A paid rifle action dealing HP or armor damage grants 1 charge, up to 2 per global round. Other roster allies' active direct attacks damaging the marked target grant 1 additional charge per round. Multi-hit/area actions count once. Follow-ups, counters, damage over time, fixed damage and cannon attacks grant none. Waiting, extra turns, equipment swaps and skill repair do not reset limits.": "",
+  "After a target is locked, the final warp costs ": "",
+  "After absorbing the surviving copies, Kanade asks everyone to wait while she rests. She gives the tailor both white and blue cloth and begins braiding two cords together. \\\"Keep both.\\\" Her new azure outfit retains a white lining. She no longer needs every thought to become a single voice.": "",
+  "After days on the road, Nago holds the parasol a little lower and Gii answers every question first. Rachel blames the dull weather, though her tea has long gone cold.\\n\\nYou assign another watch and choose a sheltered campsite. She studies the changed roster with a quiet huff. Gii relaxes. That night, the wind around her parasol rests.": "",
+  "After only a few sips, the instrument rings again. Interference from the ruined platform makes the star paths overlap. The Herta puts her cup down.\\n\\nPatrols have found goblins there. They have built towers from ancient metal panels, using reflected light and sound to lure caravans into ambushes. She recognizes the markings and the source of the interference.\\n\\nYou describe the road; she marks each displaced reflection on the map. You take turns speaking without interrupting.\\n\\n“Switch it off first. Then we can finish our tea. No new subject tonight.”\\n\\nYou point out that the tea will be cold. She drinks the last half of her cup.\\n\\n“Then we will make more. How much is left of the kind you brought last time?”": "",
+  "After the battle, the road beyond the gate is quiet. Es sheathes her sword without waiting for another command.\\n\\nOn the way back she speaks of the feeling before her final stroke. She once associated releasing all her power with a final judgment. Now she understands that it can end a present danger and let her companions pass safely.\\n\\n“There are still things I must seek,” she says. “Until then, I wish to travel with you.”\\n\\nA place waits beside the fire. She puts down her pack, rests the sword within reach and accepts the small bowl saved for her.": "",
+  "After the passage falls silent, Es does not touch the mechanism again. In the sunlight she opens her hand and watches a crest settle along her blade.\\n\\n“The answer I hoped for was not here.”\\n\\nYou ask whether she is disappointed. She considers it. “A little. But I know what I want to do next.”\\n\\nThis time she controls the rhythm of the power herself. Her crests can support a sustained sequence, rather than a single isolated stroke.": "",
+  "After training, Natya is still practicing Dragon Fang. Pieces of a bucket shattered by a stray Chaser lie beside the post. She blames its placement, then quietly leaves payment in the supply ledger.\\n\\nYou steady a fresh post. At last she admits that creating Chasers is easier than controlling them. She unfolds a page rescued from an old caravan: a tale of Bellatrix and a ruin now occupied by bandits.\\n\\n“I want to see it. This time, I will hear the whole formation plan first.”": "",
+  "After victory: Pursuit reduces costs by 2 AP / 12 fatigue and adds 30 percentage points to damage. Maximum AP: 10": "",
+  "After victory: Shield defense ×2.5, unbreakable shield, stronger protection and stun/daze/stagger immunity. Maximum AP: 11": "",
+  "Akara": "",
+  "Alchemy Pulse: 4 AP, 10 fatigue, range 1–3. 30–45 damage, 80% armor damage, 20% penetration. First hit each round restores 1 CC.\\nCore Drive: 7 AP, 30 fatigue, 6 CC, range 2–4. Separate hit rolls against enemies within one tile: 90–120 damage, 150% armor damage, 30% penetration. Cooldown: 3 natural turns.": "",
+  "Aleph: Acceleration": "",
+  "Alicia": "",
+  "Alisa": "",
+  "Allies inside the aura recover ": "",
+  "Alps": "",
+  "Amethyst": "",
+  "An ink-black tailored dress lends the master of Yunkui a quiet elegance. A blue flower accents her silver hair, while a small dark bird keeps watch on her shoulder as she walks the city streets.": "",
+  "An oil lamp lit the aid post. Wounds were dressed and bread was broken into small pieces for those who could sit up.": "",
+  "Analyzer": "",
+  "Annihilation Mark: ": "",
+  "Apply 1 Chill on hit.\\nRadius 1, up to 5 enemies; apply 2 Chill on hit.\\nGain an 80 HP barrier until your next normal turn; refreshes without stacking.\\nRadius 2, up to 7 enemies; apply 3 Chill on hit.": "",
+  "Armed raiders occupy the old forest watchpost, their bowmen watching your flank. Rachel starts toward the narrow approach alone. You show her the rotation plan.\\n\\nShieldbearers will cover her while another group pressures the archers. She can save her wind for the right moment. Take her to reclaim the post. Each companion will carry a share of the line.": "",
+  "Arrow-Dodger's Memory": "",
+  "As the forge cools, the holy sword shines with a clear and steady light. Artoria does not raise it to the heavens. First she holds it level between you.\\n\\n“Excalibur,” she says softly. “And a promise that will bring me home.”\\n\\nTogether you secure the blade and prepare for the road back.": "",
+  "As the villagers pass through the ruins, one turns to wave. Rachel meets the gesture. She does not pretend she merely happened to be passing.\\n\\n\\\"This was my choice.\\\" She closes her parasol and glances at the companions still guarding her flanks. \\\"Though you were not entirely without use.\\\" The last thunder fades.": "",
+  "Aster": "",
+  "At 2-3 / 4-5 / 6 layers, Flower Shadow Trinity changes form. Releasing any stage clears Flyflower.": "",
+  "At 3/6/9/12 Harmony, all allies deal +5%/+10%/+15%/+20% damage.": "",
+  "At 3/6/9/12 Harmony, all allies gain +3/+6/+9/+12 Melee and Ranged Skill.": "",
+  "At dawn a wagon driver reaches camp alone, boots worn through and a broken rein in his hand. Bandits have stopped his caravan near a ruined bridge and kept the others as hostages.\\n\\nEs looks at you. “Will we accept the commission?” Before you answer, she adds, “The people beyond the bridge cannot leave unaided. I believe we should go.”\\n\\nFor the first time she has offered her own judgment first. You turn the map toward her and ask how she would approach. Her finger rests on a narrow path. “Here. It will shorten their wait.”": "",
+  "At dusk a driver reports bandits holding the supply trail. Rachel draws an arc on the map: advance along the slope, watch the exit, and leave her room to place lightning rods where the paths meet.\\n\\n\\\"Do not chase every fleeing fool. Drive them into the same wind.\\\" The company follows her timing. Take Rachel to defeat the defenders and reopen the supply line.": "",
+  "At range 1-2, deal 80 + 35% of current Resolve damage with +20 melee accuracy, 175% armor damage and 25% penetration. On hit reduce initiative by 30 through the target next normal turn end. Uses fixed base damage, independent of weapon or actual offhand shield. Resolve scaling is capped at 150 current Resolve.\\nSpend 1 scale. Give another roster ally within 3 tiles a 70 HP scale shield for 2 caster normal turns and designate them as the single guarded ally. While visible within 2 tiles, transfer 35% of remaining HP damage after their shield, within the shared budget. Transferred damage bypasses all Argente defenses and can kill her. Cooldown 2.\\nSpend 3 scales. Up to 5 roster allies within 2 tiles, including self, lowest HP ratio first: heal 20 HP and grant 55 shield for 2 caster normal turns. Other recipients are guarded until your next normal turn, sharing the same 2-action/35-HP budget. Same-source shields refresh or keep the greater remainder, never add. Cooldown 3.": "",
+  "At twilight, Liuying stands alone on a ridge and watches the company's lamps come alive one by one. SAM's outline rises behind her in teal flame, then quietly kneels as though awaiting her permission.\\n\\nShe asks whether it would count as living if everyone remembered only the armor. Glamoth needed cavalry, enemies feared SAM, and even those she saved thanked the fire that descended from the sky. The girl named Liuying always seemed hidden behind victory.\\n\\nWind catches her silver hair. She presses a hand to her chest, where there is no armor—only a clear, hurried heartbeat. %SPEECH_ON%I want to fight, but not to prove a weapon still has value. I want to know whether anyone will call my name after the fire is gone.%SPEECH_OFF%": "",
+  "Attacks with the signature orbal bow gain +10 accuracy, require no arrows and can be fired while engaged. Other range, terrain, defense and accuracy modifiers still apply.\\nSuccessful active healing, fatigue recovery or support buffs on another ally grant Radiance (maximum 1), including orbment support arts. The next orbal bow attack action gains +25% damage and +10 percentage points armor penetration for its entire area; even an all-miss action consumes it. Self support and regeneration ticks do not trigger it.": "",
+  "Audience Gifts remaining: ": "",
+  "Available clone spaces: ": "",
+  "Available in ": "",
+  "Available nullifications: ": "",
+  "Available stage: ": "",
+  "Axe": "",
+  "Background": "",
+  "Banner Thrust: 4 AP / 12 fatigue. Enemy at 1-2 tiles: 140% weapon/125% armor, weapon penetration +20 points. Total accuracy +25+20% of current Resolve (rounded down), including own passive. Costs already include reductions.\\nRally the Ranks: 3 AP / 18 fatigue. Once per round, pay first then self and allies within aura recover 15 fatigue and gain one morale level; I restores 20 and two morale levels, V 30 and two. Tiers replace.\\nTwin Star Thrust: 5 AP / 22 fatigue. Two hits on one enemy at 1-2 tiles, each 90% weapon damage+25% of current Resolve (rounded down) ordinary damage; V 100%+50% of current Resolve (rounded down). Weapon armor/penetration, total accuracy +20+20% of current Resolve (rounded down). Stop on death, no retarget.\\nBanner Cleanse: 3 AP / 15 fatigue. Once per round, self/ally within 6 and one adjacent additional ally: remove stun/daze/stagger/root/disarm/knockdown and restore 30 fatigue each. Does not clear bleeding, poison, curses or injuries.": "",
+  "Barbarians": "",
+  "Bardiche": "",
+  "Barrier remaining: ": "",
+  "Base damage = 80 + 50% of current Resolve; 150% armor damage and 35% armor penetration. Independent of weapon damage; strikes the body.": "",
+  "Base damage: ": "",
+  "Base heal + target maximum health percentage: ": "",
+  "Battle-Hardened": "",
+  "Before dawn, Himeko tries on the newly restored ceremonial armor. Its white breastplate is impossibly thin yet answers a knuckle with a steady ring; crimson panels and golden stars follow her silhouette.\\n\\nThe final shoulder clasp refuses to close. She turns her back, lifts her long hair, and places the tiny golden star in your hand. When you fasten it, she does not look away.\\n\\n%SPEECH_ON%I used to think homecoming was only a route. Now I think it can also be a person.%SPEECH_OFF%": "",
+  "Before dawn, Xilian asks you to come alone to the command tent. The old ledger from that first night lies open on the table. Its pages are filled with names, dates, and wounds, but also arguments by the fire, songs sung out of tune, and half a loaf someone tried to hide. Together, those insignificant details prove that the company truly lived through a stretch of time that will never repeat.\\n\\nInstead of her familiar battle attire, she wears a bridal gown of white lace, pale-violet crystal, and ice-blue flowers. Morning light falls through her veil and pink hair, illuminating the hand that rests upon the final blank page—and the violet crystal ring upon her finger. She places a flower of memory in the corner and raises the quill, yet hesitates before making the first mark.\\n\\nXilian has always written only after things ended, as though loss alone could prove a moment had existed. Today, she looks upon a page that has not yet been written and whispers: %SPEECH_ON%I want to write down today before it begins. Not because I am afraid of forgetting, but because I finally believe we truly have another page.%SPEECH_OFF%She writes the first stroke, then raises her eyes to you.": "",
+  "Before dawn, soot on the token's back reveals an old road leading to a burned chapel occupied by brigands. They have piled stolen keepsakes among the ashes and imprisoned several refugees still waiting for help.\\n\\nAt the ruin Jeanne drives her ash-stained banner into the earth. You brace the lower shaft with one hand, and she does not pull away.\\n\\n%SPEECH_ON%Then this time I will not answer in God's place. I will only make certain they know that, at their most frightened, someone will still come to stand beside them.%SPEECH_OFF%": "",
+  "Before sunrise, Jeanne stands in the quiet command tent wearing a wedding gown remade from the language of her sacred banner: ivory skirts patterned like silver armor, a deep-blue veil falling from her shoulders, and pale golden lilies woven along her waist and long hair. She has not hidden the warrior she is; a silver bracer remains at her wrist. Only now a clearly shining ring rests on the fourth finger of her left hand.\\n\\nShe holds that hand to her heart, as though confirming the vow and making certain you can see her choice.\\n\\n%SPEECH_ON%Once I would have burned away my life for everyone without ever asking what Jeanne wished to keep. Now I have one selfish wish: when the fighting ends, I still want to return to you.%SPEECH_OFF%": "",
+  "Before supper, Rachel asks after a late scout and sends Gii with hot water for the wounded. You put her cup in its usual place. It has been a long time since anyone asked how long she would stay.\\n\\nHer eyes pass over the tents, the fire and familiar faces. \\\"Leave a meal for him when he returns.\\\" The instruction is as ordinary as the evening breeze.": "",
+  "Begin combat with 3 CC (maximum 6). Recover 1 CC each natural turn after the first, and 1 on the first Pulse hit each round. Waiting, extra turns and multi-hits do not duplicate recovery.": ""
+ },
+ "ctx": {
+  "+10 Melee Skill and +10 Melee Defense. After the first round, recover 10 additional Fatigue on the first normal turn each round. Signature attacks and parry counters inherit current melee weapon damage and penetration, including additional penetration, then add 100 percentage points of penetration. Final penetration is capped at 100%; each excess percentage point grants 1% damage to that attack. Ordinary weapon skills retain their own rules. Waiting and extra turns do not repeat recovery.": [
+   "Description"
+  ],
+  "+10 resolve.": [
+   "Description"
+  ],
+  "+15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +20 Resolve, +20% damage, and -25% Fatigue generated.": [
+   "Text",
+   "text"
+  ],
+  "+15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +20 Resolve, and +20% damage.": [
+   "text"
+  ],
+  "+15 Melee/Ranged Skill, +20 Resolve, +20% paid direct attack HP and armor damage, and recover 10 Fatigue at the first normal turn each round. Unlimited maintenance range. Paused by charm; removed on death, leaving battle or switching partners.": [
+   "Description"
+  ],
+  "+15 initiative.": [
+   "Description"
+  ],
+  "+30 maximum HP and immunity to charm. At the first normal turn each round, heal 8% maximum HP (rounded down, minimum 1). Survive the first lethal hit each battle with 40% maximum HP (rounded up), without repairing armor or cleansing injuries. Then halve direct attack damage until the next normal turn begins; that turn loses 4 AP. Waiting and extra turns do not refresh healing or consume this protection or AP penalty.": [
+   "Description"
+  ],
+  "+30 maximum HP and immunity to charm. At the first normal turn each round, heal 8% maximum HP (rounded down, minimum 1). Survive the first lethal hit each battle with 40% maximum HP (rounded up), without repairing armor or cleansing injuries. Then halve direct attack damage until the next normal turn begins; that turn loses 4 AP. Waiting and extra turns do not refresh healing or consume this protection or AP penalty.\\n\\nStart with 2 Seals, maximum 6. Once per round, gain 1 when the partner damages enemy HP or armor with a paid direct attack, and 1 when C.C. loses HP to an enemy paid direct attack. No Seals from DOT, follow-ups, counters, opportunity attacks, friendly fire or self-damage. An active contract works at any distance. Waiting and extra turns do not reset the limits.": [
+   "Description"
+  ],
+  "-20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the next normal turn ends. Waiting and extra turns do not expire it.": [
+   "Description"
+  ],
+  "...A tea party must wait until its guests arrive.": [
+   "Text"
+  ],
+  "...Fortress Two. Prim has the original appropriation book. She is my cousin. Do not turn her into a hostage for your payment.": [
+   "Text"
+  ],
+  "...I thought you were asking the captain.": [
+   "Text"
+  ],
+  "...I will bring her those words. I am not pleading your case.": [
+   "Text"
+  ],
+  "...Understood, Master. The casket needs repairing too, doesn't it?": [
+   "Text"
+  ],
+  "12 webknechts": [
+   "EnemyText"
+  ],
+  "2 AP / 0 fatigue. Once per round, restore 30 fatigue, 40 from IV. Requires a one-handed sword, no separate offhand item equipped and positive current fatigue. Does not attack or add momentum.": [
+   "Description"
+  ],
+  "2 AP / 12 fatigue. Gain +20 melee defense until the first normal turn in a later round. An active adjacent single-target melee miss triggers a free 100% counter (IV 150%), +10 accuracy/+25 weapon penetration points. Completed counters restore 5 fatigue, at most 30 per round. No counters to opportunity/ranged/area attacks or while rooted, stunned or disarmed.": [
+   "Description"
+  ],
+  "2 AP / 12 fatigue. Gain +30 melee defense until the first normal turn in a later round. Waits and extra turns do not end it; recasts refresh. No equipment requirement; replaced by Fortress at III.": [
+   "Description"
+  ],
+  "2 AP / 15 fatigue. Rifle damage +50% and +10 accuracy for this turn and the next normal turn. Immediately gain 1 cannon charge outside the round's gain limits. Cooldown: 4 normal turns. For example, used on normal turn 1, ready again on normal turn 5. Does not boost the cannon, replenish ammunition or restore AP.": [
+   "Description"
+  ],
+  "2 AP / 18 fatigue. No equipment requirement: +40 defenses, 30% less direct HP/armor damage and forced-movement immunity until the first normal turn in a later round. At V this becomes permanent for the battle without an active button.": [
+   "Description"
+  ],
+  "2 AP, 12 Fatigue, cooldown 3 global rounds. Through the end of your next normal turn: painting damage +20%; once per global round, Father adds 1 Ink Mark to one surviving Brushstroke or Alien Octopus hit target, preferring the main target. This adds no damage or Inspiration. Resist the next 2 negative morale checks originating from hostile skills, excluding allied death/fleeing cascades. No summoned unit is created.": [
+   "Description"
+  ],
+  "3 AP / 12 fatigue. Adjacent enemy: 125% weapon damage, III 150%, sword armor ratio; +30 total accuracy and weapon penetration +40 points. IV fatigue cost becomes 10. Momentum damage applies independently.": [
+   "Description"
+  ],
+  "3 AP / 14 fatigue. One-handed melee weapon and shield: adjacent enemy 100% damage/150% armor/30% penetration/+30 accuracy. Hit dazes/staggers and knocks one tile; if knockback is impossible, force stun for one normal turn.": [
+   "Description"
+  ],
+  "3 AP / 15 fatigue. Adjacent shielded enemy: apply double shield damage through native shield-break handling. Only an actual break on a surviving original enemy follows at 145% weapon/100% armor/60% penetration/+35 accuracy. No body hit without break; pressure applies to the body follow-up.": [
+   "Description"
+  ],
+  "3 AP / 15 fatigue. Once per round, self/ally within 6 and one adjacent additional ally: remove stun/daze/stagger/root/disarm/knockdown and restore 30 fatigue each. Does not clear bleeding, poison, curses or injuries.": [
+   "Description"
+  ],
+  "3 AP / 16 fatigue. Enemy within 8 tiles: automatic hit, no damage; apply web, subtract 3 current AP once for this cast, and apply current Divine Seal.": [
+   "Description"
+  ],
+  "3 AP / 16 fatigue. Once per round: adjacent enemy, 100% weapon/350% armor/15% penetration/+40 accuracy. After hit damage, remove 25% of remaining armor, rounded down from head and body; misses do not shave armor.": [
+   "Description"
+  ],
+  "3 AP / 18 fatigue. Once per round, pay first then self and allies within aura recover 15 fatigue and gain one morale level; I restores 20 and two morale levels, V 30 and two. Tiers replace.": [
+   "Description"
+  ],
+  "3 AP / 8 fatigue / 1 round. Range 1-7, 100% rifle damage, +20 accuracy. -4 accuracy per tile beyond 3 and -15 while any enemy is adjacent. Retains line of sight, cover, shields, elevation, night and ranged resistance. Misses consume ammunition.": [
+   "Description"
+  ],
+  "3 AP / 8 fatigue / 1 round. Range 1-7, 100% rifle damage, +20 accuracy. -4 accuracy per tile beyond 3 and -15 while any enemy is adjacent. Retains line of sight, cover, shields, elevation, night and ranged resistance. Misses consume ammunition.\\n\\n4 AP / 18 fatigue; requires 3 rounds. Range 1-7, up to 3 independent shots at one target, each at 70% rifle damage and +5 accuracy. Uses Tactical Shot's distance/melee penalties. Two hits on the primary target apply Suppressed. Stop when the target dies, retaining unfired rounds without retargeting or refunding AP/fatigue. The burst is one action.\\n\\n3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 standard rounds: 100% base damage, 160% armor damage and 45% armor penetration. Unavailable with a full standard magazine or no standard reserve; supports partial reloads. Firearm mastery does not reduce reload AP.\\n\\n3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 AP rounds: 80% base damage, 220% armor damage and 70% armor penetration. These replace standard-round parameters. Unavailable with a full AP magazine or no AP reserve.\\n\\n2 AP / 15 fatigue. Rifle damage +50% and +10 accuracy for this turn and the next normal turn. Immediately gain 1 cannon charge outside the round's gain limits. Cooldown: 4 normal turns. For example, used on normal turn 1, ready again on normal turn 5. Does not boost the cannon, replenish ammunition or restore AP.\\n\\n6 AP / 30 fatigue / 3 charges, once per global round. Range 2-7; requires the signature rifle and no adjacent enemy. Center: 400% base damage / 250% armor damage / 65% penetration. Adjacent enemies: 160% / 200% / 35%. Independent of rifle ammo. Each target rolls separately with +25 accuracy, no distance penalty, ignoring shields. Splash resolves even if the center misses; no friendly fire or wall penetration. A previously marked center takes an extra x1.25 damage, alongside the mark's x1.15. Does not apply marks, consume rifle ammo or generate charges. Misses are not refunded.": [
+   "Description"
+  ],
+  "3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 AP rounds: 80% base damage, 220% armor damage and 70% armor penetration. These replace standard-round parameters. Unavailable with a full AP magazine or no AP reserve.": [
+   "Description"
+  ],
+  "3 AP / 8 fatigue. Return remaining rounds to their reserve pool and load up to 12 standard rounds: 100% base damage, 160% armor damage and 45% armor penetration. Unavailable with a full standard magazine or no standard reserve; supports partial reloads. Firearm mastery does not reduce reload AP.": [
+   "Description"
+  ],
+  "3 AP, 10 Fatigue, range 1-4. Ranged Skill +15 accuracy. Base damage is floor(55 + 0.35 x current Resolve), 100% armor damage and 25% armor penetration. Shields apply. Deals damage before adding ink.\\n\\n2 AP, 12 Fatigue, cooldown 3 global rounds. Gain 2 Inspiration outside the attack-income cap and +25 to both defenses until your next normal turn starts. Does not remove control effects or guarantee evasion.\\n\\n2 AP, 12 Fatigue, cooldown 3 global rounds. Through the end of your next normal turn: painting damage +20%; once per global round, Father adds 1 Ink Mark to one surviving Brushstroke or Alien Octopus hit target, preferring the main target. This adds no damage or Inspiration. Resist the next 2 negative morale checks originating from hostile skills, excluding allied death/fleeing cascades. No summoned unit is created.\\n\\n4 AP, 18 Fatigue, cooldown 2 global rounds. Select an enemy at range 2-4; hit up to 3 enemies within radius 1, main target first, then distance from the center, with ties resolved in a fixed order. Each rolls Ranged Skill +20 and deals 40 plus 25% of current Resolve damage, rounded down, 100% armor damage, 25% penetration. Shields apply. Each surviving hit gains ink; the whole action grants at most 1 Inspiration.\\n\\n6 AP, 35 Fatigue, 6 Inspiration, cooldown 3 global rounds. Select an enemy at range 2-5, radius 1. Each rolls Ranged Skill +25, ignoring shield defense. Base damage is 110 plus 50% of current Resolve, rounded down, then +15% per pre-cast Ink Mark, rounded down; 150% armor damage, 35% penetration. Existing ink vulnerability applies. Hits consume all ink; misses preserve it. +20% damage against explicitly registered human types; orcs, goblins, undead and unregistered mod enemies do not qualify. No ink, Father assist or Inspiration gained.": [
+   "Description"
+  ],
+  "3 AP, 12 Fatigue, cast at 1–4 tiles, 2-round cooldown. Bind one roster ally: +15 Melee/Ranged Skill, +20 Resolve, +20% HP and armor damage on paid direct attacks, and recover 10 extra Fatigue at the first normal turn each round. No maintenance range. Charm pauses the contract; death or leaving battle ends it. Switching cancels the old contract and oath without refunding resources or uses. Cannot recast on the same ally or stack contracts.": [
+   "Description"
+  ],
+  "3 AP, 12 Fatigue, cast at 1–4 tiles, 2-round cooldown. Bind one roster ally: +15 Melee/Ranged Skill, +20 Resolve, +20% HP and armor damage on paid direct attacks, and recover 10 extra Fatigue at the first normal turn each round. No maintenance range. Charm pauses the contract; death or leaving battle ends it. Switching cancels the old contract and oath without refunding resources or uses. Cannot recast on the same ally or stack contracts.\\n\\n4 AP, 18 Fatigue, adjacent enemy, 2-round cooldown. No weapon hit roll: -20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the target finishes its next normal turn. First make one negative morale check at -10 difficulty using pre-debuff Resolve. Deals no direct damage. Undead, constructs and explicitly mind-immune targets are invalid. Does not stack; waiting and extra turns do not expire it.\\n\\n6 AP, 30 Fatigue, 4 Seals, once per battle; target the current partner within 4 tiles. Immediately recover 20 Fatigue and gain +25% paid direct attack damage, adding to the contract for +45% total. Survive one lethal hit with 30% maximum HP; C.C. pays 20% maximum HP (rounded up, cannot fall below 1). This cost triggers no damage reactions or Seals. The rescued ally then takes half direct attack damage until their next normal turn. Expires at the start of round r+2 after casting in round r. No maintenance range. Charm pauses benefits but not time; switching or leaving battle ends the oath.": [
+   "Description"
+  ],
+  "3 AP, 18 Fatigue, 3-round cooldown. Gain 2 Gate Keys. Bless yourself and roster allies within 3 tiles and line of sight: recover 10 Fatigue at the start of each of their next two normal turns; their next paid direct attack gains +15% damage for the entire action, consumed even on a miss. Free attacks, counters, follow-ups and damage over time neither benefit nor consume the charge. Does not stack or add recovery charges; expires after the second subsequent normal turn.": [
+   "Description"
+  ],
+  "3 AP, 18 Fatigue, range 1–5, 3-round cooldown. The target deals 20% less direct attack damage through its next two normal turns. After AP restoration on its next normal turn, remove up to 2 AP without reducing it below 6 by this skill alone. Does not remove AP immediately; waiting and extra turns do not repeat the loss. Does not stack. Gain 1 Gate Key when a debuff is applied; targets immune to both parts cannot be selected.": [
+   "Description"
+  ],
+  "3 AP, 8 Fatigue, range 2–6. Requires a bow and one arrow. Attack for 100% bow damage with +10 accuracy, using ordinary distance, elevation, cover, diversion and applicable bow mastery rules. A surviving selected target hit receives the sole Air Lock: Enterprise’s next airstrike containing it gains +10 accuracy and ×1.20 base damage against it, consuming the lock even on a miss. Expires at Enterprise’s next normal turn. With Dauntless Wings equipped, Guidance reaches 2–7 with +5 additional bow accuracy; Air Lock becomes +15 accuracy and ×1.35 base damage, and an airstrike hitting the locked target restores 4 Fatigue once per global round.": [
+   "Description"
+  ],
+  "3 AP, 8 Fatigue, range 2–6. Requires a bow and one arrow. Attack for 100% bow damage with +10 accuracy, using ordinary distance, elevation, cover, diversion and applicable bow mastery rules. A surviving selected target hit receives the sole Air Lock: Enterprise’s next airstrike containing it gains +10 accuracy and ×1.20 base damage against it, consuming the lock even on a miss. Expires at Enterprise’s next normal turn. With Dauntless Wings equipped, Guidance reaches 2–7 with +5 additional bow accuracy; Air Lock becomes +15 accuracy and ×1.35 base damage, and an airstrike hitting the locked target restores 4 Fatigue once per global round.\\n\\n6 AP, 20 Fatigue, 2 sortie points, range 2–7. Strike one visible enemy for 55–70 base damage, 150% armor damage, 25% armor penetration and +15 accuracy.\\n\\n6 AP, 24 Fatigue, 2 sortie points. Select a starting tile 2–7 tiles away; attack visible enemies along the three highlighted tiles extending away from Enterprise. Allies are safe. Off-map tiles and tiles farther than 7 are excluded. Each target takes 35–45 base damage, 100% armor damage, 20% armor penetration, with +10 accuracy. Roll Lucky E once for the entire action.\\n\\n7 AP, 35 Fatigue, 3 sortie points, once per battle, range 2–7. Strike a visible enemy and visible enemies on adjacent tiles, sparing allies and excluding targets farther than 7. Base damage is 60–80 at the center and 30–40 around it; 150% armor damage, 25% armor penetration and +15 accuracy. Each enemy is struck once; roll Lucky E once for the entire action.": [
+   "Description"
+  ],
+  "4 AP / 12 fatigue. Enemy at 1-2 tiles: 140% weapon/125% armor, weapon penetration +20 points. Total accuracy +25+20% of current Resolve (rounded down), including own passive. Costs already include reductions.": [
+   "Description"
+  ],
+  "4 AP / 16 fatigue. One enemy 1-2 tiles away: 130% damage/50% penetration at one, 180%/80% and ignores shield at two; armor 150%, +40 accuracy. Hits apply current Divine Seal.": [
+   "Description"
+  ],
+  "4 AP / 16 fatigue. Within 8 tiles, automatically hits body for 70 + 50% of current HP, rounded down, 100% armor damage and 50% penetration. Armor and damage reduction still apply.": [
+   "Description"
+  ],
+  "4 AP / 18 fatigue. Adjacent enemy: 190% weapon damage, IV 210%, V 260%; armor 125%, total accuracy +35 (V +45), weapon penetration +45 percentage points (V +65). Ignores shields.": [
+   "Description"
+  ],
+  "4 AP / 18 fatigue; requires 3 rounds. Range 1-7, up to 3 independent shots at one target, each at 70% rifle damage and +5 accuracy. Uses Tactical Shot's distance/melee penalties. Two hits on the primary target apply Suppressed. Stop when the target dies, retaining unfired rounds without retargeting or refunding AP/fatigue. The burst is one action.": [
+   "Description"
+  ],
+  "4 AP / 20 fatigue. Adjacent enemy 175% weapon/125% armor/65% penetration/+35 total accuracy. Furnace pressure on the target's first hit is separate.": [
+   "Description"
+  ],
+  "4 AP / 20 fatigue. Adjacent enemy: 150% weapon damage, 250% armor damage, 50% penetration, +35 total accuracy; hits apply daze, stagger and shatter. III unarmored bonus is separate.": [
+   "Description"
+  ],
+  "4 AP / 25 fatigue. Self or ally within 8 tiles takes zero HP/head/body damage, including fixed and periodic damage, until their first normal turn in a later round. Waiting does not end it; no control/debuff immunity.": [
+   "Description"
+  ],
+  "4 AP, 15 fatigue, 0 natural rounds cooldown. Range 1–6. Orbal bow attack. Hits burn the target for 8 HP at the start of its next 2 normal turns. Refreshes without stacking; fire and debuff immunity apply. Damage 45–65 + 0.4 × current ranged skill; armor multiplier 0.9, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "4 AP, 15 fatigue, 0 natural rounds cooldown. Range 1–6. Orbal bow attack. Hits burn the target for 8 HP at the start of its next 2 normal turns. Refreshes without stacking; fire and debuff immunity apply. Damage 45–65 + 0.4 × current ranged skill; armor multiplier 0.9, penetration 30%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.\\n8 AP, 42 fatigue, 4 natural rounds cooldown. Range 2–6. Attack enemies on and adjacent to the selected tile. When Radiance is consumed, restore 12 fatigue once to other allies within 3 tiles after the entire attack. Damage 95–125 + 0.65 × current ranged skill; armor multiplier 1.4, penetration 35%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "4 AP, 16 fatigue, 0 natural rounds cooldown. Range 1–4. Ranged orbal attack; applies a mark on hit. Damage 45–60 + 0.35 × max(current melee, ranged skill); armor multiplier 0.8, penetration 30%.\\n8 AP, 45 fatigue, 4 natural rounds cooldown. Range 1–2. Strike an enemy and all adjacent enemies. Each detonated mark adds 25% damage. Damage 110–145 + 0.7 × max(current melee, ranged skill); armor multiplier 1.5, penetration 40%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "4 AP, 18 Fatigue, adjacent enemy, 2-round cooldown. No weapon hit roll: -20 Melee/Ranged Skill, -15 Resolve and -30 Initiative until the target finishes its next normal turn. First make one negative morale check at -10 difficulty using pre-debuff Resolve. Deals no direct damage. Undead, constructs and explicitly mind-immune targets are invalid. Does not stack; waiting and extra turns do not expire it.": [
+   "Description"
+  ],
+  "4 AP, 18 Fatigue, cooldown 2 global rounds. Select an enemy at range 2-4; hit up to 3 enemies within radius 1, main target first, then distance from the center, with ties resolved in a fixed order. Each rolls Ranged Skill +20 and deals 40 plus 25% of current Resolve damage, rounded down, 100% armor damage, 25% penetration. Shields apply. Each surviving hit gains ink; the whole action grants at most 1 Inspiration.": [
+   "Description"
+  ],
+  "4 AP, 22 Fatigue, range 1–4, radius 1, 3-round cooldown. Visible enemies suffer Erosion: -10 Melee and Ranged Defense for two subsequent normal turns. Terror attempts a stun at each of their next two normal turn starts. Chance: clamp(45 + 0.5 × (caster Resolve at cast - current target Resolve), 15, 65)%. Terror ends after a successful stun. Respects morale, fear, stun and explicit debuff immunity; native status resistance can still reject a stun. At most one Terror stun per target per battle, shared by all Abigails. No direct damage.": [
+   "Description"
+  ],
+  "4 AP, 25 Fatigue. Hit +20; 120% weapon and 150% armor damage. The erosion-marked primary target takes 30 armor and 15 hitpoint fixed damage. Can be used once per own turn.": [
+   "Text",
+   "text"
+  ],
+  "4 AP, 25 fatigue. Strike one adjacent enemy for 135% weapon damage, with an additional 150% armor-damage multiplier. Normal accuracy, armor and shield rules; no fixed damage or follow-up attack.": [
+   "Description"
+  ],
+  "5 AP / 22 fatigue. Two hits on one enemy at 1-2 tiles, each 90% weapon damage+25% of current Resolve (rounded down) ordinary damage; V 100%+50% of current Resolve (rounded down). Weapon armor/penetration, total accuracy +20+20% of current Resolve (rounded down). Stop on death, no retarget.": [
+   "Description"
+  ],
+  "5 AP / 24 fatigue. Once per round, center 1-2 tiles away plus two flanks, each enemy is struck once. 120% damage (two-tile center 170%), 150% armor, 50% penetration (two 80% and ignores shields), +40 accuracy; hits apply seals.": [
+   "Description"
+  ],
+  "5 AP / 25 fatigue. Once per round, one-handed melee weapon and shield: all adjacent enemies 100% damage/150% armor/30% penetration/+20 accuracy. Hits daze/stagger without knockback or friendly fire.": [
+   "Description"
+  ],
+  "5 AP / 25 fatigue. Once per round, three hits on one enemy at 85% weapon damage each, V 100%; sword armor ratio, +25 accuracy/+25 penetration points plus momentum. Stop on death. V costs 4 AP only if already at 10 stacks before casting; no retroactive refund.": [
+   "Description"
+  ],
+  "5 AP / 25 fatigue. Once per round, two separate strikes at 140%, IV 160%, V 210%; armor 125%, accuracy +35 (V +45), weapon penetration +40 points (V +60), ignore shields. II-III same target; from IV choose one target twice or two adjacent enemies. Never retargets after death.": [
+   "Description"
+  ],
+  "5 AP / 26 fatigue. Once per round, all adjacent enemies: 120% weapon/275% armor/40% penetration/+30 accuracy. Hits apply daze, stagger and shatter. Allies are excluded.": [
+   "Description"
+  ],
+  "5 AP / 26 fatigue. Once per round, center 2-7 tiles away and first ring: each enemy will receive web and Divine Seal without damage. Allies excluded.": [
+   "Description"
+  ],
+  "5 AP / 28 fatigue. Once per round, all adjacent enemies 160% weapon/125% armor/55% penetration/+30 accuracy. Pressure applies once per enemy first hit; allies excluded.": [
+   "Description"
+  ],
+  "5 AP / 30 fatigue. At most two casts per battle, each living player target triggers once, range 8. Before the first lethal hit, consume seal; set HP/fatigue to 50% maximum, zero AP and end this round's action, clear bleed/poison. Preserve armor, equipment, position and counters. Does not revive corpses.": [
+   "Description"
+  ],
+  "6 AP / 0 fatigue. Once per round, requires an adjacent enemy. Each adjacent enemy takes 200% weapon damage+precast current fatigue ordinary damage, 125% armor/70% penetration/+40 accuracy. After all hits/misses set own fatigue to zero. No extra pressure.": [
+   "Description"
+  ],
+  "6 AP / 30 fatigue / 3 charges, once per global round. Range 2-7; requires the signature rifle and no adjacent enemy. Center: 400% base damage / 250% armor damage / 65% penetration. Adjacent enemies: 160% / 200% / 35%. Independent of rifle ammo. Each target rolls separately with +25 accuracy, no distance penalty, ignoring shields. Splash resolves even if the center misses; no friendly fire or wall penetration. A previously marked center takes an extra x1.25 damage, alongside the mark's x1.15. Does not apply marks, consume rifle ammo or generate charges. Misses are not refunded.": [
+   "Description"
+  ],
+  "6 AP / 30 fatigue. Once per round, center 1-3 tiles away and first ring: enemies take 140% weapon/300% armor/45% penetration/+35 accuracy. Hits daze, stagger and shatter; center attempts a stun respecting immunity.": [
+   "Description"
+  ],
+  "6 AP / 30 fatigue. Once per round, within 8 tiles, automatically hits body for 150 + 80% of current HP, rounded down, 200% armor and 70% penetration, using normal armor/reduction rules.": [
+   "Description"
+  ],
+  "6 AP / 32 fatigue. Once per round, three hits on one enemy at 100% weapon/100% armor/65% penetration/+35 accuracy each. Pressure once for the action; stop on original target death, no retarget.": [
+   "Description"
+  ],
+  "6 AP / 36 fatigue. Once per round: first hit 200% weapon/550% armor/65% penetration/+45 accuracy. On hit clear remaining head/body armor; if the original target survives, follow once at 200% (includes unarmored bonus)/150% armor/100% penetration. No follow-up on miss or death.": [
+   "Description"
+  ],
+  "6 AP, 30 Fatigue, 4 Seals, once per battle; target the current partner within 4 tiles. Immediately recover 20 Fatigue and gain +25% paid direct attack damage, adding to the contract for +45% total. Survive one lethal hit with 30% maximum HP; C.C. pays 20% maximum HP (rounded up, cannot fall below 1). This cost triggers no damage reactions or Seals. The rescued ally then takes half direct attack damage until their next normal turn. Expires at the start of round r+2 after casting in round r. No maintenance range. Charm pauses benefits but not time; switching or leaving battle ends the oath.": [
+   "Description"
+  ],
+  "6 AP, 35 Fatigue, 6 Gate Keys, range 2–6, 3-round cooldown. First dispel Adrenaline, Killing Frenzy, Shieldwall, Spearwall and Riposte, then make one attack with +35 Ranged Skill. Base damage: floor(160 + 0.6 × Resolve), 150% armor damage and 65% armor penetration. If the target had Abigail Terror or Erosion at cast, multiply damage by 1.25 once. Remove both marks from a surviving target on hit or miss. A miss does not refund costs, cooldown or dispelled buffs.": [
+   "Description"
+  ],
+  "6 AP, 35 Fatigue, 6 Inspiration, cooldown 3 global rounds. Select an enemy at range 2-5, radius 1. Each rolls Ranged Skill +25, ignoring shield defense. Base damage is 110 plus 50% of current Resolve, rounded down, then +15% per pre-cast Ink Mark, rounded down; 150% armor damage, 35% penetration. Existing ink vulnerability applies. Hits consume all ink; misses preserve it. +20% damage against explicitly registered human types; orcs, goblins, undead and unregistered mod enemies do not qualify. No ink, Father assist or Inspiration gained.": [
+   "Description"
+  ],
+  "7 AP / 36 fatigue. Cooldown two rounds. Center 1-2 and first ring: 150% damage (two-tile center 200%), armor 150%, penetration 60% (two 90%, ignore shields), +50 accuracy. Regardless of hit, surviving enemies receive web/permanent seal; center forced stun for one normal turn, including bosses.": [
+   "Description"
+  ],
+  "8 AP, 42 fatigue, 4 natural rounds cooldown. Range 2–6. Attack enemies on and adjacent to the selected tile. When Radiance is consumed, restore 12 fatigue once to other allies within 3 tiles after the entire attack. Damage 95–125 + 0.65 × current ranged skill; armor multiplier 1.4, penetration 35%. Requires the intact signature weapon. Damage replaces weapon base values; applicable perks and orbment bonuses remain.": [
+   "Description"
+  ],
+  "A Valkyrie from 影之诗. Melee/ranged defense +10. Moving grants +15 accuracy to the next paid special attack action; does not stack. Start with 3/9 tailfire. Non-finisher special hits grant 1 tailfire, at most 2 per round. Paid ordinary movement into 2 distinct new tiles grants 2, once per round; teleports and free moves do not count. At 9 tailfire: +30 initiative.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 影之诗. Melee/ranged defense +15; ordinary damage taken -25%. Start with 4/6 scales, regain 1 on subsequent normal turns. Each round, 60 HP damage from paid hostile direct attacks, including own scale-shield absorption, grants 1 scale. First shield granted to another ally each round gives self 30 shield. Guarding shares a cap of 2 hostile actions and 35 transferred HP per action.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 影之诗. Start with 5/6 scales and 1/3 prestige; regain 2 scales on subsequent normal turns. Paid scale consumption grants equal prestige, except Golden Dragon. The first such action each round echoes after resolving: up to 3 enemies within 1 tile of the cast target position take 25 + 25% of current Resolve damage, +20 ranged accuracy, 150% armor damage, 35% penetration. No recursion. Resolve scaling is capped at 150 current Resolve.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 英雄传说 黎之轨迹. Melee defense +10. Gain 1 insight on your first paid melee hit each round, and 1 when your studied enemy first misses you in melee. If that enemy is adjacent, counter once per round for 1.25x melee weapon damage, +20 accuracy and 150% armor damage. Free counters do not charge insight. Start with 2/3 insight.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 蔚蓝档案 / Blue Archive. Signature gun hits suppress: -15 melee/ranged skill and -20 initiative through the target next normal turn end; damage against Hina is reduced by 15%. Gun accuracy +10 until Hina moves this normal turn. Heat 0-8, starting at 0; cool 1 on subsequent normal turns.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 蔚蓝档案 / Blue Archive. Take 20% less ordinary damage. The signature SMG can fire adjacent to enemies. Gun attacks gain +10 accuracy at range 1-2; beyond range 3, lose 5 accuracy per tile. Magazine: 3 bursts at battle start; equipment changes do not refill it.": [
+   "BackgroundDescription"
+  ],
+  "A Valkyrie from 鸣潮. Other roster allies within 5 tiles record paid direct attacks that deal HP or armor damage. Alternating melee/ranged attacks from different allies consume 1 reflection to follow up for 65 + 25% of current Resolve damage: +20 ranged accuracy, 150% armor damage, 40% penetration, range 6. At most 2 per round; no free-attack recursion. Start with 2/3 reflections, regain 1 on subsequent normal turns. Resolve scaling is capped at 150 current Resolve.": [
+   "BackgroundDescription"
+  ],
+  "A broken star chart awakens along the spear and points toward an old armory camp occupied by brigands. Himeko drains her coffee, puts on her coat, and places the second key to its case in your palm.\\n\\n%SPEECH_ON%If you will recover it with me, then from now on we will decide together where this spear points.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "A clerk stops you in the market. He claims that unknown stone fragments must be confiscated and asks Es to judge who is worthy to possess them.\\n\\nThat word makes her pause. He presents a red-sealed order and points to several families behind on their taxes, as though the two matters were one. Es reads the paper but does not accept the list.\\n\\n“What is the basis for this judgment?”\\n\\nThe clerk says the seal is the basis. She looks again, expression unchanged, but her hand leaves the sword hilt.": [
+   "Text"
+  ],
+  "A crystal wrapped in old cloth, still holding a faint light. Jeanne and Enterprise entrusted it to you, hoping the next meeting will bring another companion beneath your banner.\\n\\nRight-click in the stash to turn the next summon into a free choice. Consumed only after a successful summon; cancelling, a full roster or a failed summon preserves it.": [
+   "Description"
+  ],
+  "A damp ferry ticket. A harbor trapped in its lantern festival.\\nJoin Abigail and Hokusai to bring the people inside the painting home.": [
+   "Description"
+  ],
+  "A device in the nearby ruins is amplifying residual harmonics into hostile echoes. Kanade offers to shut it down alone. You bring scouting reports and a duty roster showing that each concern has been heard. She listens to the copies. \\\"Together. First, let the wounded leave.\\\"": [
+   "RevealText"
+  ],
+  "A fitted lining and supple martial robe hold protective Nen. Increases the wearer's Nen Guard pool by10/12/15/20%. Armor wears and repairs normally.": [
+   "Description"
+  ],
+  "A hit restores 2 Gem Energy, at most twice per global round.\\nRadius 1, up to 4 enemies. Apply the primary gem; select it using a gem button.\\nOnce per global round, apply the primary and previous distinct gem together. Requires 100 Research.\\nRadius 2, up to 5 enemies; 160% armor damage and 50% penetration. At 180 Research, using all three equipped gems primes Resonance: next finisher +30% damage and refunds 2 Energy.": [
+   "Description"
+  ],
+  "A medical convoy is trapped on a snowy road. Someone suggests taking only those who can walk. A badly wounded traveler silently gives a blanket to another. Kanade kneels and puts it back. \\\"We will take you home.\\\" She asks her companions to secure a route and places her copies at separate junctions.": [
+   "RevealText"
+  ],
+  "A rescued merchant brings you a gold chip stamped with a lion. The raiders took old relics and provisions, leaving ordinary silver behind. Artoria feels a faint drain of mana when the chip approaches her sword.\\n\\nShe starts to rise. You put the remaining bread back into her hand. “Finish eating. We will go together.”\\n\\nThis time she does not object. Together you mark the camp holding the wagon.": [
+   "RevealText"
+  ],
+  "A scout brings an ash-stained map. Ancient soldiers have left the ruins, sealing the last road used by fleeing villagers. Your company could take another route. Rachel knows it.\\n\\nShe studies that thin line for a long time. Even Nago falls silent. You tell her the company is ready; she only needs to show you where to stand. She closes the map. \\\"Then we must not be late.\\\"": [
+   "Text"
+  ],
+  "A signal hidden in the armor leads you underground. An enormous white and crimson machine stands in the dark, wing-blades folded like sails and its stellar core cold.\\n\\nHimeko takes out a palm-sized summoner core and lays your hand over hers. Two pulses travel through the mechanism, and the first morning star ignites in the machine's chest.\\n\\n%SPEECH_ON%It is called Trailblazer. Once it obeyed only coordinates and orders. From today onward, I want it to protect the future we choose together.%SPEECH_OFF%": [
+   "Text"
+  ],
+  "A storm drives the company into an abandoned stone tower. Its roof has long since collapsed, and the broken circular mosaic resembles a loop that can never quite close. When you spread out the map, every route Xilian has marked—no matter how it turns—ends at the same ruin, as though some unseen conclusion were patiently waiting for you to repeat it.\\n\\nXilian sits in the center of the broken ring and braces an old banner against a gap in the wall. She has witnessed too many similar dawns and evenings: fires burned cold, ledgers left unopened, banners fallen in the rain. The images resemble one another so closely that she can no longer always tell whether the choice before her leads toward tomorrow or merely becomes another note beneath the previous loop.\\n\\nThe wind snaps the edge of the banner. Looking back at you, she asks: %SPEECH_ON%If tomorrow brings us back here again, will you still believe today's choice mattered?%SPEECH_OFF%You sit beside her and tell her that the answer is not waiting at the end of the map, but in who chooses to walk the road with her this time.": [
+   "Text"
+  ],
+  "A two-handed spear for Natya. While intact, enables adjacent opportunity attacks with Dragon Fang. Free attacks neither generate nor spend Chasers and trigger no Chaser follow-up or combo. The first direct martial hit each round generates one extra Chaser within the regular generation cap. Grants Star-Piercing Thrust at rank one. At rank three, the first skill each round to spend at least four Chasers returns one after resolution.": [
+   "Description"
+  ],
+  "A village you saved kneels before the saint and asks for blessings. Jeanne patiently lifts each child to their feet. Only after the last lamp goes dark does she walk alone to the river and loosen her silver ornament, letting the water reflect a girl without a crown.\\n\\n%SPEECH_ON%I can discern an enemy's true name, yet I do not know whom others see when they look at me. If the banner breaks and revelation falls silent one day, will you still call me Jeanne?%SPEECH_OFF%\\n\\nYou say her name once, without saint, Ruler, or any title. She remains still for a long moment, then places the blue ribbon she carries into your palm.": [
+   "Text"
+  ],
+  "ALUCARD'S COURT": [
+   "Title"
+  ],
+  "AR Commander / Inheritor": [
+   "Name"
+  ],
+  "Abigail learns Homeward Prayer: the first prayer each battle additionally removes 10 Fatigue from each eligible recipient.\\nUnlock this chapter’s character CG in the Gallery.": [
+   "Special"
+  ],
+  "Accomplice Oath: +45% total paid direct attack damage. Rounds remaining: ": [
+   "text"
+  ],
+  "Active slots ": [
+   "text"
+  ],
+  "Actual penetration ": [
+   "text"
+  ],
+  "Adaptation remaining: ": [
+   "text"
+  ],
+  "After a long march, a narrow tear opens along the sacred banner. Jeanne sits alone beneath the lamp, forcing a needle through the heavy cloth until blood marks her fingertips. You reach for the other edge, but she reflexively draws the banner back against herself.\\n\\n%SPEECH_ON%It has carried too many people's wishes. I should repair it alone.%SPEECH_OFF%\\n\\nYou do not argue. You leave the needle and thread where she can see them. Much later, she unfolds the cloth again and gently passes half of it to you. Your two shadows rest close together across the banner.": [
+   "Text"
+  ],
+  "After a rifle action finishes, its surviving primary target receives the sole Focus Target mark if hit. Until M4's next normal turn, roster allies including M4 gain +10 accuracy and +15% regular HP/armor damage against it, excluding fixed damage and damage over time. The triggering burst does not benefit from its new mark. Missing does not replace the mark; it expires when M4 dies or leaves combat.": [
+   "Description"
+  ],
+  "After a rifle action finishes, its surviving primary target receives the sole Focus Target mark if hit. Until M4's next normal turn, roster allies including M4 gain +10 accuracy and +15% regular HP/armor damage against it, excluding fixed damage and damage over time. The triggering burst does not benefit from its new mark. Missing does not replace the mark; it expires when M4 dies or leaves combat.\\n\\nStart each battle with 3 cannon charges, maximum 6. A paid rifle action dealing HP or armor damage grants 1 charge, up to 2 per global round. Other roster allies' active direct attacks damaging the marked target grant 1 additional charge per round. Multi-hit/area actions count once. Follow-ups, counters, damage over time, fixed damage and cannon attacks grant none. Waiting, extra turns, equipment swaps and skill repair do not reset limits.": [
+   "Description"
+  ],
+  "After a target is locked, the final warp costs ": [
+   "Text",
+   "text"
+  ],
+  "After absorbing the surviving copies, Kanade asks everyone to wait while she rests. She gives the tailor both white and blue cloth and begins braiding two cords together. \\\"Keep both.\\\" Her new azure outfit retains a white lining. She no longer needs every thought to become a single voice.": [
+   "VictoryText"
+  ],
+  "After days on the road, Nago holds the parasol a little lower and Gii answers every question first. Rachel blames the dull weather, though her tea has long gone cold.\\n\\nYou assign another watch and choose a sheltered campsite. She studies the changed roster with a quiet huff. Gii relaxes. That night, the wind around her parasol rests.": [
+   "Text"
+  ],
+  "After only a few sips, the instrument rings again. Interference from the ruined platform makes the star paths overlap. The Herta puts her cup down.\\n\\nPatrols have found goblins there. They have built towers from ancient metal panels, using reflected light and sound to lure caravans into ambushes. She recognizes the markings and the source of the interference.\\n\\nYou describe the road; she marks each displaced reflection on the map. You take turns speaking without interrupting.\\n\\n“Switch it off first. Then we can finish our tea. No new subject tonight.”\\n\\nYou point out that the tea will be cold. She drinks the last half of her cup.\\n\\n“Then we will make more. How much is left of the kind you brought last time?”": [
+   "RevealText"
+  ],
+  "After the battle, the road beyond the gate is quiet. Es sheathes her sword without waiting for another command.\\n\\nOn the way back she speaks of the feeling before her final stroke. She once associated releasing all her power with a final judgment. Now she understands that it can end a present danger and let her companions pass safely.\\n\\n“There are still things I must seek,” she says. “Until then, I wish to travel with you.”\\n\\nA place waits beside the fire. She puts down her pack, rests the sword within reach and accepts the small bowl saved for her.": [
+   "VictoryText"
+  ],
+  "After the passage falls silent, Es does not touch the mechanism again. In the sunlight she opens her hand and watches a crest settle along her blade.\\n\\n“The answer I hoped for was not here.”\\n\\nYou ask whether she is disappointed. She considers it. “A little. But I know what I want to do next.”\\n\\nThis time she controls the rhythm of the power herself. Her crests can support a sustained sequence, rather than a single isolated stroke.": [
+   "VictoryText"
+  ],
+  "After training, Natya is still practicing Dragon Fang. Pieces of a bucket shattered by a stray Chaser lie beside the post. She blames its placement, then quietly leaves payment in the supply ledger.\\n\\nYou steady a fresh post. At last she admits that creating Chasers is easier than controlling them. She unfolds a page rescued from an old caravan: a tale of Bellatrix and a ruin now occupied by bandits.\\n\\n“I want to see it. This time, I will hear the whole formation plan first.”": [
+   "Text"
+  ],
+  "After victory: Pursuit reduces costs by 2 AP / 12 fatigue and adds 30 percentage points to damage. Maximum AP: 10": [
+   "RewardText"
+  ],
+  "After victory: Shield defense ×2.5, unbreakable shield, stronger protection and stun/daze/stagger immunity. Maximum AP: 11": [
+   "RewardText"
+  ],
+  "Akara": [
+   "Name"
+  ],
+  "Alchemy Pulse: 4 AP, 10 fatigue, range 1–3. 30–45 damage, 80% armor damage, 20% penetration. First hit each round restores 1 CC.\\nCore Drive: 7 AP, 30 fatigue, 6 CC, range 2–4. Separate hit rolls against enemies within one tile: 90–120 damage, 150% armor damage, 30% penetration. Cooldown: 3 natural turns.": [
+   "Description"
+  ],
+  "Aleph: Acceleration": [
+   "Name"
+  ],
+  "Alicia": [
+   "Name"
+  ],
+  "Alisa": [
+   "Name"
+  ],
+  "Allies inside the aura recover ": [
+   "text"
+  ],
+  "Alps": [
+   "Label"
+  ],
+  "Amethyst": [
+   "Name"
+  ],
+  "An ink-black tailored dress lends the master of Yunkui a quiet elegance. A blue flower accents her silver hair, while a small dark bird keeps watch on her shoulder as she walks the city streets.": [
+   "Description"
+  ],
+  "An oil lamp lit the aid post. Wounds were dressed and bread was broken into small pieces for those who could sit up.": [
+   "Text"
+  ],
+  "Analyzer": [
+   "Name"
+  ],
+  "Annihilation Mark: ": [
+   "text"
+  ],
+  "Apply 1 Chill on hit.\\nRadius 1, up to 5 enemies; apply 2 Chill on hit.\\nGain an 80 HP barrier until your next normal turn; refreshes without stacking.\\nRadius 2, up to 7 enemies; apply 3 Chill on hit.": [
+   "Description"
+  ],
+  "Armed raiders occupy the old forest watchpost, their bowmen watching your flank. Rachel starts toward the narrow approach alone. You show her the rotation plan.\\n\\nShieldbearers will cover her while another group pressures the archers. She can save her wind for the right moment. Take her to reclaim the post. Each companion will carry a share of the line.": [
+   "RevealText"
+  ],
+  "Arrow-Dodger's Memory": [
+   "Name"
+  ],
+  "As the forge cools, the holy sword shines with a clear and steady light. Artoria does not raise it to the heavens. First she holds it level between you.\\n\\n“Excalibur,” she says softly. “And a promise that will bring me home.”\\n\\nTogether you secure the blade and prepare for the road back.": [
+   "VictoryText"
+  ],
+  "As the villagers pass through the ruins, one turns to wave. Rachel meets the gesture. She does not pretend she merely happened to be passing.\\n\\n\\\"This was my choice.\\\" She closes her parasol and glances at the companions still guarding her flanks. \\\"Though you were not entirely without use.\\\" The last thunder fades.": [
+   "VictoryText"
+  ],
+  "Aster": [
+   "Name"
+  ],
+  "At 2-3 / 4-5 / 6 layers, Flower Shadow Trinity changes form. Releasing any stage clears Flyflower.": [
+   "Text",
+   "text"
+  ],
+  "At 3/6/9/12 Harmony, all allies deal +5%/+10%/+15%/+20% damage.": [
+   "text"
+  ],
+  "At 3/6/9/12 Harmony, all allies gain +3/+6/+9/+12 Melee and Ranged Skill.": [
+   "Text",
+   "text"
+  ],
+  "At dawn a wagon driver reaches camp alone, boots worn through and a broken rein in his hand. Bandits have stopped his caravan near a ruined bridge and kept the others as hostages.\\n\\nEs looks at you. “Will we accept the commission?” Before you answer, she adds, “The people beyond the bridge cannot leave unaided. I believe we should go.”\\n\\nFor the first time she has offered her own judgment first. You turn the map toward her and ask how she would approach. Her finger rests on a narrow path. “Here. It will shorten their wait.”": [
+   "RevealText"
+  ],
+  "At dusk a driver reports bandits holding the supply trail. Rachel draws an arc on the map: advance along the slope, watch the exit, and leave her room to place lightning rods where the paths meet.\\n\\n\\\"Do not chase every fleeing fool. Drive them into the same wind.\\\" The company follows her timing. Take Rachel to defeat the defenders and reopen the supply line.": [
+   "RevealText"
+  ],
+  "At range 1-2, deal 80 + 35% of current Resolve damage with +20 melee accuracy, 175% armor damage and 25% penetration. On hit reduce initiative by 30 through the target next normal turn end. Uses fixed base damage, independent of weapon or actual offhand shield. Resolve scaling is capped at 150 current Resolve.\\nSpend 1 scale. Give another roster ally within 3 tiles a 70 HP scale shield for 2 caster normal turns and designate them as the single guarded ally. While visible within 2 tiles, transfer 35% of remaining HP damage after their shield, within the shared budget. Transferred damage bypasses all Argente defenses and can kill her. Cooldown 2.\\nSpend 3 scales. Up to 5 roster allies within 2 tiles, including self, lowest HP ratio first: heal 20 HP and grant 55 shield for 2 caster normal turns. Other recipients are guarded until your next normal turn, sharing the same 2-action/35-HP budget. Same-source shields refresh or keep the greater remainder, never add. Cooldown 3.": [
+   "Description"
+  ],
+  "At twilight, Liuying stands alone on a ridge and watches the company's lamps come alive one by one. SAM's outline rises behind her in teal flame, then quietly kneels as though awaiting her permission.\\n\\nShe asks whether it would count as living if everyone remembered only the armor. Glamoth needed cavalry, enemies feared SAM, and even those she saved thanked the fire that descended from the sky. The girl named Liuying always seemed hidden behind victory.\\n\\nWind catches her silver hair. She presses a hand to her chest, where there is no armor—only a clear, hurried heartbeat. %SPEECH_ON%I want to fight, but not to prove a weapon still has value. I want to know whether anyone will call my name after the fire is gone.%SPEECH_OFF%": [
+   "Text"
+  ],
+  "Attacks with the signature orbal bow gain +10 accuracy, require no arrows and can be fired while engaged. Other range, terrain, defense and accuracy modifiers still apply.\\nSuccessful active healing, fatigue recovery or support buffs on another ally grant Radiance (maximum 1), including orbment support arts. The next orbal bow attack action gains +25% damage and +10 percentage points armor penetration for its entire area; even an all-miss action consumes it. Self support and regeneration ticks do not trigger it.": [
+   "Description"
+  ],
+  "Audience Gifts remaining: ": [
+   "text"
+  ],
+  "Available clone spaces: ": [
+   "text"
+  ],
+  "Available in ": [
+   "text"
+  ],
+  "Available nullifications: ": [
+   "text"
+  ],
+  "Available stage: ": [
+   "text"
+  ],
+  "Axe": [
+   "Label"
+  ],
+  "Background": [
+   "Label"
+  ],
+  "Banner Thrust: 4 AP / 12 fatigue. Enemy at 1-2 tiles: 140% weapon/125% armor, weapon penetration +20 points. Total accuracy +25+20% of current Resolve (rounded down), including own passive. Costs already include reductions.\\nRally the Ranks: 3 AP / 18 fatigue. Once per round, pay first then self and allies within aura recover 15 fatigue and gain one morale level; I restores 20 and two morale levels, V 30 and two. Tiers replace.\\nTwin Star Thrust: 5 AP / 22 fatigue. Two hits on one enemy at 1-2 tiles, each 90% weapon damage+25% of current Resolve (rounded down) ordinary damage; V 100%+50% of current Resolve (rounded down). Weapon armor/penetration, total accuracy +20+20% of current Resolve (rounded down). Stop on death, no retarget.\\nBanner Cleanse: 3 AP / 15 fatigue. Once per round, self/ally within 6 and one adjacent additional ally: remove stun/daze/stagger/root/disarm/knockdown and restore 30 fatigue each. Does not clear bleeding, poison, curses or injuries.": [
+   "Description"
+  ],
+  "Barbarians": [
+   "Label"
+  ],
+  "Bardiche": [
+   "Label"
+  ],
+  "Barrier remaining: ": [
+   "text"
+  ],
+  "Base damage = 80 + 50% of current Resolve; 150% armor damage and 35% armor penetration. Independent of weapon damage; strikes the body.": [
+   "text"
+  ],
+  "Base damage: ": [
+   "text"
+  ],
+  "Base heal + target maximum health percentage: ": [
+   "text"
+  ],
+  "Battle-Hardened": [
+   "Title"
+  ],
+  "Before dawn, Himeko tries on the newly restored ceremonial armor. Its white breastplate is impossibly thin yet answers a knuckle with a steady ring; crimson panels and golden stars follow her silhouette.\\n\\nThe final shoulder clasp refuses to close. She turns her back, lifts her long hair, and places the tiny golden star in your hand. When you fasten it, she does not look away.\\n\\n%SPEECH_ON%I used to think homecoming was only a route. Now I think it can also be a person.%SPEECH_OFF%": [
+   "Text"
+  ],
+  "Before dawn, Xilian asks you to come alone to the command tent. The old ledger from that first night lies open on the table. Its pages are filled with names, dates, and wounds, but also arguments by the fire, songs sung out of tune, and half a loaf someone tried to hide. Together, those insignificant details prove that the company truly lived through a stretch of time that will never repeat.\\n\\nInstead of her familiar battle attire, she wears a bridal gown of white lace, pale-violet crystal, and ice-blue flowers. Morning light falls through her veil and pink hair, illuminating the hand that rests upon the final blank page—and the violet crystal ring upon her finger. She places a flower of memory in the corner and raises the quill, yet hesitates before making the first mark.\\n\\nXilian has always written only after things ended, as though loss alone could prove a moment had existed. Today, she looks upon a page that has not yet been written and whispers: %SPEECH_ON%I want to write down today before it begins. Not because I am afraid of forgetting, but because I finally believe we truly have another page.%SPEECH_OFF%She writes the first stroke, then raises her eyes to you.": [
+   "Text"
+  ],
+  "Before dawn, soot on the token's back reveals an old road leading to a burned chapel occupied by brigands. They have piled stolen keepsakes among the ashes and imprisoned several refugees still waiting for help.\\n\\nAt the ruin Jeanne drives her ash-stained banner into the earth. You brace the lower shaft with one hand, and she does not pull away.\\n\\n%SPEECH_ON%Then this time I will not answer in God's place. I will only make certain they know that, at their most frightened, someone will still come to stand beside them.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "Before sunrise, Jeanne stands in the quiet command tent wearing a wedding gown remade from the language of her sacred banner: ivory skirts patterned like silver armor, a deep-blue veil falling from her shoulders, and pale golden lilies woven along her waist and long hair. She has not hidden the warrior she is; a silver bracer remains at her wrist. Only now a clearly shining ring rests on the fourth finger of her left hand.\\n\\nShe holds that hand to her heart, as though confirming the vow and making certain you can see her choice.\\n\\n%SPEECH_ON%Once I would have burned away my life for everyone without ever asking what Jeanne wished to keep. Now I have one selfish wish: when the fighting ends, I still want to return to you.%SPEECH_OFF%": [
+   "Text"
+  ],
+  "Before supper, Rachel asks after a late scout and sends Gii with hot water for the wounded. You put her cup in its usual place. It has been a long time since anyone asked how long she would stay.\\n\\nHer eyes pass over the tents, the fire and familiar faces. \\\"Leave a meal for him when he returns.\\\" The instruction is as ordinary as the evening breeze.": [
+   "Text"
+  ],
+  "Begin combat with 3 CC (maximum 6). Recover 1 CC each natural turn after the first, and 1 on the first Pulse hit each round. Waiting, extra turns and multi-hits do not duplicate recovery.": [
+   "Description"
+  ]
+ }
+}

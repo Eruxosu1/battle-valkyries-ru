@@ -1,0 +1,911 @@
+{
+ "chunk": "09c",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "On the morning before the final challenge, the camp is strangely quiet. Liuying steps from the command tent not in armor, but in a wedding dress remade for her: teal fireflies embroidered into white silk, warm gold tracing Glamoth wings, and a few black-and-white armor accents left at the shoulder so past and future may exist together.\\n\\nShe once calculated how long she had left and treated every meeting as the prelude to farewell. The numbers remain; the fading has not vanished. But she no longer lets the ending decide the worth of today. The letter by the fire, the hand held until dawn, the core in the rain, and the name spoken aloud are proof that needed no order.\\n\\nLiuying raises the hand bearing a ring. Morning light travels along silver and a teal stone. %SPEECH_ON%I cannot promise forever, but I can give every day I wake to a choice of my own.%SPEECH_OFF% She meets your eyes without looking away.": "",
+  "Once per successfully launched airstrike, roll a 70% chance to double its base damage against every target and gain Grey Ghost until the next normal turn. It cancels the next hostile direct-damage attack action that would hit Enterprise, including its subsequent hits against her and hit-dependent effects. Natural misses do not consume it. Does not stack or block damage over time or independent control.": "",
+  "Only Enterprise can equip this bow. Carrier Fire Control: Eagle Guidance has range 2–7; the bow's +5 accuracy stacks with its +10. Eagle Beacon: replaces Air Lock's aviation bonus against its target with +15 accuracy and ×1.35 base damage. Return and Refit: an airstrike hitting the locked target restores 4 Fatigue, once per global round, including killing blows. Swapping, waiting and extra turns do not reset this limit. Uses normal arrows; aviation retains independent base damage. Always generates as Prismatic Legendary with the equipment system enabled.": "",
+  "Onslaught": "",
+  "Onward.": "",
+  "Opening": "",
+  "Opening the sluice does not end the battle. Claudia's knights reform pikes and shields at the bridgehead, polearms reaching over the line. She holds its narrowest span herself.": "",
+  "Orbal Pulse: Ranged orbal attack: 50–70 + 0.4R damage, 100% armor damage, 25% penetration. Cooldown: 0 rounds. R is own ranged skill.\\nZero Field: Self and allies within 3 gain 2 stacking barrier charges for 3 rounds. One charge blocks all direct hitpoint and armor damage from one attack action. Misses and zero damage do not consume charges; damage over time and control bypass it. Cooldown: 4 rounds. R is own ranged skill.": "",
+  "Orcs": "",
+  "Other allies within ": "",
+  "Other roster allies within ": "",
+  "Other roster allies within 4 tiles gain +10 Melee and Ranged Skill and +15 Resolve, and recover 5 extra Fatigue at normal turn start, once per round. Piano is the starting timbre. Leaving range removes the ordinary stage; stun or fleeing pauses it.\\nMelody starts at 2, gains 2 per normal turn once per round, and caps at 6. Waiting and extra actions do not charge it. Sakiko recovers 5 extra Fatigue on her own normal turn but receives no team stage bonuses.": "",
+  "Other roster allies within 5 tiles record paid direct attacks that deal HP or armor damage. Alternating melee/ranged attacks from different allies consume 1 reflection to follow up for 65 + 25% of current Resolve damage: +20 ranged accuracy, 150% armor damage, 40% penetration, range 6. At most 2 per round; no free-attack recursion. Start with 2/3 reflections, regain 1 on subsequent normal turns. Resolve scaling is capped at 150 current Resolve.": "",
+  "Outside the ruin, captured wagons stand between stone walls. Natya grips her spear, notices where the prisoners are held, and kneels beside a crate to revise the route.\\n\\nShe volunteers to intercept reinforcements on the flank, leaving the rescue lane to her companions. Only after confirming the withdrawal signal does she fold the map.\\n\\n“Leave that approach to me. Once the wagons are clear, we leave together.”": "",
+  "Outside the ruins, heavy shields block the road and polearms advance behind them. Rachel steps forward and marks where the lightning rods must fall.\\n\\nYour shields give her room to cast while the others contain the flanks. With her back guarded, she can place every bolt where it matters. Take her to break the garrison and open the road.": "",
+  "Over supper, Natya sits beside you and asks about the next town: spare spear shafts, the driver's new boots, how long the company will stay.\\n\\nWhen the others leave, she reveals the fragment. It points to an ancient seal holding enough power for her final awakening.\\n\\nShe slides the route map toward you. “Your turn to find the mistakes. I do not want to miss anything.”": "",
+  "Overdrive": "",
+  "Painted enemies: ": "",
+  "Per-battle shield capacity is 80/120/160/200. Direct attacks consume the shield before armor or HP. Fully absorbed attacks deal no armor or HP damage; only overflow reaches normal damage resolution, without a limit based on the actor's HP. The shield flashes on impact and shatters when depleted. Does not absorb damage over time. Clears after battle; signature body armor adds capacity.": "",
+  "Phantomeye": "",
+  "Phantomeye I": "",
+  "Phoebe": "",
+  "Piercing": "",
+  "Pike": "",
+  "Poleaxe": "",
+  "Polehammer": "",
+  "Polemace": "",
+  "Prestige: ": "",
+  "Prim": "",
+  "Primary / secondary gem: ": "",
+  "Protect the caster and adjacent allies with a shared180/240/300/360 pool, blocking up to60% of each direct attack. Ends at the start of the caster's second subsequent normal turn or when depleted. Does not stop damage over time. Costs3 AP after second awakening.": "",
+  "Queen’s Curse": "",
+  "Rachel slides her cup away. Even Nago declines to defend the tea. She finds fault with the water, the chipped rim and the noise outside. You bring a steadier table and move the watch route away from the shade.\\n\\nAt last she takes a sip, then points her parasol behind the supply wagon. \\\"One more pair of tracks than this morning.\\\" A stranger has been watching the grain sacks. She tells Gii to remember the path.": "",
+  "Radiance: +25%, +10%": "",
+  "Radiance: 1": "",
+  "Raiders are using an ancient fragment in a valley ritual. Its call strengthens Chasers and makes them harder to restrain. At the entrance, Natya holds the echo steady in her palm instead of charging ahead.\\n\\nShe agrees on a withdrawal signal with you, then repeats it carefully.\\n\\n“If you give the signal, I come back. We work out the rest together.”": "",
+  "Raiders block the road, charging villagers for fraudulent exorcism charms. Hu Tao puts away her smile and traces a side route, agreeing on support and withdrawal positions. On the back of her price list she writes: \\\"No charge this time.\\\"": "",
+  "Rain bows the command tent low. Scouts bring two conflicting reports: villagers under siege in one direction, goblins perhaps waiting in ambush in the other. Jeanne studies the map again and again, but the revelation that normally sounds in her heart remains silent.\\n\\n%SPEECH_ON%What if I heard wrongly? What if revelation was only my wish to always be right?%SPEECH_OFF%\\n\\nHer grip on the banner is tighter than it ever is in battle. You do not choose for her. You move the candle toward the village and ask what she herself wishes to do when no voice gives an order.": "",
+  "Rain has fallen all day. The road has become mud, and damp has warped the crates holding the herbs. The infirmary tent is crowded with coughs, fevered muttering, and the smell of wet wool. The company's youngest mercenary cannot shake his fever and keeps apologizing to a distant mother in his sleep.\\n\\nXilian remains from dusk until midnight. She changes soaked bandages, helps the wounded man swallow bitter medicine, and moves the only windproof lamp beside his bed. Whenever a gust lifts the tent flap, tiny white flowers of memory drift from her fingers and turn the freezing rain aside. She works so quietly that it seems she is afraid to wake anyone.\\n\\nWhen you urge her to rest, she carefully tucks the blanket back beneath the mercenary's shoulder. %SPEECH_ON%I cannot make him forget the pain, and I cannot promise tomorrow will be better. But tonight, I can at least keep this night from growing colder.%SPEECH_OFF%Thunder rolls beyond the canvas. She raises the lamp and chooses to remain until dawn.": "",
+  "Rain passes through broken walls and washes the distant hills gray. Liuying kneels beside a half-buried Glamoth wreck, wiping mud from its armor plate by plate. The beacon within still repeats an old identification code, like a soldier who never learned that the war ended.\\n\\nShe once believed that leaving the cavalry and its orders behind would be freedom enough. Yet when the familiar pulse sounds, her hand still stops in the old response position. Training, pain, and an arranged sacrifice do not vanish with escape; they have become part of her body.\\n\\nLiuying draws back her hand and lets the rain run from her fingertips. %SPEECH_ON%I do not want to pretend my past never existed. SAM was a cage, but it was also how I survived long enough to stand here.%SPEECH_OFF% She looks into the wreckage, where a core waits for its true pilot.": "",
+  "Rainfeather": "",
+  "Rainfeather I": "",
+  "Range 1–4. For 2 turns, reduce Melee/Ranged Skill and Defense by 15 and block movement skills. Cooldown: 2 rounds.": "",
+  "Receives [color=": "",
+  "Recover 35 Fatigue and restore 25 Fatigue to each active owned summon that is no longer dormant and is visible within 4 tiles. Costs 3 AP/0 Fatigue; cooldown 3 normal Summoner turns. Does not grant actions or reset summon, return or special-skill cooldowns. Weapon swapping does not reset this cooldown.": "",
+  "Recovers ": "",
+  "Recovery charges: ": "",
+  "Recruited at level 1 with an ordinary wooden shield and militia spear. High starting health and defense combine with fixed mitigation; healing is independent of weapons. Evergreen sustains adjacent defenders, Nurture reaches distant wounded allies, and Granary Guardian answers focus fire. Bountiful Harvest works in reserve and supplies about 50 daily portions based on actual consumption. Movement, displacement or death changes field coverage; healing cannot revive and shields and armor remain valuable. Source-based rating, pending in-game balance review.": "",
+  "Redblade": "",
+  "Redblade I": "",
+  "Reduces health and armor damage from attacks by 35%, or 60% for the first hit in each global round. Holding a shield grants +10 melee and ranged defense and halves native Shieldwall fatigue cost. Shu uses the highest of her defensive reductions instead of multiplying them.\\nVisible rice paddies cover Shu's tile and its 6 neighbors and move with her. Allies in the field recover 6 + 4% of maximum health at their turn start and take 15% less attack damage. At Shu's turn start she additionally heals the lowest health-ratio ally at or below 50% in her field for 18 + 8% maximum health, including herself. Each heal occurs at most once per global round.\\nGrants 150 provisions on joining. Each full elapsed day produces at least 150, increased according to the full roster's actual daily demand and current terrain to feed about 50 members. Works on the front line and in reserve, stopping upon death or departure. Rice lasts 10 days and cannot be sold. A full stash holds earned provisions in a saved ledger until space is available.": "",
+  "Redwolf Taunt: Costs 2 AP and 10 fatigue. Requires a shield. Taunt one enemy within 5 tiles to make it prioritize Maia. This does not give control of the target; some special enemies may be unaffected.\\nWolf Fang Bash: 3 AP / 14 fatigue. One-handed melee weapon and shield: adjacent enemy 100% damage/150% armor/30% penetration/+30 accuracy. Hit dazes/staggers and knocks one tile; if knockback is impossible, force stun for one normal turn.\\nCovering Shieldwall: Requires a shield. Gain +30 Melee and Ranged Defense and strengthen nearby allies against direct attacks: 50% reduction within 1 tile at stages 0–II, 50% within 2 tiles at III–IV, and 65% within 2 tiles at V. Lasts until your first normal turn next round; waits do not end it and recasts do not stack. Costs 2 AP and 16 fatigue.\\nRedwolf Sweep: 5 AP / 25 fatigue. Once per round, one-handed melee weapon and shield: all adjacent enemies 100% damage/150% armor/30% penetration/+20 accuracy. Hits daze/stagger without knockback or friendly fire.\\nRedwolf Battlecry: Costs 4 AP and 24 fatigue, once per round. Requires a shield. Taunt eligible enemies within 5 tiles and activate Covering Shieldwall: +30 Melee and Ranged Defense for Maia; other allies within 2 tiles take 50% less direct attack damage, or 65% at stage V. Lasts until your first normal turn next round, with no additional wall cost or stacking.": "",
+  "Reflection": "",
+  "Remaining Iai: ": "",
+  "Remaining cooldown rounds: ": "",
+  "Remaining duration: ": "",
+  "Remaining normal turn ends: ": "",
+  "Remaining personal turn windows: ": "",
+  "Requires 100 Memory.": "",
+  "Requires 100 Newbud.": "",
+  "Requires 4 Edicts.": "",
+  "Requires 4 Revelation.": "",
+  "Requires M4A1: Homecoming.": "",
+  "Requires a two-handed axe. +15 hit chance, +25 percentage points of weapon damage, +20 percentage points of armor penetration, and double shield damage. After paying an active attack’s fatigue cost, add 25% of your fatigue at that moment as regular damage, rounded down, on the first hit against each enemy per use. Stage III raises this to 50% and grants +20 maximum fatigue. Attacks of opportunity, counterattacks, Vent and Furnace Release do not trigger this bonus. Maximum AP by stage: 9, 10, 10, 11, 11, 12.": "",
+  "Requires sufficient resources, a valid weapon/state, and an available cooldown.": "",
+  "Researchers invite Es to activate an ancient mechanism beneath a ruined passage. Having heard of her azure crests, they promise she may find her lost purpose there.\\n\\nAt the entrance she recognizes that the inscriptions belong to a different system. Their promised answer is a guess, while the mechanism’s noise has already awakened the dead below.\\n\\nThey urge her to keep trying. She withdraws her hand and stands before those who have yet to escape. “I will not treat the unknown as an order. Let everyone leave first.”\\n\\nShe asks the company to clear the passage for them.": "",
+  "Residents' Register": "",
+  "Resolve": "",
+  "Resolve +10.": "",
+  "Resolve +20.": "",
+  "Resource / capacity: ": "",
+  "Resource: ": "",
+  "Restores ": "",
+  "Reward delivery failed. Unclaimed rewards have been preserved. Please check the game log before trying again.": "",
+  "Rewrite one visible enemy's attack routine, reducing its Melee Skill and Ranged Skill by 100.\\n\\nRewrite one visible enemy's defense routine, reducing its Melee Defense and Ranged Defense by 100.\\n\\nCrash one visible enemy's action program and stun it for 1 turn.": "",
+  "Rifle Fire Control / Mark of Vengeance": "",
+  "Right-click this item or drag it onto the currently selected character to grant ": "",
+  "Robin": "",
+  "Rockheart": "",
+  "Rockheart I": "",
+  "Rounds remaining: ": "",
+  "Rounds until ready: ": "",
+  "Ruby": "",
+  "SAM rushes into close range with molten thrust, smashing one enemy with fixed damage.": "",
+  "Saber": "",
+  "Sadism stacks: ": "",
+  "Sakiko's Ensemble": "",
+  "Sapphire": "",
+  "Schrats": "",
+  "Select an enemy within 3 tiles. Move at most 2 empty tiles to an adjacent position, provoking normal attacks of opportunity, then strike for 1.4x melee weapon damage, +20 accuracy, 150% armor damage and +15 percentage points penetration (cap 70%). Ignores shields against your studied target.\\nStudy one visible enemy within 3 tiles for 2 normal turns. Against only that enemy melee attacks: +25 melee defense and -20% damage taken. Replaces the previous target. Does not taunt. Cooldown 2.\\nSpend 3 insight. One 3.4x weapon hit at range 1-2; 4.0x against your studied enemy, consuming the study even on a miss. +30 accuracy, ignores shields, 200% armor damage and +25 percentage points penetration (cap 75%). Cooldown 2.": "",
+  "Selected target: ": "",
+  "Serpent's Subtlety": "",
+  "Serpents": "",
+  "Sets head and body armor to a fixed SAM pool of ": "",
+  "Shamshir": "",
+  "Shana": "",
+  "Shatter": "",
+  "She asks you to come at dusk and leave your notebook behind. When you lift the tent flap, you first notice fine silver stars along her hem.\\n\\nThe Herta wears a white wedding gown. Pale lilac lining shows as she turns, long hair falling beneath a translucent veil. An open box on the table holds two silver rings.\\n\\n“Why stand there?” She asks you to straighten the veil behind her shoulder. “I spent quite some time choosing it. Come closer.”\\n\\nShe places one ring in your hand and keeps the other in her palm.\\n\\n“Our research here will end, and our travels may change direction. I want to live with you. That sentence needs no other reason.”\\n\\nYou ask whether she has thought it through. She smiles without looking away.\\n\\n“Of course. But I want to hear your answer from you.”\\n\\nYou accept, sliding the ring onto her left ring finger. She puts the other on yours and studies your joined hands.\\n\\n“Good.” She leans close and kisses you lightly. “You may write one fewer record today. I will remember this one.”": "",
+  "She closes her eyes, then opens them almost at once. There is no holy light and no bell, only rain against canvas.\\n\\n%SPEECH_ON%I want to save them. Not because I was commanded, but because I cannot leave people calling for help in the rain.%SPEECH_OFF%\\n\\nFollowing the route she draws herself, you find a goblin nest. Its shaman has used stolen bells to counterfeit an oracle and lure villagers into an ambush. Jeanne levels the banner toward the trees. This time, her decision comes before revelation.": "",
+  "She gives you her hand, the ring bright in the morning. Trailblazer lowers its wings in the distance. There are no grand bells, only coffee, the company's hushed cheers, and the real warmth of your joined hands.\\n\\n%SPEECH_ON%So let me remain here as your beloved, your companion, and your Himeko. However far the stars may be, we will travel toward the same tomorrow.%SPEECH_OFF%\\n\\nThe final oath chart lights within nearby ancient ruins: your last trial together, and the first station of a new journey.": "",
+  "She turns over a freshly engraved lion chip and places it in your hand. It is bound to no contract; it identifies only her partner for tonight.\\n\\nThe private lounge is dark, and its guards are waiting. Artoria parts the wind around her sword. The pressure responds with newfound ease.\\n\\n“Whatever rules they change, I will recognise you.”": "",
+  "She waits at the edge of the firelight, holding her sword clear of the ground. “Please identify the entrance I am to guard.”\\n\\nYou spread a sketch of the camp on a crate. It shows wagon ruts, tethering posts and temporary watches, but no gate. “We move every day. For tonight, let this be a place to rest.”\\n\\nEs studies you, then the people sharing supper. “…Understood. I will travel with you for now and assess this world.”": "",
+  "Shield remaining: ": "",
+  "Shu's Granary": "",
+  "Si": "",
+  "Si normal turns remaining: ": "",
+  "Siege Hammer: 4 AP / 20 fatigue. Adjacent enemy: 150% weapon damage, 250% armor damage, 50% penetration, +35 total accuracy; hits apply daze, stagger and shatter. III unarmored bonus is separate.\\nArmor-Shattering Wedge: 3 AP / 16 fatigue. Once per round: adjacent enemy, 100% weapon/350% armor/15% penetration/+40 accuracy. After hit damage, remove 25% of remaining armor, rounded down from head and body; misses do not shave armor.\\nEarthsplit Sweep: 5 AP / 26 fatigue. Once per round, all adjacent enemies: 120% weapon/275% armor/40% penetration/+30 accuracy. Hits apply daze, stagger and shatter. Allies are excluded.\\nCityquake: 6 AP / 30 fatigue. Once per round, center 1-3 tiles away and first ring: enemies take 140% weapon/300% armor/45% penetration/+35 accuracy. Hits daze, stagger and shatter; center attempts a stun respecting immunity.\\nWhite City Fall: 6 AP / 36 fatigue. Once per round: first hit 200% weapon/550% armor/65% penetration/+45 accuracy. On hit clear remaining head/body armor; if the original target survives, follow once at 200% (includes unarmored bonus)/150% armor/100% penetration. No follow-up on miss or death.": "",
+  "Siegebreaker [T4]": "",
+  "Signature gun hits suppress: -15 melee/ranged skill and -20 initiative through the target next normal turn end; damage against Hina is reduced by 15%. Gun accuracy +10 until Hina moves this normal turn. Heat 0-8, starting at 0; cool 1 on subsequent normal turns.": "",
+  "Signature legendary polearm: 85–105 damage, 120 durability and 8 fatigue; stage 80 upgrades to 105–125 and 150 durability. Hu Tao gains +10% maximum HP (+15% final) while wielding her own intact staff. Start and finish a surviving victory with it to gain +2 permanent vitality, capped at 20/30/40/50/60 by bond progress. Growth is stored on the actor, survives replacement and does not heal immediately.": "",
+  "Silpheed": "",
+  "Silver Wing Bash / Pure Silver Shelter / Silver Dragon Oath": "",
+  "Silver thread caught in the tear points toward a barbarian altar where broken standards hang above prisoners forced to haul stone until the drums exhaust them.\\n\\nJeanne and you take the shaft at the same time. Its weight does not lessen, yet for the first time her shoulders are no longer rigid.\\n\\n%SPEECH_ON%It was not the duty that needed sharing, but the weariness I refused to admit. Captain, from this day onward, please raise it with me.%SPEECH_OFF%": "",
+  "Skirk": "",
+  "Skullhammer": "",
+  "Socket into an orbment. At most two of the same name across ranks I / II. Configure in the stash; swapping does not consume quartz.": "",
+  "Souvenir": "",
+  "Space / Core": "",
+  "Space / Deep": "",
+  "Space / Shallow": "",
+  "Sparkle": "",
+  "Spear": "",
+  "Spend 1 magazine group. Fire two independently rolled 1.0x weapon hits at one enemy, range 1-5, +15 ranged accuracy, 180% armor damage, 50% penetration. Stop when the target dies.\\nMove along an empty path up to 2 tiles without attacks of opportunity; end within 2 tiles of a visible enemy. Gain a 40 HP barrier until the next normal turn. Cannot move while rooted. Cooldown 3.\\nRefill the equipped signature SMG to 3 groups. Requires a non-full magazine. Does not refund fatigue or trigger attack discounts.\\nSpend 2 magazine groups. Against one enemy at range 1-5, fire four 0.45x hits and one 2.2x finisher. +25 accuracy, ignores shields, 180% armor damage and 50% penetration. Damage increases by up to 25% with the target HP ratio at cast. Stop on death; cooldown 2.": "",
+  "Spend 1 scale. Deal 80 + 40% of current Resolve damage at range 1-5, +20 ranged accuracy, 150% armor damage and 35% penetration. Can trigger the unused scale echo this round. Resolve scaling is capped at 150 current Resolve.\\nSpend 2 scales, gain 2 prestige (not twice), and recover 25 fatigue. Can trigger the unused echo around the nearest visible enemy within 5 tiles. Cooldown 2.\\nSpend 3 scales and 3 prestige. Deal 140 + 60% of current Resolve damage to up to 5 previewed enemies within 2 tiles of the selected enemy at range 2-6. +25 ranged accuracy, 175% armor damage, 40% penetration. Generates no prestige; can trigger the unused echo. Cooldown 3. Resolve scaling is capped at 150 current Resolve.": "",
+  "Spend 3 scales. Up to 5 roster allies within 2 tiles, including self, lowest HP ratio first: heal 20 HP and grant 55 shield for 2 caster normal turns. Other recipients are guarded until your next normal turn, sharing the same 2-action/35-HP budget. Same-source shields refresh or keep the greater remainder, never add. Cooldown 3.": "",
+  "Spend 6 tailfire, or all 9 when full. Three melee-accuracy hits: each 65 + 25% of current Resolve at six tails, or 95 + 40% of current Resolve at nine. +25 accuracy, ignores shields, 175% armor damage, 50% penetration. Concentrate on the main target; on death only, redirect to up to 2 previewed enemies within 1 tile of it. A personal foxfire mark grants +25% damage to that target and is consumed on the first segment, even on a miss. Cooldown 2; no tailfire refunds. Resolve scaling is capped at 150 current Resolve.": "",
+  "Spetum": "",
+  "Spirit Power: ": "",
+  "Spirit feather: each natural turn heals the weakest ally within 2 tiles for 15/20/25/30 HP and removes one poison or bleed. A target can receive it only once per round.": "",
+  "Springkeeper": "",
+  "Stacks: ": "",
+  "Stage I": "",
+  "Stage V": "",
+  "Stance spent in this Enlightened State: ": "",
+  "Star-Span Cleave costs 2 AP and 0 Fatigue and reaches 1–10 tiles.": "",
+  "Starcut": "",
+  "Starcut I": "",
+  "Starlight Burst / Trinity Breach / Star Magazine / Kyrie Eleison": "",
+  "Starlight of the Voyage / Synchronist": "",
+  "Start combat with 1 Inspiration, maximum 6. A paid Brushstroke or Alien Octopus action that hits grants 1 Inspiration, at most 2 per global round. Surviving targets gain 1 Ink Mark after damage, maximum 3. Each stack reduces both defenses by 4 and increases incoming attack armor and HP damage by 6%, excluding fixed and periodic damage. Marks last through the next two normal turns, excluding the turn already in progress. Waiting and extra actions do not tick duration.": "",
+  "Start combat with 20 Heat, up to 100. Attacks that cost no Heat grant 15 Heat; a successful parry grants 15. Each group of crests that hits an enemy grants 5 Heat, except Artorius crests, which grant none. Recover 5 extra Fatigue each turn.\\nAll attacks leave crests that burst at the start of your next regular turn, harming enemies only. Crest damage is 100% of the art's total damage, plus 50% from Murakumo and 50% while enhanced, for up to 200%. Waiting and extra actions do not trigger crests early.": "",
+  "Start each battle with 2/3 sortie points. Recover 1 at the start of each normal turn after the first, up to 3. Waiting, extra turns and skill reconstruction do not recover points. All airstrikes share a limit of one use per global round. Enterprise’s four offensive skills are blocked in enemy zones of control.": "",
+  "Start each battle with 2/3 sortie points. Recover 1 at the start of each normal turn after the first, up to 3. Waiting, extra turns and skill reconstruction do not recover points. All airstrikes share a limit of one use per global round. Enterprise’s four offensive skills are blocked in enemy zones of control.\\n\\nOnce per successfully launched airstrike, roll a 70% chance to double its base damage against every target and gain Grey Ghost until the next normal turn. It cancels the next hostile direct-damage attack action that would hit Enterprise, including its subsequent hits against her and hit-dependent effects. Natural misses do not consume it. Does not stack or block damage over time or independent control.": "",
+  "Start each battle with 3 cannon charges, maximum 6. A paid rifle action dealing HP or armor damage grants 1 charge, up to 2 per global round. Other roster allies' active direct attacks damaging the marked target grant 1 additional charge per round. Multi-hit/area actions count once. Follow-ups, counters, damage over time, fixed damage and cannon attacks grant none. Waiting, extra turns, equipment swaps and skill repair do not reset limits.": "",
+  "Start with 5/6 scales and 1/3 prestige; regain 2 scales on subsequent normal turns. Paid scale consumption grants equal prestige, except Golden Dragon. The first such action each round echoes after resolving: up to 3 enemies within 1 tile of the cast target position take 25 + 25% of current Resolve damage, +20 ranged accuracy, 150% armor damage, 35% penetration. No recursion. Resolve scaling is capped at 150 current Resolve.": "",
+  "Start with 6 Gem Energy, cap 12; recover 2 from the second normal turn. Another ally within 4 tiles spending at least 3 AP on an active skill grants 1, at most 3 per round. Equip three gems outside combat. Research 40/100/180 unlocks amethyst and emerald / Double Formula / Tricolor Resonance.": "",
+  "Start with 8 Time, cap 12; recover 2 from the second normal turn. Volley hit: +1 twice per round. Own kills or allied kills of marked foes: +2, capped at 4 per round. Equip four time bullets outside combat. Engravings 40/100/180 unlock Stop / two shadows / Replay.": "",
+  "Starts combat at ": "",
+  "Starts combat with 2/4 Revelation and gains 1 at each normal turn start; spend it repeatedly on judgment or the group Noble Phantasm.": "",
+  "Starts in Digital Ghost form with 2 Synchronization (cap 6). From round two, recover 1 at the first normal turn each round. An active attack that damages health or armor restores 1 per whole action. Each damaged target gains 1 Syntony in Ghost form or 1 Fusion in Mech form, once per target per action, at the attack's legal range without propagation. The ultimate only restores Synchronization. Reactions, damage over time and bonus damage do not trigger this. Each transformation skill grants 1 Resonance (cap 6); each point adds 5 percentage points of armor penetration.": "",
+  "Starts in Digital Ghost form with 2 Synchronization (cap 6). From round two, recover 1 at the first normal turn each round. An active attack that damages health or armor restores 1 per whole action. Each damaged target gains 1 Syntony in Ghost form or 1 Fusion in Mech form, once per target per action, at the attack's legal range without propagation. The ultimate only restores Synchronization. Reactions, damage over time and bonus damage do not trigger this. Each transformation skill grants 1 Resonance (cap 6); each point adds 5 percentage points of armor penetration.\\nDigital Ghost only. Enemies with Syntony suffer -10 accuracy per stack when attacking Aemeath, capped at -30. Aemeath gains +20 accuracy against targets with Syntony. Normal hit-chance limits apply.\\nVoyage Mech only. Add 5 base weapon damage per Fusion stack present at action start, up to 30, on the first damaging strike against each target per action. Armor and damage reduction apply. The ultimate and reactions do not trigger this.": "",
+  "Stonewall": "",
+  "Summon": "",
+  "Survey of the bridge's hidden approach": "",
+  "Swiftness": "",
+  "Swiftshade": "",
+  "Swiftshade I": "",
+  "Swiftwind": "",
+  "Swiftwind I": "",
+  "Switches to firing mode for 0 AP, once per normal turn. A martial hit generates first, then spends one Chaser on the surviving primary target for 25–35 base damage. Per-round follow-up caps are 2/2/2/3.": "",
+  "Switches to reserve mode, disabling automatic follow-ups. Storage caps are 4/5/6/8. A paid martial root action that hits generates one Chaser, up to three regular generations per round. Multi-hit, area attacks and free reactions do not repeat generation.": "",
+  "Sword": "",
+  "Sword Chain Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nUnseen Cut: 4 AP, 16 fatigue, cooldown 0 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +15 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSword Chain: 5 AP, 34 fatigue, cooldown 2 rounds. Range 1, 1.00x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReading the Blade: 1 AP, 10 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReturning Twin Cuts: 4 AP, 24 fatigue, cooldown 2 rounds. Range 1, 0.80x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFormless Intercept: 3 AP, 16 fatigue, 1-round cooldown. Deal 90% weapon damage with +15 accuracy and halve shield defense. On Satori’s hit, her next different paid sword technique against that target gains +10 accuracy; consumed on attempt and expires after her next normal turn.": "",
+  "Swordlance": "",
+  "Synchronization: ": "",
+  "Taisha-ryu": "",
+  "Taisha-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nLeaping Cut: 2 AP, 20 fatigue, cooldown 1 rounds. Range 4, 1.50x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nThreefold Sword Dance: 6 AP, 30 fatigue, cooldown 2 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nBear Sword Combination: 6 AP, 34 fatigue, cooldown 3 rounds. Range 1, 1.60x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSwallow Return: 3 AP, 18 fatigue, cooldown 2 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nPetal Crossing: 2 AP, 12 fatigue, 1-round cooldown. Move up to two tiles along a legal empty path and gain +6 melee and ranged defense until your next normal turn. Warabi moves up to three tiles and gains +10 instead, without stacking her movement defense. Shares sword movement limits; roots, occupancy, elevation and spearwalls apply.": "",
+  "Target Designation / Airstrikes": "",
+  "Teal fireflies rise from the hem of her wedding dress while SAM keeps silent watch in the sunrise. Liuying extends her ringed hand; the ring is as clear as a coordinate no battlefield can erase. %SPEECH_ON%I used to burn because I was ordered to. From now on, I want this light to mean that I chose to live beside you.%SPEECH_OFF%\\n\\nThe final Complete Combustion echo awakens in the wild. Only by defeating it will SAM accept her new will entirely. Liuying takes your hand and turns toward the last sea of fire with a smile.": "",
+  "Terrasplit": "",
+  "That night she dreams again of an empty battlefield. The sword is heavy, and no footsteps follow her. On waking, Artoria does not immediately reach for her armour. Instead she calls to you as you pack.\\n\\n“Could you stay a little longer?”\\n\\nShe places the sword, wrapped in blue cloth, between you and speaks of the weariness of carrying everything alone. You promise no easy victory. You simply take the hand resting beside it.": "",
+  "The archive’s outer array still runs an earlier test model. It produces no new conclusions, but repeatedly orders the guards to seal the observation tower, attacking passing travelers.\\n\\nThe Herta reads the model once and closes her notebook.\\n\\n“It is obsolete. We can simply shut it down.”\\n\\nYou tease her about the many answers she wrote into it herself. She packs the staff and checks the greatsword’s crystal edge.\\n\\n“Of course I can change my answers. Did you think I would spend my life protecting an old notebook?”\\n\\nShe asks where you want the table when you return. By the window, you say, where morning light will not shine into her eyes.\\n\\n“Fine.” She marks the route. “We will move it together. Let no one decide for us.”": "",
+  "The camp does not immediately fall quiet when the battle ends. The smith hammers dents from armor, wounded men groan behind canvas, and the quartermaster sorts Crowns, weapons, and ownerless keepsakes into pile after pile.\\n\\nXilian slips around the commotion and kneels beside a broken shield. From the mud she retrieves a cracked bronze coin. It is worthless, yet its edge has been polished bright by years in someone's palm. When her fingertip touches the fracture, a thread of light wakes across its face; a laugh, the sound of rain, and the ghost of an inaudible farewell briefly pass through her eyes.\\n\\nRather than return the coin to the spoils, she asks you with complete seriousness: %SPEECH_ON%If an object still remembers its owner, but its owner is gone... should it be counted as a relic, or as a witness?%SPEECH_OFF%You hand her the old ledger and suggest that, for tonight, she begin with the names of everyone who came back alive.": "",
+  "The camp grows quiet after battle, but Himeko remains beneath the workshop lamp, taking apart a long spear buried under years of dust. An oil-stained finger follows the constellation rails along its shaft before she pushes a freshly brewed cup of coffee toward you.\\n\\n%SPEECH_ON%It once pointed somewhere very far away. But weapons and people are alike—the place they came from matters less than the person for whom they choose to set out again.%SPEECH_OFF%\\n\\nShe asks you to steady the butt while she calibrates the star-shaped blade. Warmth travels through the cold metal between your hands. For the first time she does not call you Commander. She simply says your name.": "",
+  "The campfire burns low after battle. Some sharpen blades, others murmur of home in their sleep, while Liuying drags a crate beside the flames and begins a letter. She has changed the paper three times, yet the space for its recipient remains empty.\\n\\nGlamoth cavalry never needed letters, she says. Numbers were recorded, orders delivered, and sacrifices filed away. Only those uncertain of tomorrow wrote down the small pieces of today for someone not yet there. She writes that supper was too salty, that the tent leaks, and that someone saved the last clean bandage for her.\\n\\nA dented armor shard holds the page down as a teal spark rises from its crack. Watching it circle the quill, she asks, %SPEECH_ON%If there is no recipient, does any of this still count as being remembered?%SPEECH_OFF% You hold the paper against the night wind and tell her that, for this moment, someone is listening.": "",
+  "The casino core unfolds one final mirror: an unbroken capital, lights that never went out, and a life that appears ready to begin again. It does not hurry her. It simply waits for Artoria to reach out.\\n\\nShe looks for a long time. You do not answer for her. At last she closes her hand around the lion chip and turns toward the real light beside you.\\n\\n“I still remember them,” she says. “And I remember that someone is waiting for me to return.”": "",
+  "The church quartermaster. I thought it was a copying error.": "",
+  "The clasp reveals an ancient armory occupied by barbarians, where the last layer of star-silver still waits.\\n\\nHimeko turns and tightens your bracer in return, taking her time. %SPEECH_ON%Commander, wherever this journey goes, as long as you are there, I will always know which way leads home.%SPEECH_OFF%": "",
+  "The company is moving camp again in the lingering spring cold. Es folds a map into her pack and asks where you will stop next.\\n\\nYou say it is not decided, and promise to help investigate if she ever finds a path home. She no longer asks which entrance to guard. Looking toward the people packing the dishes, she nods. “I will not forget the people from before.”\\n\\n“You do not have to,” you answer.\\n\\nHer fingers tighten a little around the map. “I will remember the people here as well.”": "",
+  "The complete Qingming Sword’s ultimate. Once per battle, 2 AP / 10 Fatigue: set Sword Stance to 6 and deal 150% weapon damage within 2 tiles. Use Reflection to enter Enlightened Mind. The complete sword permanently has 120–150 damage, 175% armor damage, 45% armor penetration and +15 accuracy. Active melee attacks outside Enlightened Mind grant 3 Sword Stance per action; none is gained inside it.": "",
+  "The cook puts a small bowl before Es and solemnly announces that this time it is dessert. She studies it before lifting her spoon. After the first bite, she pauses.\\n\\n“Is something wrong with the taste?” you ask.\\n\\n“It is different. But part of it… is very close.” Looking at the shallow mark in the pudding, she recalls another table. She cannot remember every word spoken there, but remembers someone waiting to hear whether she liked it.\\n\\nYou do not ask for their names. You simply shield the bowl from windblown ash.": "",
+  "The core ignites in her hands. SAM's immense outline rises through the rain, yet gives no command. Eyes closed, Liuying rewrites the activation sequence to the rhythm of her own breathing. %SPEECH_ON%If this armor answers me, it will answer my will—not my cage.%SPEECH_OFF%\\n\\nThe beacon projects coordinates into ruins held by ancient dead. The remaining activation components are there. She asks you to come, not as a patient needing protection, but as a warrior about to reclaim her strength.": "",
+  "The counting house holds the truth: anyone signing a debt contract loses a little strength with every wager. Stolen relics merely fuel the mechanism. Artoria spreads out the map, preparing to cover every exit herself.\\n\\nYou take one corner and claim responsibility for the ledger and rear door. After a pause, she releases her hold on that part of the map.\\n\\n“Then I leave my back to you.”": "",
+  "The dead are rising in the old cemetery. Hu Tao identifies a necromancer and suggests slipping behind the front line while the others hold it. This time she agrees on a pursuit limit first. \\\"Afterwards, we eat together.\\\"": "",
+  "The final debt contract curls in the fire. The wind around the holy sword steadies, and Artoria can feel her mana gathering naturally again. She sets the recovered cards on the table.\\n\\n“Another game tonight. And this time, no letting me win.”": "",
+  "The first direct damaging hit in that action makes Robin deal 25 fixed damage ignoring armor; the attacker recovers 15 Hitpoints and 10 Fatigue.": "",
+  "The gatekeeper demands a living soul for passage home. Hu Tao recognizes a lie built from longing and checks the withdrawal route with you. Three ritual nodes sustain the guardian's armor; breaking them will help the front line. She grips Homa. \\\"Keep the lamp. I will return.\\\"": "",
+  "The hidden caster launches one final attack. Hu Tao arranges evacuation and support, identifies two defensive routes and warns of reinforcements. She no longer tries to carry every danger alone. \\\"Keep the lamp burning. We go back together.\\\"": "",
+  "The king in the mirror draws a sword. Artoria raises her own, golden mana flowing through the restored circuit. Her plans for the rest of the night are precise: destroy the core, release every stolen fragment of strength, and spend an evening with you without a mission.\\n\\n“This is my own choice.”\\n\\nShe offers her hand and waits for you to take it before approaching the last dealer.": "",
+  "The lamp survives, and the celebration continues. Hu Tao changes into the dress her companions prepared and places the last lantern beside her chair. \\\"This time we are not seeing anyone off. We are celebrating that we all came back!\\\" The road is long, but you have promised to return together.": "",
+  "The last abnormal terminal projects a sealed classroom. Everyone smiles and nobody leaves, but every conversation repeats the same answer. Kanade remembers real school life and knows what is missing. She recalls yesterday's complaints about bland food and the snowy road, and the dress waiting at camp. \\\"Let us go back. Everyone is waiting.\\\"": "",
+  "The last binding fades. Hu Tao asks the villagers to write what they never said and place it beside a plum branch. Touching her repaired hat ribbon, she says, \\\"Remember where you came from, and watch the road ahead.\\\"": "",
+  "The last invitation demands that its guests arrive as a dealer and her partner. While you consider an excuse, Artoria has already chosen her outfit: long white bunny ears, a white-and-gold bodysuit, royal-blue tights, and a white fur stole, with a golden high ponytail flowing behind her.\\n\\nShe stands before the mirror, checking every detail as carefully as armor. Only when she notices your gaze does her hand pause at the small blue neck ornament.\\n\\n\\\"If we have decided to attend, we should prepare properly. Do you... think it suits me?\\\"": "",
+  "The last shard goes dark, and every contract is broken. Artoria arrives on time in the restored hall, still wearing her Royal Bunny attire. The holy sword rests safely beside her chair; it need not be drawn again tonight.\\n\\nShe places the lion chip on the table and slides it toward you.\\n\\n“I have arranged the evening. No patrols, and no war council.”\\n\\nShe pauses, allowing her smile to show at last.\\n\\n“All you need to do is stay with me.”": "",
+  "The ledger leads to a forge turning relics into counterfeit holy swords. The copies siphon power from the true blade, repeatedly forcing her mana to begin from nothing.\\n\\nArtoria will hold the forge at bay while you sever its supply. She brings the hilt closer, letting you feel the pulse of a stable circuit.\\n\\n“This time, help me hear its full answer.”": "",
+  "The loadout contains a locked, duplicate, or invalid spirit.": "",
+  "The outer lever has an old lock missing from the notes. You avoid forcing it and disconnect a rusted coupling, opening the door without releasing falling stones.\\n\\nYou meet in the hall. Before you finish saying “The outer room is—”, The Herta takes your wrist. Your torn sleeve reveals a shallow cut still bleeding.\\n\\nShe washes away the grit and bandages it before letting you finish.\\n\\n“Today you did not ask about the data first.”\\n\\n“I saw you bleeding.” She meets your eyes. “What is unclear about that?”\\n\\nMetal scrapes across stone deeper inside. The guards still circle the core, and the inner door is only half open.\\n\\nHer fingers rest a moment on the bandage before she lets go.\\n\\n“We take the next part together. Your solution was sensible. Add it to the notes when we return.”": "",
+  "The prison’s heavy bolt breaks under Es’s sword. She keeps the newly freed people clear of the flying iron. Someone asks whose order this was.\\n\\nShe steps aside from the doorway. “It was my judgment.”\\n\\nIn training she no longer seeks only the fastest stroke. She gives Gawain time to gather force, concentrating it on what truly needs to be cut.": "",
+  "The provisions are loaded onto the wagon again. Artoria entrusts the chip to you, and the disturbance in her mana settles. At supper she carries two bowls to the fire and leaves a place beside her.\\n\\n“Let us eat here tomorrow as well.”": "",
+  "The red starstone reflects a goblin camp where the last golden conductor for its chart circuit has been hoarded.\\n\\nBefore rising, Himeko smooths your rain-soaked collar. %SPEECH_ON%When we return, finish this chart with me—the one that belongs to the two of us.%SPEECH_OFF%": "",
+  "The reforged scabbard bears a clasp that will no longer catch a sleeve. Any bearer may use Returning Tide Slash. Only Hysilens wielding this unbroken blade empowers erosion and Crystal Tide: 3 turns, -15 melee/ranged defense, +25% damage received, 35/15 fixed follow-up damage from owner/allied hits, and 10 fixed turn-end damage. Crystal Tide applies erosion first, then attacks each enemy for 150% weapon damage with an extra +20 hit chance. Unequipping or breaking the blade returns existing erosion to base strength and caps remaining duration at 2 turns.": "",
+  "The relief camp supply caravan has not returned. Kanade recognizes the driver who once saved his portion of tofu for her. This time she stops to ask who is coming and marks a rendezvous on the map. She covers her unfinished supper. \\\"We can eat when we return. He needs a portion too.\\\"": "",
+  "The rescued tailor makes a short cape and travel skirt; the driver brings a scarf. \\\"Everyone else has one. This is yours.\\\" Kanade accepts. Back at camp she finds her own seat. \\\"Will it still be here tomorrow?\\\" You place a bowl on the table. She nods. The rescued travelers give her protective armor as thanks.": "",
+  "The rescued travelers are recovering and the caravan runs again. A tailor brings a white dress for a homecoming celebration. \\\"Who is it for?\\\" Kanade asks. \\\"Someone who wants to join us. We hope you will.\\\" You hand her tomorrow's breakfast and duty plans. There is an ordinary day beyond this celebration. She promises to try the dress when she returns.": "",
+  "The researchers write again: another exit from the passage opens onto an old road near a settlement. Awakened dead are emerging, and supplies left by the first evacuees remain outside the gate.\\n\\nEs does not wait for an assignment. She checks the route and numbers, then brings her request to the company. “I want to end the danger there. Will you come with me?”\\n\\nWhen you agree, her shoulders relax. Before she leaves, the cook asks whether to save dessert.\\n\\n“Please save one portion,” she says. “I will come back.”": "",
+  "The ribbon bears the smell of orcish iron. Raiders have dragged prisoners into a fighting pit and force them to judge one another by name, creed, and blood.\\n\\nYou tie the ribbon beneath the sacred banner. Jeanne fastens her ornament again, but no longer lets it hide her smile.\\n\\n%SPEECH_ON%An enemy may fear the saint or challenge the arbiter. But you know Jeanne. So long as that name can still reach you, I will not lose myself.%SPEECH_OFF%": "",
+  "The road opens. Rachel counts the returning companions, then checks each familiar. George puffs up proudly while Gii recounts his delivery.\\n\\nTheir places beside the fire remain free. She leads them over and sits with them. A stronger spark gathers around George, answering the small celebration.": "",
+  "The scout returns with urgent news: a larger ancient host is forming at the road's end. Break its stronghold before the armored troops advance and cut the camp off from supplies and retreat.\\n\\nRachel places her plan in your hands and takes the vital flank. Rods, familiars and companions each have their part. \\\"I leave my back to you.\\\" Take her through this final battle.": "",
+  "The seal turns old battles into visions. Every hesitation grows larger; every wound urges Natya to strike faster. She accelerates until the Chasers begin to engulf images of her companions.\\n\\nShe stills her spear, finds your signal, and gathers the scattered galaxy at the center of the seal.\\n\\n“I heard you. This time, the strike goes where it belongs.”": "",
+  "The star paths finally lead to an underground archive. Two passages beyond the entrance reach separate control rooms, and the stone walls swallow even raised voices.\\n\\nThe Herta divides her notes and gives you a page. You expect her to check it again, but she begins sorting her own tools.\\n\\n“What if something is not on the page?”\\n\\n“You decide.”\\n\\nShe says it naturally. When you keep looking, she turns the paper over and marks two genuine hazards.\\n\\n“Avoid these. Otherwise, I trust you to know when to continue and when to come back.”\\n\\nYou fold the page into an inside pocket. As you leave, she calls you back.\\n\\n“We can rewrite a lost page. Do not go back for it.”": "",
+  "The supposedly dangerous stones prove to be broken glass from a ruin. The clerk and a band of mercenaries have imprisoned people who cannot pay, demanding ransom under the guise of an investigation.\\n\\nEs sets the sealed order beside the names supplied by the prisoners’ families. “If I only confirm that an order exists, I will help them do this.”\\n\\nYou ask what she intends to do. She pushes the order aside and keeps the names. “Open the prison. Then let them choose where to go.”": "",
+  "The tailor presents a light white battle dress. Kanade tests her arm movement and adjusts the bracers herself. She folds her travel clothes carefully. When the recruit thanks her, she says, \\\"I do not want you to be hurt. Next time, I will say so first.\\\" As she raises her arms, the sonic blades take their full shape once more.": "",
+  "The wagon stands inside an abandoned toll station. The bandits have used the observation instrument’s mounting rings to reinforce a gate. You spread the map behind a ridge; The Herta holds down a corner caught by the wind.\\n\\nShe has already calculated the quickest route inside. Then she notices your mark on the shed where the driver is held.\\n\\n“Here first?”\\n\\nYou nod. She redraws two lines, including the shed in the opening move. She does not explain how many minutes it will cost or ask you to justify the choice.\\n\\n“Once the instrument is repaired, I can streamline the formulas in my staff. You have seen its power. This time, I am improving the margin it leaves us.”\\n\\nYou pack away her notebook. Leaving the ridge, she gives you one of the sample cases without checking its contents again.": ""
+ },
+ "ctx": {
+  "On the morning before the final challenge, the camp is strangely quiet. Liuying steps from the command tent not in armor, but in a wedding dress remade for her: teal fireflies embroidered into white silk, warm gold tracing Glamoth wings, and a few black-and-white armor accents left at the shoulder so past and future may exist together.\\n\\nShe once calculated how long she had left and treated every meeting as the prelude to farewell. The numbers remain; the fading has not vanished. But she no longer lets the ending decide the worth of today. The letter by the fire, the hand held until dawn, the core in the rain, and the name spoken aloud are proof that needed no order.\\n\\nLiuying raises the hand bearing a ring. Morning light travels along silver and a teal stone. %SPEECH_ON%I cannot promise forever, but I can give every day I wake to a choice of my own.%SPEECH_OFF% She meets your eyes without looking away.": [
+   "Text"
+  ],
+  "Once per successfully launched airstrike, roll a 70% chance to double its base damage against every target and gain Grey Ghost until the next normal turn. It cancels the next hostile direct-damage attack action that would hit Enterprise, including its subsequent hits against her and hit-dependent effects. Natural misses do not consume it. Does not stack or block damage over time or independent control.": [
+   "Description"
+  ],
+  "Only Enterprise can equip this bow. Carrier Fire Control: Eagle Guidance has range 2–7; the bow's +5 accuracy stacks with its +10. Eagle Beacon: replaces Air Lock's aviation bonus against its target with +15 accuracy and ×1.35 base damage. Return and Refit: an airstrike hitting the locked target restores 4 Fatigue, once per global round, including killing blows. Swapping, waiting and extra turns do not reset this limit. Uses normal arrows; aviation retains independent base damage. Always generates as Prismatic Legendary with the equipment system enabled.": [
+   "text"
+  ],
+  "Onslaught": [
+   "Name"
+  ],
+  "Onward.": [
+   "Text"
+  ],
+  "Opening": [
+   "Caption",
+   "Title"
+  ],
+  "Opening the sluice does not end the battle. Claudia's knights reform pikes and shields at the bridgehead, polearms reaching over the line. She holds its narrowest span herself.": [
+   "Text"
+  ],
+  "Orbal Pulse: Ranged orbal attack: 50–70 + 0.4R damage, 100% armor damage, 25% penetration. Cooldown: 0 rounds. R is own ranged skill.\\nZero Field: Self and allies within 3 gain 2 stacking barrier charges for 3 rounds. One charge blocks all direct hitpoint and armor damage from one attack action. Misses and zero damage do not consume charges; damage over time and control bypass it. Cooldown: 4 rounds. R is own ranged skill.": [
+   "Description"
+  ],
+  "Orcs": [
+   "Label"
+  ],
+  "Other allies within ": [
+   "Text",
+   "text"
+  ],
+  "Other roster allies within ": [
+   "text"
+  ],
+  "Other roster allies within 4 tiles gain +10 Melee and Ranged Skill and +15 Resolve, and recover 5 extra Fatigue at normal turn start, once per round. Piano is the starting timbre. Leaving range removes the ordinary stage; stun or fleeing pauses it.\\nMelody starts at 2, gains 2 per normal turn once per round, and caps at 6. Waiting and extra actions do not charge it. Sakiko recovers 5 extra Fatigue on her own normal turn but receives no team stage bonuses.": [
+   "Description"
+  ],
+  "Other roster allies within 5 tiles record paid direct attacks that deal HP or armor damage. Alternating melee/ranged attacks from different allies consume 1 reflection to follow up for 65 + 25% of current Resolve damage: +20 ranged accuracy, 150% armor damage, 40% penetration, range 6. At most 2 per round; no free-attack recursion. Start with 2/3 reflections, regain 1 on subsequent normal turns. Resolve scaling is capped at 150 current Resolve.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Outside the ruin, captured wagons stand between stone walls. Natya grips her spear, notices where the prisoners are held, and kneels beside a crate to revise the route.\\n\\nShe volunteers to intercept reinforcements on the flank, leaving the rescue lane to her companions. Only after confirming the withdrawal signal does she fold the map.\\n\\n“Leave that approach to me. Once the wagons are clear, we leave together.”": [
+   "RevealText"
+  ],
+  "Outside the ruins, heavy shields block the road and polearms advance behind them. Rachel steps forward and marks where the lightning rods must fall.\\n\\nYour shields give her room to cast while the others contain the flanks. With her back guarded, she can place every bolt where it matters. Take her to break the garrison and open the road.": [
+   "RevealText"
+  ],
+  "Over supper, Natya sits beside you and asks about the next town: spare spear shafts, the driver's new boots, how long the company will stay.\\n\\nWhen the others leave, she reveals the fragment. It points to an ancient seal holding enough power for her final awakening.\\n\\nShe slides the route map toward you. “Your turn to find the mistakes. I do not want to miss anything.”": [
+   "Text"
+  ],
+  "Overdrive": [
+   "Name"
+  ],
+  "Painted enemies: ": [
+   "text"
+  ],
+  "Per-battle shield capacity is 80/120/160/200. Direct attacks consume the shield before armor or HP. Fully absorbed attacks deal no armor or HP damage; only overflow reaches normal damage resolution, without a limit based on the actor's HP. The shield flashes on impact and shatters when depleted. Does not absorb damage over time. Clears after battle; signature body armor adds capacity.": [
+   "Description"
+  ],
+  "Phantomeye": [
+   "Name"
+  ],
+  "Phantomeye I": [
+   "Name"
+  ],
+  "Phoebe": [
+   "Name"
+  ],
+  "Piercing": [
+   "Name"
+  ],
+  "Pike": [
+   "Label"
+  ],
+  "Poleaxe": [
+   "Label"
+  ],
+  "Polehammer": [
+   "Label"
+  ],
+  "Polemace": [
+   "Label"
+  ],
+  "Prestige: ": [
+   "text"
+  ],
+  "Prim": [
+   "Name"
+  ],
+  "Primary / secondary gem: ": [
+   "text"
+  ],
+  "Protect the caster and adjacent allies with a shared180/240/300/360 pool, blocking up to60% of each direct attack. Ends at the start of the caster's second subsequent normal turn or when depleted. Does not stop damage over time. Costs3 AP after second awakening.": [
+   "Description"
+  ],
+  "Queen’s Curse": [
+   "Name"
+  ],
+  "Rachel slides her cup away. Even Nago declines to defend the tea. She finds fault with the water, the chipped rim and the noise outside. You bring a steadier table and move the watch route away from the shade.\\n\\nAt last she takes a sip, then points her parasol behind the supply wagon. \\\"One more pair of tracks than this morning.\\\" A stranger has been watching the grain sacks. She tells Gii to remember the path.": [
+   "Text"
+  ],
+  "Radiance: +25%, +10%": [
+   "text"
+  ],
+  "Radiance: 1": [
+   "text"
+  ],
+  "Raiders are using an ancient fragment in a valley ritual. Its call strengthens Chasers and makes them harder to restrain. At the entrance, Natya holds the echo steady in her palm instead of charging ahead.\\n\\nShe agrees on a withdrawal signal with you, then repeats it carefully.\\n\\n“If you give the signal, I come back. We work out the rest together.”": [
+   "RevealText"
+  ],
+  "Raiders block the road, charging villagers for fraudulent exorcism charms. Hu Tao puts away her smile and traces a side route, agreeing on support and withdrawal positions. On the back of her price list she writes: \\\"No charge this time.\\\"": [
+   "RevealText"
+  ],
+  "Rain bows the command tent low. Scouts bring two conflicting reports: villagers under siege in one direction, goblins perhaps waiting in ambush in the other. Jeanne studies the map again and again, but the revelation that normally sounds in her heart remains silent.\\n\\n%SPEECH_ON%What if I heard wrongly? What if revelation was only my wish to always be right?%SPEECH_OFF%\\n\\nHer grip on the banner is tighter than it ever is in battle. You do not choose for her. You move the candle toward the village and ask what she herself wishes to do when no voice gives an order.": [
+   "Text"
+  ],
+  "Rain has fallen all day. The road has become mud, and damp has warped the crates holding the herbs. The infirmary tent is crowded with coughs, fevered muttering, and the smell of wet wool. The company's youngest mercenary cannot shake his fever and keeps apologizing to a distant mother in his sleep.\\n\\nXilian remains from dusk until midnight. She changes soaked bandages, helps the wounded man swallow bitter medicine, and moves the only windproof lamp beside his bed. Whenever a gust lifts the tent flap, tiny white flowers of memory drift from her fingers and turn the freezing rain aside. She works so quietly that it seems she is afraid to wake anyone.\\n\\nWhen you urge her to rest, she carefully tucks the blanket back beneath the mercenary's shoulder. %SPEECH_ON%I cannot make him forget the pain, and I cannot promise tomorrow will be better. But tonight, I can at least keep this night from growing colder.%SPEECH_OFF%Thunder rolls beyond the canvas. She raises the lamp and chooses to remain until dawn.": [
+   "Text"
+  ],
+  "Rain passes through broken walls and washes the distant hills gray. Liuying kneels beside a half-buried Glamoth wreck, wiping mud from its armor plate by plate. The beacon within still repeats an old identification code, like a soldier who never learned that the war ended.\\n\\nShe once believed that leaving the cavalry and its orders behind would be freedom enough. Yet when the familiar pulse sounds, her hand still stops in the old response position. Training, pain, and an arranged sacrifice do not vanish with escape; they have become part of her body.\\n\\nLiuying draws back her hand and lets the rain run from her fingertips. %SPEECH_ON%I do not want to pretend my past never existed. SAM was a cage, but it was also how I survived long enough to stand here.%SPEECH_OFF% She looks into the wreckage, where a core waits for its true pilot.": [
+   "Text"
+  ],
+  "Rainfeather": [
+   "Name"
+  ],
+  "Rainfeather I": [
+   "Name"
+  ],
+  "Range 1–4. For 2 turns, reduce Melee/Ranged Skill and Defense by 15 and block movement skills. Cooldown: 2 rounds.": [
+   "Text",
+   "text"
+  ],
+  "Receives [color=": [
+   "text"
+  ],
+  "Recover 35 Fatigue and restore 25 Fatigue to each active owned summon that is no longer dormant and is visible within 4 tiles. Costs 3 AP/0 Fatigue; cooldown 3 normal Summoner turns. Does not grant actions or reset summon, return or special-skill cooldowns. Weapon swapping does not reset this cooldown.": [
+   "Description"
+  ],
+  "Recovers ": [
+   "text"
+  ],
+  "Recovery charges: ": [
+   "text"
+  ],
+  "Recruited at level 1 with an ordinary wooden shield and militia spear. High starting health and defense combine with fixed mitigation; healing is independent of weapons. Evergreen sustains adjacent defenders, Nurture reaches distant wounded allies, and Granary Guardian answers focus fire. Bountiful Harvest works in reserve and supplies about 50 daily portions based on actual consumption. Movement, displacement or death changes field coverage; healing cannot revive and shields and armor remain valuable. Source-based rating, pending in-game balance review.": [
+   "Analysis"
+  ],
+  "Redblade": [
+   "Name"
+  ],
+  "Redblade I": [
+   "Name"
+  ],
+  "Reduces health and armor damage from attacks by 35%, or 60% for the first hit in each global round. Holding a shield grants +10 melee and ranged defense and halves native Shieldwall fatigue cost. Shu uses the highest of her defensive reductions instead of multiplying them.\\nVisible rice paddies cover Shu's tile and its 6 neighbors and move with her. Allies in the field recover 6 + 4% of maximum health at their turn start and take 15% less attack damage. At Shu's turn start she additionally heals the lowest health-ratio ally at or below 50% in her field for 18 + 8% maximum health, including herself. Each heal occurs at most once per global round.\\nGrants 150 provisions on joining. Each full elapsed day produces at least 150, increased according to the full roster's actual daily demand and current terrain to feed about 50 members. Works on the front line and in reserve, stopping upon death or departure. Rice lasts 10 days and cannot be sold. A full stash holds earned provisions in a saved ledger until space is available.": [
+   "Description"
+  ],
+  "Redwolf Taunt: Costs 2 AP and 10 fatigue. Requires a shield. Taunt one enemy within 5 tiles to make it prioritize Maia. This does not give control of the target; some special enemies may be unaffected.\\nWolf Fang Bash: 3 AP / 14 fatigue. One-handed melee weapon and shield: adjacent enemy 100% damage/150% armor/30% penetration/+30 accuracy. Hit dazes/staggers and knocks one tile; if knockback is impossible, force stun for one normal turn.\\nCovering Shieldwall: Requires a shield. Gain +30 Melee and Ranged Defense and strengthen nearby allies against direct attacks: 50% reduction within 1 tile at stages 0–II, 50% within 2 tiles at III–IV, and 65% within 2 tiles at V. Lasts until your first normal turn next round; waits do not end it and recasts do not stack. Costs 2 AP and 16 fatigue.\\nRedwolf Sweep: 5 AP / 25 fatigue. Once per round, one-handed melee weapon and shield: all adjacent enemies 100% damage/150% armor/30% penetration/+20 accuracy. Hits daze/stagger without knockback or friendly fire.\\nRedwolf Battlecry: Costs 4 AP and 24 fatigue, once per round. Requires a shield. Taunt eligible enemies within 5 tiles and activate Covering Shieldwall: +30 Melee and Ranged Defense for Maia; other allies within 2 tiles take 50% less direct attack damage, or 65% at stage V. Lasts until your first normal turn next round, with no additional wall cost or stacking.": [
+   "Description"
+  ],
+  "Reflection": [
+   "Name"
+  ],
+  "Remaining Iai: ": [
+   "text"
+  ],
+  "Remaining cooldown rounds: ": [
+   "text"
+  ],
+  "Remaining duration: ": [
+   "text"
+  ],
+  "Remaining normal turn ends: ": [
+   "text"
+  ],
+  "Remaining personal turn windows: ": [
+   "text"
+  ],
+  "Requires 100 Memory.": [
+   "Text",
+   "text"
+  ],
+  "Requires 100 Newbud.": [
+   "text"
+  ],
+  "Requires 4 Edicts.": [
+   "Text",
+   "text"
+  ],
+  "Requires 4 Revelation.": [
+   "text"
+  ],
+  "Requires M4A1: Homecoming.": [
+   "text"
+  ],
+  "Requires a two-handed axe. +15 hit chance, +25 percentage points of weapon damage, +20 percentage points of armor penetration, and double shield damage. After paying an active attack’s fatigue cost, add 25% of your fatigue at that moment as regular damage, rounded down, on the first hit against each enemy per use. Stage III raises this to 50% and grants +20 maximum fatigue. Attacks of opportunity, counterattacks, Vent and Furnace Release do not trigger this bonus. Maximum AP by stage: 9, 10, 10, 11, 11, 12.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Requires sufficient resources, a valid weapon/state, and an available cooldown.": [
+   "text"
+  ],
+  "Researchers invite Es to activate an ancient mechanism beneath a ruined passage. Having heard of her azure crests, they promise she may find her lost purpose there.\\n\\nAt the entrance she recognizes that the inscriptions belong to a different system. Their promised answer is a guess, while the mechanism’s noise has already awakened the dead below.\\n\\nThey urge her to keep trying. She withdraws her hand and stands before those who have yet to escape. “I will not treat the unknown as an order. Let everyone leave first.”\\n\\nShe asks the company to clear the passage for them.": [
+   "RevealText"
+  ],
+  "Residents' Register": [
+   "Name"
+  ],
+  "Resolve": [
+   "Label"
+  ],
+  "Resolve +10.": [
+   "text"
+  ],
+  "Resolve +20.": [
+   "text"
+  ],
+  "Resource / capacity: ": [
+   "text"
+  ],
+  "Resource: ": [
+   "text"
+  ],
+  "Restores ": [
+   "text"
+  ],
+  "Reward delivery failed. Unclaimed rewards have been preserved. Please check the game log before trying again.": [
+   "Message"
+  ],
+  "Rewrite one visible enemy's attack routine, reducing its Melee Skill and Ranged Skill by 100.\\n\\nRewrite one visible enemy's defense routine, reducing its Melee Defense and Ranged Defense by 100.\\n\\nCrash one visible enemy's action program and stun it for 1 turn.": [
+   "Description"
+  ],
+  "Rifle Fire Control / Mark of Vengeance": [
+   "Name"
+  ],
+  "Right-click this item or drag it onto the currently selected character to grant ": [
+   "Description"
+  ],
+  "Robin": [
+   "Name"
+  ],
+  "Rockheart": [
+   "Name"
+  ],
+  "Rockheart I": [
+   "Name"
+  ],
+  "Rounds remaining: ": [
+   "text"
+  ],
+  "Rounds until ready: ": [
+   "text"
+  ],
+  "Ruby": [
+   "Name"
+  ],
+  "SAM rushes into close range with molten thrust, smashing one enemy with fixed damage.": [
+   "Description"
+  ],
+  "Saber": [
+   "Name"
+  ],
+  "Sadism stacks: ": [
+   "text"
+  ],
+  "Sakiko's Ensemble": [
+   "Name"
+  ],
+  "Sapphire": [
+   "Name"
+  ],
+  "Schrats": [
+   "Label"
+  ],
+  "Select an enemy within 3 tiles. Move at most 2 empty tiles to an adjacent position, provoking normal attacks of opportunity, then strike for 1.4x melee weapon damage, +20 accuracy, 150% armor damage and +15 percentage points penetration (cap 70%). Ignores shields against your studied target.\\nStudy one visible enemy within 3 tiles for 2 normal turns. Against only that enemy melee attacks: +25 melee defense and -20% damage taken. Replaces the previous target. Does not taunt. Cooldown 2.\\nSpend 3 insight. One 3.4x weapon hit at range 1-2; 4.0x against your studied enemy, consuming the study even on a miss. +30 accuracy, ignores shields, 200% armor damage and +25 percentage points penetration (cap 75%). Cooldown 2.": [
+   "Description"
+  ],
+  "Selected target: ": [
+   "text"
+  ],
+  "Serpent's Subtlety": [
+   "Name"
+  ],
+  "Serpents": [
+   "Label"
+  ],
+  "Sets head and body armor to a fixed SAM pool of ": [
+   "text"
+  ],
+  "Shamshir": [
+   "Label"
+  ],
+  "Shana": [
+   "Name"
+  ],
+  "Shatter": [
+   "Name"
+  ],
+  "She asks you to come at dusk and leave your notebook behind. When you lift the tent flap, you first notice fine silver stars along her hem.\\n\\nThe Herta wears a white wedding gown. Pale lilac lining shows as she turns, long hair falling beneath a translucent veil. An open box on the table holds two silver rings.\\n\\n“Why stand there?” She asks you to straighten the veil behind her shoulder. “I spent quite some time choosing it. Come closer.”\\n\\nShe places one ring in your hand and keeps the other in her palm.\\n\\n“Our research here will end, and our travels may change direction. I want to live with you. That sentence needs no other reason.”\\n\\nYou ask whether she has thought it through. She smiles without looking away.\\n\\n“Of course. But I want to hear your answer from you.”\\n\\nYou accept, sliding the ring onto her left ring finger. She puts the other on yours and studies your joined hands.\\n\\n“Good.” She leans close and kisses you lightly. “You may write one fewer record today. I will remember this one.”": [
+   "Text"
+  ],
+  "She closes her eyes, then opens them almost at once. There is no holy light and no bell, only rain against canvas.\\n\\n%SPEECH_ON%I want to save them. Not because I was commanded, but because I cannot leave people calling for help in the rain.%SPEECH_OFF%\\n\\nFollowing the route she draws herself, you find a goblin nest. Its shaman has used stolen bells to counterfeit an oracle and lure villagers into an ambush. Jeanne levels the banner toward the trees. This time, her decision comes before revelation.": [
+   "RevealText"
+  ],
+  "She gives you her hand, the ring bright in the morning. Trailblazer lowers its wings in the distance. There are no grand bells, only coffee, the company's hushed cheers, and the real warmth of your joined hands.\\n\\n%SPEECH_ON%So let me remain here as your beloved, your companion, and your Himeko. However far the stars may be, we will travel toward the same tomorrow.%SPEECH_OFF%\\n\\nThe final oath chart lights within nearby ancient ruins: your last trial together, and the first station of a new journey.": [
+   "RevealText"
+  ],
+  "She turns over a freshly engraved lion chip and places it in your hand. It is bound to no contract; it identifies only her partner for tonight.\\n\\nThe private lounge is dark, and its guards are waiting. Artoria parts the wind around her sword. The pressure responds with newfound ease.\\n\\n“Whatever rules they change, I will recognise you.”": [
+   "RevealText"
+  ],
+  "She waits at the edge of the firelight, holding her sword clear of the ground. “Please identify the entrance I am to guard.”\\n\\nYou spread a sketch of the camp on a crate. It shows wagon ruts, tethering posts and temporary watches, but no gate. “We move every day. For tonight, let this be a place to rest.”\\n\\nEs studies you, then the people sharing supper. “…Understood. I will travel with you for now and assess this world.”": [
+   "Text"
+  ],
+  "Shield remaining: ": [
+   "text"
+  ],
+  "Shu's Granary": [
+   "Name"
+  ],
+  "Si": [
+   "Name"
+  ],
+  "Si normal turns remaining: ": [
+   "text"
+  ],
+  "Siege Hammer: 4 AP / 20 fatigue. Adjacent enemy: 150% weapon damage, 250% armor damage, 50% penetration, +35 total accuracy; hits apply daze, stagger and shatter. III unarmored bonus is separate.\\nArmor-Shattering Wedge: 3 AP / 16 fatigue. Once per round: adjacent enemy, 100% weapon/350% armor/15% penetration/+40 accuracy. After hit damage, remove 25% of remaining armor, rounded down from head and body; misses do not shave armor.\\nEarthsplit Sweep: 5 AP / 26 fatigue. Once per round, all adjacent enemies: 120% weapon/275% armor/40% penetration/+30 accuracy. Hits apply daze, stagger and shatter. Allies are excluded.\\nCityquake: 6 AP / 30 fatigue. Once per round, center 1-3 tiles away and first ring: enemies take 140% weapon/300% armor/45% penetration/+35 accuracy. Hits daze, stagger and shatter; center attempts a stun respecting immunity.\\nWhite City Fall: 6 AP / 36 fatigue. Once per round: first hit 200% weapon/550% armor/65% penetration/+45 accuracy. On hit clear remaining head/body armor; if the original target survives, follow once at 200% (includes unarmored bonus)/150% armor/100% penetration. No follow-up on miss or death.": [
+   "Description"
+  ],
+  "Siegebreaker [T4]": [
+   "Name"
+  ],
+  "Signature gun hits suppress: -15 melee/ranged skill and -20 initiative through the target next normal turn end; damage against Hina is reduced by 15%. Gun accuracy +10 until Hina moves this normal turn. Heat 0-8, starting at 0; cool 1 on subsequent normal turns.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Signature legendary polearm: 85–105 damage, 120 durability and 8 fatigue; stage 80 upgrades to 105–125 and 150 durability. Hu Tao gains +10% maximum HP (+15% final) while wielding her own intact staff. Start and finish a surviving victory with it to gain +2 permanent vitality, capped at 20/30/40/50/60 by bond progress. Growth is stored on the actor, survives replacement and does not heal immediately.": [
+   "Description"
+  ],
+  "Silpheed": [
+   "Name"
+  ],
+  "Silver Wing Bash / Pure Silver Shelter / Silver Dragon Oath": [
+   "Name"
+  ],
+  "Silver thread caught in the tear points toward a barbarian altar where broken standards hang above prisoners forced to haul stone until the drums exhaust them.\\n\\nJeanne and you take the shaft at the same time. Its weight does not lessen, yet for the first time her shoulders are no longer rigid.\\n\\n%SPEECH_ON%It was not the duty that needed sharing, but the weariness I refused to admit. Captain, from this day onward, please raise it with me.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "Skirk": [
+   "Name"
+  ],
+  "Skullhammer": [
+   "Label"
+  ],
+  "Socket into an orbment. At most two of the same name across ranks I / II. Configure in the stash; swapping does not consume quartz.": [
+   "Description"
+  ],
+  "Souvenir": [
+   "Name"
+  ],
+  "Space / Core": [
+   "Name"
+  ],
+  "Space / Deep": [
+   "Name"
+  ],
+  "Space / Shallow": [
+   "Name"
+  ],
+  "Sparkle": [
+   "Name"
+  ],
+  "Spear": [
+   "Label"
+  ],
+  "Spend 1 magazine group. Fire two independently rolled 1.0x weapon hits at one enemy, range 1-5, +15 ranged accuracy, 180% armor damage, 50% penetration. Stop when the target dies.\\nMove along an empty path up to 2 tiles without attacks of opportunity; end within 2 tiles of a visible enemy. Gain a 40 HP barrier until the next normal turn. Cannot move while rooted. Cooldown 3.\\nRefill the equipped signature SMG to 3 groups. Requires a non-full magazine. Does not refund fatigue or trigger attack discounts.\\nSpend 2 magazine groups. Against one enemy at range 1-5, fire four 0.45x hits and one 2.2x finisher. +25 accuracy, ignores shields, 180% armor damage and 50% penetration. Damage increases by up to 25% with the target HP ratio at cast. Stop on death; cooldown 2.": [
+   "Description"
+  ],
+  "Spend 1 scale. Deal 80 + 40% of current Resolve damage at range 1-5, +20 ranged accuracy, 150% armor damage and 35% penetration. Can trigger the unused scale echo this round. Resolve scaling is capped at 150 current Resolve.\\nSpend 2 scales, gain 2 prestige (not twice), and recover 25 fatigue. Can trigger the unused echo around the nearest visible enemy within 5 tiles. Cooldown 2.\\nSpend 3 scales and 3 prestige. Deal 140 + 60% of current Resolve damage to up to 5 previewed enemies within 2 tiles of the selected enemy at range 2-6. +25 ranged accuracy, 175% armor damage, 40% penetration. Generates no prestige; can trigger the unused echo. Cooldown 3. Resolve scaling is capped at 150 current Resolve.": [
+   "Description"
+  ],
+  "Spend 3 scales. Up to 5 roster allies within 2 tiles, including self, lowest HP ratio first: heal 20 HP and grant 55 shield for 2 caster normal turns. Other recipients are guarded until your next normal turn, sharing the same 2-action/35-HP budget. Same-source shields refresh or keep the greater remainder, never add. Cooldown 3.": [
+   "Description"
+  ],
+  "Spend 6 tailfire, or all 9 when full. Three melee-accuracy hits: each 65 + 25% of current Resolve at six tails, or 95 + 40% of current Resolve at nine. +25 accuracy, ignores shields, 175% armor damage, 50% penetration. Concentrate on the main target; on death only, redirect to up to 2 previewed enemies within 1 tile of it. A personal foxfire mark grants +25% damage to that target and is consumed on the first segment, even on a miss. Cooldown 2; no tailfire refunds. Resolve scaling is capped at 150 current Resolve.": [
+   "Description"
+  ],
+  "Spetum": [
+   "Label"
+  ],
+  "Spirit Power: ": [
+   "text"
+  ],
+  "Spirit feather: each natural turn heals the weakest ally within 2 tiles for 15/20/25/30 HP and removes one poison or bleed. A target can receive it only once per round.": [
+   "Description"
+  ],
+  "Springkeeper": [
+   "Name"
+  ],
+  "Stacks: ": [
+   "text"
+  ],
+  "Stage I": [
+   "Name"
+  ],
+  "Stage V": [
+   "Name"
+  ],
+  "Stance spent in this Enlightened State: ": [
+   "text"
+  ],
+  "Star-Span Cleave costs 2 AP and 0 Fatigue and reaches 1–10 tiles.": [
+   "text"
+  ],
+  "Starcut": [
+   "Name"
+  ],
+  "Starcut I": [
+   "Name"
+  ],
+  "Starlight Burst / Trinity Breach / Star Magazine / Kyrie Eleison": [
+   "Name"
+  ],
+  "Starlight of the Voyage / Synchronist": [
+   "TraitName"
+  ],
+  "Start combat with 1 Inspiration, maximum 6. A paid Brushstroke or Alien Octopus action that hits grants 1 Inspiration, at most 2 per global round. Surviving targets gain 1 Ink Mark after damage, maximum 3. Each stack reduces both defenses by 4 and increases incoming attack armor and HP damage by 6%, excluding fixed and periodic damage. Marks last through the next two normal turns, excluding the turn already in progress. Waiting and extra actions do not tick duration.": [
+   "Description"
+  ],
+  "Start combat with 20 Heat, up to 100. Attacks that cost no Heat grant 15 Heat; a successful parry grants 15. Each group of crests that hits an enemy grants 5 Heat, except Artorius crests, which grant none. Recover 5 extra Fatigue each turn.\\nAll attacks leave crests that burst at the start of your next regular turn, harming enemies only. Crest damage is 100% of the art's total damage, plus 50% from Murakumo and 50% while enhanced, for up to 200%. Waiting and extra actions do not trigger crests early.": [
+   "Description"
+  ],
+  "Start each battle with 2/3 sortie points. Recover 1 at the start of each normal turn after the first, up to 3. Waiting, extra turns and skill reconstruction do not recover points. All airstrikes share a limit of one use per global round. Enterprise’s four offensive skills are blocked in enemy zones of control.": [
+   "Description"
+  ],
+  "Start each battle with 2/3 sortie points. Recover 1 at the start of each normal turn after the first, up to 3. Waiting, extra turns and skill reconstruction do not recover points. All airstrikes share a limit of one use per global round. Enterprise’s four offensive skills are blocked in enemy zones of control.\\n\\nOnce per successfully launched airstrike, roll a 70% chance to double its base damage against every target and gain Grey Ghost until the next normal turn. It cancels the next hostile direct-damage attack action that would hit Enterprise, including its subsequent hits against her and hit-dependent effects. Natural misses do not consume it. Does not stack or block damage over time or independent control.": [
+   "Description"
+  ],
+  "Start each battle with 3 cannon charges, maximum 6. A paid rifle action dealing HP or armor damage grants 1 charge, up to 2 per global round. Other roster allies' active direct attacks damaging the marked target grant 1 additional charge per round. Multi-hit/area actions count once. Follow-ups, counters, damage over time, fixed damage and cannon attacks grant none. Waiting, extra turns, equipment swaps and skill repair do not reset limits.": [
+   "Description"
+  ],
+  "Start with 5/6 scales and 1/3 prestige; regain 2 scales on subsequent normal turns. Paid scale consumption grants equal prestige, except Golden Dragon. The first such action each round echoes after resolving: up to 3 enemies within 1 tile of the cast target position take 25 + 25% of current Resolve damage, +20 ranged accuracy, 150% armor damage, 35% penetration. No recursion. Resolve scaling is capped at 150 current Resolve.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Start with 6 Gem Energy, cap 12; recover 2 from the second normal turn. Another ally within 4 tiles spending at least 3 AP on an active skill grants 1, at most 3 per round. Equip three gems outside combat. Research 40/100/180 unlocks amethyst and emerald / Double Formula / Tricolor Resonance.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Start with 8 Time, cap 12; recover 2 from the second normal turn. Volley hit: +1 twice per round. Own kills or allied kills of marked foes: +2, capped at 4 per round. Equip four time bullets outside combat. Engravings 40/100/180 unlock Stop / two shadows / Replay.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Starts combat at ": [
+   "text"
+  ],
+  "Starts combat with 2/4 Revelation and gains 1 at each normal turn start; spend it repeatedly on judgment or the group Noble Phantasm.": [
+   "Text"
+  ],
+  "Starts in Digital Ghost form with 2 Synchronization (cap 6). From round two, recover 1 at the first normal turn each round. An active attack that damages health or armor restores 1 per whole action. Each damaged target gains 1 Syntony in Ghost form or 1 Fusion in Mech form, once per target per action, at the attack's legal range without propagation. The ultimate only restores Synchronization. Reactions, damage over time and bonus damage do not trigger this. Each transformation skill grants 1 Resonance (cap 6); each point adds 5 percentage points of armor penetration.": [
+   "Analysis",
+   "Description"
+  ],
+  "Starts in Digital Ghost form with 2 Synchronization (cap 6). From round two, recover 1 at the first normal turn each round. An active attack that damages health or armor restores 1 per whole action. Each damaged target gains 1 Syntony in Ghost form or 1 Fusion in Mech form, once per target per action, at the attack's legal range without propagation. The ultimate only restores Synchronization. Reactions, damage over time and bonus damage do not trigger this. Each transformation skill grants 1 Resonance (cap 6); each point adds 5 percentage points of armor penetration.\\nDigital Ghost only. Enemies with Syntony suffer -10 accuracy per stack when attacking Aemeath, capped at -30. Aemeath gains +20 accuracy against targets with Syntony. Normal hit-chance limits apply.\\nVoyage Mech only. Add 5 base weapon damage per Fusion stack present at action start, up to 30, on the first damaging strike against each target per action. Armor and damage reduction apply. The ultimate and reactions do not trigger this.": [
+   "Description"
+  ],
+  "Stonewall": [
+   "Name"
+  ],
+  "Summon": [
+   "Title"
+  ],
+  "Survey of the bridge's hidden approach": [
+   "Name"
+  ],
+  "Swiftness": [
+   "Name"
+  ],
+  "Swiftshade": [
+   "Name"
+  ],
+  "Swiftshade I": [
+   "Name"
+  ],
+  "Swiftwind": [
+   "Name"
+  ],
+  "Swiftwind I": [
+   "Name"
+  ],
+  "Switches to firing mode for 0 AP, once per normal turn. A martial hit generates first, then spends one Chaser on the surviving primary target for 25–35 base damage. Per-round follow-up caps are 2/2/2/3.": [
+   "Description"
+  ],
+  "Switches to reserve mode, disabling automatic follow-ups. Storage caps are 4/5/6/8. A paid martial root action that hits generates one Chaser, up to three regular generations per round. Multi-hit, area attacks and free reactions do not repeat generation.": [
+   "Description"
+  ],
+  "Sword": [
+   "Label"
+  ],
+  "Sword Chain Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nUnseen Cut: 4 AP, 16 fatigue, cooldown 0 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +15 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSword Chain: 5 AP, 34 fatigue, cooldown 2 rounds. Range 1, 1.00x sword damage, extra 1.00x armor multiplier, +10 accuracy, +0 percentage points penetration; halves shield and shieldwall defense. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReading the Blade: 1 AP, 10 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nReturning Twin Cuts: 4 AP, 24 fatigue, cooldown 2 rounds. Range 1, 0.80x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFormless Intercept: 3 AP, 16 fatigue, 1-round cooldown. Deal 90% weapon damage with +15 accuracy and halve shield defense. On Satori’s hit, her next different paid sword technique against that target gains +10 accuracy; consumed on attempt and expires after her next normal turn.": [
+   "Description"
+  ],
+  "Swordlance": [
+   "Label"
+  ],
+  "Synchronization: ": [
+   "text"
+  ],
+  "Taisha-ryu": [
+   "TraitName"
+  ],
+  "Taisha-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nLeaping Cut: 2 AP, 20 fatigue, cooldown 1 rounds. Range 4, 1.50x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nThreefold Sword Dance: 6 AP, 30 fatigue, cooldown 2 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nBear Sword Combination: 6 AP, 34 fatigue, cooldown 3 rounds. Range 1, 1.60x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nSwallow Return: 3 AP, 18 fatigue, cooldown 2 rounds. Range 1, 1.35x sword damage, extra 1.00x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nPetal Crossing: 2 AP, 12 fatigue, 1-round cooldown. Move up to two tiles along a legal empty path and gain +6 melee and ranged defense until your next normal turn. Warabi moves up to three tiles and gains +10 instead, without stacking her movement defense. Shares sword movement limits; roots, occupancy, elevation and spearwalls apply.": [
+   "Description"
+  ],
+  "Target Designation / Airstrikes": [
+   "Name"
+  ],
+  "Teal fireflies rise from the hem of her wedding dress while SAM keeps silent watch in the sunrise. Liuying extends her ringed hand; the ring is as clear as a coordinate no battlefield can erase. %SPEECH_ON%I used to burn because I was ordered to. From now on, I want this light to mean that I chose to live beside you.%SPEECH_OFF%\\n\\nThe final Complete Combustion echo awakens in the wild. Only by defeating it will SAM accept her new will entirely. Liuying takes your hand and turns toward the last sea of fire with a smile.": [
+   "RevealText"
+  ],
+  "Terrasplit": [
+   "Name",
+   "Text"
+  ],
+  "That night she dreams again of an empty battlefield. The sword is heavy, and no footsteps follow her. On waking, Artoria does not immediately reach for her armour. Instead she calls to you as you pack.\\n\\n“Could you stay a little longer?”\\n\\nShe places the sword, wrapped in blue cloth, between you and speaks of the weariness of carrying everything alone. You promise no easy victory. You simply take the hand resting beside it.": [
+   "Text"
+  ],
+  "The archive’s outer array still runs an earlier test model. It produces no new conclusions, but repeatedly orders the guards to seal the observation tower, attacking passing travelers.\\n\\nThe Herta reads the model once and closes her notebook.\\n\\n“It is obsolete. We can simply shut it down.”\\n\\nYou tease her about the many answers she wrote into it herself. She packs the staff and checks the greatsword’s crystal edge.\\n\\n“Of course I can change my answers. Did you think I would spend my life protecting an old notebook?”\\n\\nShe asks where you want the table when you return. By the window, you say, where morning light will not shine into her eyes.\\n\\n“Fine.” She marks the route. “We will move it together. Let no one decide for us.”": [
+   "RevealText"
+  ],
+  "The camp does not immediately fall quiet when the battle ends. The smith hammers dents from armor, wounded men groan behind canvas, and the quartermaster sorts Crowns, weapons, and ownerless keepsakes into pile after pile.\\n\\nXilian slips around the commotion and kneels beside a broken shield. From the mud she retrieves a cracked bronze coin. It is worthless, yet its edge has been polished bright by years in someone's palm. When her fingertip touches the fracture, a thread of light wakes across its face; a laugh, the sound of rain, and the ghost of an inaudible farewell briefly pass through her eyes.\\n\\nRather than return the coin to the spoils, she asks you with complete seriousness: %SPEECH_ON%If an object still remembers its owner, but its owner is gone... should it be counted as a relic, or as a witness?%SPEECH_OFF%You hand her the old ledger and suggest that, for tonight, she begin with the names of everyone who came back alive.": [
+   "Text"
+  ],
+  "The camp grows quiet after battle, but Himeko remains beneath the workshop lamp, taking apart a long spear buried under years of dust. An oil-stained finger follows the constellation rails along its shaft before she pushes a freshly brewed cup of coffee toward you.\\n\\n%SPEECH_ON%It once pointed somewhere very far away. But weapons and people are alike—the place they came from matters less than the person for whom they choose to set out again.%SPEECH_OFF%\\n\\nShe asks you to steady the butt while she calibrates the star-shaped blade. Warmth travels through the cold metal between your hands. For the first time she does not call you Commander. She simply says your name.": [
+   "Text"
+  ],
+  "The campfire burns low after battle. Some sharpen blades, others murmur of home in their sleep, while Liuying drags a crate beside the flames and begins a letter. She has changed the paper three times, yet the space for its recipient remains empty.\\n\\nGlamoth cavalry never needed letters, she says. Numbers were recorded, orders delivered, and sacrifices filed away. Only those uncertain of tomorrow wrote down the small pieces of today for someone not yet there. She writes that supper was too salty, that the tent leaks, and that someone saved the last clean bandage for her.\\n\\nA dented armor shard holds the page down as a teal spark rises from its crack. Watching it circle the quill, she asks, %SPEECH_ON%If there is no recipient, does any of this still count as being remembered?%SPEECH_OFF% You hold the paper against the night wind and tell her that, for this moment, someone is listening.": [
+   "Text"
+  ],
+  "The casino core unfolds one final mirror: an unbroken capital, lights that never went out, and a life that appears ready to begin again. It does not hurry her. It simply waits for Artoria to reach out.\\n\\nShe looks for a long time. You do not answer for her. At last she closes her hand around the lion chip and turns toward the real light beside you.\\n\\n“I still remember them,” she says. “And I remember that someone is waiting for me to return.”": [
+   "Text"
+  ],
+  "The church quartermaster. I thought it was a copying error.": [
+   "Text"
+  ],
+  "The clasp reveals an ancient armory occupied by barbarians, where the last layer of star-silver still waits.\\n\\nHimeko turns and tightens your bracer in return, taking her time. %SPEECH_ON%Commander, wherever this journey goes, as long as you are there, I will always know which way leads home.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "The company is moving camp again in the lingering spring cold. Es folds a map into her pack and asks where you will stop next.\\n\\nYou say it is not decided, and promise to help investigate if she ever finds a path home. She no longer asks which entrance to guard. Looking toward the people packing the dishes, she nods. “I will not forget the people from before.”\\n\\n“You do not have to,” you answer.\\n\\nHer fingers tighten a little around the map. “I will remember the people here as well.”": [
+   "Text"
+  ],
+  "The complete Qingming Sword’s ultimate. Once per battle, 2 AP / 10 Fatigue: set Sword Stance to 6 and deal 150% weapon damage within 2 tiles. Use Reflection to enter Enlightened Mind. The complete sword permanently has 120–150 damage, 175% armor damage, 45% armor penetration and +15 accuracy. Active melee attacks outside Enlightened Mind grant 3 Sword Stance per action; none is gained inside it.": [
+   "Description"
+  ],
+  "The cook puts a small bowl before Es and solemnly announces that this time it is dessert. She studies it before lifting her spoon. After the first bite, she pauses.\\n\\n“Is something wrong with the taste?” you ask.\\n\\n“It is different. But part of it… is very close.” Looking at the shallow mark in the pudding, she recalls another table. She cannot remember every word spoken there, but remembers someone waiting to hear whether she liked it.\\n\\nYou do not ask for their names. You simply shield the bowl from windblown ash.": [
+   "Text"
+  ],
+  "The core ignites in her hands. SAM's immense outline rises through the rain, yet gives no command. Eyes closed, Liuying rewrites the activation sequence to the rhythm of her own breathing. %SPEECH_ON%If this armor answers me, it will answer my will—not my cage.%SPEECH_OFF%\\n\\nThe beacon projects coordinates into ruins held by ancient dead. The remaining activation components are there. She asks you to come, not as a patient needing protection, but as a warrior about to reclaim her strength.": [
+   "RevealText"
+  ],
+  "The counting house holds the truth: anyone signing a debt contract loses a little strength with every wager. Stolen relics merely fuel the mechanism. Artoria spreads out the map, preparing to cover every exit herself.\\n\\nYou take one corner and claim responsibility for the ledger and rear door. After a pause, she releases her hold on that part of the map.\\n\\n“Then I leave my back to you.”": [
+   "RevealText"
+  ],
+  "The dead are rising in the old cemetery. Hu Tao identifies a necromancer and suggests slipping behind the front line while the others hold it. This time she agrees on a pursuit limit first. \\\"Afterwards, we eat together.\\\"": [
+   "RevealText"
+  ],
+  "The final debt contract curls in the fire. The wind around the holy sword steadies, and Artoria can feel her mana gathering naturally again. She sets the recovered cards on the table.\\n\\n“Another game tonight. And this time, no letting me win.”": [
+   "VictoryText"
+  ],
+  "The first direct damaging hit in that action makes Robin deal 25 fixed damage ignoring armor; the attacker recovers 15 Hitpoints and 10 Fatigue.": [
+   "text"
+  ],
+  "The gatekeeper demands a living soul for passage home. Hu Tao recognizes a lie built from longing and checks the withdrawal route with you. Three ritual nodes sustain the guardian's armor; breaking them will help the front line. She grips Homa. \\\"Keep the lamp. I will return.\\\"": [
+   "RevealText"
+  ],
+  "The hidden caster launches one final attack. Hu Tao arranges evacuation and support, identifies two defensive routes and warns of reinforcements. She no longer tries to carry every danger alone. \\\"Keep the lamp burning. We go back together.\\\"": [
+   "RevealText"
+  ],
+  "The king in the mirror draws a sword. Artoria raises her own, golden mana flowing through the restored circuit. Her plans for the rest of the night are precise: destroy the core, release every stolen fragment of strength, and spend an evening with you without a mission.\\n\\n“This is my own choice.”\\n\\nShe offers her hand and waits for you to take it before approaching the last dealer.": [
+   "RevealText"
+  ],
+  "The lamp survives, and the celebration continues. Hu Tao changes into the dress her companions prepared and places the last lantern beside her chair. \\\"This time we are not seeing anyone off. We are celebrating that we all came back!\\\" The road is long, but you have promised to return together.": [
+   "VictoryText"
+  ],
+  "The last abnormal terminal projects a sealed classroom. Everyone smiles and nobody leaves, but every conversation repeats the same answer. Kanade remembers real school life and knows what is missing. She recalls yesterday's complaints about bland food and the snowy road, and the dress waiting at camp. \\\"Let us go back. Everyone is waiting.\\\"": [
+   "RevealText"
+  ],
+  "The last binding fades. Hu Tao asks the villagers to write what they never said and place it beside a plum branch. Touching her repaired hat ribbon, she says, \\\"Remember where you came from, and watch the road ahead.\\\"": [
+   "VictoryText"
+  ],
+  "The last invitation demands that its guests arrive as a dealer and her partner. While you consider an excuse, Artoria has already chosen her outfit: long white bunny ears, a white-and-gold bodysuit, royal-blue tights, and a white fur stole, with a golden high ponytail flowing behind her.\\n\\nShe stands before the mirror, checking every detail as carefully as armor. Only when she notices your gaze does her hand pause at the small blue neck ornament.\\n\\n\\\"If we have decided to attend, we should prepare properly. Do you... think it suits me?\\\"": [
+   "Text"
+  ],
+  "The last shard goes dark, and every contract is broken. Artoria arrives on time in the restored hall, still wearing her Royal Bunny attire. The holy sword rests safely beside her chair; it need not be drawn again tonight.\\n\\nShe places the lion chip on the table and slides it toward you.\\n\\n“I have arranged the evening. No patrols, and no war council.”\\n\\nShe pauses, allowing her smile to show at last.\\n\\n“All you need to do is stay with me.”": [
+   "VictoryText"
+  ],
+  "The ledger leads to a forge turning relics into counterfeit holy swords. The copies siphon power from the true blade, repeatedly forcing her mana to begin from nothing.\\n\\nArtoria will hold the forge at bay while you sever its supply. She brings the hilt closer, letting you feel the pulse of a stable circuit.\\n\\n“This time, help me hear its full answer.”": [
+   "RevealText"
+  ],
+  "The loadout contains a locked, duplicate, or invalid spirit.": [
+   "Message"
+  ],
+  "The outer lever has an old lock missing from the notes. You avoid forcing it and disconnect a rusted coupling, opening the door without releasing falling stones.\\n\\nYou meet in the hall. Before you finish saying “The outer room is—”, The Herta takes your wrist. Your torn sleeve reveals a shallow cut still bleeding.\\n\\nShe washes away the grit and bandages it before letting you finish.\\n\\n“Today you did not ask about the data first.”\\n\\n“I saw you bleeding.” She meets your eyes. “What is unclear about that?”\\n\\nMetal scrapes across stone deeper inside. The guards still circle the core, and the inner door is only half open.\\n\\nHer fingers rest a moment on the bandage before she lets go.\\n\\n“We take the next part together. Your solution was sensible. Add it to the notes when we return.”": [
+   "RevealText"
+  ],
+  "The prison’s heavy bolt breaks under Es’s sword. She keeps the newly freed people clear of the flying iron. Someone asks whose order this was.\\n\\nShe steps aside from the doorway. “It was my judgment.”\\n\\nIn training she no longer seeks only the fastest stroke. She gives Gawain time to gather force, concentrating it on what truly needs to be cut.": [
+   "VictoryText"
+  ],
+  "The provisions are loaded onto the wagon again. Artoria entrusts the chip to you, and the disturbance in her mana settles. At supper she carries two bowls to the fire and leaves a place beside her.\\n\\n“Let us eat here tomorrow as well.”": [
+   "VictoryText"
+  ],
+  "The red starstone reflects a goblin camp where the last golden conductor for its chart circuit has been hoarded.\\n\\nBefore rising, Himeko smooths your rain-soaked collar. %SPEECH_ON%When we return, finish this chart with me—the one that belongs to the two of us.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "The reforged scabbard bears a clasp that will no longer catch a sleeve. Any bearer may use Returning Tide Slash. Only Hysilens wielding this unbroken blade empowers erosion and Crystal Tide: 3 turns, -15 melee/ranged defense, +25% damage received, 35/15 fixed follow-up damage from owner/allied hits, and 10 fixed turn-end damage. Crystal Tide applies erosion first, then attacks each enemy for 150% weapon damage with an extra +20 hit chance. Unequipping or breaking the blade returns existing erosion to base strength and caps remaining duration at 2 turns.": [
+   "Description"
+  ],
+  "The relief camp supply caravan has not returned. Kanade recognizes the driver who once saved his portion of tofu for her. This time she stops to ask who is coming and marks a rendezvous on the map. She covers her unfinished supper. \\\"We can eat when we return. He needs a portion too.\\\"": [
+   "RevealText"
+  ],
+  "The rescued tailor makes a short cape and travel skirt; the driver brings a scarf. \\\"Everyone else has one. This is yours.\\\" Kanade accepts. Back at camp she finds her own seat. \\\"Will it still be here tomorrow?\\\" You place a bowl on the table. She nods. The rescued travelers give her protective armor as thanks.": [
+   "VictoryText"
+  ],
+  "The rescued travelers are recovering and the caravan runs again. A tailor brings a white dress for a homecoming celebration. \\\"Who is it for?\\\" Kanade asks. \\\"Someone who wants to join us. We hope you will.\\\" You hand her tomorrow's breakfast and duty plans. There is an ordinary day beyond this celebration. She promises to try the dress when she returns.": [
+   "Text"
+  ],
+  "The researchers write again: another exit from the passage opens onto an old road near a settlement. Awakened dead are emerging, and supplies left by the first evacuees remain outside the gate.\\n\\nEs does not wait for an assignment. She checks the route and numbers, then brings her request to the company. “I want to end the danger there. Will you come with me?”\\n\\nWhen you agree, her shoulders relax. Before she leaves, the cook asks whether to save dessert.\\n\\n“Please save one portion,” she says. “I will come back.”": [
+   "RevealText"
+  ],
+  "The ribbon bears the smell of orcish iron. Raiders have dragged prisoners into a fighting pit and force them to judge one another by name, creed, and blood.\\n\\nYou tie the ribbon beneath the sacred banner. Jeanne fastens her ornament again, but no longer lets it hide her smile.\\n\\n%SPEECH_ON%An enemy may fear the saint or challenge the arbiter. But you know Jeanne. So long as that name can still reach you, I will not lose myself.%SPEECH_OFF%": [
+   "RevealText"
+  ],
+  "The road opens. Rachel counts the returning companions, then checks each familiar. George puffs up proudly while Gii recounts his delivery.\\n\\nTheir places beside the fire remain free. She leads them over and sits with them. A stronger spark gathers around George, answering the small celebration.": [
+   "VictoryText"
+  ],
+  "The scout returns with urgent news: a larger ancient host is forming at the road's end. Break its stronghold before the armored troops advance and cut the camp off from supplies and retreat.\\n\\nRachel places her plan in your hands and takes the vital flank. Rods, familiars and companions each have their part. \\\"I leave my back to you.\\\" Take her through this final battle.": [
+   "RevealText"
+  ],
+  "The seal turns old battles into visions. Every hesitation grows larger; every wound urges Natya to strike faster. She accelerates until the Chasers begin to engulf images of her companions.\\n\\nShe stills her spear, finds your signal, and gathers the scattered galaxy at the center of the seal.\\n\\n“I heard you. This time, the strike goes where it belongs.”": [
+   "RevealText"
+  ],
+  "The star paths finally lead to an underground archive. Two passages beyond the entrance reach separate control rooms, and the stone walls swallow even raised voices.\\n\\nThe Herta divides her notes and gives you a page. You expect her to check it again, but she begins sorting her own tools.\\n\\n“What if something is not on the page?”\\n\\n“You decide.”\\n\\nShe says it naturally. When you keep looking, she turns the paper over and marks two genuine hazards.\\n\\n“Avoid these. Otherwise, I trust you to know when to continue and when to come back.”\\n\\nYou fold the page into an inside pocket. As you leave, she calls you back.\\n\\n“We can rewrite a lost page. Do not go back for it.”": [
+   "Text"
+  ],
+  "The supposedly dangerous stones prove to be broken glass from a ruin. The clerk and a band of mercenaries have imprisoned people who cannot pay, demanding ransom under the guise of an investigation.\\n\\nEs sets the sealed order beside the names supplied by the prisoners’ families. “If I only confirm that an order exists, I will help them do this.”\\n\\nYou ask what she intends to do. She pushes the order aside and keeps the names. “Open the prison. Then let them choose where to go.”": [
+   "RevealText"
+  ],
+  "The tailor presents a light white battle dress. Kanade tests her arm movement and adjusts the bracers herself. She folds her travel clothes carefully. When the recruit thanks her, she says, \\\"I do not want you to be hurt. Next time, I will say so first.\\\" As she raises her arms, the sonic blades take their full shape once more.": [
+   "VictoryText"
+  ],
+  "The wagon stands inside an abandoned toll station. The bandits have used the observation instrument’s mounting rings to reinforce a gate. You spread the map behind a ridge; The Herta holds down a corner caught by the wind.\\n\\nShe has already calculated the quickest route inside. Then she notices your mark on the shed where the driver is held.\\n\\n“Here first?”\\n\\nYou nod. She redraws two lines, including the shed in the opening move. She does not explain how many minutes it will cost or ask you to justify the choice.\\n\\n“Once the instrument is repaired, I can streamline the formulas in my staff. You have seen its power. This time, I am improving the margin it leaves us.”\\n\\nYou pack away her notebook. Leaving the ridge, she gives you one of the sample cases without checking its contents again.": [
+   "RevealText"
+  ]
+ }
+}

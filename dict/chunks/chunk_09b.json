@@ -1,0 +1,1411 @@
+{
+ "chunk": "09b",
+ "_comment": "Заполни значения (ru) для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/chunks.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "text"
+ ],
+ "entries": {
+  "Begins with thrusts, sweeps, movement and a shield. Deploy and survive victory for 4 bond; 50/75/100 unlock independent camp challenges. Rank one improves Chaser sustain, rank two enables combos and Dragon Spear continuation, and rank three unlocks the finisher and +1 permanent AP. Three legendary signature items grow with awakenings; cosmetic changes never alter entitlement.": "",
+  "Bet: Delay": "",
+  "Between life and death, the flame endures. Maximum health +25%; fire damage +33% at half health or below.\\nOnce per battle, a lethal blow leaves 1 health, dispels ailments such as stun, restraints, bleeding and poison, and grants immunity to damage through the end of her next turn, together with Lingering Fragrance.": "",
+  "Beyond the mountain mist lies a hidden academy. Join its festival, face five sword schools, and earn five legendary blades.": "",
+  "Billhook": "",
+  "Binding / Ritual Node": "",
+  "Black Flame: Automatically hits one enemy’s body for 120 + 0.5 × current Resolve. Armor damage 150%, armor penetration 60%. Costs 4 AP and 18 Fatigue; range 1–8.\\nQueen’s Curse: Curses one enemy for its next 2 normal turns: -15 Melee/Ranged Skill and Defense, -20 Resolve and -20% direct damage. Costs 2 AP and 12 Fatigue; range 1–8.\\nSoul Shock: Unlocked at stage 1. Automatically hits the body for 60 + 0.5 × current Resolve; armor damage 100%, penetration 50%. Ordinary enemies lose all AP and are stunned for 1 normal turn. Special or multi-tile enemies instead lose 4 AP (minimum 0) and are dazed for 1 normal turn. Costs 4 AP and 22 Fatigue; range 1–8.\\nDark Storm: Unlocked at stage 2. Hits enemies only within 1 tile of a visible center, automatically dealing 110 + 0.6 × current Resolve to the body; armor damage 110%, penetration 50%. Costs 6 AP and 28 Fatigue; range 2–7.\\nDark Annihilation: Unlocked at stage 3. Automatically hits one enemy’s body for 240 + 0.8 × current Resolve; armor damage 200%, penetration 80%. Once per round. Costs 6 AP and 32 Fatigue; range 1–7.\\nSoul Enslavement: Unlocked at stage IV. Temporarily control one humanoid enemy, including champions, until the end of its next normal turn, then return it to the enemy side. Preserve its AP, fatigue, ammunition and cooldowns. Twice per battle, one controlled unit at a time. Cannot control special enemies, multi-tile creatures or the last remaining enemy. The controlled unit cannot access its inventory or retreat. Costs 6 AP and 30 fatigue; range 1–7 tiles.\\nEclipse: Unlocked at stage 5. Automatically hits enemies within 2 tiles of a visible center for 220 + current Resolve body damage; armor damage 200%, penetration 75%. Survivors receive Queen’s Curse and webs, respecting root immunity. Cooldown: 3 rounds. Costs 8 AP and 45 Fatigue; range 2–8.": "",
+  "Black Flash / Silver Parry / Severing World": "",
+  "Blackmoon Slash: 4 AP / 18 fatigue. Adjacent enemy: 190% weapon damage, IV 210%, V 260%; armor 125%, total accuracy +35 (V +45), weapon penetration +45 percentage points (V +65). Ignores shields.\\nGuard Exchange: Costs 1 AP and 5 fatigue. While holding a shield, exchange places with an adjacent movable ally without provoking attacks of opportunity. Gain Shieldwall: add the shield’s defense again and gain further defense alongside adjacent units of the same faction also using Shieldwall. Once per round, twice at stage V. The next active one-handed weapon attack this round costs 1 less AP and 8 less fatigue; from stage I, 2 less AP and 12 less fatigue, plus 30 percentage points of weapon damage per strike. Consumed even on a miss.\\nObsidian Stance: 2 AP / 12 fatigue. Gain +30 melee defense until the first normal turn in a later round. Waits and extra turns do not end it; recasts refresh. No equipment requirement; replaced by Fortress at III.\\nDarkmoon Blades: 5 AP / 25 fatigue. Once per round, two separate strikes at 140%, IV 160%, V 210%; armor 125%, accuracy +35 (V +45), weapon penetration +40 points (V +60), ignore shields. II-III same target; from IV choose one target twice or two adjacent enemies. Never retargets after death.\\nObsidian Fortress: 2 AP / 18 fatigue. No equipment requirement: +40 defenses, 30% less direct HP/armor damage and forced-movement immunity until the first normal turn in a later round. At V this becomes permanent for the battle without an active button.": "",
+  "Blade Dance / Crime Ballet / Melt Virus / Sarasvati Meltout": "",
+  "Body / head: ": "",
+  "Boilflow": "",
+  "Boilflow I": "",
+  "Bond: ": "",
+  "Both forms; melee weapon; 8 AP, 0 Fatigue, 4 Resonance. Strike a visible enemy within 7 tiles for 250% weapon damage + 10 per mark; adjacent enemies take 125% weapon damage + 5 per mark, with independent hit and defense rolls. Snapshot Aemeath's marks on living enemies, capped at 20, without consuming them. Uses pre-spend penetration. No form marks or Fusion bonus damage. Returns to Digital Ghost without granting Resonance. No friendly fire.": "",
+  "Boundary of Life and Death / Gap Passage / Phantasm Curtain / Boundary Train": "",
+  "Bounties": "",
+  "Breathing": "",
+  "Brigands": "",
+  "Brightsky": "",
+  "Brightsky I": "",
+  "Broadcast source: ": "",
+  "Brushstroke": "",
+  "Build Nen with Tiger Flash and Nen Shot, then support the company with Nen Guard and Nen Infusion. Challenges at 50/75/100 bond unlock awakenings. Ultimate techniques share a three-normal-turn cooldown; plan Nen and positioning.": "",
+  "By the time the mist thins, warmth has returned to her hand. Liuying presses an old military tag to her chest, no longer treating it as a soldier's number. %SPEECH_ON%If I still have to disappear, I want my last memory to be someone waiting with me for dawn—not an alarm.%SPEECH_OFF%\\n\\nFresh mud on the tag points to a nearby brigand camp. They looted a convoy of Glamoth relics. Liuying will reclaim them, and the names that were reduced to cargo.": "",
+  "C.C.": "",
+  "Calamity": "",
+  "Captured, Unbowed": "",
+  "Cartethyia": "",
+  "Caster normal turns remaining: ": "",
+  "Castorice": "",
+  "Celestine": "",
+  "Center and adjacent tiles: base damage = 160 + 60% of current Resolve. Second ring deals 70% damage. 200% armor damage, 40% penetration; strikes the body.": "",
+  "Centered on Jeanne, affects Jeanne and all roster allies within ": "",
+  "Cerydra": "",
+  "Chain / counter budgets: ": "",
+  "Changli": "",
+  "Chapters": "",
+  "Character skills have their own martial damage and AP costs; weapon base damage is not added again. Skill base is 85–110, with rank multipliers of 1.00/1.20/1.40/1.60.": "",
+  "Charges every four rounds, leaving one full intervening round before releasing on its first action two rounds later. The wave deals 25 fixed HP damage and 20 fatigue within two tiles. During charging, direct active attacks dealing armor or HP damage from three different living player-roster members cancel the wave and reduce both defenses by 20 until its scheduled release. One count per attacker; counters, opportunity attacks, follow-ups and fixed bonus damage do not count. Kill it directly or move beyond two tiles.": "",
+  "Chisaki": "",
+  "Choose one living roster member of each identity. Each receives +20 max HP, +15 max fatigue, +10 resolve and +2 perks, without healing. Saber starts at 2/4 mana and may use Excalibur twice per battle, paying all 4 mana each time. Morgan starts at 4/6; Camelot still pays 6 upfront and refunds 2 only after complete execution while alive, once per round. Jeanne’s five banner stats rise from +10 to +15; each normal blessing heal gains +10, with unchanged tick count. Alter’s cursed-target weapon bonus becomes 35%; her NP deals 200% or 240% against pre-cursed targets, with 60 fixed damage for the latter. Only these selected individuals benefit; later summons do not.": "",
+  "Chosen companion: +20 maximum HP, +15 maximum fatigue, +10 resolve and 2 perk points, with enhanced signature abilities.\\nChoose one living roster member of each identity. Each receives +20 max HP, +15 max fatigue, +10 resolve and +2 perks, without healing. Saber starts at 2/4 mana and may use Excalibur twice per battle, paying all 4 mana each time. Morgan starts at 4/6; Camelot still pays 6 upfront and refunds 2 only after complete execution while alive, once per round. Jeanne’s five banner stats rise from +10 to +15; each normal blessing heal gains +10, with unchanged tick count. Alter’s cursed-target weapon bonus becomes 35%; her NP deals 200% or 240% against pre-cursed targets, with 60 fixed damage for the latter. Only these selected individuals benefit; later summons do not.": "",
+  "Cipher": "",
+  "Cipher's current bonus fixed hitpoint damage against this target: ": "",
+  "Circulation": "",
+  "Cirno": "",
+  "Citadel": "",
+  "Cityquake": "",
+  "Claudia": "",
+  "Clearflow": "",
+  "Clearflow I": "",
+  "Cleaver": "",
+  "Cloudpiercer": "",
+  "Cold Burst / Calm Reload / Final Sweep": "",
+  "Commanded by: ": "",
+  "Companionship": "",
+  "Complete normal turns remaining: ": "",
+  "Composure": "",
+  "Consumes all 4 Revelation; currently ": "",
+  "Continue.": "",
+  "Cooldown (normal turns): ": "",
+  "Cooldown rounds remaining: ": "",
+  "Core charge: ": "",
+  "Corruption: ": "",
+  "Costs 0/6/12/18... AP for successive successful casts during Yuno's own turn. The count resets only when Yuno's next turn starts; kills do not reset it. Different targets may be marked, but one target cannot hold two omens.": "",
+  "Costs 1 AP and 5 fatigue. While holding a shield, exchange places with an adjacent movable ally without provoking attacks of opportunity. Gain Shieldwall: add the shield’s defense again and gain further defense alongside adjacent units of the same faction also using Shieldwall. Once per round, twice at stage V. The next active one-handed weapon attack this round costs 1 less AP and 8 less fatigue; from stage I, 2 less AP and 12 less fatigue, plus 30 percentage points of weapon damage per strike. Consumed even on a miss.": "",
+  "Costs 2 AP and 10 Fatigue. Switch timbre once per round; the chosen timbre persists until switched or combat ends.\\nPiano: allies on the stage gain +15 percentage points of armor penetration (capped at 100%) and +20% armor damage for direct attacks.\\nOrgan: +10 Melee and Ranged Defense and 20% lower active skill Fatigue costs. Fatigue from incoming hits is unchanged. Switching neither restores AP nor resets counters.": "",
+  "Costs 2 AP and 10 Fatigue. Switch timbre once per round; the chosen timbre persists until switched or combat ends.\\nPiano: allies on the stage gain +15 percentage points of armor penetration (capped at 100%) and +20% armor damage for direct attacks.\\nOrgan: +10 Melee and Ranged Defense and 20% lower active skill Fatigue costs. Fatigue from incoming hits is unchanged. Switching neither restores AP nor resets counters.\\n\\nCosts 6 AP, 30 Fatigue and 6 Melody. Other roster allies within 5 tiles immediately recover 20 Fatigue and rise to Steady morale if below it.\\nFor their next 2 normal turns, recipients gain the stage and both timbres even outside range, without stacking with the ordinary stage. Their first two active weapon attacks per round during normal turns cost 2 less AP, minimum 2. Attacks costing 0–2 AP are unchanged and consume no charge. Each area or multi-hit cast counts once; misses count.\\nMovement, reloading, character actives, follow-ups, counters, opportunity attacks and extra turns receive no discount. Waiting does not reset charges; extra turns do not advance duration. Refreshing Fever preserves round counters. Sakiko dying, leaving the field or combat ending removes the effects.": "",
+  "Costs 2 Revelation; currently ": "",
+  "Costs 3 AP and 12 fatigue. Select a movable unit occupying one tile, then a standable empty tile anywhere on the map. Costs are paid only after selecting the destination. Crosses height differences, obstacles and enemy zones of control without provoking attacks of opportunity. Preserves the target’s AP, fatigue and turn state. Cannot move multi-tile creatures, fixed objects, certain special bosses or corpses.": "",
+  "Costs 3 AP and adds no fatigue, once per round. Strike an adjacent enemy for 125% weapon damage plus half your current fatigue as regular damage, counting up to 40 fatigue and rounding down. Uses the weapon’s armor damage, adds 20 percentage points of armor penetration and +15 hit chance. Recover the counted fatigue even on a miss. At stage III, count up to 60 fatigue and add its full value as damage. Replaced by Furnace Release at V. Does not also trigger Pressure bonus damage.": "",
+  "Costs 4 AP and 22 fatigue. Heal yourself or an ally within 8 tiles for 50 + 25% of their maximum HP, and repair both head and body armor by 50 + 15% of their maximum HP, rounded down. Remove bleeding and poison. From stage I, also heal one injured or armor-damaged ally within 2 tiles of the target for 50% of these amounts; stage V affects up to two for 75% each, without cleansing them. From stage I, the first successful heal or repair each round restores 10 fatigue to the caster.": "",
+  "Costs 6 AP, 30 Fatigue and 6 Melody. Other roster allies within 5 tiles immediately recover 20 Fatigue and rise to Steady morale if below it.\\nFor their next 2 normal turns, recipients gain the stage and both timbres even outside range, without stacking with the ordinary stage. Their first two active weapon attacks per round during normal turns cost 2 less AP, minimum 2. Attacks costing 0–2 AP are unchanged and consume no charge. Each area or multi-hit cast counts once; misses count.\\nMovement, reloading, character actives, follow-ups, counters, opportunity attacks and extra turns receive no discount. Waiting does not reset charges; extra turns do not advance duration. Refreshing Fever preserves round counters. Sakiko dying, leaving the field or combat ending removes the effects.": "",
+  "Crime Ballet: 2 AP, 15 Fatigue, 2-round cooldown. Cast in place or move along up to two legal empty tiles without opportunity attacks. Cannot cross actors, obstacles or height changes greater than one; rooted actors may only cast in place. Until your next turn starts, negate two otherwise successful enemy single-target direct attacks and their riders. Natural misses cost no charge. Area attacks and damage over time bypass evasion.": "",
+  "Crossbow": "",
+  "Crossbowmen have trapped wounded soldiers and civilians at a checkpoint. Kanade studies their firing intervals and points out cover and evacuation routes. \\\"I will stop the arrows. You bring them out.\\\" The recruit asks when to follow. \\\"When I call you.\\\" Everyone understands the plan.": "",
+  "Cultists": "",
+  "Current Blight: ": "",
+  "Current Charge: ": "",
+  "Current Dedication: ": "",
+  "Current Edicts: ": "",
+  "Current Flyflower layers: ": "",
+  "Current Flying Aureus: ": "",
+  "Current Glacio Bite: ": "",
+  "Current Harmony: ": "",
+  "Current Incandescence: ": "",
+  "Current Kickback: ": "",
+  "Current Mana cost: ": "",
+  "Current Mana: ": "",
+  "Current Melody: ": "",
+  "Current Memory: ": "",
+  "Current Moonlight stacks: ": "",
+  "Current Newbud: ": "",
+  "Current Old Patron: ": "",
+  "Current Peerage target: ": "",
+  "Current Revelation: ": "",
+  "Current Serpent's Subtlety: ": "",
+  "Current Snowforged Blade: ": "",
+  "Current Spirit Power: ": "",
+  "Current Stance: ": "",
+  "Current Technique Points: ": "",
+  "Current base body damage: ": "",
+  "Current decorated ally: ": "",
+  "Current field attack damage reduction: ": "",
+  "Current fixed SAM armor pool: ": "",
+  "Current hunt points: ": "",
+  "Current hunt rank: ": "",
+  "Current layers: ": "",
+  "Current ready stage: ": "",
+  "Current stage: ": "",
+  "Current stun check chance: ": "",
+  "Current sword momentum: ": "",
+  "Currently adds ": "",
+  "Currently deals ": "",
+  "Curses one enemy for its next 2 normal turns: -15 Melee/Ranged Skill and Defense, -20 Resolve and -20% direct damage. Costs 2 AP and 12 Fatigue; range 1–8.": "",
+  "Dagger": "",
+  "Dalet: Rewind": "",
+  "Damage +50% when the target is below half HP.\\nFirst select self or an ally within 4 tiles for free, then pay to move them to visible empty ground within 4 tiles. No attacks of opportunity; rooted units cannot move.\\nUp to 3 allies within 3 tiles gain a 70 HP barrier and +15 melee/ranged defense until the caster next starts a normal turn.\\nStrike up to 6 enemies in a six-tile line in the previewed direction; 200% armor damage, ignores shield defense.": "",
+  "Damage dealt ": "",
+  "Damage: ": "",
+  "Deal 60 + 25% of current Resolve damage at range 1-2, +20 melee accuracy, 150% armor damage, 40% penetration. On hit mark the surviving target for 2 caster normal turns. Ordinary attacks do not consume the mark. Resolve scaling is capped at 150 current Resolve.\\nMove up to 3 empty tiles without attacks of opportunity; gain 2 tailfire. Cooldown 2. After Nine-Tail Resolve kills this turn, one free retreat is available instead: end outside all enemy zones of control, gain no tailfire, no cooldown reset; at most once per round. Rooted actors cannot move.\\nSpend 6 tailfire, or all 9 when full. Three melee-accuracy hits: each 65 + 25% of current Resolve at six tails, or 95 + 40% of current Resolve at nine. +25 accuracy, ignores shields, 175% armor damage, 50% penetration. Concentrate on the main target; on death only, redirect to up to 2 previewed enemies within 1 tile of it. A personal foxfire mark grants +25% damage to that target and is consumed on the first segment, even on a miss. Cooldown 2; no tailfire refunds. Resolve scaling is capped at 150 current Resolve.": "",
+  "Deal 60 + 35% of current Resolve damage at range 1-5 with +20 ranged accuracy, 125% armor damage and 30% penetration. On hit, chain once to the nearest visible enemy within 1 tile of the original target for half damage with an independent hit roll. Resolve scaling is capped at 150 current Resolve.\\nHeal the selected roster ally and up to 2 injured roster allies within 1 tile for 25 + 15% of current Resolve HP each. Remove one bleeding or poison effect per recipient. Range 0-4; cooldown 2 normal turns. Resolve scaling is capped at 150 current Resolve.\\nCreate a stationary radius-2 realm within 3 tiles for 2 normal turns. Heal roster allies inside for 20 HP immediately. While inside: +20% paid direct attack damage and -20% ordinary damage taken. Replaces the previous realm. Cooldown 4; suspended while the caster is incapacitated.": "",
+  "Deal 60 + 35% of current Resolve damage at range 1-5, +20 ranged accuracy, 125% armor damage, 30% penetration. On hit regain 1 reflection, at most once per round. Does not count as an alternating ally. Resolve scaling is capped at 150 current Resolve.\\nGain 2 reflections, capped at 3. Reduce the next hostile direct attack action damage by 30%, including all its segments, until the next normal turn. Cooldown 3.\\nCreate a stationary radius-3 palace within 4 tiles for 2 normal turns and refill reflections to 3. If both alternating allies are inside, follow-up damage becomes 1.5x and the round cap rises to 3. Each follow-up still costs 1 reflection. Cooldown 4.": "",
+  "Deals ": "",
+  "Deals 140 fixed damage, 30% ignoring armor, and 150% armor damage.": "",
+  "Deals 160 fixed damage.": "",
+  "Deals 300 fixed damage, 25% ignoring armor, and 125% armor damage.": "",
+  "Defeat the Grove of the Silent Oracle to increase Jeanne's starting Revelation from 2/4 to 3/4.": "",
+  "Description": "",
+  "Digital Ghost; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike one enemy within 1 tile for 80% weapon damage and apply 2 Syntony. If the first strike damages a target that had Fusion before casting, consume 1 Fusion for one independent 80% follow-up. The follow-up does not repeat the explicit marks; up to 3 Syntony including Voyage Together.\\nDigital Ghost; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Strike a primary enemy and up to two adjacent enemies, all within 2 tiles, for 70% weapon damage each. Damaged targets gain 1 Fusion and 1 Syntony from Voyage Together. Then change in place to Voyage Mech and gain 1 Resonance, even if all attacks miss. No friendly fire.\\nVoyage Mech; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike a visible enemy and up to two adjacent enemies, all within 3 tiles, for 90% weapon damage and 2 Fusion each. A target damaged by the first strike that had Syntony before casting loses 1 Syntony and receives one independent 90% follow-up. Up to 3 Fusion per target including Voyage Together. No friendly fire.\\nVoyage Mech; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Project a thrust at one visible enemy within 3 tiles for 100% weapon damage and 1 Syntony, plus 1 Fusion from Voyage Together. Then return in place to Digital Ghost and gain 1 Resonance, even on a miss. Does not move Aemeath.\\nBoth forms; melee weapon; 8 AP, 0 Fatigue, 4 Resonance. Strike a visible enemy within 7 tiles for 250% weapon damage + 10 per mark; adjacent enemies take 125% weapon damage + 5 per mark, with independent hit and defense rolls. Snapshot Aemeath's marks on living enemies, capped at 20, without consuming them. Uses pre-spend penetration. No form marks or Fusion bonus damage. Returns to Digital Ghost without granting Resonance. No friendly fire.": "",
+  "Direct weapon attacks add 50% of current Resolve as normal damage, once per target per action. Spell formulas already include this bonus. Each growth stage adds 1 maximum AP (stages 0–5: 9–14 AP).\\nWhen an offensive spell deals HP or armor damage, surviving enemies lose 10 Melee Defense, Ranged Defense and Resolve for their next 2 normal turns. Reapplication refreshes duration without stacking.\\nOnce per round, the first offensive spell hit against an enemy already cursed before the cast refunds 10 Fatigue, or 15 from stage 3. Area attacks trigger once; a new Eclipse curse does not qualify.": "",
+  "Direwolves": "",
+  "Divine Thrust: 4 AP / 16 fatigue. One enemy 1-2 tiles away: 130% damage/50% penetration at one, 180%/80% and ignores shield at two; armor 150%, +40 accuracy. Hits apply current Divine Seal.\\nSoulbinding Talisman: 3 AP / 16 fatigue. Enemy within 8 tiles: automatic hit, no damage; apply web, subtract 3 current AP once for this cast, and apply current Divine Seal.\\nMoonwheel Sweep: 5 AP / 24 fatigue. Once per round, center 1-2 tiles away plus two flanks, each enemy is struck once. 120% damage (two-tile center 170%), 150% armor, 50% penetration (two 80% and ignores shields), +40 accuracy; hits apply seals.\\nEightfold Seal: 5 AP / 26 fatigue. Once per round, center 2-7 tiles away and first ring: each enemy will receive web and Divine Seal without damage. Allies excluded.\\nSolar Purge: 7 AP / 36 fatigue. Cooldown two rounds. Center 1-2 and first ring: 150% damage (two-tile center 200%), armor 150%, penetration 60% (two 90%, ignore shields), +50 accuracy. Regardless of hit, surviving enemies receive web/permanent seal; center forced stun for one normal turn, including bosses.": "",
+  "Does not block damage over time, terrain, reflection, fixed damage without a direct attack, scripted executions, or scripts bypassing attack nullification. Cleared if Jeanne or the recipient dies or leaves, or combat ends.": "",
+  "Dual Gun Volley / Aleph: Acceleration / Bet: Delay / Dalet: Rewind / Zayin: Time Stop / Het: Shadow / Yud Bet: Replay": "",
+  "During the midnight watch, you find Liuying alone in an empty tent. She has lit no lamp, only stretched her right hand into the moonlight. Its outline flickers, and beneath the skin there is no red warmth—only teal particles slowly drifting apart.\\n\\nShe explains without drama that this body was never designed for a long life. Each battle hastens the fading. She learned to hide pain inside SAM's roar, but never learned how to face a morning when her fingers might no longer touch a cup, a page, or the person beside her.\\n\\nYou promise no miracle. You simply lay your cloak beside the entrance and sit. After a long silence, she places the half-transparent hand in yours. %SPEECH_ON%Please do not look away. Just tonight, let me know I am still here.%SPEECH_OFF% You hold on and count every breath with her.": "",
+  "During the next action: +15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +30% damage, and -1 AP per tile moved.": "",
+  "Duskmarl": "",
+  "Duskmarl I": "",
+  "Each living lamp reduces ordinary damage by 20%, up to 60%. At the start of every turn, alternates between marking the nearest and farthest company member's tile. Next turn, strikes that original tile and its 1-tile radius for 40 armor-ignoring HP damage and 20 fatigue. The strike does not follow movement. At half health, summons up to three shadows on nearby empty tiles at the start of its turn, once only.": "",
+  "Each roster ally's first direct attack in an action turn grants 1 Harmony whether it hits or misses, and their first kill grants another 1. Harmony caps at 12 and strengthens the whole company at 3/6/9/12. Follow-ups, fixed damage, damage over time, reflection, and scenery damage do not count.": "",
+  "Each spent point grants +5% armor penetration and 5 fixed hitpoint damage after a surviving target is hit. At 6 points: 280% weapon damage, +30% penetration and 30 fixed damage.": "",
+  "Each successfully applied Life Piercing grants 1 Technique Point, up to 3, even if the fixed damage kills the target.": "",
+  "Eagle Union Air Wing / Lucky E": "",
+  "Eagle’s Guidance": "",
+  "Earth / Core": "",
+  "Earth / Deep": "",
+  "Earth / Shallow": "",
+  "Eclipse": "",
+  "Effective rounds remaining: ": "",
+  "Elfried — Overdrive": "",
+  "Emerald": "",
+  "Ending": "",
+  "Enemies within 2 tiles lose 15 melee/ranged skill and 30 initiative through their next normal turn end.": "",
+  "Enterprise": "",
+  "Eroded by: ": "",
+  "Es": "",
+  "Es's two-handed sword. Damage 85–105, armor damage 130%, armor penetration 25%, durability 120, maximum Fatigue -8.\\nAdds 50% to the crest damage coefficient: from 100% to 150% of the art's total damage, or 200% while enhanced.": "",
+  "Estoc": "",
+  "Es’s Bond": "",
+  "Evasions remaining: ": "",
+  "Evernight": "",
+  "Excalibur": "",
+  "Executioner's Sword": "",
+  "Extinction": "",
+  "Fate T. Harlaown": "",
+  "Fatigue": "",
+  "Feixiao": "",
+  "Feixue": "",
+  "Fengjin": "",
+  "Fire / Core": "",
+  "Fire / Deep": "",
+  "Fire / Shallow": "",
+  "Fire a contract bolt at one visible enemy 1-6 tiles away: 85-110 base damage, 130% armor damage and 35% armor penetration. Uses Ranged Skill, with -20 at adjacent range. Costs 4 AP/12 Fatigue, with no cooldown or ammunition cost. Damage does not inherit awakening or summon bonuses.": "",
+  "First awakening, once per battle. 3 AP, 20 fatigue. Fills Chasers, grants +5 melee accuracy and 10% damage reduction, and reduces Dragon Fang/Sky Assault fatigue by two. Lasts through the current and next two normal turns. Changes the battlefield appearance to the corresponding form with a persistent Chaser sigil; restores the selected skin when the transformation ends.": "",
+  "Flail": "",
+  "Flame Burn: 8 HP | Turns remaining ": "",
+  "Fleurdelys deals 25% more weapon damage to this target; her attacks and Tempest Break Tides add fixed damage.": "",
+  "For several nights Es repeats the same sword forms outside camp. Whenever a crest drifts from its intended place, she begins again, until her wrist trembles.\\n\\nYou leave water on a stone within sight. She says her precision is still insufficient. “If I cannot fulfill the duty of protection, is my reason to stay still valid?”\\n\\nYou remind her of the child at the bridge, the unfinished pudding and the people who left the prison. None gave her a certificate of qualification. All knew she had come.\\n\\nAt last she lowers her sword and takes the water.": "",
+  "Foxfire Path / Returning Shadow / Nine-Tail Resolve": "",
+  "Froststalker": "",
+  "Full Moon Dance / Crescent Echo: Fever": "",
+  "Fuzetsu": "",
+  "Gain 1 Charge from each enemy head/body armor's first break this battle, plus 1 when that enemy is first defeated.": "",
+  "Gain 2 heat. Fire two 0.8x weapon hits at one enemy, range 1-7, +15 accuracy, 160% armor damage, 35% penetration. Beyond 4 tiles: -4 accuracy per tile. Adjacent enemies: -20 accuracy. Stop on death; cannot exceed 8 heat.\\nRemove 6 heat and recover 20 fatigue. Cooldown 2 normal turns. Unavailable when both heat and fatigue are zero. Does not trigger attack discounts.\\nGain 5 heat. Attack up to 5 previewed enemies in a 60-degree cone, range 2-6, selected target first. Four 0.65x weapon hits per enemy; +10 accuracy, 160% armor damage, 35% penetration. Obeys line of sight and shields; no friendly fire. Unavailable adjacent to enemies. Cooldown 2.": "",
+  "Gain 4 bond after surviving a deployed victory. At 50/75/100, read two story pages and win the marked camp to awaken. Only company victory is required; no personal kills or damage taken. Retreats can be retried.": "",
+  "Gain 4 bond per deployed, survived victory. At 50/75/100, finish a two-page story to reveal an awakening camp. Win that camp battle to unlock the corresponding powers and appearance. No deployment, kill or other special requirement. Earlier outfits retain unlocked powers. Completing the 100 Bond Neo Awakening challenge also grants the summoner +1 maximum AP, stacking with equipment AP bonuses.": "",
+  "Gain 4 bond per surviving personal victory. Each of five stages at 20/40/60/80/100 has two story pages followed by a camp challenge. The finale celebrates companionship, protecting the living and returning together, with a commemorative dress.": "",
+  "Gain 4 bond per victory in which Es participates and survives. At 20/40/60/80/100, unlock two-page stories and clear-all-enemies challenges in order. Only challenge victory restores techniques; reaching a threshold alone does not. Each completed stage also grants 1 freely assignable perk point, 5 in total. Stage 40 awards signature armor; stage 60 awards a signature helmet.": "",
+  "Gii carries a stack of letters, determined to deliver them correctly this time. Nago shelters the cooks from rain. George waits beside the wounded, startling animals away from their biscuits.\\n\\nRachel calls them meddlesome, yet knows what each patient needs. You save three places by the fire. Gii nearly drops the letters into it with delight.": "",
+  "Gladiators": "",
+  "Global rounds until ready: ": "",
+  "Glorious Thrust: 3 AP / 12 fatigue. Adjacent enemy: 125% weapon damage, III 150%, sword armor ratio; +30 total accuracy and weapon penetration +40 points. IV fatigue cost becomes 10. Momentum damage applies independently.\\nSeamless Counter: 2 AP / 12 fatigue. Gain +20 melee defense until the first normal turn in a later round. An active adjacent single-target melee miss triggers a free 100% counter (IV 150%), +10 accuracy/+25 weapon penetration points. Completed counters restore 5 fatigue, at most 30 per round. No counters to opportunity/ranged/area attacks or while rooted, stunned or disarmed.\\nEndless Sword Breath: 2 AP / 0 fatigue. Once per round, restore 30 fatigue, 40 from IV. Requires a one-handed sword, no separate offhand item equipped and positive current fatigue. Does not attack or add momentum.\\nSilver Triple: 5 AP / 25 fatigue. Once per round, three hits on one enemy at 85% weapon damage each, V 100%; sword armor ratio, +25 accuracy/+25 penetration points plus momentum. Stop on death. V costs 4 AP only if already at 10 stacks before casting; no retroactive refund.": "",
+  "Goblins": "",
+  "Golden Breath / Burning Scales / Golden Dragon": "",
+  "Grant the caster and up to3 allies within2 tiles +10/12/15/18% damage and +15 initiative for3 caster normal turns. Identical effects use the strongest value.": "",
+  "Granted by: ": "",
+  "Greataxe": "",
+  "Greatsword": "",
+  "Griffin": "",
+  "Guard": "",
+  "Guard: each natural turn protects the weakest adjacent ally: +10 melee/ranged defense and resolve until the guardian’s next natural turn. Does not stack; ends if the guardian dies.": "",
+  "Guide to Afterlife / Wangsheng Dash / Spirit Soother": "",
+  "Gungnir": "",
+  "HP barrier remaining: ": "",
+  "HP: ": "",
+  "Hair ornaments that stabilize Chasers. Add one Chaser at battle entry, 5/8/10/15 Initiative, and 0/1/2/3 fatigue recovery per normal turn. Equipping or waiting does not repeat the entry grant.": "",
+  "Halves HP and armor damage from the first direct attack action each round, including all hits of that action. Indirect damage does not consume it. From I, the first actual heal or repair each round restores 10 fatigue. Holy spells use current HP when cast and require no weapon. Maximum AP: 9/10/11/12/13/14.": "",
+  "Handgonne": "",
+  "Hard": "",
+  "Havoc: Ruin": "",
+  "Havoc: Warp": "",
+  "Heaven's Gift": "",
+  "Heaven's Gift: +8 / +8 | Turns remaining ": "",
+  "Her soaked battle clothes are sent for repair. The medics give her a dry cardigan and dark blue skirt. She looks toward the watch post, but the companion on duty waves her back inside. Under the lamp she writes to the people now beside her. The silver box holds two different memories. \\\"I want to remember all of this.\\\"": "",
+  "Het: Shadow": "",
+  "Hexen": "",
+  "Hidden Test Subject": "",
+  "Himeko": "",
+  "Himeko: Departure": "",
+  "Hitpoints": "",
+  "Hitpoints +48.": "",
+  "Hokusai learns A Human Brushstroke: once per battle, the first successful ink application gains one extra stack on that target, up to three.\\nUnlock this chapter’s character CG in the Gallery.": "",
+  "Holy Judgment: 4 AP / 16 fatigue. Within 8 tiles, automatically hits body for 70 + 50% of current HP, rounded down, 100% armor damage and 50% penetration. Armor and damage reduction still apply.\\nDivine Blessing: Costs 2 AP and 12 fatigue. Bless yourself or an ally within 8 tiles: +15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +20 Resolve and Initiative. From III, grant +20 skills and defenses and +30 Resolve and Initiative. Lasts two normal turns; recasting refreshes duration without stacking.\\nLife Light: Costs 4 AP and 22 fatigue. Heal yourself or an ally within 8 tiles for 50 + 25% of their maximum HP, and repair both head and body armor by 50 + 15% of their maximum HP, rounded down. Remove bleeding and poison. From stage I, also heal one injured or armor-damaged ally within 2 tiles of the target for 50% of these amounts; stage V affects up to two for 75% each, without cleansing them. From stage I, the first successful heal or repair each round restores 10 fatigue to the caster.\\nFarshore Gate: Costs 3 AP and 12 fatigue. Select a movable unit occupying one tile, then a standable empty tile anywhere on the map. Costs are paid only after selecting the destination. Crosses height differences, obstacles and enemy zones of control without provoking attacks of opportunity. Preserves the target’s AP, fatigue and turn state. Cannot move multi-tile creatures, fixed objects, certain special bosses or corpses.\\nAbsolute Shelter: 4 AP / 25 fatigue. Self or ally within 8 tiles takes zero HP/head/body damage, including fixed and periodic damage, until their first normal turn in a later round. Waiting does not end it; no control/debuff immunity.\\nCelestial Judgment: 6 AP / 30 fatigue. Once per round, within 8 tiles, automatically hits body for 150 + 80% of current HP, rounded down, 200% armor and 70% penetration, using normal armor/reduction rules.\\nResurrection Seal: 5 AP / 30 fatigue. At most two casts per battle, each living player target triggers once, range 8. Before the first lethal hit, consume seal; set HP/fatigue to 50% maximum, zero AP and end this round's action, clear bleed/poison. Preserve armor, equipment, position and counters. Does not revive corpses.": "",
+  "Holy Lance / Lake's Grace / Camelot": "",
+  "Holy Maiden's Blessing uses the same 2-normal-turn duration: +10 to both defenses and ": "",
+  "Host: ": "",
+  "Hsin (Xin)": "",
+  "Hu Tao fills camp with jokes and improvised verse. After dark, you find her cleaning name tags from both sides of the battle. \\\"When nobody remembers their names, they really are far away.\\\" You clean the final tag and offer to help return their belongings.": "",
+  "Hu Tao keeps joking, but her dinner has gone cold again. You rearrange the watch while a companion stitches a lining into her coat. When she protests, you return the reheated bowl to her hands. \\\"Tonight is our turn.\\\"": "",
+  "Hu Tao spreads a price list beside the campfire and announces a special offer. Then she turns it over: the back is covered with unclaimed battlefield names. \\\"Business can wait. These names cannot.\\\" You make room beside the fire.": "",
+  "Hunting mark: hits reduce target melee/ranged defense by 10 through its next natural turn; does not stack.": "",
+  "Hyenas": "",
+  "Hysilens": "",
+  "I do.": "",
+  "Icicle Volley / Diamond Blizzard / Ice Wing Guard / Perfect Freeze": "",
+  "If the original attack, fixed damage, or Yuno's weapon followup kills the target, the attacker and Yuno each recover 4 AP, capped by their maximum. If Yuno is the attacker, both refunds apply for 8 AP total.": "",
+  "Ifrits": "",
+  "Incarnation": "",
+  "Inheritor": "",
+  "Initiative": "",
+  "Initiative +10.": "",
+  "Initiative +40.": "",
+  "Ink: ": "",
+  "Innate attacks and offensive orbment arts use the higher of current melee and ranged skill for accuracy, retaining the original defense type, terrain and other modifiers. Orbment active skills cost 15% less fatigue while an orbment is equipped.\\nCalamity Projection and offensive orbment arts add one mark on hit, up to 3, lasting 3 natural rounds. Innate scythe hits consume this Renne's marks for +15% damage per stack (+25% for Annihilation Angel). Each action applies or detonates marks once per target; misses preserve marks.": "",
+  "Insight": "",
+  "Irontrace": "",
+  "Irontrace I": "",
+  "It is late when Artoria returns from her final patrol. She pauses outside the tent, as though stepping inside might leave some danger unattended. You move the covered pot nearer the fire and tell her the next watch has already begun.\\n\\nShe asks whether the wounded have eaten before accepting the bread and soup kept for her. Her sword remains within reach.\\n\\n“Only a short rest,” she says. Yet after the first spoonful, her shoulders finally ease.": "",
+  "It's done... Master, look.": "",
+  "Jade palms and patterned wrist guards guide a steady flow of Nen. Occupies both hands; grants8/10/12/15% Nen damage and Centered Breath. Does not gain Double Grip or Duelist penetration.": "",
+  "Javelin": "",
+  "Jeanne d'Arc": "",
+  "Jeweled Sword / Gem Magic / Double Formula / Prismatic Jeweled Sword": "",
+  "Jikishinkage-ryu": "",
+  "Jikishinkage-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nAun Breath: 0 AP, 0 fatigue, cooldown 2 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFirst Great Cut: 5 AP, 32 fatigue, cooldown 2 rounds. Range 1, 2.25x sword damage, extra 1.20x armor multiplier, +10 accuracy, +10 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nHasso Guard: 1 AP, 12 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nBreaking Cut: 5 AP, 28 fatigue, cooldown 2 rounds. Range 1, 1.65x sword damage, extra 1.50x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nAun Stance: 2 AP, 12 fatigue, 2-round cooldown. Gain +10 melee defense until your next normal turn and reduce the first paid single-target melee hit by 20%. Rin gains +14 defense. Overlapping stances and first-hit protection use the stronger benefit.": "",
+  "Jingliu": "",
+  "Jingliu - Bride": "",
+  "Jinhsi": "",
+  "Joins with the staff, signature armor and helmet equipped, and the greatsword in her bag. The staff fires without ammunition; the sword offers a two-tile slash, Astral Step, fan cleave and heavy strike, adding full effective Ranged Skill to melee accuracy. Each bond stage grants 1 perk point: stage 20 raises staff recovery from 3 to 5; 40 reduces False Premise fatigue; 60 raises sword defense from 15 to 20; 80 refunds 1 Inspiration after the first finisher; 100 unlocks a once-per-battle Inspiration refill. Manage fatigue, shields and encirclement. Optional equipment research is excluded.": "",
+  "Judah's Forgiveness": "",
+  "Kachousen: Armorbreak": "",
+  "Kafka": "",
+  "Kaguya": "",
+  "Kanade blocks a recruit from pursuing an enemy. He thinks he has disappointed her, until you uncover a pitfall ahead. Later she finally explains, \\\"There was a trap.\\\" You suggest saying it sooner next time. She practices the sentence, then asks the tailor for clothes that will not catch on branches during a rescue.": "",
+  "Kanade is still standing by the cooking pot when supper is served a second time. You ask whether she dislikes the food. \\\"There are no bowls left.\\\" Someone finds one. After trying the mapo tofu, she says seriously, \\\"It could be spicier.\\\" When a spare blanket is placed beside her, she spreads it to shelter her neighbor too.": "",
+  "Kanade returns in the White Feather dress and opens her silver box. Her note remembers a first bowl, a scarf, and a night someone else kept watch. She looks up instead of reading. \\\"Thank you.\\\" The lamps stay lit; people are still discussing supper. She reaches toward the companion at the doorway and sets a bowl beside her. \\\"Let us eat together tomorrow too.\\\"": "",
+  "Khopesh": "",
+  "KilledString": "",
+  "Later regular weapon and armor damage, including Yuno's weapon followup, is multiplied by 1.20. Fixed damage remains unchanged.": "",
+  "Leave a Light": "",
+  "Legendary headgear: 80 armor, 3 fatigue, +5 resolve. Stage 60: 220 armor, +15 resolve, +5 ranged defense and +10 percentage points of stance/safeguard debuff resistance. Stage 80: 280 armor and +8 ranged defense. Personal bonuses require Hu Tao wearing her own intact equipment.": "",
+  "Light battle armor woven with Chaser conduits. Adds 40/60/80/100 shield capacity by rank. Broken armor provides no additional capacity; equipping or repairing it does not restore spent shield.": "",
+  "Light returns to the private lounge. Sword in one hand, Artoria straightens a slightly crooked rabbit ear with the other and cannot quite suppress a smile.\\n\\n“It seems this outfit does not hinder a battle.”\\n\\nShe slides the chip back toward you. “Keep it for me. Our evening has not begun yet.”": "",
+  "Lightning Scythe: Strike an adjacent enemy for 65-85 damage, 120% armor damage and 25% armor penetration. Costs 4 AP and 15 fatigue.\\nSonic Move: Move along a walkable route of up to 3 steps without attacks of opportunity. Cannot cross units, obstacles or adjacent elevation differences greater than 1; unavailable while rooted. Stops at the last valid tile if interrupted. Costs 2 AP (1 in Sonic Form) and 12 fatigue; 2 normal-turn cooldown.\\nPhoton Lancer: Fire 3 lances at a visible enemy 2-5 tiles away. Each independently hits for 25-35 damage with +10 hit chance, 100% armor damage and 25% armor penetration. Stops if the target dies; cannot be used while engaged. Costs 4 AP and 22 fatigue; 1 normal-turn cooldown.\\nSonic Form: Once per battle. Gain an additional 25 Initiative but take 25% more damage. Sonic Move costs 1 AP; Lightning Scythe becomes Twin Blades and Riot Zanber is unlocked. Lasts until the end of the next normal turn. Costs 2 AP and 20 fatigue.": "",
+  "Lily's Prayer": "",
+  "Lindwurms": "",
+  "Lion's Roar": "",
+  "Liuying": "",
+  "Liuying finally begins the letter with, “To the future me.” Firelight softens her profile, and the firefly spark settles on the last line like tomorrow's signature. %SPEECH_ON%Then I will not send it yet. When I truly have a future, I will place it in her hands myself.%SPEECH_OFF%\\n\\nThe armor shard answers with a rapid pulse toward a nearby den occupied by beasts. More pages filled with ordinary lives lie scattered there, and she means to bring them home.": "",
+  "Liuying's bond reaches \\\"": "",
+  "Living lamps: ": "",
+  "Long after the appointed hour, The Herta sets down her pen. The other chair is empty; she has already reheated the tea once.\\n\\nShe finds you at the medical tent. Accounts of injuries, unpaid supplies and tomorrow’s watch fill the same sheet. You finish reading the last name to the quartermaster before noticing her.\\n\\n“It seems my experiment requires an appointment.”\\n\\nYou apologize. She glances at your cold meal and closes a medicine bottle. “Finish this first. A wrong dose is more troublesome than making me wait.”\\n\\nWhen you finally join her, both cups are warm. The other chair stands closer to the desk, its books cleared away.\\n\\nYou ask whether the second cup is an experiment too.\\n\\n“It is for you.” She waits for you to accept the plain fact. “Next time, tell me when you have too much to do. I can change the time.”": "",
+  "Longaxe": "",
+  "Lotus pins and jade pendants settle the wearer's breathing. Grants1/1/2/2 additional starting Nen and1/2/2/3 additional fatigue recovery per normal turn. Equipping during battle does not grant starting Nen again.": "",
+  "Lucky E": "",
+  "M4A1": "",
+  "M4A1's sole focus target. Player roster allies gain +10 accuracy and +15% regular HP/armor damage against it until M4's next normal turn. Does not amplify fixed damage or damage over time.": "",
+  "M4A1: Homecoming": "",
+  "Mace": "",
+  "Maia": "",
+  "Maintained by: ": "",
+  "Marked by: ": "",
+  "Maximum 6 Ink; starts at 2. Gain 1 at each normal turn start, plus 1 once per round when another roster ally directly damages a painted enemy’s HP. Up to 3 enemies remain painted until Si’s second subsequent normal turn. Share 30% of one direct action’s total HP damage to painted enemies with the other painted enemies, capped at 40 each. Enemies already hit by that action are excluded. Follow-ups, opportunity attacks, counters, damage over time and the dragon do not trigger sharing. Ink echoes neither recurse nor receive further amplification.": "",
+  "Melee armor penetration ": "",
+  "Melee defense +10. Gain 1 insight on your first paid melee hit each round, and 1 when your studied enemy first misses you in melee. If that enemy is adjacent, counter once per round for 1.25x melee weapon damage, +20 accuracy and 150% armor damage. Free counters do not charge insight. Start with 2/3 insight.": "",
+  "Melee/Ranged Skill and Defense are reduced by 15.": "",
+  "Melee/ranged defense +10. Moving grants +15 accuracy to the next paid special attack action; does not stack. Start with 3/9 tailfire. Non-finisher special hits grant 1 tailfire, at most 2 per round. Paid ordinary movement into 2 distinct new tiles grants 2, once per round; teleports and free moves do not count. At 9 tailfire: +30 initiative.": "",
+  "Melee/ranged defense +15; ordinary damage taken -25%. Start with 4/6 scales, regain 1 on subsequent normal turns. Each round, 60 HP damage from paid hostile direct attacks, including own scale-shield absorption, grants 1 scale. First shield granted to another ally each round gives self 30 shield. Guarding shares a cap of 2 hostile actions and 35 transferred HP per action.": "",
+  "Melt Virus: 2 AP, 10 Fatigue, range 1–3, 3-round cooldown. Erode a visible enemy without an accuracy roll: -20% ordinary attack damage and -20 Initiative for two target turns. Recover 15 accumulated Fatigue and gain Absorption, raising the next Noble Phantasm's base multiplier to 450%. Absorption lasts through the end of your next turn, does not stack, and is consumed on casting even if the attack misses.": "",
+  "Meltryllis": "",
+  "Meltryllis: Original": "",
+  "Mercenaries": "",
+  "Mid/backline painter: linked focus fire, brief control and barriers, followed by an ink-dragon finisher.": "",
+  "Mirage / Core": "",
+  "Mirage / Deep": "",
+  "Mirage / Shallow": "",
+  "Mirrorlight": "",
+  "Mirrorlight I": "",
+  "Morgan": "",
+  "Mountain Cleaver: 4 AP / 20 fatigue. Adjacent enemy 175% weapon/125% armor/65% penetration/+35 total accuracy. Furnace pressure on the target's first hit is separate.\\nPressure Vent: Costs 3 AP and adds no fatigue, once per round. Strike an adjacent enemy for 125% weapon damage plus half your current fatigue as regular damage, counting up to 40 fatigue and rounding down. Uses the weapon’s armor damage, adds 20 percentage points of armor penetration and +15 hit chance. Recover the counted fatigue even on a miss. At stage III, count up to 60 fatigue and add its full value as damage. Replaced by Furnace Release at V. Does not also trigger Pressure bonus damage.\\nShieldbreak Pursuit: 3 AP / 15 fatigue. Adjacent shielded enemy: apply double shield damage through native shield-break handling. Only an actual break on a surviving original enemy follows at 145% weapon/100% armor/60% penetration/+35 accuracy. No body hit without break; pressure applies to the body follow-up.\\nRed Furnace Spin: 5 AP / 28 fatigue. Once per round, all adjacent enemies 160% weapon/125% armor/55% penetration/+30 accuracy. Pressure applies once per enemy first hit; allies excluded.\\nTriple Cleaver: 6 AP / 32 fatigue. Once per round, three hits on one enemy at 100% weapon/100% armor/65% penetration/+35 accuracy each. Pressure once for the action; stop on original target death, no retarget.\\nFurnace Release: 6 AP / 0 fatigue. Once per round, requires an adjacent enemy. Each adjacent enemy takes 200% weapon damage+precast current fatigue ordinary damage, 125% armor/70% penetration/+40 accuracy. After all hits/misses set own fatigue to zero. No extra pressure.": "",
+  "Murakumo": "",
+  "Nachzehrers": "",
+  "Nahida": "",
+  "Name": "",
+  "Natya's Awakening": "",
+  "Natya's spear rests outside the tent with a crack in its shaft. She insists it still works. When the others leave, she asks whether you saw her final rush.\\n\\nOne more step would have killed the enemy leader—and left a companion surrounded. Turning back frustrates her, yet the choice brings a little relief.\\n\\nShe hands the spear to the smith and stops insisting on training tomorrow.": "",
+  "Near dusk, an outpost sends for help. The defenders have withdrawn, but their attackers hold the road and intend to pursue the wounded.\\n\\nEs hands her unfinished bowl to the cook and asks twice how many people are retreating. On hearing that one has difficulty walking, she turns to you. “Will he be at the back?”\\n\\nYou say someone will stay with him. She moves her sword to the outer side. “Then I will meet the first attack that reaches them. Please keep the rest of my portion for when we return.”": "",
+  "Nen capacity 6/8/10/12; entry 2/3/4/6. Recover 2 from the second normal turn. Paid Tiger Flash/Nen Shot hits generate at most 2 per normal turn. Waiting, extra actions and free attacks do not reset resources or cooldowns. Nen attacks use melee accuracy; ranged techniques still respect ranged defense and sight. Base damage is independent of weapons.": "",
+  "Nen capacity is6/8/10/12; starting Nen is2/3/4/6. Recover2 Nen per normal turn from the second turn onward. Paid Tiger Flash and Nen Shot hits restore1 Nen per action, up to2 per normal turn. Awakening damage multipliers are1/1.20/1.40/1.60.": "",
+  "Newbud": "",
+  "Next stage: ": "",
+  "Nietono no Shana / Crimson Wings / Fuzetsu / Heavenly Flame": "",
+  "Night settles low, yet the campfire is louder than it was by day. Men argue over who fled first, wager the last piece of cheese, and sing badly with absolute conviction. Xilian does not join them. She remains just beyond the firelight, turning over a little wooden name token—the gift of a guard rescued earlier that day.\\n\\nShe tells you that she has seen similar faces in countless tomorrows that never reached their destination. Some died before a city gate, some vanished in the snow, and some waited for help that never came. After enough memories overlap, names become little more than different ways to die. Yet the token's owner had just complained that the company's bread could serve as a shield, and that trivial detail feels more vivid than every ending she remembers.\\n\\nListening to the distant laughter, Xilian murmurs: %SPEECH_ON%I used to think that remembering a person's ending meant remembering them. Perhaps it is precisely these meaningless moments that truly let someone remain.%SPEECH_OFF%She closes her hand around the token and, for the first time, does not immediately turn away from the fire.": "",
+  "Nomads": "",
+  "Normal": "",
+  "Normal movement costs 1 AP per tile and generates 50% less fatigue. Leaving an enemy zone of control does not provoke attacks of opportunity. Only one-handed daggers may be used. Native dagger attacks cost 1 less AP, to a minimum of 2 AP, and generate 50% less fatigue, multiplicative with Dagger Mastery. Exclusive attacks also benefit from Dagger Mastery: 1 less AP, to a minimum of 1 AP, and 25% less fatigue, without the additional passive reduction above. Blink and Release Reserve are unaffected by Dagger Mastery.": "",
+  "Normal turns remaining / discounts this round: ": "",
+  "Normal turns remaining: ": "",
+  "Normal turns until Focus is ready: ": "",
+  "Normal turns until ready: ": "",
+  "Nurture": "",
+  "Nurture: Costs 3 AP and 8 fatigue. Heals a visible ally or Shu within 3 tiles for 25 + 15% of target maximum health. Usable once per global round. Seeds the target tile for 3 global rounds, granting Evergreen regeneration and 15% attack damage reduction.\\nGranary Guardian: Costs 4 AP and 15 fatigue. Immediately heals Shu and adjacent allies for 20 + 10% of each target's maximum health. For 2 global rounds Shu takes 50% less attack damage and gains +15 melee defense; adjacent allies take 25% less attack damage. Her first-hit 60% reduction takes priority and she can act normally. Cooldown: 3 global rounds. Available at combat start.": "",
+  "Oathbringers": "",
+  "Oblivionis / Ensemble Conductor": "",
+  "On a rainy night, Himeko's command wagon has become a tiny observatory. She places a white, crimson, and gold battle circlet on the chart table and explains that each golden rail marks a choice the two of you made along the road.\\n\\n%SPEECH_ON%Navigation is not deciding another person's destination. It is only telling someone who is lost that a light is still waiting for them.%SPEECH_OFF%\\n\\nShe has you hold the circlet while she adjusts its guards. You stand close enough that the rain seems to belong to another world.": ""
+ },
+ "ctx": {
+  "Begins with thrusts, sweeps, movement and a shield. Deploy and survive victory for 4 bond; 50/75/100 unlock independent camp challenges. Rank one improves Chaser sustain, rank two enables combos and Dragon Spear continuation, and rank three unlocks the finisher and +1 permanent AP. Three legendary signature items grow with awakenings; cosmetic changes never alter entitlement.": [
+   "Analysis"
+  ],
+  "Bet: Delay": [
+   "Name"
+  ],
+  "Between life and death, the flame endures. Maximum health +25%; fire damage +33% at half health or below.\\nOnce per battle, a lethal blow leaves 1 health, dispels ailments such as stun, restraints, bleeding and poison, and grants immunity to damage through the end of her next turn, together with Lingering Fragrance.": [
+   "Description"
+  ],
+  "Beyond the mountain mist lies a hidden academy. Join its festival, face five sword schools, and earn five legendary blades.": [
+   "Description"
+  ],
+  "Billhook": [
+   "Label"
+  ],
+  "Binding / Ritual Node": [
+   "text"
+  ],
+  "Black Flame: Automatically hits one enemy’s body for 120 + 0.5 × current Resolve. Armor damage 150%, armor penetration 60%. Costs 4 AP and 18 Fatigue; range 1–8.\\nQueen’s Curse: Curses one enemy for its next 2 normal turns: -15 Melee/Ranged Skill and Defense, -20 Resolve and -20% direct damage. Costs 2 AP and 12 Fatigue; range 1–8.\\nSoul Shock: Unlocked at stage 1. Automatically hits the body for 60 + 0.5 × current Resolve; armor damage 100%, penetration 50%. Ordinary enemies lose all AP and are stunned for 1 normal turn. Special or multi-tile enemies instead lose 4 AP (minimum 0) and are dazed for 1 normal turn. Costs 4 AP and 22 Fatigue; range 1–8.\\nDark Storm: Unlocked at stage 2. Hits enemies only within 1 tile of a visible center, automatically dealing 110 + 0.6 × current Resolve to the body; armor damage 110%, penetration 50%. Costs 6 AP and 28 Fatigue; range 2–7.\\nDark Annihilation: Unlocked at stage 3. Automatically hits one enemy’s body for 240 + 0.8 × current Resolve; armor damage 200%, penetration 80%. Once per round. Costs 6 AP and 32 Fatigue; range 1–7.\\nSoul Enslavement: Unlocked at stage IV. Temporarily control one humanoid enemy, including champions, until the end of its next normal turn, then return it to the enemy side. Preserve its AP, fatigue, ammunition and cooldowns. Twice per battle, one controlled unit at a time. Cannot control special enemies, multi-tile creatures or the last remaining enemy. The controlled unit cannot access its inventory or retreat. Costs 6 AP and 30 fatigue; range 1–7 tiles.\\nEclipse: Unlocked at stage 5. Automatically hits enemies within 2 tiles of a visible center for 220 + current Resolve body damage; armor damage 200%, penetration 75%. Survivors receive Queen’s Curse and webs, respecting root immunity. Cooldown: 3 rounds. Costs 8 AP and 45 Fatigue; range 2–8.": [
+   "Description"
+  ],
+  "Black Flash / Silver Parry / Severing World": [
+   "Name"
+  ],
+  "Blackmoon Slash: 4 AP / 18 fatigue. Adjacent enemy: 190% weapon damage, IV 210%, V 260%; armor 125%, total accuracy +35 (V +45), weapon penetration +45 percentage points (V +65). Ignores shields.\\nGuard Exchange: Costs 1 AP and 5 fatigue. While holding a shield, exchange places with an adjacent movable ally without provoking attacks of opportunity. Gain Shieldwall: add the shield’s defense again and gain further defense alongside adjacent units of the same faction also using Shieldwall. Once per round, twice at stage V. The next active one-handed weapon attack this round costs 1 less AP and 8 less fatigue; from stage I, 2 less AP and 12 less fatigue, plus 30 percentage points of weapon damage per strike. Consumed even on a miss.\\nObsidian Stance: 2 AP / 12 fatigue. Gain +30 melee defense until the first normal turn in a later round. Waits and extra turns do not end it; recasts refresh. No equipment requirement; replaced by Fortress at III.\\nDarkmoon Blades: 5 AP / 25 fatigue. Once per round, two separate strikes at 140%, IV 160%, V 210%; armor 125%, accuracy +35 (V +45), weapon penetration +40 points (V +60), ignore shields. II-III same target; from IV choose one target twice or two adjacent enemies. Never retargets after death.\\nObsidian Fortress: 2 AP / 18 fatigue. No equipment requirement: +40 defenses, 30% less direct HP/armor damage and forced-movement immunity until the first normal turn in a later round. At V this becomes permanent for the battle without an active button.": [
+   "Description"
+  ],
+  "Blade Dance / Crime Ballet / Melt Virus / Sarasvati Meltout": [
+   "Name"
+  ],
+  "Body / head: ": [
+   "text"
+  ],
+  "Boilflow": [
+   "Name"
+  ],
+  "Boilflow I": [
+   "Name"
+  ],
+  "Bond: ": [
+   "text"
+  ],
+  "Both forms; melee weapon; 8 AP, 0 Fatigue, 4 Resonance. Strike a visible enemy within 7 tiles for 250% weapon damage + 10 per mark; adjacent enemies take 125% weapon damage + 5 per mark, with independent hit and defense rolls. Snapshot Aemeath's marks on living enemies, capped at 20, without consuming them. Uses pre-spend penetration. No form marks or Fusion bonus damage. Returns to Digital Ghost without granting Resonance. No friendly fire.": [
+   "Description"
+  ],
+  "Boundary of Life and Death / Gap Passage / Phantasm Curtain / Boundary Train": [
+   "Name"
+  ],
+  "Bounties": [
+   "Title"
+  ],
+  "Breathing": [
+   "Name"
+  ],
+  "Brigands": [
+   "Label"
+  ],
+  "Brightsky": [
+   "Name"
+  ],
+  "Brightsky I": [
+   "Name"
+  ],
+  "Broadcast source: ": [
+   "text"
+  ],
+  "Brushstroke": [
+   "Name"
+  ],
+  "Build Nen with Tiger Flash and Nen Shot, then support the company with Nen Guard and Nen Infusion. Challenges at 50/75/100 bond unlock awakenings. Ultimate techniques share a three-normal-turn cooldown; plan Nen and positioning.": [
+   "Analysis"
+  ],
+  "By the time the mist thins, warmth has returned to her hand. Liuying presses an old military tag to her chest, no longer treating it as a soldier's number. %SPEECH_ON%If I still have to disappear, I want my last memory to be someone waiting with me for dawn—not an alarm.%SPEECH_OFF%\\n\\nFresh mud on the tag points to a nearby brigand camp. They looted a convoy of Glamoth relics. Liuying will reclaim them, and the names that were reduced to cargo.": [
+   "RevealText"
+  ],
+  "C.C.": [
+   "Name"
+  ],
+  "Calamity": [
+   "Name"
+  ],
+  "Captured, Unbowed": [
+   "Name"
+  ],
+  "Cartethyia": [
+   "Name"
+  ],
+  "Caster normal turns remaining: ": [
+   "text"
+  ],
+  "Castorice": [
+   "Name"
+  ],
+  "Celestine": [
+   "Name"
+  ],
+  "Center and adjacent tiles: base damage = 160 + 60% of current Resolve. Second ring deals 70% damage. 200% armor damage, 40% penetration; strikes the body.": [
+   "text"
+  ],
+  "Centered on Jeanne, affects Jeanne and all roster allies within ": [
+   "text"
+  ],
+  "Cerydra": [
+   "Name"
+  ],
+  "Chain / counter budgets: ": [
+   "text"
+  ],
+  "Changli": [
+   "Name"
+  ],
+  "Chapters": [
+   "Title"
+  ],
+  "Character skills have their own martial damage and AP costs; weapon base damage is not added again. Skill base is 85–110, with rank multipliers of 1.00/1.20/1.40/1.60.": [
+   "Description"
+  ],
+  "Charges every four rounds, leaving one full intervening round before releasing on its first action two rounds later. The wave deals 25 fixed HP damage and 20 fatigue within two tiles. During charging, direct active attacks dealing armor or HP damage from three different living player-roster members cancel the wave and reduce both defenses by 20 until its scheduled release. One count per attacker; counters, opportunity attacks, follow-ups and fixed bonus damage do not count. Kill it directly or move beyond two tiles.": [
+   "Description"
+  ],
+  "Chisaki": [
+   "Name"
+  ],
+  "Choose one living roster member of each identity. Each receives +20 max HP, +15 max fatigue, +10 resolve and +2 perks, without healing. Saber starts at 2/4 mana and may use Excalibur twice per battle, paying all 4 mana each time. Morgan starts at 4/6; Camelot still pays 6 upfront and refunds 2 only after complete execution while alive, once per round. Jeanne’s five banner stats rise from +10 to +15; each normal blessing heal gains +10, with unchanged tick count. Alter’s cursed-target weapon bonus becomes 35%; her NP deals 200% or 240% against pre-cursed targets, with 60 fixed damage for the latter. Only these selected individuals benefit; later summons do not.": [
+   "Description"
+  ],
+  "Chosen companion: +20 maximum HP, +15 maximum fatigue, +10 resolve and 2 perk points, with enhanced signature abilities.\\nChoose one living roster member of each identity. Each receives +20 max HP, +15 max fatigue, +10 resolve and +2 perks, without healing. Saber starts at 2/4 mana and may use Excalibur twice per battle, paying all 4 mana each time. Morgan starts at 4/6; Camelot still pays 6 upfront and refunds 2 only after complete execution while alive, once per round. Jeanne’s five banner stats rise from +10 to +15; each normal blessing heal gains +10, with unchanged tick count. Alter’s cursed-target weapon bonus becomes 35%; her NP deals 200% or 240% against pre-cursed targets, with 60 fixed damage for the latter. Only these selected individuals benefit; later summons do not.": [
+   "Description"
+  ],
+  "Cipher": [
+   "Name"
+  ],
+  "Cipher's current bonus fixed hitpoint damage against this target: ": [
+   "text"
+  ],
+  "Circulation": [
+   "Name"
+  ],
+  "Cirno": [
+   "Name"
+  ],
+  "Citadel": [
+   "Name"
+  ],
+  "Cityquake": [
+   "Name"
+  ],
+  "Claudia": [
+   "Name"
+  ],
+  "Clearflow": [
+   "Name"
+  ],
+  "Clearflow I": [
+   "Name"
+  ],
+  "Cleaver": [
+   "Label"
+  ],
+  "Cloudpiercer": [
+   "Name"
+  ],
+  "Cold Burst / Calm Reload / Final Sweep": [
+   "Name"
+  ],
+  "Commanded by: ": [
+   "text"
+  ],
+  "Companionship": [
+   "Name"
+  ],
+  "Complete normal turns remaining: ": [
+   "text"
+  ],
+  "Composure": [
+   "Name"
+  ],
+  "Consumes all 4 Revelation; currently ": [
+   "text"
+  ],
+  "Continue.": [
+   "Text"
+  ],
+  "Cooldown (normal turns): ": [
+   "text"
+  ],
+  "Cooldown rounds remaining: ": [
+   "text"
+  ],
+  "Core charge: ": [
+   "text"
+  ],
+  "Corruption: ": [
+   "text"
+  ],
+  "Costs 0/6/12/18... AP for successive successful casts during Yuno's own turn. The count resets only when Yuno's next turn starts; kills do not reset it. Different targets may be marked, but one target cannot hold two omens.": [
+   "Text",
+   "text"
+  ],
+  "Costs 1 AP and 5 fatigue. While holding a shield, exchange places with an adjacent movable ally without provoking attacks of opportunity. Gain Shieldwall: add the shield’s defense again and gain further defense alongside adjacent units of the same faction also using Shieldwall. Once per round, twice at stage V. The next active one-handed weapon attack this round costs 1 less AP and 8 less fatigue; from stage I, 2 less AP and 12 less fatigue, plus 30 percentage points of weapon damage per strike. Consumed even on a miss.": [
+   "Description"
+  ],
+  "Costs 2 AP and 10 Fatigue. Switch timbre once per round; the chosen timbre persists until switched or combat ends.\\nPiano: allies on the stage gain +15 percentage points of armor penetration (capped at 100%) and +20% armor damage for direct attacks.\\nOrgan: +10 Melee and Ranged Defense and 20% lower active skill Fatigue costs. Fatigue from incoming hits is unchanged. Switching neither restores AP nor resets counters.": [
+   "Description"
+  ],
+  "Costs 2 AP and 10 Fatigue. Switch timbre once per round; the chosen timbre persists until switched or combat ends.\\nPiano: allies on the stage gain +15 percentage points of armor penetration (capped at 100%) and +20% armor damage for direct attacks.\\nOrgan: +10 Melee and Ranged Defense and 20% lower active skill Fatigue costs. Fatigue from incoming hits is unchanged. Switching neither restores AP nor resets counters.\\n\\nCosts 6 AP, 30 Fatigue and 6 Melody. Other roster allies within 5 tiles immediately recover 20 Fatigue and rise to Steady morale if below it.\\nFor their next 2 normal turns, recipients gain the stage and both timbres even outside range, without stacking with the ordinary stage. Their first two active weapon attacks per round during normal turns cost 2 less AP, minimum 2. Attacks costing 0–2 AP are unchanged and consume no charge. Each area or multi-hit cast counts once; misses count.\\nMovement, reloading, character actives, follow-ups, counters, opportunity attacks and extra turns receive no discount. Waiting does not reset charges; extra turns do not advance duration. Refreshing Fever preserves round counters. Sakiko dying, leaving the field or combat ending removes the effects.": [
+   "Description"
+  ],
+  "Costs 2 Revelation; currently ": [
+   "text"
+  ],
+  "Costs 3 AP and 12 fatigue. Select a movable unit occupying one tile, then a standable empty tile anywhere on the map. Costs are paid only after selecting the destination. Crosses height differences, obstacles and enemy zones of control without provoking attacks of opportunity. Preserves the target’s AP, fatigue and turn state. Cannot move multi-tile creatures, fixed objects, certain special bosses or corpses.": [
+   "Description"
+  ],
+  "Costs 3 AP and adds no fatigue, once per round. Strike an adjacent enemy for 125% weapon damage plus half your current fatigue as regular damage, counting up to 40 fatigue and rounding down. Uses the weapon’s armor damage, adds 20 percentage points of armor penetration and +15 hit chance. Recover the counted fatigue even on a miss. At stage III, count up to 60 fatigue and add its full value as damage. Replaced by Furnace Release at V. Does not also trigger Pressure bonus damage.": [
+   "Description"
+  ],
+  "Costs 4 AP and 22 fatigue. Heal yourself or an ally within 8 tiles for 50 + 25% of their maximum HP, and repair both head and body armor by 50 + 15% of their maximum HP, rounded down. Remove bleeding and poison. From stage I, also heal one injured or armor-damaged ally within 2 tiles of the target for 50% of these amounts; stage V affects up to two for 75% each, without cleansing them. From stage I, the first successful heal or repair each round restores 10 fatigue to the caster.": [
+   "Description"
+  ],
+  "Costs 6 AP, 30 Fatigue and 6 Melody. Other roster allies within 5 tiles immediately recover 20 Fatigue and rise to Steady morale if below it.\\nFor their next 2 normal turns, recipients gain the stage and both timbres even outside range, without stacking with the ordinary stage. Their first two active weapon attacks per round during normal turns cost 2 less AP, minimum 2. Attacks costing 0–2 AP are unchanged and consume no charge. Each area or multi-hit cast counts once; misses count.\\nMovement, reloading, character actives, follow-ups, counters, opportunity attacks and extra turns receive no discount. Waiting does not reset charges; extra turns do not advance duration. Refreshing Fever preserves round counters. Sakiko dying, leaving the field or combat ending removes the effects.": [
+   "Description"
+  ],
+  "Crime Ballet: 2 AP, 15 Fatigue, 2-round cooldown. Cast in place or move along up to two legal empty tiles without opportunity attacks. Cannot cross actors, obstacles or height changes greater than one; rooted actors may only cast in place. Until your next turn starts, negate two otherwise successful enemy single-target direct attacks and their riders. Natural misses cost no charge. Area attacks and damage over time bypass evasion.": [
+   "Description"
+  ],
+  "Crossbow": [
+   "Label"
+  ],
+  "Crossbowmen have trapped wounded soldiers and civilians at a checkpoint. Kanade studies their firing intervals and points out cover and evacuation routes. \\\"I will stop the arrows. You bring them out.\\\" The recruit asks when to follow. \\\"When I call you.\\\" Everyone understands the plan.": [
+   "RevealText"
+  ],
+  "Cultists": [
+   "Label"
+  ],
+  "Current Blight: ": [
+   "text"
+  ],
+  "Current Charge: ": [
+   "text"
+  ],
+  "Current Dedication: ": [
+   "text"
+  ],
+  "Current Edicts: ": [
+   "text"
+  ],
+  "Current Flyflower layers: ": [
+   "text"
+  ],
+  "Current Flying Aureus: ": [
+   "text"
+  ],
+  "Current Glacio Bite: ": [
+   "text"
+  ],
+  "Current Harmony: ": [
+   "text"
+  ],
+  "Current Incandescence: ": [
+   "text"
+  ],
+  "Current Kickback: ": [
+   "text"
+  ],
+  "Current Mana cost: ": [
+   "text"
+  ],
+  "Current Mana: ": [
+   "text"
+  ],
+  "Current Melody: ": [
+   "text"
+  ],
+  "Current Memory: ": [
+   "text"
+  ],
+  "Current Moonlight stacks: ": [
+   "text"
+  ],
+  "Current Newbud: ": [
+   "text"
+  ],
+  "Current Old Patron: ": [
+   "text"
+  ],
+  "Current Peerage target: ": [
+   "text"
+  ],
+  "Current Revelation: ": [
+   "text"
+  ],
+  "Current Serpent's Subtlety: ": [
+   "text"
+  ],
+  "Current Snowforged Blade: ": [
+   "text"
+  ],
+  "Current Spirit Power: ": [
+   "text"
+  ],
+  "Current Stance: ": [
+   "text"
+  ],
+  "Current Technique Points: ": [
+   "text"
+  ],
+  "Current base body damage: ": [
+   "text"
+  ],
+  "Current decorated ally: ": [
+   "text"
+  ],
+  "Current field attack damage reduction: ": [
+   "text"
+  ],
+  "Current fixed SAM armor pool: ": [
+   "text"
+  ],
+  "Current hunt points: ": [
+   "text"
+  ],
+  "Current hunt rank: ": [
+   "text"
+  ],
+  "Current layers: ": [
+   "text"
+  ],
+  "Current ready stage: ": [
+   "text"
+  ],
+  "Current stage: ": [
+   "text"
+  ],
+  "Current stun check chance: ": [
+   "text"
+  ],
+  "Current sword momentum: ": [
+   "text"
+  ],
+  "Currently adds ": [
+   "Text",
+   "text"
+  ],
+  "Currently deals ": [
+   "text"
+  ],
+  "Curses one enemy for its next 2 normal turns: -15 Melee/Ranged Skill and Defense, -20 Resolve and -20% direct damage. Costs 2 AP and 12 Fatigue; range 1–8.": [
+   "Description"
+  ],
+  "Dagger": [
+   "Label"
+  ],
+  "Dalet: Rewind": [
+   "Name"
+  ],
+  "Damage +50% when the target is below half HP.\\nFirst select self or an ally within 4 tiles for free, then pay to move them to visible empty ground within 4 tiles. No attacks of opportunity; rooted units cannot move.\\nUp to 3 allies within 3 tiles gain a 70 HP barrier and +15 melee/ranged defense until the caster next starts a normal turn.\\nStrike up to 6 enemies in a six-tile line in the previewed direction; 200% armor damage, ignores shield defense.": [
+   "Description"
+  ],
+  "Damage dealt ": [
+   "text"
+  ],
+  "Damage: ": [
+   "text"
+  ],
+  "Deal 60 + 25% of current Resolve damage at range 1-2, +20 melee accuracy, 150% armor damage, 40% penetration. On hit mark the surviving target for 2 caster normal turns. Ordinary attacks do not consume the mark. Resolve scaling is capped at 150 current Resolve.\\nMove up to 3 empty tiles without attacks of opportunity; gain 2 tailfire. Cooldown 2. After Nine-Tail Resolve kills this turn, one free retreat is available instead: end outside all enemy zones of control, gain no tailfire, no cooldown reset; at most once per round. Rooted actors cannot move.\\nSpend 6 tailfire, or all 9 when full. Three melee-accuracy hits: each 65 + 25% of current Resolve at six tails, or 95 + 40% of current Resolve at nine. +25 accuracy, ignores shields, 175% armor damage, 50% penetration. Concentrate on the main target; on death only, redirect to up to 2 previewed enemies within 1 tile of it. A personal foxfire mark grants +25% damage to that target and is consumed on the first segment, even on a miss. Cooldown 2; no tailfire refunds. Resolve scaling is capped at 150 current Resolve.": [
+   "Description"
+  ],
+  "Deal 60 + 35% of current Resolve damage at range 1-5 with +20 ranged accuracy, 125% armor damage and 30% penetration. On hit, chain once to the nearest visible enemy within 1 tile of the original target for half damage with an independent hit roll. Resolve scaling is capped at 150 current Resolve.\\nHeal the selected roster ally and up to 2 injured roster allies within 1 tile for 25 + 15% of current Resolve HP each. Remove one bleeding or poison effect per recipient. Range 0-4; cooldown 2 normal turns. Resolve scaling is capped at 150 current Resolve.\\nCreate a stationary radius-2 realm within 3 tiles for 2 normal turns. Heal roster allies inside for 20 HP immediately. While inside: +20% paid direct attack damage and -20% ordinary damage taken. Replaces the previous realm. Cooldown 4; suspended while the caster is incapacitated.": [
+   "Description"
+  ],
+  "Deal 60 + 35% of current Resolve damage at range 1-5, +20 ranged accuracy, 125% armor damage, 30% penetration. On hit regain 1 reflection, at most once per round. Does not count as an alternating ally. Resolve scaling is capped at 150 current Resolve.\\nGain 2 reflections, capped at 3. Reduce the next hostile direct attack action damage by 30%, including all its segments, until the next normal turn. Cooldown 3.\\nCreate a stationary radius-3 palace within 4 tiles for 2 normal turns and refill reflections to 3. If both alternating allies are inside, follow-up damage becomes 1.5x and the round cap rises to 3. Each follow-up still costs 1 reflection. Cooldown 4.": [
+   "Description"
+  ],
+  "Deals ": [
+   "text"
+  ],
+  "Deals 140 fixed damage, 30% ignoring armor, and 150% armor damage.": [
+   "Text"
+  ],
+  "Deals 160 fixed damage.": [
+   "text"
+  ],
+  "Deals 300 fixed damage, 25% ignoring armor, and 125% armor damage.": [
+   "Text"
+  ],
+  "Defeat the Grove of the Silent Oracle to increase Jeanne's starting Revelation from 2/4 to 3/4.": [
+   "ChallengeText"
+  ],
+  "Description": [
+   "Description"
+  ],
+  "Digital Ghost; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike one enemy within 1 tile for 80% weapon damage and apply 2 Syntony. If the first strike damages a target that had Fusion before casting, consume 1 Fusion for one independent 80% follow-up. The follow-up does not repeat the explicit marks; up to 3 Syntony including Voyage Together.\\nDigital Ghost; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Strike a primary enemy and up to two adjacent enemies, all within 2 tiles, for 70% weapon damage each. Damaged targets gain 1 Fusion and 1 Syntony from Voyage Together. Then change in place to Voyage Mech and gain 1 Resonance, even if all attacks miss. No friendly fire.\\nVoyage Mech; melee weapon; 6 AP, 18 Fatigue, 1 Synchronization. Strike a visible enemy and up to two adjacent enemies, all within 3 tiles, for 90% weapon damage and 2 Fusion each. A target damaged by the first strike that had Syntony before casting loses 1 Syntony and receives one independent 90% follow-up. Up to 3 Fusion per target including Voyage Together. No friendly fire.\\nVoyage Mech; melee weapon; 6 AP, 18 Fatigue, 2 Synchronization. Project a thrust at one visible enemy within 3 tiles for 100% weapon damage and 1 Syntony, plus 1 Fusion from Voyage Together. Then return in place to Digital Ghost and gain 1 Resonance, even on a miss. Does not move Aemeath.\\nBoth forms; melee weapon; 8 AP, 0 Fatigue, 4 Resonance. Strike a visible enemy within 7 tiles for 250% weapon damage + 10 per mark; adjacent enemies take 125% weapon damage + 5 per mark, with independent hit and defense rolls. Snapshot Aemeath's marks on living enemies, capped at 20, without consuming them. Uses pre-spend penetration. No form marks or Fusion bonus damage. Returns to Digital Ghost without granting Resonance. No friendly fire.": [
+   "Description"
+  ],
+  "Direct weapon attacks add 50% of current Resolve as normal damage, once per target per action. Spell formulas already include this bonus. Each growth stage adds 1 maximum AP (stages 0–5: 9–14 AP).\\nWhen an offensive spell deals HP or armor damage, surviving enemies lose 10 Melee Defense, Ranged Defense and Resolve for their next 2 normal turns. Reapplication refreshes duration without stacking.\\nOnce per round, the first offensive spell hit against an enemy already cursed before the cast refunds 10 Fatigue, or 15 from stage 3. Area attacks trigger once; a new Eclipse curse does not qualify.": [
+   "Description"
+  ],
+  "Direwolves": [
+   "Label"
+  ],
+  "Divine Thrust: 4 AP / 16 fatigue. One enemy 1-2 tiles away: 130% damage/50% penetration at one, 180%/80% and ignores shield at two; armor 150%, +40 accuracy. Hits apply current Divine Seal.\\nSoulbinding Talisman: 3 AP / 16 fatigue. Enemy within 8 tiles: automatic hit, no damage; apply web, subtract 3 current AP once for this cast, and apply current Divine Seal.\\nMoonwheel Sweep: 5 AP / 24 fatigue. Once per round, center 1-2 tiles away plus two flanks, each enemy is struck once. 120% damage (two-tile center 170%), 150% armor, 50% penetration (two 80% and ignores shields), +40 accuracy; hits apply seals.\\nEightfold Seal: 5 AP / 26 fatigue. Once per round, center 2-7 tiles away and first ring: each enemy will receive web and Divine Seal without damage. Allies excluded.\\nSolar Purge: 7 AP / 36 fatigue. Cooldown two rounds. Center 1-2 and first ring: 150% damage (two-tile center 200%), armor 150%, penetration 60% (two 90%, ignore shields), +50 accuracy. Regardless of hit, surviving enemies receive web/permanent seal; center forced stun for one normal turn, including bosses.": [
+   "Description"
+  ],
+  "Does not block damage over time, terrain, reflection, fixed damage without a direct attack, scripted executions, or scripts bypassing attack nullification. Cleared if Jeanne or the recipient dies or leaves, or combat ends.": [
+   "text"
+  ],
+  "Dual Gun Volley / Aleph: Acceleration / Bet: Delay / Dalet: Rewind / Zayin: Time Stop / Het: Shadow / Yud Bet: Replay": [
+   "Name"
+  ],
+  "During the midnight watch, you find Liuying alone in an empty tent. She has lit no lamp, only stretched her right hand into the moonlight. Its outline flickers, and beneath the skin there is no red warmth—only teal particles slowly drifting apart.\\n\\nShe explains without drama that this body was never designed for a long life. Each battle hastens the fading. She learned to hide pain inside SAM's roar, but never learned how to face a morning when her fingers might no longer touch a cup, a page, or the person beside her.\\n\\nYou promise no miracle. You simply lay your cloak beside the entrance and sit. After a long silence, she places the half-transparent hand in yours. %SPEECH_ON%Please do not look away. Just tonight, let me know I am still here.%SPEECH_OFF% You hold on and count every breath with her.": [
+   "Text"
+  ],
+  "During the next action: +15 Melee/Ranged Skill, +10 Melee/Ranged Defense, +30% damage, and -1 AP per tile moved.": [
+   "Text",
+   "text"
+  ],
+  "Duskmarl": [
+   "Name"
+  ],
+  "Duskmarl I": [
+   "Name"
+  ],
+  "Each living lamp reduces ordinary damage by 20%, up to 60%. At the start of every turn, alternates between marking the nearest and farthest company member's tile. Next turn, strikes that original tile and its 1-tile radius for 40 armor-ignoring HP damage and 20 fatigue. The strike does not follow movement. At half health, summons up to three shadows on nearby empty tiles at the start of its turn, once only.": [
+   "Description"
+  ],
+  "Each roster ally's first direct attack in an action turn grants 1 Harmony whether it hits or misses, and their first kill grants another 1. Harmony caps at 12 and strengthens the whole company at 3/6/9/12. Follow-ups, fixed damage, damage over time, reflection, and scenery damage do not count.": [
+   "Description"
+  ],
+  "Each spent point grants +5% armor penetration and 5 fixed hitpoint damage after a surviving target is hit. At 6 points: 280% weapon damage, +30% penetration and 30 fixed damage.": [
+   "Text",
+   "text"
+  ],
+  "Each successfully applied Life Piercing grants 1 Technique Point, up to 3, even if the fixed damage kills the target.": [
+   "Text",
+   "text"
+  ],
+  "Eagle Union Air Wing / Lucky E": [
+   "Name"
+  ],
+  "Eagle’s Guidance": [
+   "Name"
+  ],
+  "Earth / Core": [
+   "Name"
+  ],
+  "Earth / Deep": [
+   "Name"
+  ],
+  "Earth / Shallow": [
+   "Name"
+  ],
+  "Eclipse": [
+   "Name"
+  ],
+  "Effective rounds remaining: ": [
+   "text"
+  ],
+  "Elfried — Overdrive": [
+   "Name"
+  ],
+  "Emerald": [
+   "Name"
+  ],
+  "Ending": [
+   "Caption",
+   "Ending",
+   "Title"
+  ],
+  "Enemies within 2 tiles lose 15 melee/ranged skill and 30 initiative through their next normal turn end.": [
+   "Description"
+  ],
+  "Enterprise": [
+   "Name"
+  ],
+  "Eroded by: ": [
+   "text"
+  ],
+  "Es": [
+   "Name"
+  ],
+  "Es's two-handed sword. Damage 85–105, armor damage 130%, armor penetration 25%, durability 120, maximum Fatigue -8.\\nAdds 50% to the crest damage coefficient: from 100% to 150% of the art's total damage, or 200% while enhanced.": [
+   "Description"
+  ],
+  "Estoc": [
+   "Label"
+  ],
+  "Es’s Bond": [
+   "Title"
+  ],
+  "Evasions remaining: ": [
+   "text"
+  ],
+  "Evernight": [
+   "Name"
+  ],
+  "Excalibur": [
+   "Name"
+  ],
+  "Executioner's Sword": [
+   "Label"
+  ],
+  "Extinction": [
+   "Name"
+  ],
+  "Fate T. Harlaown": [
+   "Name"
+  ],
+  "Fatigue": [
+   "Label"
+  ],
+  "Feixiao": [
+   "Name"
+  ],
+  "Feixue": [
+   "Name"
+  ],
+  "Fengjin": [
+   "Name"
+  ],
+  "Fire / Core": [
+   "Name"
+  ],
+  "Fire / Deep": [
+   "Name"
+  ],
+  "Fire / Shallow": [
+   "Name"
+  ],
+  "Fire a contract bolt at one visible enemy 1-6 tiles away: 85-110 base damage, 130% armor damage and 35% armor penetration. Uses Ranged Skill, with -20 at adjacent range. Costs 4 AP/12 Fatigue, with no cooldown or ammunition cost. Damage does not inherit awakening or summon bonuses.": [
+   "Description"
+  ],
+  "First awakening, once per battle. 3 AP, 20 fatigue. Fills Chasers, grants +5 melee accuracy and 10% damage reduction, and reduces Dragon Fang/Sky Assault fatigue by two. Lasts through the current and next two normal turns. Changes the battlefield appearance to the corresponding form with a persistent Chaser sigil; restores the selected skin when the transformation ends.": [
+   "Description"
+  ],
+  "Flail": [
+   "Label"
+  ],
+  "Flame Burn: 8 HP | Turns remaining ": [
+   "text"
+  ],
+  "Fleurdelys deals 25% more weapon damage to this target; her attacks and Tempest Break Tides add fixed damage.": [
+   "text"
+  ],
+  "For several nights Es repeats the same sword forms outside camp. Whenever a crest drifts from its intended place, she begins again, until her wrist trembles.\\n\\nYou leave water on a stone within sight. She says her precision is still insufficient. “If I cannot fulfill the duty of protection, is my reason to stay still valid?”\\n\\nYou remind her of the child at the bridge, the unfinished pudding and the people who left the prison. None gave her a certificate of qualification. All knew she had come.\\n\\nAt last she lowers her sword and takes the water.": [
+   "Text"
+  ],
+  "Foxfire Path / Returning Shadow / Nine-Tail Resolve": [
+   "Name"
+  ],
+  "Froststalker": [
+   "Name"
+  ],
+  "Full Moon Dance / Crescent Echo: Fever": [
+   "Name"
+  ],
+  "Fuzetsu": [
+   "Name"
+  ],
+  "Gain 1 Charge from each enemy head/body armor's first break this battle, plus 1 when that enemy is first defeated.": [
+   "text"
+  ],
+  "Gain 2 heat. Fire two 0.8x weapon hits at one enemy, range 1-7, +15 accuracy, 160% armor damage, 35% penetration. Beyond 4 tiles: -4 accuracy per tile. Adjacent enemies: -20 accuracy. Stop on death; cannot exceed 8 heat.\\nRemove 6 heat and recover 20 fatigue. Cooldown 2 normal turns. Unavailable when both heat and fatigue are zero. Does not trigger attack discounts.\\nGain 5 heat. Attack up to 5 previewed enemies in a 60-degree cone, range 2-6, selected target first. Four 0.65x weapon hits per enemy; +10 accuracy, 160% armor damage, 35% penetration. Obeys line of sight and shields; no friendly fire. Unavailable adjacent to enemies. Cooldown 2.": [
+   "Description"
+  ],
+  "Gain 4 bond after surviving a deployed victory. At 50/75/100, read two story pages and win the marked camp to awaken. Only company victory is required; no personal kills or damage taken. Retreats can be retried.": [
+   "Description"
+  ],
+  "Gain 4 bond per deployed, survived victory. At 50/75/100, finish a two-page story to reveal an awakening camp. Win that camp battle to unlock the corresponding powers and appearance. No deployment, kill or other special requirement. Earlier outfits retain unlocked powers. Completing the 100 Bond Neo Awakening challenge also grants the summoner +1 maximum AP, stacking with equipment AP bonuses.": [
+   "Description"
+  ],
+  "Gain 4 bond per surviving personal victory. Each of five stages at 20/40/60/80/100 has two story pages followed by a camp challenge. The finale celebrates companionship, protecting the living and returning together, with a commemorative dress.": [
+   "Description"
+  ],
+  "Gain 4 bond per victory in which Es participates and survives. At 20/40/60/80/100, unlock two-page stories and clear-all-enemies challenges in order. Only challenge victory restores techniques; reaching a threshold alone does not. Each completed stage also grants 1 freely assignable perk point, 5 in total. Stage 40 awards signature armor; stage 60 awards a signature helmet.": [
+   "Description"
+  ],
+  "Gii carries a stack of letters, determined to deliver them correctly this time. Nago shelters the cooks from rain. George waits beside the wounded, startling animals away from their biscuits.\\n\\nRachel calls them meddlesome, yet knows what each patient needs. You save three places by the fire. Gii nearly drops the letters into it with delight.": [
+   "Text"
+  ],
+  "Gladiators": [
+   "Label"
+  ],
+  "Global rounds until ready: ": [
+   "text"
+  ],
+  "Glorious Thrust: 3 AP / 12 fatigue. Adjacent enemy: 125% weapon damage, III 150%, sword armor ratio; +30 total accuracy and weapon penetration +40 points. IV fatigue cost becomes 10. Momentum damage applies independently.\\nSeamless Counter: 2 AP / 12 fatigue. Gain +20 melee defense until the first normal turn in a later round. An active adjacent single-target melee miss triggers a free 100% counter (IV 150%), +10 accuracy/+25 weapon penetration points. Completed counters restore 5 fatigue, at most 30 per round. No counters to opportunity/ranged/area attacks or while rooted, stunned or disarmed.\\nEndless Sword Breath: 2 AP / 0 fatigue. Once per round, restore 30 fatigue, 40 from IV. Requires a one-handed sword, no separate offhand item equipped and positive current fatigue. Does not attack or add momentum.\\nSilver Triple: 5 AP / 25 fatigue. Once per round, three hits on one enemy at 85% weapon damage each, V 100%; sword armor ratio, +25 accuracy/+25 penetration points plus momentum. Stop on death. V costs 4 AP only if already at 10 stacks before casting; no retroactive refund.": [
+   "Description"
+  ],
+  "Goblins": [
+   "Label"
+  ],
+  "Golden Breath / Burning Scales / Golden Dragon": [
+   "Name"
+  ],
+  "Grant the caster and up to3 allies within2 tiles +10/12/15/18% damage and +15 initiative for3 caster normal turns. Identical effects use the strongest value.": [
+   "Description"
+  ],
+  "Granted by: ": [
+   "text"
+  ],
+  "Greataxe": [
+   "Label"
+  ],
+  "Greatsword": [
+   "Label"
+  ],
+  "Griffin": [
+   "Name"
+  ],
+  "Guard": [
+   "Caption",
+   "Title"
+  ],
+  "Guard: each natural turn protects the weakest adjacent ally: +10 melee/ranged defense and resolve until the guardian’s next natural turn. Does not stack; ends if the guardian dies.": [
+   "Description"
+  ],
+  "Guide to Afterlife / Wangsheng Dash / Spirit Soother": [
+   "Name"
+  ],
+  "Gungnir": [
+   "Name"
+  ],
+  "HP barrier remaining: ": [
+   "text"
+  ],
+  "HP: ": [
+   "text"
+  ],
+  "Hair ornaments that stabilize Chasers. Add one Chaser at battle entry, 5/8/10/15 Initiative, and 0/1/2/3 fatigue recovery per normal turn. Equipping or waiting does not repeat the entry grant.": [
+   "Description"
+  ],
+  "Halves HP and armor damage from the first direct attack action each round, including all hits of that action. Indirect damage does not consume it. From I, the first actual heal or repair each round restores 10 fatigue. Holy spells use current HP when cast and require no weapon. Maximum AP: 9/10/11/12/13/14.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Handgonne": [
+   "Label"
+  ],
+  "Hard": [
+   "Name"
+  ],
+  "Havoc: Ruin": [
+   "Name"
+  ],
+  "Havoc: Warp": [
+   "Name"
+  ],
+  "Heaven's Gift": [
+   "Name"
+  ],
+  "Heaven's Gift: +8 / +8 | Turns remaining ": [
+   "text"
+  ],
+  "Her soaked battle clothes are sent for repair. The medics give her a dry cardigan and dark blue skirt. She looks toward the watch post, but the companion on duty waves her back inside. Under the lamp she writes to the people now beside her. The silver box holds two different memories. \\\"I want to remember all of this.\\\"": [
+   "VictoryText"
+  ],
+  "Het: Shadow": [
+   "Name"
+  ],
+  "Hexen": [
+   "Label"
+  ],
+  "Hidden Test Subject": [
+   "Name"
+  ],
+  "Himeko": [
+   "Name"
+  ],
+  "Himeko: Departure": [
+   "Name"
+  ],
+  "Hitpoints": [
+   "Label"
+  ],
+  "Hitpoints +48.": [
+   "Text",
+   "text"
+  ],
+  "Hokusai learns A Human Brushstroke: once per battle, the first successful ink application gains one extra stack on that target, up to three.\\nUnlock this chapter’s character CG in the Gallery.": [
+   "Special"
+  ],
+  "Holy Judgment: 4 AP / 16 fatigue. Within 8 tiles, automatically hits body for 70 + 50% of current HP, rounded down, 100% armor damage and 50% penetration. Armor and damage reduction still apply.\\nDivine Blessing: Costs 2 AP and 12 fatigue. Bless yourself or an ally within 8 tiles: +15 Melee Skill, Ranged Skill, Melee Defense and Ranged Defense, and +20 Resolve and Initiative. From III, grant +20 skills and defenses and +30 Resolve and Initiative. Lasts two normal turns; recasting refreshes duration without stacking.\\nLife Light: Costs 4 AP and 22 fatigue. Heal yourself or an ally within 8 tiles for 50 + 25% of their maximum HP, and repair both head and body armor by 50 + 15% of their maximum HP, rounded down. Remove bleeding and poison. From stage I, also heal one injured or armor-damaged ally within 2 tiles of the target for 50% of these amounts; stage V affects up to two for 75% each, without cleansing them. From stage I, the first successful heal or repair each round restores 10 fatigue to the caster.\\nFarshore Gate: Costs 3 AP and 12 fatigue. Select a movable unit occupying one tile, then a standable empty tile anywhere on the map. Costs are paid only after selecting the destination. Crosses height differences, obstacles and enemy zones of control without provoking attacks of opportunity. Preserves the target’s AP, fatigue and turn state. Cannot move multi-tile creatures, fixed objects, certain special bosses or corpses.\\nAbsolute Shelter: 4 AP / 25 fatigue. Self or ally within 8 tiles takes zero HP/head/body damage, including fixed and periodic damage, until their first normal turn in a later round. Waiting does not end it; no control/debuff immunity.\\nCelestial Judgment: 6 AP / 30 fatigue. Once per round, within 8 tiles, automatically hits body for 150 + 80% of current HP, rounded down, 200% armor and 70% penetration, using normal armor/reduction rules.\\nResurrection Seal: 5 AP / 30 fatigue. At most two casts per battle, each living player target triggers once, range 8. Before the first lethal hit, consume seal; set HP/fatigue to 50% maximum, zero AP and end this round's action, clear bleed/poison. Preserve armor, equipment, position and counters. Does not revive corpses.": [
+   "Description"
+  ],
+  "Holy Lance / Lake's Grace / Camelot": [
+   "Name"
+  ],
+  "Holy Maiden's Blessing uses the same 2-normal-turn duration: +10 to both defenses and ": [
+   "text"
+  ],
+  "Host: ": [
+   "text"
+  ],
+  "Hsin (Xin)": [
+   "BackgroundName",
+   "Name",
+   "TraitName"
+  ],
+  "Hu Tao fills camp with jokes and improvised verse. After dark, you find her cleaning name tags from both sides of the battle. \\\"When nobody remembers their names, they really are far away.\\\" You clean the final tag and offer to help return their belongings.": [
+   "Text"
+  ],
+  "Hu Tao keeps joking, but her dinner has gone cold again. You rearrange the watch while a companion stitches a lining into her coat. When she protests, you return the reheated bowl to her hands. \\\"Tonight is our turn.\\\"": [
+   "Text"
+  ],
+  "Hu Tao spreads a price list beside the campfire and announces a special offer. Then she turns it over: the back is covered with unclaimed battlefield names. \\\"Business can wait. These names cannot.\\\" You make room beside the fire.": [
+   "Text"
+  ],
+  "Hunting mark: hits reduce target melee/ranged defense by 10 through its next natural turn; does not stack.": [
+   "Description"
+  ],
+  "Hyenas": [
+   "Label"
+  ],
+  "Hysilens": [
+   "Name"
+  ],
+  "I do.": [
+   "RevealOption"
+  ],
+  "Icicle Volley / Diamond Blizzard / Ice Wing Guard / Perfect Freeze": [
+   "Name"
+  ],
+  "If the original attack, fixed damage, or Yuno's weapon followup kills the target, the attacker and Yuno each recover 4 AP, capped by their maximum. If Yuno is the attacker, both refunds apply for 8 AP total.": [
+   "Text",
+   "text"
+  ],
+  "Ifrits": [
+   "Label"
+  ],
+  "Incarnation": [
+   "Name"
+  ],
+  "Inheritor": [
+   "Name"
+  ],
+  "Initiative": [
+   "Label"
+  ],
+  "Initiative +10.": [
+   "text"
+  ],
+  "Initiative +40.": [
+   "Text"
+  ],
+  "Ink: ": [
+   "text"
+  ],
+  "Innate attacks and offensive orbment arts use the higher of current melee and ranged skill for accuracy, retaining the original defense type, terrain and other modifiers. Orbment active skills cost 15% less fatigue while an orbment is equipped.\\nCalamity Projection and offensive orbment arts add one mark on hit, up to 3, lasting 3 natural rounds. Innate scythe hits consume this Renne's marks for +15% damage per stack (+25% for Annihilation Angel). Each action applies or detonates marks once per target; misses preserve marks.": [
+   "Description"
+  ],
+  "Insight": [
+   "Name"
+  ],
+  "Irontrace": [
+   "Name"
+  ],
+  "Irontrace I": [
+   "Name"
+  ],
+  "It is late when Artoria returns from her final patrol. She pauses outside the tent, as though stepping inside might leave some danger unattended. You move the covered pot nearer the fire and tell her the next watch has already begun.\\n\\nShe asks whether the wounded have eaten before accepting the bread and soup kept for her. Her sword remains within reach.\\n\\n“Only a short rest,” she says. Yet after the first spoonful, her shoulders finally ease.": [
+   "Text"
+  ],
+  "It's done... Master, look.": [
+   "Text"
+  ],
+  "Jade palms and patterned wrist guards guide a steady flow of Nen. Occupies both hands; grants8/10/12/15% Nen damage and Centered Breath. Does not gain Double Grip or Duelist penetration.": [
+   "Description"
+  ],
+  "Javelin": [
+   "Label"
+  ],
+  "Jeanne d'Arc": [
+   "Name"
+  ],
+  "Jeweled Sword / Gem Magic / Double Formula / Prismatic Jeweled Sword": [
+   "Name"
+  ],
+  "Jikishinkage-ryu": [
+   "TraitName"
+  ],
+  "Jikishinkage-ryu Footwork: 2 AP, 12 fatigue. Once per round, shared with advancing attacks. Move up to 3 tiles along a legal path. Ignore leaving attacks of opportunity; entering spearwalls still apply. Unavailable while rooted.\\nAun Breath: 0 AP, 0 fatigue, cooldown 2 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nFirst Great Cut: 5 AP, 32 fatigue, cooldown 2 rounds. Range 1, 2.25x sword damage, extra 1.20x armor multiplier, +10 accuracy, +10 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nHasso Guard: 1 AP, 12 fatigue, cooldown 1 rounds. A personal sword stance or breathing technique. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nBreaking Cut: 5 AP, 28 fatigue, cooldown 2 rounds. Range 1, 1.65x sword damage, extra 1.50x armor multiplier, +5 accuracy, +0 percentage points penetration. Sword mastery reduces fatigue. Additional conditions and effects are shown below.\\nAun Stance: 2 AP, 12 fatigue, 2-round cooldown. Gain +10 melee defense until your next normal turn and reduce the first paid single-target melee hit by 20%. Rin gains +14 defense. Overlapping stances and first-hit protection use the stronger benefit.": [
+   "Description"
+  ],
+  "Jingliu": [
+   "Name"
+  ],
+  "Jingliu - Bride": [
+   "Name"
+  ],
+  "Jinhsi": [
+   "Name"
+  ],
+  "Joins with the staff, signature armor and helmet equipped, and the greatsword in her bag. The staff fires without ammunition; the sword offers a two-tile slash, Astral Step, fan cleave and heavy strike, adding full effective Ranged Skill to melee accuracy. Each bond stage grants 1 perk point: stage 20 raises staff recovery from 3 to 5; 40 reduces False Premise fatigue; 60 raises sword defense from 15 to 20; 80 refunds 1 Inspiration after the first finisher; 100 unlocks a once-per-battle Inspiration refill. Manage fatigue, shields and encirclement. Optional equipment research is excluded.": [
+   "Analysis"
+  ],
+  "Judah's Forgiveness": [
+   "Name"
+  ],
+  "Kachousen: Armorbreak": [
+   "Name"
+  ],
+  "Kafka": [
+   "Name"
+  ],
+  "Kaguya": [
+   "Name"
+  ],
+  "Kanade blocks a recruit from pursuing an enemy. He thinks he has disappointed her, until you uncover a pitfall ahead. Later she finally explains, \\\"There was a trap.\\\" You suggest saying it sooner next time. She practices the sentence, then asks the tailor for clothes that will not catch on branches during a rescue.": [
+   "Text"
+  ],
+  "Kanade is still standing by the cooking pot when supper is served a second time. You ask whether she dislikes the food. \\\"There are no bowls left.\\\" Someone finds one. After trying the mapo tofu, she says seriously, \\\"It could be spicier.\\\" When a spare blanket is placed beside her, she spreads it to shelter her neighbor too.": [
+   "Text"
+  ],
+  "Kanade returns in the White Feather dress and opens her silver box. Her note remembers a first bowl, a scarf, and a night someone else kept watch. She looks up instead of reading. \\\"Thank you.\\\" The lamps stay lit; people are still discussing supper. She reaches toward the companion at the doorway and sets a bowl beside her. \\\"Let us eat together tomorrow too.\\\"": [
+   "VictoryText"
+  ],
+  "Khopesh": [
+   "Label"
+  ],
+  "KilledString": [
+   "KilledString"
+  ],
+  "Later regular weapon and armor damage, including Yuno's weapon followup, is multiplied by 1.20. Fixed damage remains unchanged.": [
+   "Text",
+   "text"
+  ],
+  "Leave a Light": [
+   "Name"
+  ],
+  "Legendary headgear: 80 armor, 3 fatigue, +5 resolve. Stage 60: 220 armor, +15 resolve, +5 ranged defense and +10 percentage points of stance/safeguard debuff resistance. Stage 80: 280 armor and +8 ranged defense. Personal bonuses require Hu Tao wearing her own intact equipment.": [
+   "Description"
+  ],
+  "Light battle armor woven with Chaser conduits. Adds 40/60/80/100 shield capacity by rank. Broken armor provides no additional capacity; equipping or repairing it does not restore spent shield.": [
+   "Description"
+  ],
+  "Light returns to the private lounge. Sword in one hand, Artoria straightens a slightly crooked rabbit ear with the other and cannot quite suppress a smile.\\n\\n“It seems this outfit does not hinder a battle.”\\n\\nShe slides the chip back toward you. “Keep it for me. Our evening has not begun yet.”": [
+   "VictoryText"
+  ],
+  "Lightning Scythe: Strike an adjacent enemy for 65-85 damage, 120% armor damage and 25% armor penetration. Costs 4 AP and 15 fatigue.\\nSonic Move: Move along a walkable route of up to 3 steps without attacks of opportunity. Cannot cross units, obstacles or adjacent elevation differences greater than 1; unavailable while rooted. Stops at the last valid tile if interrupted. Costs 2 AP (1 in Sonic Form) and 12 fatigue; 2 normal-turn cooldown.\\nPhoton Lancer: Fire 3 lances at a visible enemy 2-5 tiles away. Each independently hits for 25-35 damage with +10 hit chance, 100% armor damage and 25% armor penetration. Stops if the target dies; cannot be used while engaged. Costs 4 AP and 22 fatigue; 1 normal-turn cooldown.\\nSonic Form: Once per battle. Gain an additional 25 Initiative but take 25% more damage. Sonic Move costs 1 AP; Lightning Scythe becomes Twin Blades and Riot Zanber is unlocked. Lasts until the end of the next normal turn. Costs 2 AP and 20 fatigue.": [
+   "Description"
+  ],
+  "Lily's Prayer": [
+   "Name"
+  ],
+  "Lindwurms": [
+   "Label"
+  ],
+  "Lion's Roar": [
+   "Name"
+  ],
+  "Liuying": [
+   "Name"
+  ],
+  "Liuying finally begins the letter with, “To the future me.” Firelight softens her profile, and the firefly spark settles on the last line like tomorrow's signature. %SPEECH_ON%Then I will not send it yet. When I truly have a future, I will place it in her hands myself.%SPEECH_OFF%\\n\\nThe armor shard answers with a rapid pulse toward a nearby den occupied by beasts. More pages filled with ordinary lives lie scattered there, and she means to bring them home.": [
+   "RevealText"
+  ],
+  "Liuying's bond reaches \\\"": [
+   "text"
+  ],
+  "Living lamps: ": [
+   "text"
+  ],
+  "Long after the appointed hour, The Herta sets down her pen. The other chair is empty; she has already reheated the tea once.\\n\\nShe finds you at the medical tent. Accounts of injuries, unpaid supplies and tomorrow’s watch fill the same sheet. You finish reading the last name to the quartermaster before noticing her.\\n\\n“It seems my experiment requires an appointment.”\\n\\nYou apologize. She glances at your cold meal and closes a medicine bottle. “Finish this first. A wrong dose is more troublesome than making me wait.”\\n\\nWhen you finally join her, both cups are warm. The other chair stands closer to the desk, its books cleared away.\\n\\nYou ask whether the second cup is an experiment too.\\n\\n“It is for you.” She waits for you to accept the plain fact. “Next time, tell me when you have too much to do. I can change the time.”": [
+   "Text"
+  ],
+  "Longaxe": [
+   "Label"
+  ],
+  "Lotus pins and jade pendants settle the wearer's breathing. Grants1/1/2/2 additional starting Nen and1/2/2/3 additional fatigue recovery per normal turn. Equipping during battle does not grant starting Nen again.": [
+   "Description"
+  ],
+  "Lucky E": [
+   "Name"
+  ],
+  "M4A1": [
+   "Name"
+  ],
+  "M4A1's sole focus target. Player roster allies gain +10 accuracy and +15% regular HP/armor damage against it until M4's next normal turn. Does not amplify fixed damage or damage over time.": [
+   "Description"
+  ],
+  "M4A1: Homecoming": [
+   "Name"
+  ],
+  "Mace": [
+   "Label"
+  ],
+  "Maia": [
+   "Name"
+  ],
+  "Maintained by: ": [
+   "text"
+  ],
+  "Marked by: ": [
+   "text"
+  ],
+  "Maximum 6 Ink; starts at 2. Gain 1 at each normal turn start, plus 1 once per round when another roster ally directly damages a painted enemy’s HP. Up to 3 enemies remain painted until Si’s second subsequent normal turn. Share 30% of one direct action’s total HP damage to painted enemies with the other painted enemies, capped at 40 each. Enemies already hit by that action are excluded. Follow-ups, opportunity attacks, counters, damage over time and the dragon do not trigger sharing. Ink echoes neither recurse nor receive further amplification.": [
+   "Description"
+  ],
+  "Melee armor penetration ": [
+   "text"
+  ],
+  "Melee defense +10. Gain 1 insight on your first paid melee hit each round, and 1 when your studied enemy first misses you in melee. If that enemy is adjacent, counter once per round for 1.25x melee weapon damage, +20 accuracy and 150% armor damage. Free counters do not charge insight. Start with 2/3 insight.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Melee/Ranged Skill and Defense are reduced by 15.": [
+   "text"
+  ],
+  "Melee/ranged defense +10. Moving grants +15 accuracy to the next paid special attack action; does not stack. Start with 3/9 tailfire. Non-finisher special hits grant 1 tailfire, at most 2 per round. Paid ordinary movement into 2 distinct new tiles grants 2, once per round; teleports and free moves do not count. At 9 tailfire: +30 initiative.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Melee/ranged defense +15; ordinary damage taken -25%. Start with 4/6 scales, regain 1 on subsequent normal turns. Each round, 60 HP damage from paid hostile direct attacks, including own scale-shield absorption, grants 1 scale. First shield granted to another ally each round gives self 30 shield. Guarding shares a cap of 2 hostile actions and 35 transferred HP per action.": [
+   "Description",
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Melt Virus: 2 AP, 10 Fatigue, range 1–3, 3-round cooldown. Erode a visible enemy without an accuracy roll: -20% ordinary attack damage and -20 Initiative for two target turns. Recover 15 accumulated Fatigue and gain Absorption, raising the next Noble Phantasm's base multiplier to 450%. Absorption lasts through the end of your next turn, does not stack, and is consumed on casting even if the attack misses.": [
+   "Description"
+  ],
+  "Meltryllis": [
+   "Name"
+  ],
+  "Meltryllis: Original": [
+   "Name"
+  ],
+  "Mercenaries": [
+   "Label"
+  ],
+  "Mid/backline painter: linked focus fire, brief control and barriers, followed by an ink-dragon finisher.": [
+   "Summary"
+  ],
+  "Mirage / Core": [
+   "Name"
+  ],
+  "Mirage / Deep": [
+   "Name"
+  ],
+  "Mirage / Shallow": [
+   "Name"
+  ],
+  "Mirrorlight": [
+   "Name"
+  ],
+  "Mirrorlight I": [
+   "Name"
+  ],
+  "Morgan": [
+   "Name"
+  ],
+  "Mountain Cleaver: 4 AP / 20 fatigue. Adjacent enemy 175% weapon/125% armor/65% penetration/+35 total accuracy. Furnace pressure on the target's first hit is separate.\\nPressure Vent: Costs 3 AP and adds no fatigue, once per round. Strike an adjacent enemy for 125% weapon damage plus half your current fatigue as regular damage, counting up to 40 fatigue and rounding down. Uses the weapon’s armor damage, adds 20 percentage points of armor penetration and +15 hit chance. Recover the counted fatigue even on a miss. At stage III, count up to 60 fatigue and add its full value as damage. Replaced by Furnace Release at V. Does not also trigger Pressure bonus damage.\\nShieldbreak Pursuit: 3 AP / 15 fatigue. Adjacent shielded enemy: apply double shield damage through native shield-break handling. Only an actual break on a surviving original enemy follows at 145% weapon/100% armor/60% penetration/+35 accuracy. No body hit without break; pressure applies to the body follow-up.\\nRed Furnace Spin: 5 AP / 28 fatigue. Once per round, all adjacent enemies 160% weapon/125% armor/55% penetration/+30 accuracy. Pressure applies once per enemy first hit; allies excluded.\\nTriple Cleaver: 6 AP / 32 fatigue. Once per round, three hits on one enemy at 100% weapon/100% armor/65% penetration/+35 accuracy each. Pressure once for the action; stop on original target death, no retarget.\\nFurnace Release: 6 AP / 0 fatigue. Once per round, requires an adjacent enemy. Each adjacent enemy takes 200% weapon damage+precast current fatigue ordinary damage, 125% armor/70% penetration/+40 accuracy. After all hits/misses set own fatigue to zero. No extra pressure.": [
+   "Description"
+  ],
+  "Murakumo": [
+   "Name"
+  ],
+  "Nachzehrers": [
+   "Label"
+  ],
+  "Nahida": [
+   "Name"
+  ],
+  "Name": [
+   "Name"
+  ],
+  "Natya's Awakening": [
+   "Title"
+  ],
+  "Natya's spear rests outside the tent with a crack in its shaft. She insists it still works. When the others leave, she asks whether you saw her final rush.\\n\\nOne more step would have killed the enemy leader—and left a companion surrounded. Turning back frustrates her, yet the choice brings a little relief.\\n\\nShe hands the spear to the smith and stops insisting on training tomorrow.": [
+   "Text"
+  ],
+  "Near dusk, an outpost sends for help. The defenders have withdrawn, but their attackers hold the road and intend to pursue the wounded.\\n\\nEs hands her unfinished bowl to the cook and asks twice how many people are retreating. On hearing that one has difficulty walking, she turns to you. “Will he be at the back?”\\n\\nYou say someone will stay with him. She moves her sword to the outer side. “Then I will meet the first attack that reaches them. Please keep the rest of my portion for when we return.”": [
+   "RevealText"
+  ],
+  "Nen capacity 6/8/10/12; entry 2/3/4/6. Recover 2 from the second normal turn. Paid Tiger Flash/Nen Shot hits generate at most 2 per normal turn. Waiting, extra actions and free attacks do not reset resources or cooldowns. Nen attacks use melee accuracy; ranged techniques still respect ranged defense and sight. Base damage is independent of weapons.": [
+   "Description",
+   "text"
+  ],
+  "Nen capacity is6/8/10/12; starting Nen is2/3/4/6. Recover2 Nen per normal turn from the second turn onward. Paid Tiger Flash and Nen Shot hits restore1 Nen per action, up to2 per normal turn. Awakening damage multipliers are1/1.20/1.40/1.60.": [
+   "TraitDescription",
+   "TraitTooltip"
+  ],
+  "Newbud": [
+   "Name"
+  ],
+  "Next stage: ": [
+   "text"
+  ],
+  "Nietono no Shana / Crimson Wings / Fuzetsu / Heavenly Flame": [
+   "Name"
+  ],
+  "Night settles low, yet the campfire is louder than it was by day. Men argue over who fled first, wager the last piece of cheese, and sing badly with absolute conviction. Xilian does not join them. She remains just beyond the firelight, turning over a little wooden name token—the gift of a guard rescued earlier that day.\\n\\nShe tells you that she has seen similar faces in countless tomorrows that never reached their destination. Some died before a city gate, some vanished in the snow, and some waited for help that never came. After enough memories overlap, names become little more than different ways to die. Yet the token's owner had just complained that the company's bread could serve as a shield, and that trivial detail feels more vivid than every ending she remembers.\\n\\nListening to the distant laughter, Xilian murmurs: %SPEECH_ON%I used to think that remembering a person's ending meant remembering them. Perhaps it is precisely these meaningless moments that truly let someone remain.%SPEECH_OFF%She closes her hand around the token and, for the first time, does not immediately turn away from the fire.": [
+   "Text"
+  ],
+  "Nomads": [
+   "Label"
+  ],
+  "Normal": [
+   "Name"
+  ],
+  "Normal movement costs 1 AP per tile and generates 50% less fatigue. Leaving an enemy zone of control does not provoke attacks of opportunity. Only one-handed daggers may be used. Native dagger attacks cost 1 less AP, to a minimum of 2 AP, and generate 50% less fatigue, multiplicative with Dagger Mastery. Exclusive attacks also benefit from Dagger Mastery: 1 less AP, to a minimum of 1 AP, and 25% less fatigue, without the additional passive reduction above. Blink and Release Reserve are unaffected by Dagger Mastery.": [
+   "Description"
+  ],
+  "Normal turns remaining / discounts this round: ": [
+   "text"
+  ],
+  "Normal turns remaining: ": [
+   "text"
+  ],
+  "Normal turns until Focus is ready: ": [
+   "text"
+  ],
+  "Normal turns until ready: ": [
+   "text"
+  ],
+  "Nurture": [
+   "Name"
+  ],
+  "Nurture: Costs 3 AP and 8 fatigue. Heals a visible ally or Shu within 3 tiles for 25 + 15% of target maximum health. Usable once per global round. Seeds the target tile for 3 global rounds, granting Evergreen regeneration and 15% attack damage reduction.\\nGranary Guardian: Costs 4 AP and 15 fatigue. Immediately heals Shu and adjacent allies for 20 + 10% of each target's maximum health. For 2 global rounds Shu takes 50% less attack damage and gains +15 melee defense; adjacent allies take 25% less attack damage. Her first-hit 60% reduction takes priority and she can act normally. Cooldown: 3 global rounds. Available at combat start.": [
+   "Description"
+  ],
+  "Oathbringers": [
+   "Label"
+  ],
+  "Oblivionis / Ensemble Conductor": [
+   "BackgroundName"
+  ],
+  "On a rainy night, Himeko's command wagon has become a tiny observatory. She places a white, crimson, and gold battle circlet on the chart table and explains that each golden rail marks a choice the two of you made along the road.\\n\\n%SPEECH_ON%Navigation is not deciding another person's destination. It is only telling someone who is lost that a light is still waiting for them.%SPEECH_OFF%\\n\\nShe has you hold the circlet while she adjusts its guards. You stand close enough that the rain seems to belong to another world.": [
+   "Text"
+  ]
+ }
+}
