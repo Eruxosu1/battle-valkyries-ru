@@ -1,0 +1,589 @@
+{
+ "chunk": "01",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Cerberus Scissors": "",
+  "Flandre": "",
+  "Forbidden Fruit": "",
+  "Four of a Kind": "",
+  "Four of her appear in the same place at once.\\n\\nMake [color=#bf3131]four random single-target attacks[/color] within the chosen area. Each hit chooses one unit independently, can strike an ally, and rolls its own accuracy, damage, bleeding, and injury check.": "",
+  "Her burning blade sweeps in a wide arc, sparing neither friend nor foe.\\n\\nDeals heavy damage to [color=#bf3131]all units[/color] within 2 tiles, including allies. [color=#bf3131]Armor damage is tripled[/color], often stripping armor in one blow. Inflicts heavy bleeding and makes an injury check.": "",
+  "Here she comes.": "",
+  "Laevatein": "",
+  "Night scatters into bats, then closes around her prey once more.\\n\\nTeleport to the chosen tile, damaging and bleeding enemies around the landing point. This technique was taught by her sister and does not use Flandre's own armor damage or armor penetration bonuses.": "",
+  "One cut severs both front and back.\\n\\nA melee attack against a random single target that [color=#bf3131]pierces a 2-tile line[/color], hitting the target and the tile directly behind it. [color=#bf3131]Allies can be caught in the attack.[/color] Each target makes a separate hit roll; the attack can inflict bleeding and injuries.": "",
+  "Pluck a fruit that should not exist and hurl it at a random target.\\n\\nA ranged attack against a random single target. [color=#bf3131]The target is chosen at random and may be an ally.[/color] Uses the ranged hit chance and can inflict bleeding and injuries.": "",
+  "Reflect everything aimed at her back exactly as it came.\\n\\nLasts 2 turns: [color=#1e468f]counterattacks whenever she is attacked[/color], whether the attack hits or misses. Unlike the standard Riposte, this counterattack uses Cerberus Scissors, striking a 2-tile line and potentially harming allies.": "",
+  "Refraction": "",
+  "The Devil's Sister": "",
+  "U.N. Owen Was Her?": "",
+  "Vampire Raid": "",
+  "scripts/events/events/flandre_calm_night_event": "",
+  "scripts/events/events/flandre_hunt_night_event": "",
+  "scripts/events/events/flandre_join_event": "",
+  "scripts/skills/actives/flandre_blood_bat_skill": "",
+  "scripts/skills/actives/flandre_cerberus_skill": "",
+  "scripts/skills/actives/flandre_forbidden_fruit_skill": "",
+  "scripts/skills/actives/flandre_four_of_a_kind_skill": "",
+  "scripts/skills/actives/flandre_laevatein_skill": "",
+  "scripts/skills/actives/flandre_refraction_skill": "",
+  "scripts/skills/actives/flandre_un_owen_skill": "",
+  "scripts/skills/effects/flandre_destroyer_effect": "",
+  "scripts/skills/effects/flandre_impulse_effect": "",
+  "scripts/skills/effects/flandre_reaction_effect": "",
+  "scripts/skills/effects/flandre_refraction_effect": "",
+  "scripts/skills/traits/flandre_trait": "",
+  "scripts/entity/tactical/actor": "",
+  "scripts/items/item_container": "",
+  "scripts/states/tactical_state": "",
+  "scripts/events/event_manager": "",
+  "a named piece of equipment": "",
+  "scripts/items/": "",
+  "scripts/items/misc/adrenaline_gland_item": "",
+  "scripts/items/misc/ghoul_teeth_item": "",
+  "scripts/items/misc/hyena_fur_item": "",
+  "scripts/items/misc/poison_gland_item": "",
+  "scripts/items/misc/unhold_hide_item": "",
+  "scripts/items/misc/werewolf_pelt_item": "",
+  "scripts/scenarios/scenario_manager": "",
+  "scripts/scenarios/world/flandre_origin_scenario": "",
+  "scripts/scenarios/world/scarlet_sisters_scenario": "",
+  "scripts/states/world_state": "",
+  "scripts/skills/effects/flandre_reaction_info_effect": "",
+  "first stage": "",
+  "second stage": "",
+  "(damage dealt to armor)": "",
+  "(damage that bypasses armor)": "",
+  ", Blood Art hits [color=": "",
+  "Armor Damage [color=": "",
+  "Armor Penetration [color=": "",
+  "Bleeding [color=": "",
+  "Costs [color=": "",
+  "Damage [color=": "",
+  "Damage scaling: level,": "",
+  "Melee Skill": "",
+  "Ranged Skill": "",
+  "Skill[/color] for the hit chance roll": "",
+  "Uses [color=": "",
+  "Uses remaining this battle: [color=": "",
+  "[/color] Action Points": "",
+  "[/color] Fatigue": "",
+  "[/color] per turn for [color=": "",
+  "[/color] turns": "",
+  "[/color] uses": "",
+  "]Always hits[/color]; no hit chance roll": "",
+  "]Can harm allies[/color]": "",
+  "]Requires Forbidden Destruction Impulse: remove all armor and weapons[/color]": "",
+  "]Requires Phase Two (kill": "",
+  "enemies this battle)[/color]": "",
+  "overflow, Initiative overflow; Phase Two damage increases by [color=": "",
+  "scripts/skills/effects/flandre_un_owen_used_effect": "",
+  "scripts/skills/effects/remilia_septet_info_effect": "",
+  "A blood feast breaks out, tearing apart all nearby enemies and causing them to Bleeding. Consume the blood in the vampire Blood Pool; the shortfall will be paid with your own life. The more blood consumed, the higher the damage.": "",
+  "A deeper crimson sweep, slicing through the front row of enemies and targets behind them, causing Bleeding to all hit.": "",
+  "A small red magic circle pinned the fate of the prey in place. \\n\\n marks a single target and applies a small Bleeding for a long time; Remilia ignores armor when attacking Blood Mark targets, and Bleeding increases with level and remote skill overflow.": "",
+  "Blood Art: Blood Arc Slash": "",
+  "Blood Art: Crimson Slash": "",
+  "Blood Art: Hunting Raid": "",
+  "Blood Art: ecstasy": "",
+  "Blood Art：piercing": "",
+  "Blood Hunters": "",
+  "Blood Hunters stronghold": "",
+  "Crimson Strike": "",
+  "Divine Gun \\\"Gungnir\\\"": "",
+  "Drink the blood of vampires Blood Pool to heal wounds. Restores health; the more blood consumed, the more restored.": "",
+  "Heartbroken": "",
+  "Mistress of the Scarlet Devil Mansion": "",
+  "Pierce an enemy and the target behind him with blood stabs, causing both to Bleeding.": "",
+  "Red Magic": "",
+  "Red Moon Arrival": "",
+  "Release the power of ancestral blood to form a huge Blood Tide explosion, destroying everything within two blocks and making the survivors Bleeding. Only the original Kindred can be cast.": "",
+  "Rosenberg Clan Ruined Fortress": "",
+  "Scarlet Destiny": "",
+  "Scarlet Nightless Castle": "",
+  "SublimationBlood Art: Ancestral Blood Explosion": "",
+  "Swing out a bloody arc, sweeping across the three enemies in front and causing them to Bleeding.": "",
+  "The Demon King arrives. \\n\\n Teleports to the target location, causing high damage and strong Bleeding to enemies around the landing point; the damage increases with the level, and the initiative value overflow is converted into additional damage.": "",
+  "The ability to break hearts. \\n\\nRemote single target blood-suckingBlood Art, causing high damage and restoring its own life, while gaining short-term damage reduction; damage increases with level and remote skill overflow.": "",
+  "The ability to control your destiny. \\n\\n marks nearby enemies and applies medium Bleeding; the marked person ignores armor when attacked by Remilia, and Bleeding increases with level and remote skill overflow.": "",
+  "The crimson claw marks drew an elegant arc under the moon. \\n\\n Melee single target Blood Art, causing damage and applying Bleeding; damage increases with level, and is converted into additional damage by melee skill overflow.": "",
+  "The hunt begins tonight. \\n\\n can only be used once per battle, causing damage to enemies in the entire screen, Bleeding, stun check, weakening attack and defense, and purifying Remilia with full blood; the damage increases with the level, and is converted into additional damage by the initiative value overflow.": "",
+  "The night disperses into bats and then closes up again around its prey. \\n\\n Teleports to the target location, causes damage to enemies around the landing point and applies Bleeding; the damage increases with the level, and the overflow of the initiative value is converted into additional damage.": "",
+  "Through the spear of destiny. \\n\\nCan only be used once per battle, without normal hit judgment, causing a fixed 9999 points of health damage that ignores armor.": "",
+  "Turn into an afterimage and fly across the battlefield, pounce on distant enemies, tear them apart and make them Bleeding.": "",
+  "Unleashes a terrifying blast of blood that pierces an enemy and those behind them, causing them to Bleeding.": "",
+  "blood feast time": "",
+  "quench thirst": "",
+  "scripts/entity/tactical/enemies/zombie": "",
+  "scripts/entity/world/locations/bandit_camp_location": "",
+  "scripts/scenarios/world/remilia_origin_scenario": "",
+  "scripts/skills/actives/remilia_ancestral_skill": "",
+  "scripts/skills/actives/remilia_blood_bag_skill": "",
+  "scripts/skills/actives/remilia_blood_bat_skill": "",
+  "scripts/skills/actives/remilia_blood_mark_skill": "",
+  "scripts/skills/actives/remilia_blood_river_skill": ""
+ },
+ "ctx": {
+  "Cerberus Scissors": [
+   "Name @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Flandre": [
+   "Name @ flandre/config.nut"
+  ],
+  "Forbidden Fruit": [
+   "Name @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Four of a Kind": [
+   "Name @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Four of her appear in the same place at once.\\n\\nMake [color=#bf3131]four random single-target attacks[/color] within the chosen area. Each hit chooses one unit independently, can strike an ally, and rolls its own accuracy, damage, bleeding, and injury check.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Her burning blade sweeps in a wide arc, sparing neither friend nor foe.\\n\\nDeals heavy damage to [color=#bf3131]all units[/color] within 2 tiles, including allies. [color=#bf3131]Armor damage is tripled[/color], often stripping armor in one blow. Inflicts heavy bleeding and makes an injury check.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Here she comes.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Laevatein": [
+   "Name @ flandre/config.nut"
+  ],
+  "Night scatters into bats, then closes around her prey once more.\\n\\nTeleport to the chosen tile, damaging and bleeding enemies around the landing point. This technique was taught by her sister and does not use Flandre's own armor damage or armor penetration bonuses.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "One cut severs both front and back.\\n\\nA melee attack against a random single target that [color=#bf3131]pierces a 2-tile line[/color], hitting the target and the tile directly behind it. [color=#bf3131]Allies can be caught in the attack.[/color] Each target makes a separate hit roll; the attack can inflict bleeding and injuries.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Pluck a fruit that should not exist and hurl it at a random target.\\n\\nA ranged attack against a random single target. [color=#bf3131]The target is chosen at random and may be an ally.[/color] Uses the ranged hit chance and can inflict bleeding and injuries.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Reflect everything aimed at her back exactly as it came.\\n\\nLasts 2 turns: [color=#1e468f]counterattacks whenever she is attacked[/color], whether the attack hits or misses. Unlike the standard Riposte, this counterattack uses Cerberus Scissors, striking a 2-tile line and potentially harming allies.": [
+   "Desc @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Refraction": [
+   "Name @ flandre/config.nut",
+   "Name @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "The Devil's Sister": [
+   "Title @ flandre/config.nut",
+   "Name @ scripts/scenarios/world/flandre_origin_scenario.nut",
+   "Name @ scripts/skills/backgrounds/flandre_scarlet_background.nut"
+  ],
+  "U.N. Owen Was Her?": [
+   "Name @ flandre/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "Vampire Raid": [
+   "Name @ flandre/config.nut",
+   "Name @ remilia/config.nut",
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/events/events/flandre_calm_night_event": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/events/events/flandre_hunt_night_event": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/events/events/flandre_join_event": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_blood_bat_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_cerberus_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_forbidden_fruit_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_four_of_a_kind_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_laevatein_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_refraction_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/actives/flandre_un_owen_skill": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/effects/flandre_destroyer_effect": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/effects/flandre_impulse_effect": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/effects/flandre_reaction_effect": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/effects/flandre_refraction_effect": [
+   "текст @ flandre/config.nut"
+  ],
+  "scripts/skills/traits/flandre_trait": [
+   "текст @ flandre/core.nut"
+  ],
+  "scripts/entity/tactical/actor": [
+   "текст @ flandre/hooks/combat_hooks.nut"
+  ],
+  "scripts/items/item_container": [
+   "текст @ flandre/hooks/combat_hooks.nut"
+  ],
+  "scripts/states/tactical_state": [
+   "текст @ flandre/hooks/combat_hooks.nut"
+  ],
+  "scripts/events/event_manager": [
+   "текст @ flandre/hooks/join_events.nut"
+  ],
+  "a named piece of equipment": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/adrenaline_gland_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/ghoul_teeth_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/hyena_fur_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/poison_gland_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/unhold_hide_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/items/misc/werewolf_pelt_item": [
+   "текст @ flandre/hooks/night_events.nut"
+  ],
+  "scripts/scenarios/scenario_manager": [
+   "текст @ flandre/hooks/origin_register.nut"
+  ],
+  "scripts/scenarios/world/flandre_origin_scenario": [
+   "текст @ flandre/hooks/origin_register.nut"
+  ],
+  "scripts/scenarios/world/scarlet_sisters_scenario": [
+   "текст @ flandre/hooks/origin_register.nut"
+  ],
+  "scripts/states/world_state": [
+   "текст @ flandre/hooks/reapply_skills.nut"
+  ],
+  "scripts/skills/effects/flandre_reaction_info_effect": [
+   "текст @ flandre/impulse.nut"
+  ],
+  "first stage": [
+   "текст @ flandre/phases.nut"
+  ],
+  "second stage": [
+   "текст @ flandre/phases.nut"
+  ],
+  "(damage dealt to armor)": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "(damage that bypasses armor)": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  ", Blood Art hits [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Armor Damage [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Armor Penetration [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Bleeding [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Costs [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Damage [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Damage scaling: level,": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Melee Skill": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Ranged Skill": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Skill[/color] for the hit chance roll": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Uses [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "Uses remaining this battle: [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "[/color] Action Points": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "[/color] Fatigue": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "[/color] per turn for [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "[/color] turns": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "[/color] uses": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "]Always hits[/color]; no hit chance roll": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "]Can harm allies[/color]": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "]Requires Forbidden Destruction Impulse: remove all armor and weapons[/color]": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "]Requires Phase Two (kill": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "enemies this battle)[/color]": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "overflow, Initiative overflow; Phase Two damage increases by [color=": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "scripts/skills/effects/flandre_un_owen_used_effect": [
+   "текст @ flandre/skill_base.nut"
+  ],
+  "scripts/skills/effects/remilia_septet_info_effect": [
+   "текст @ remilia/cataclysm.nut"
+  ],
+  "A blood feast breaks out, tearing apart all nearby enemies and causing them to Bleeding. Consume the blood in the vampire Blood Pool; the shortfall will be paid with your own life. The more blood consumed, the higher the damage.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "A deeper crimson sweep, slicing through the front row of enemies and targets behind them, causing Bleeding to all hit.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "A small red magic circle pinned the fate of the prey in place. \\n\\n marks a single target and applies a small Bleeding for a long time; Remilia ignores armor when attacking Blood Mark targets, and Bleeding increases with level and remote skill overflow.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Art: Blood Arc Slash": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Art: Crimson Slash": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Art: Hunting Raid": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Art: ecstasy": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Art：piercing": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Hunters": [
+   "HunterName @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Blood Hunters stronghold": [
+   "HunterLodgeName @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Crimson Strike": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Divine Gun \\\"Gungnir\\\"": [
+   "Name @ remilia/config.nut"
+  ],
+  "Drink the blood of vampires Blood Pool to heal wounds. Restores health; the more blood consumed, the more restored.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Heartbroken": [
+   "Name @ remilia/config.nut",
+   "Name @ scripts/skills/effects/remilia_forever_scarlet_effect.nut"
+  ],
+  "Mistress of the Scarlet Devil Mansion": [
+   "OriginTitle @ remilia/config.nut",
+   "Name @ scripts/skills/backgrounds/remilia_elder_kindred_background.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Pierce an enemy and the target behind him with blood stabs, causing both to Bleeding.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Red Magic": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Red Moon Arrival": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Release the power of ancestral blood to form a huge Blood Tide explosion, destroying everything within two blocks and making the survivors Bleeding. Only the original Kindred can be cast.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Rosenberg Clan Ruined Fortress": [
+   "RosenbergName @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Scarlet Destiny": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Scarlet Nightless Castle": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "SublimationBlood Art: Ancestral Blood Explosion": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Swing out a bloody arc, sweeping across the three enemies in front and causing them to Bleeding.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The Demon King arrives. \\n\\n Teleports to the target location, causing high damage and strong Bleeding to enemies around the landing point; the damage increases with the level, and the initiative value overflow is converted into additional damage.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The ability to break hearts. \\n\\nRemote single target blood-suckingBlood Art, causing high damage and restoring its own life, while gaining short-term damage reduction; damage increases with level and remote skill overflow.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The ability to control your destiny. \\n\\n marks nearby enemies and applies medium Bleeding; the marked person ignores armor when attacked by Remilia, and Bleeding increases with level and remote skill overflow.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The crimson claw marks drew an elegant arc under the moon. \\n\\n Melee single target Blood Art, causing damage and applying Bleeding; damage increases with level, and is converted into additional damage by melee skill overflow.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The hunt begins tonight. \\n\\n can only be used once per battle, causing damage to enemies in the entire screen, Bleeding, stun check, weakening attack and defense, and purifying Remilia with full blood; the damage increases with the level, and is converted into additional damage by the initiative value overflow.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "The night disperses into bats and then closes up again around its prey. \\n\\n Teleports to the target location, causes damage to enemies around the landing point and applies Bleeding; the damage increases with the level, and the overflow of the initiative value is converted into additional damage.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Through the spear of destiny. \\n\\nCan only be used once per battle, without normal hit judgment, causing a fixed 9999 points of health damage that ignores armor.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Turn into an afterimage and fly across the battlefield, pounce on distant enemies, tear them apart and make them Bleeding.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "Unleashes a terrifying blast of blood that pierces an enemy and those behind them, causing them to Bleeding.": [
+   "Desc @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "blood feast time": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "quench thirst": [
+   "Name @ remilia/config.nut",
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/entity/tactical/enemies/zombie": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/entity/world/locations/bandit_camp_location": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/scenarios/world/remilia_origin_scenario": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/skills/actives/remilia_ancestral_skill": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/skills/actives/remilia_blood_bag_skill": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/skills/actives/remilia_blood_bat_skill": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/skills/actives/remilia_blood_mark_skill": [
+   "текст @ remilia/config.nut"
+  ],
+  "scripts/skills/actives/remilia_blood_river_skill": [
+   "текст @ remilia/config.nut"
+  ]
+ }
+}

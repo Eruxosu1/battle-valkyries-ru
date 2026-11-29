@@ -1,0 +1,352 @@
+{
+ "chunk": "04",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "|  Judgments borne": "",
+  "'s Birthright[/b][/color]": "",
+  "Aura": "",
+  "Aura tier: [color=": "",
+  "Fatigue Recovery": "",
+  "Max Fatigue": "",
+  "Melee Def": "",
+  "Ranged Def": "",
+  "This warrior has awakened the aura sleeping within. Their senses are sharpened, their body is wrapped in a faint, steady glow, and their will outlasts ordinary flesh.": "",
+  "[/color] Fatigue Recovery per turn": "",
+  "[/color] Initiative": "",
+  "[/color] Maximum Fatigue": "",
+  "[/color] Melee Defence, [color=": "",
+  "[/color] Ranged Defence": "",
+  "[/color] Resolve": "",
+  "A warrior whose aura has been forged through trial does not break easily. Once per battle, the first time their morale would falter, the aura answers - resolve floods back, fatigue eases, and their swing sharpens.": "",
+  "On first wavering: snap back to Steady": "",
+  "Recover [color=": "",
+  "Resolute Aura": "",
+  "]+10[/color] Melee Skill for 2 turns": "",
+  "]15[/color] Fatigue": "",
+  "]Already triggered this battle[/color]": "",
+  "scripts/skills/effects/aura_resolute_steady": "",
+  "Resolute Aura: Steady Hand": "",
+  "The aura, refusing to break, sharpens this warrior's swing for a moment.": "",
+  "]+10[/color] Melee Skill": "",
+  "Hollow Core": "",
+  "This warrior endured the Trial of Steel, but no aura answered the call. The core within is hollow - their path will be one of mortal skill alone. The ordeal left them a touch more easily winded.": "",
+  "The warrior\\'s aura is fanned outward into perception. Defence and initiative are sharpened, the press of nearby enemies does not weigh on them, and hidden foes flicker into view.": "",
+  "falling back to aura_body_glow.": "",
+  "Heals in [color=": "",
+  "Spiritual Wound (Medium)": "",
+  "Spiritual Wound (Severe)": "",
+  "The Trial of Steel left more than scars - body and will are both still mending.": "",
+  "Trial Wound": "",
+  "[/color] day(s)": "",
+  "]-10[/color] Melee Skill, [color=": "",
+  "]-10[/color] Ranged Skill": "",
+  "]-15[/color] Initiative": "",
+  "]-5[/color] Melee Skill, [color=": "",
+  "]-5[/color] Ranged Skill": "",
+  "]-8[/color] Initiative": "",
+  "Mends in [color=": "",
+  "Soul Collapse": "",
+  "The aura turned inward and the spirit cracked. Confidence shaken, will brittle - until the rift mends.": "",
+  "]-10[/color] Resolve": "",
+  "Aura Rejection": "",
+  "Recovers in [color=": "",
+  "The aura inside has rebelled. The body feels heavy, breath comes short - rest is needed before the trial can be attempted again.": "",
+  "]-10%[/color] Maximum Fatigue while sick": "",
+  "%[/color] HP: [color=": "",
+  "%[/color] HP: bonuses collapse entirely": "",
+  "The Master who came through the trial did not emerge undamaged - they emerged remade. While that remade body holds, every movement is exact: blade finds the gap, guard does not yield. Let the flesh break, and the form breaks with it.": "",
+  "Unbroken Form": "",
+  "While above [color=": "",
+  "[/color] Melee Defence": "",
+  "[/color] Melee Skill": "",
+  "]Form is unbroken - bonuses active[/color]": "",
+  "]Wounded - form has collapsed[/color]": "",
+  "At the killing blow: HP snaps to [color=": "",
+  "Clears stun, daze, bleed, poison": "",
+  "Every enemy within 2 tiles is forced into Fleeing": "",
+  "Fatigue resets to [color=": "",
+  "The will of a king does not break. Once per battle, the moment this warrior's HP would drop to 1 the aura snaps them back up to 25% Max - fatigue clears, stun, daze, bleeding and poison fade, and the kingly aura sends every enemy within two tiles fleeing.": "",
+  "Undying Will": "",
+  "]25%[/color] Max": "",
+  "]Ready[/color] - 1 use per battle": "",
+  ", leaving its sprite untouched (burst only)": "",
+  "The weapon is sheathed in aura, biting deeper with every strike.": ""
+ },
+ "ctx": {
+  "|  Judgments borne": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "'s Birthright[/b][/color]": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Aura": [
+   "Name @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Aura tier: [color=": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Fatigue Recovery": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Max Fatigue": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Melee Def": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "Ranged Def": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "This warrior has awakened the aura sleeping within. Their senses are sharpened, their body is wrapped in a faint, steady glow, and their will outlasts ordinary flesh.": [
+   "Description @ scripts/skills/effects/aura_power.nut",
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Fatigue Recovery per turn": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Initiative": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Maximum Fatigue": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Melee Defence, [color=": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Ranged Defence": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "[/color] Resolve": [
+   "текст @ scripts/skills/effects/aura_power.nut"
+  ],
+  "A warrior whose aura has been forged through trial does not break easily. Once per battle, the first time their morale would falter, the aura answers - resolve floods back, fatigue eases, and their swing sharpens.": [
+   "Description @ scripts/skills/effects/aura_resolute.nut",
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "On first wavering: snap back to Steady": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "Recover [color=": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "Resolute Aura": [
+   "Name @ scripts/skills/effects/aura_resolute.nut",
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "]+10[/color] Melee Skill for 2 turns": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "]15[/color] Fatigue": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "]Already triggered this battle[/color]": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "scripts/skills/effects/aura_resolute_steady": [
+   "текст @ scripts/skills/effects/aura_resolute.nut"
+  ],
+  "Resolute Aura: Steady Hand": [
+   "Name @ scripts/skills/effects/aura_resolute_steady.nut",
+   "текст @ scripts/skills/effects/aura_resolute_steady.nut"
+  ],
+  "The aura, refusing to break, sharpens this warrior's swing for a moment.": [
+   "Description @ scripts/skills/effects/aura_resolute_steady.nut",
+   "текст @ scripts/skills/effects/aura_resolute_steady.nut"
+  ],
+  "]+10[/color] Melee Skill": [
+   "текст @ scripts/skills/effects/aura_resolute_steady.nut"
+  ],
+  "Hollow Core": [
+   "Name @ scripts/skills/effects/aura_scar.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "This warrior endured the Trial of Steel, but no aura answered the call. The core within is hollow - their path will be one of mortal skill alone. The ordeal left them a touch more easily winded.": [
+   "Description @ scripts/skills/effects/aura_scar.nut",
+   "текст @ scripts/skills/effects/aura_scar.nut"
+  ],
+  "The warrior\\'s aura is fanned outward into perception. Defence and initiative are sharpened, the press of nearby enemies does not weigh on them, and hidden foes flicker into view.": [
+   "Description @ scripts/skills/effects/aura_sense_effect.nut"
+  ],
+  "falling back to aura_body_glow.": [
+   "текст @ scripts/skills/effects/aura_sense_effect.nut"
+  ],
+  "Heals in [color=": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "Spiritual Wound (Medium)": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "Spiritual Wound (Severe)": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "The Trial of Steel left more than scars - body and will are both still mending.": [
+   "Description @ scripts/skills/effects/aura_trial_injury.nut",
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "Trial Wound": [
+   "Name @ scripts/skills/effects/aura_trial_injury.nut",
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "[/color] day(s)": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-10[/color] Melee Skill, [color=": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-10[/color] Ranged Skill": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-15[/color] Initiative": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-5[/color] Melee Skill, [color=": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-5[/color] Ranged Skill": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "]-8[/color] Initiative": [
+   "текст @ scripts/skills/effects/aura_trial_injury.nut"
+  ],
+  "Mends in [color=": [
+   "текст @ scripts/skills/effects/aura_trial_resolve_loss.nut"
+  ],
+  "Soul Collapse": [
+   "Name @ scripts/skills/effects/aura_trial_resolve_loss.nut",
+   "текст @ scripts/skills/effects/aura_trial_resolve_loss.nut"
+  ],
+  "The aura turned inward and the spirit cracked. Confidence shaken, will brittle - until the rift mends.": [
+   "Description @ scripts/skills/effects/aura_trial_resolve_loss.nut",
+   "текст @ scripts/skills/effects/aura_trial_resolve_loss.nut"
+  ],
+  "]-10[/color] Resolve": [
+   "текст @ scripts/skills/effects/aura_trial_resolve_loss.nut"
+  ],
+  "Aura Rejection": [
+   "Name @ scripts/skills/effects/aura_trial_sickness.nut",
+   "текст @ scripts/skills/effects/aura_trial_sickness.nut"
+  ],
+  "Recovers in [color=": [
+   "текст @ scripts/skills/effects/aura_trial_sickness.nut"
+  ],
+  "The aura inside has rebelled. The body feels heavy, breath comes short - rest is needed before the trial can be attempted again.": [
+   "Description @ scripts/skills/effects/aura_trial_sickness.nut",
+   "текст @ scripts/skills/effects/aura_trial_sickness.nut"
+  ],
+  "]-10%[/color] Maximum Fatigue while sick": [
+   "текст @ scripts/skills/effects/aura_trial_sickness.nut"
+  ],
+  "%[/color] HP: [color=": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "%[/color] HP: bonuses collapse entirely": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "The Master who came through the trial did not emerge undamaged - they emerged remade. While that remade body holds, every movement is exact: blade finds the gap, guard does not yield. Let the flesh break, and the form breaks with it.": [
+   "Description @ scripts/skills/effects/aura_unbroken_form.nut",
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "Unbroken Form": [
+   "Name @ scripts/skills/effects/aura_unbroken_form.nut",
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "While above [color=": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "[/color] Melee Defence": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "[/color] Melee Skill": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "]Form is unbroken - bonuses active[/color]": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "]Wounded - form has collapsed[/color]": [
+   "текст @ scripts/skills/effects/aura_unbroken_form.nut"
+  ],
+  "At the killing blow: HP snaps to [color=": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "Clears stun, daze, bleed, poison": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "Every enemy within 2 tiles is forced into Fleeing": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "Fatigue resets to [color=": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "The will of a king does not break. Once per battle, the moment this warrior's HP would drop to 1 the aura snaps them back up to 25% Max - fatigue clears, stun, daze, bleeding and poison fade, and the kingly aura sends every enemy within two tiles fleeing.": [
+   "Description @ scripts/skills/effects/aura_undying.nut",
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "Undying Will": [
+   "Name @ scripts/skills/effects/aura_undying.nut",
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "]25%[/color] Max": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  "]Ready[/color] - 1 use per battle": [
+   "текст @ scripts/skills/effects/aura_undying.nut"
+  ],
+  ", leaving its sprite untouched (burst only)": [
+   "текст @ scripts/skills/effects/aura_weapon_coating_effect.nut"
+  ],
+  "The weapon is sheathed in aura, biting deeper with every strike.": [
+   "Description @ scripts/skills/effects/aura_weapon_coating_effect.nut",
+   "текст @ scripts/skills/effects/aura_weapon_coating_effect.nut"
+  ]
+ }
+}

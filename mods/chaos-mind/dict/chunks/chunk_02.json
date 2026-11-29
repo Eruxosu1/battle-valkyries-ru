@@ -1,0 +1,538 @@
+{
+ "chunk": "02",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "% damage until the battle ends, up to": "",
+  "% damage until the battle ends.": "",
+  "% faster, as long as the company has medicine.": "",
+  "% more of each hit goes past armor straight to hitpoints than with a greatsword. The weapon's tooltip shows the total.": "",
+  "% of the victim's maximum hitpoints (at least 1).": "",
+  "% of their usual hitpoints. Never champions, not even from the blade.": "",
+  "(five brigand champions). Part 2:": "",
+  "(fourteen orc champions).": "",
+  "(twelve barbarian champions). Part 3:": "",
+  ") and an XP multiplier (now x": "",
+  "), a max hiring cost (now": "",
+  "), attribute level-ups per level (now": "",
+  "), leader duels and saves without the mod (both experimental).": "",
+  "), the Red Dragon (now": "",
+  "). In every battle, an enemy out of sight when its turn starts plays the whole turn that much faster; 1 turns it off.": "",
+  "). Small and weak parties won't attack you and keep away, so you skip easy fights.": "",
+  "). The same for enemies you can see when their turn starts; 1 is the normal game.": "",
+  "); on the 6 tiles around it, by half (x": "",
+  ", and bonuses from other perks are raised too.": "",
+  ", part 3 at": "",
+  "- +0.5% damage for every point of the wielder's Melee Skill. With the Chaos Armor perk this doubles to +1% per point.": "",
+  "- +1 Melee Defense and +1 Ranged Defense for every +1% damage the blade has gained from kills (one per 10 kills), with no cap.": "",
+  "- +1% damage for every 10 kills the blade has taken, with no cap.": "",
+  "- +2% chance for every 20 kills, up to 35%: at the start of each battle the wielder fights in, every enemy that can become a champion rolls this chance on top of the normal one.": "",
+  "- 1 AP. Targets one adjacent enemy.": "",
+  "- 100 kills: the blade awakens as Chaos Mind, the Devourer, and gives the company the Soul Arrow.": "",
+  "- 100, 200 and 500 kills: each opens a part of the Black Skull hunt, which makes the blade give its wielder more max fatigue (see The Black Skull).": "",
+  "- 500 kills: the gorged form. The blade changes its look. Every kill the wielder makes improves his mood by 1, and after a Brother or Mass Sacrifice he becomes Confident.": "",
+  "- 6 AP, 30 fatigue, once every 3 turns.": "",
+  "- A new stack already counts against the very next attack.": "",
+  "- Accepting brings out The Ten: one party of ten named human champions, marked on the map near that town. Other parties leave it alone, and": "",
+  "- Accepting spawns a party under a black skull banner": "",
+  "- After each battle, a spent arrow takes": "",
+  "- All of the user's fatigue moves onto the enemy, up to the enemy's maximum, and the user drops to 0 fatigue.": "",
+  "- All the hitpoints he had become energy:": "",
+  "- All the hitpoints lost become energy (": "",
+  "- An amulet for the accessory slot.": "",
+  "- Anyone who starts a move inside pays +": "",
+  "- Armor still applies. Swing and Split make one cloud for each enemy they hit.": "",
+  "- Blood:": "",
+  "- Brothers struck by Brother or Mass Sacrifice: all the hitpoints they had, divided by": "",
+  "- Brothers with Chaos Protection are skipped.": "",
+  "- Brothers with Chaos Protection are untouched by it.": "",
+  "- Brothers with Chaos Protection can't be chosen.": "",
+  "- By 0.25 every day.": "",
+  "- By 0.5 after every battle he fights in.": "",
+  "- Can be used once every 3 turns. Not usable at 0 fatigue.": "",
+  "- Can't be sacrificed: Brother Sacrifice can't target him, Mass Sacrifice skips him.": "",
+  "- Carnal Storage, Brother Sacrifice and Mass Sacrifice, while it's equipped. Each has its own chapter.": "",
+  "- Carried in a bag slot.": "",
+  "- Chance of a challenge: 49% plus half his buff, up to 95%.": "",
+  "- Choose how many at once. A sacrifice you can't afford is greyed out.": "",
+  "- Dodging an attack costs him no fatigue.": "",
+  "- Doubles the blade's Melee Skill scaling, from +0.5% to +1% damage per point. This also strengthens Brother and Mass Sacrifice.": "",
+  "- Each offered brother's gear goes to the stash, and he is recorded as fallen.": "",
+  "- Enemies killed by the blade or its cloud: the hitpoints they lost to the killing blow divided by": "",
+  "- Energy and every bonus are lost when the battle ends.": "",
+  "- Every attack, melee or ranged, that misses him gives +": "",
+  "- Every brother in the 6 tiles around him takes the same strike as Brother Sacrifice, and every one of them dies.": "",
+  "- Every death the blade causes counts, brothers included: its attacks, the black cloud, the curse, Brother Sacrifice and Mass Sacrifice. The count is saved with the sword.": "",
+  "- Every enemy it kills, by attack or cloud, gives Carnal Storage energy: the hitpoints he lost to the killing blow divided by": "",
+  "- Every hit also deals 200% of its damage to each of the wielder's allies within 2 tiles of him.": "",
+  "- Every hit spreads damage to everyone around the target, friend or foe, except the wielder: 50% of the hit's damage 1 tile away, 25% at 2 tiles.": "",
+  "- Every kill he makes heals him for": "",
+  "- Every one the blade kills counts towards its kills.": "",
+  "- Every other brother's mood drops by 1.5 each time he performs a Brother or Mass Sacrifice.": "",
+  "- Every other brother's mood drops, and on the field they flee in terror (see Sacrifice Terror).": "",
+  "- Everyone inside, friend or foe, is hit by a Geist's Horrific Scream.": "",
+  "- Example: at 500 kills (+50% damage) with all three parts done, +": "",
+  "- Example: killing a 100 hitpoint enemy heals him": "",
+  "- Example: you have 80 Resolve. A 40 Resolve brigand in the centre resists with 0; on the ring with 20.": "",
+  "- Fatigue:": "",
+  "- Flesh: one random minor injury he doesn't already have, for": "",
+  "- Greyed out when there's nothing to repair, so it can't be wasted.": "",
+  "- He always dies. He can't survive with a permanent injury, and Nine Lives doesn't save him.": "",
+  "- He drops to Fleeing at once and can't rally until the battle ends. Rally the Troops doesn't help him.": "",
+  "- He takes a full Chaos Mind strike: the weapon's damage with the Melee Skill bonus, the kill bonus and the wielder's damage bonuses. It always hits and ignores armor.": "",
+  "- Healing from Vampire Allegiance.": "",
+  "- His buff for the duel only: +20% to every combat stat for each 300 armor his whole party wears, up to +300%.": "",
+  "- His death counts as a kill for the blade. There is no cloud or curse.": "",
+  "- His hitpoints heal": "",
+  "- His injuries heal": "",
+  "- How well each one resists depends on the gap between your Resolve and his. On the centre tile his Resolve for the check drops by the full gap (x": "",
+  "- If he dies any other way (another brother, a duel won by someone else), the part fails and is offered again from the next day, with a new party.": "",
+  "- If the brother carrying it falls, it can be looted like any item.": "",
+  "- Immune to Chaos Mind's black cloud and its curse.": "",
+  "- Immune to a Hexe's Charm and a Geist's Horrific Scream, including the scream of a Chaos Circle.": "",
+  "- Isolated: other brothers can't raise his morale. Rally the Troops and Inspiring Presence do nothing for him. Resolve auras such as a banner still apply.": "",
+  "- It breathes fire on everything up to": "",
+  "- It can't fail.": "",
+  "- It fills seven hexes: its body in the middle, its head in front, its tail behind and two wings on each side. Strike any of them: they share one pool of": "",
+  "- It goes in the quiver (ammo) slot, but holds no arrows or bolts: a bow or crossbow can't shoot with it.": "",
+  "- It is removed when the battle ends.": "",
+  "- It starts every battle in the air and lands on its first turn, near your company. Everyone next to where it lands is thrown back a hex.": "",
+  "- Its hoard and scales go to the company that slays it.": "",
+  "- Its leader must die to Chaos Mind: the wielder's attacks, the black cloud or the curse. Once the party is gone, the part is done if he did.": "",
+  "- Keep your other brothers at least 3 tiles away, or give them Chaos Protection.": "",
+  "- Kill all ten, any way you like. The hunt can't fail; whatever is left of them waits for you.": "",
+  "- Kills by the blade's black cloud and curse, and Brother or Mass Sacrifice, count too when he made them.": "",
+  "- Lose: his men start the battle Confident.": "",
+  "- Mod Settings, Chaos Mind, Dev / Game breaking: extra recruits in every town (now": "",
+  "- Mod Settings, Chaos Mind, Dev / Game breaking: perk points per level (now": "",
+  "- Mod Settings, Chaos Mind, Gameplay: hidden enemy turn speed (now x": "",
+  "- Mod Settings, Chaos Mind, Gameplay: normal enemy turn speed (now x": "",
+  "- Never above his own maximum.": "",
+  "- Never flees from Sacrifice Terror.": "",
+  "- Never loses morale when an ally dies.": "",
+  "- Not touched by a Chaos Circle: neither screamed at nor slowed.": "",
+  "- Once the blade has enough kills, the next town you come to offers it as a contract, with a purple banner. Negotiate it like any other: it pays crowns on your return as well as its own reward, and while it runs it is your one active contract.": "",
+  "- Only Chaos Matters and Iron Mind shake off the scream, but are still slowed.": "",
+  "- Only an arrow equipped by a brother who fought in the battle recharges, not one in the stash.": "",
+  "- Overflow: once fully unleashed, every": "",
+  "- Part 1 at": "",
+  "- Part 1:": "",
+  "- Parties strong enough to take on such a company still come for you.": "",
+  "- Pick one of up to 5 duelists (the Chaos Mind wielder first), or refuse for a normal battle.": "",
+  "- Plain Ancient Auxiliaries, the weakest of the dead, with": "",
+  "- Several in one bag give one button each.": "",
+  "- Someone as brave as you or braver resists it like a Geist's scream, with no bonus. Aim the centre at the most fearful target.": "",
+  "- Soul Arrow: 0 AP,": ""
+ },
+ "ctx": {
+  "% damage until the battle ends, up to": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% damage until the battle ends.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% faster, as long as the company has medicine.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% more of each hit goes past armor straight to hitpoints than with a greatsword. The weapon's tooltip shows the total.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% of the victim's maximum hitpoints (at least 1).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% of their usual hitpoints. Never champions, not even from the blade.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "(five brigand champions). Part 2:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "(fourteen orc champions).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "(twelve barbarian champions). Part 3:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ") and an XP multiplier (now x": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "), a max hiring cost (now": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "), attribute level-ups per level (now": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "), leader duels and saves without the mod (both experimental).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "), the Red Dragon (now": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "). In every battle, an enemy out of sight when its turn starts plays the whole turn that much faster; 1 turns it off.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "). Small and weak parties won't attack you and keep away, so you skip easy fights.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "). The same for enemies you can see when their turn starts; 1 is the normal game.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "); on the 6 tiles around it, by half (x": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ", and bonuses from other perks are raised too.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ", part 3 at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- +0.5% damage for every point of the wielder's Melee Skill. With the Chaos Armor perk this doubles to +1% per point.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- +1 Melee Defense and +1 Ranged Defense for every +1% damage the blade has gained from kills (one per 10 kills), with no cap.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- +1% damage for every 10 kills the blade has taken, with no cap.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- +2% chance for every 20 kills, up to 35%: at the start of each battle the wielder fights in, every enemy that can become a champion rolls this chance on top of the normal one.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- 1 AP. Targets one adjacent enemy.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- 100 kills: the blade awakens as Chaos Mind, the Devourer, and gives the company the Soul Arrow.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- 100, 200 and 500 kills: each opens a part of the Black Skull hunt, which makes the blade give its wielder more max fatigue (see The Black Skull).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- 500 kills: the gorged form. The blade changes its look. Every kill the wielder makes improves his mood by 1, and after a Brother or Mass Sacrifice he becomes Confident.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- 6 AP, 30 fatigue, once every 3 turns.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- A new stack already counts against the very next attack.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Accepting brings out The Ten: one party of ten named human champions, marked on the map near that town. Other parties leave it alone, and": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Accepting spawns a party under a black skull banner": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- After each battle, a spent arrow takes": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- All of the user's fatigue moves onto the enemy, up to the enemy's maximum, and the user drops to 0 fatigue.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- All the hitpoints he had become energy:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- All the hitpoints lost become energy (": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- An amulet for the accessory slot.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Anyone who starts a move inside pays +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Armor still applies. Swing and Split make one cloud for each enemy they hit.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Blood:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Brothers struck by Brother or Mass Sacrifice: all the hitpoints they had, divided by": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Brothers with Chaos Protection are skipped.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Brothers with Chaos Protection are untouched by it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Brothers with Chaos Protection can't be chosen.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- By 0.25 every day.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- By 0.5 after every battle he fights in.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Can be used once every 3 turns. Not usable at 0 fatigue.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Can't be sacrificed: Brother Sacrifice can't target him, Mass Sacrifice skips him.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Carnal Storage, Brother Sacrifice and Mass Sacrifice, while it's equipped. Each has its own chapter.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Carried in a bag slot.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Chance of a challenge: 49% plus half his buff, up to 95%.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Choose how many at once. A sacrifice you can't afford is greyed out.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Dodging an attack costs him no fatigue.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Doubles the blade's Melee Skill scaling, from +0.5% to +1% damage per point. This also strengthens Brother and Mass Sacrifice.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Each offered brother's gear goes to the stash, and he is recorded as fallen.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Enemies killed by the blade or its cloud: the hitpoints they lost to the killing blow divided by": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Energy and every bonus are lost when the battle ends.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every attack, melee or ranged, that misses him gives +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every brother in the 6 tiles around him takes the same strike as Brother Sacrifice, and every one of them dies.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every death the blade causes counts, brothers included: its attacks, the black cloud, the curse, Brother Sacrifice and Mass Sacrifice. The count is saved with the sword.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every enemy it kills, by attack or cloud, gives Carnal Storage energy: the hitpoints he lost to the killing blow divided by": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every hit also deals 200% of its damage to each of the wielder's allies within 2 tiles of him.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every hit spreads damage to everyone around the target, friend or foe, except the wielder: 50% of the hit's damage 1 tile away, 25% at 2 tiles.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every kill he makes heals him for": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every one the blade kills counts towards its kills.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every other brother's mood drops by 1.5 each time he performs a Brother or Mass Sacrifice.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Every other brother's mood drops, and on the field they flee in terror (see Sacrifice Terror).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Everyone inside, friend or foe, is hit by a Geist's Horrific Scream.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Example: at 500 kills (+50% damage) with all three parts done, +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Example: killing a 100 hitpoint enemy heals him": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Example: you have 80 Resolve. A 40 Resolve brigand in the centre resists with 0; on the ring with 20.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Fatigue:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Flesh: one random minor injury he doesn't already have, for": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Greyed out when there's nothing to repair, so it can't be wasted.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- He always dies. He can't survive with a permanent injury, and Nine Lives doesn't save him.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- He drops to Fleeing at once and can't rally until the battle ends. Rally the Troops doesn't help him.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- He takes a full Chaos Mind strike: the weapon's damage with the Melee Skill bonus, the kill bonus and the wielder's damage bonuses. It always hits and ignores armor.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Healing from Vampire Allegiance.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- His buff for the duel only: +20% to every combat stat for each 300 armor his whole party wears, up to +300%.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- His death counts as a kill for the blade. There is no cloud or curse.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- His hitpoints heal": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- His injuries heal": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- How well each one resists depends on the gap between your Resolve and his. On the centre tile his Resolve for the check drops by the full gap (x": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- If he dies any other way (another brother, a duel won by someone else), the part fails and is offered again from the next day, with a new party.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- If the brother carrying it falls, it can be looted like any item.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Immune to Chaos Mind's black cloud and its curse.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Immune to a Hexe's Charm and a Geist's Horrific Scream, including the scream of a Chaos Circle.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Isolated: other brothers can't raise his morale. Rally the Troops and Inspiring Presence do nothing for him. Resolve auras such as a banner still apply.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It breathes fire on everything up to": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It can't fail.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It fills seven hexes: its body in the middle, its head in front, its tail behind and two wings on each side. Strike any of them: they share one pool of": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It goes in the quiver (ammo) slot, but holds no arrows or bolts: a bow or crossbow can't shoot with it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It is removed when the battle ends.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- It starts every battle in the air and lands on its first turn, near your company. Everyone next to where it lands is thrown back a hex.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Its hoard and scales go to the company that slays it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Its leader must die to Chaos Mind: the wielder's attacks, the black cloud or the curse. Once the party is gone, the part is done if he did.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Keep your other brothers at least 3 tiles away, or give them Chaos Protection.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Kill all ten, any way you like. The hunt can't fail; whatever is left of them waits for you.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Kills by the blade's black cloud and curse, and Brother or Mass Sacrifice, count too when he made them.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Lose: his men start the battle Confident.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Mod Settings, Chaos Mind, Dev / Game breaking: extra recruits in every town (now": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Mod Settings, Chaos Mind, Dev / Game breaking: perk points per level (now": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Mod Settings, Chaos Mind, Gameplay: hidden enemy turn speed (now x": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Mod Settings, Chaos Mind, Gameplay: normal enemy turn speed (now x": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Never above his own maximum.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Never flees from Sacrifice Terror.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Never loses morale when an ally dies.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Not touched by a Chaos Circle: neither screamed at nor slowed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Once the blade has enough kills, the next town you come to offers it as a contract, with a purple banner. Negotiate it like any other: it pays crowns on your return as well as its own reward, and while it runs it is your one active contract.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Only Chaos Matters and Iron Mind shake off the scream, but are still slowed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Only an arrow equipped by a brother who fought in the battle recharges, not one in the stash.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Overflow: once fully unleashed, every": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Part 1 at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Part 1:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Parties strong enough to take on such a company still come for you.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Pick one of up to 5 duelists (the Chaos Mind wielder first), or refuse for a normal battle.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Plain Ancient Auxiliaries, the weakest of the dead, with": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Several in one bag give one button each.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Someone as brave as you or braver resists it like a Geist's scream, with no bonus. Aim the centre at the most fearful target.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Soul Arrow: 0 AP,": [
+   "текст @ chaos_mind/guide.nut"
+  ]
+ }
+}

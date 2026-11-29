@@ -1,0 +1,565 @@
+{
+ "chunk": "02",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "This is the shape of their fear, grown at last to its full height. The Crown's Vanguard rides for you - sworn knights, a swordmaster's bright and patient steel, the king's own named champions beneath the great banner - sent for the single purpose of burying you, and the aura you carry, so deep that nothing can ever rise from it again. It is the same thoroughness that took your house. The same certainty. The same fire, only wearing better armour.[p]They came to end the last of the line. Stand, and show them what the last of the line became.[/p]": "",
+  "[img]gfx/ui/events/event_183.png[/img]": "",
+  "Let them look.": "",
+  "The Rumour of a King": "",
+  "Word moves faster than boots on mud. %kingname% said nothing - they never do, afterwards - but the men were already speaking of it in low voices before the company cleared the next settlement's gate. Not bragging. Something closer to the way old soldiers talk around a fire when they have seen something they cannot unfold into words.\\n\\nMerchants on the road find reasons to look twice. A carter who would have haggled an hour over toll rates stepped aside without being asked. An innkeeper poured the first round without being told to. The company has felt the weight of reputation before. This is different. This is the weight of something that has no name in any law or ledger, and every person they pass seems to know it anyway.\\n\\n%kingname% has not changed. The road ahead has not changed. Only the world's idea of them has, and it did that without asking permission.": "",
+  "the new king": "",
+  "A Crown Bestowed": "",
+  "A radiance you cannot name settles over the camp. Every warrior in the company feels it - a weight, a knowing, a crown unseen but unmistakable resting on their brow. The aura sleeping in their bones answers, and answers in full. Whatever potential they carried, whatever ladder they would have climbed, has been collapsed into a single instant. They are kings now, all of them.\\n\\n[i](Testing tool. The roster will be promoted to Aura King in one stroke.)[/i]": "",
+  "Forward.": "",
+  "Let the crown find them.": "",
+  "Not yet.": "",
+  "The crown has settled. [color=": "",
+  "[/color] warrior(s) now bear Aura King;": "",
+  "[/color] were already crowned or beyond reach.": "",
+  "\\n\\nReturn to the field and put every aura skill through its paces.": "",
+  "%kingname% had fought in": "",
+  "Bury him well.": "",
+  "The Throne Stands Empty": "",
+  "The men felt it before word reached them. Not grief - something quieter. The aura %kingname% had carried left the company the moment they did, clean as a door closing on a warm room. No echo. No warmth left behind.": "",
+  "\\n\\n": "",
+  "\\n\\nNo one among them stands close enough to the threshold to call it theirs. The road is open, and longer than it looks.\\n\\nNo one stands ready - yet.": "",
+  "\\n\\nOf those still standing, %successor% has walked furthest down that road. The ground between where they stand and where %kingname% stood is real - it does not close itself. The Trial of Steel answers no one's grief, only their will.\\n\\nThe throne waits.": "",
+  "battles before the end - not long enough to be a legend, long enough to have earned the silence the men now give them.": "",
+  "battles. That is what %kingname% carried to the end. A full count, by any road that matters - enough blood and ground to know what the crown weighed and to carry it anyway.": "",
+  "battles. The men will argue about the number for years, because numbers that large stop feeling like counts and start feeling like accusations. %kingname% survived every one of them, until they did not.": "",
+  "no one": "",
+  "%[/color] postponement bonus)": "",
+  "%broname% feels the call of the Trial of Steel.": "",
+  "%broname% has paid in full. Brothers buried, wounds healed crooked, seasons of cold ground and worse food. Through all of it the aura kindled at the first trial did not go quiet - it pressed harder every time a blade found its mark and death looked away. Now it strains at its old limits, asking to wrap flesh as well as steel. Another long night waits. So does the cost of saying yes.": "",
+  "%broname% is now": "",
+  "%broname% reached for the crown and the long night refused them. The cost is written into them now.": "",
+  "%broname% reached too far and the spirit collapsed back into itself. The fall left more than wounds.": "",
+  "%broname% rises a step higher.": "",
+  "%broname% was not born to this, and yet something chose them for it - not a god, not a bloodline, something older and less legible than either. The kind of choosing that reads more like pressure than favour: a weight placed on certain shoulders for reasons that were never explained and will not be. The men who carry that weight either break under it or arrive somewhere no one expected. Tonight is where %broname% finds out which.": "",
+  "(includes [color=#1e468f]+": "",
+  ", success [color=#1e468f]": "",
+  "- Crown's Doubt - PERMANENT -2 Resolve": "",
+  "- Crown's Scar - PERMANENT -1 Resolve": "",
+  "- Crown's Tremor - PERMANENT -1 Melee Skill": "",
+  "- Crown's Weariness - PERMANENT -2 Maximum Fatigue": "",
+  "- King's Judgment fell": "",
+  "- Sickness for 2 days\\n- -10% Maximum Fatigue while sick": "",
+  "- Sickness for 3 days\\n- Medium spiritual wound (-5 Melee/Ranged Skill, -8 Initiative for 3 days)": "",
+  "- Sickness for 5 days\\n- Severe spiritual wound (-10 Melee/Ranged Skill, -15 Initiative for 5 days)\\n- -10 Resolve for 5 days": "",
+  "- Sickness for 7 days": "",
+  "- The trial turned them aside": "",
+  "A master walks among lesser men.": "",
+  "Against all fate, he seized the crown.": "",
+  "Attempt the trial.": "",
+  "Bear witness.": "",
+  "Certain men are touched by something older than ambition. Not blessed - the word blessing implies a hand that cares. What %broname% carries feels more like a debt placed on them by the world, something owed and not yet collected. The trial ahead is less a question than a reckoning.": "",
+  "Even kings may bleed before ascension.": "",
+  "He reached for the throne of kings, and the throne cast him down.": "",
+  "Lately %broname% has felt something they cannot name - a pressure behind the ribs, a warmth that stirs when blood runs hot and the ground is slick with it. It is not pain. It is not courage. The old hands around the fire call it the Trial of Steel: sit through a long night and reach inward, and either something answers... or nothing does. The choice rests with %broname% now.": "",
+  "Leave them to their own time.": "",
+  "More than one of your number stands at the threshold of the Trial of Steel tonight. Only one may sit the long night now. The rest must wait for their own time.\\n": "",
+  "Most men carry nothing. They swing iron until the iron breaks them, and the world does not mourn the difference. That is not cruelty - it is the plain truth of what most auras amount to. If %broname% holds something worth naming, it has not yet shown itself. The long night will settle the question.": "",
+  "No fire. No brothers nearby. %broname% knows better than to ask anyone to sit with them through this. The trial ahead is not a test of strength or will in any measure others could witness and name - it is the oldest silence, the one that has swallowed every man and woman who reached this far and found themselves unequal to what looked back. The throne does not come to those who seek it. Tonight %broname% will find out if it was ever theirs to begin with.\\n\\nAt the last camp before this, someone had scratched two lines into the bark of a dead elm - deep enough that the rot could not take them. A name %broname% did not recognise, and under it: [i]The crown chose me too. I was not ready. Perhaps you are.[/i] No date. No company mark. The tree had been dead a long time.": "",
+  "No more trials for this brother for [color=#8f1e1e]": "",
+  "Postpone for now.": "",
+  "Reject the trial entirely.": "",
+  "So be it.": "",
+  "Something inside %them_broname% fractured tonight. The wound is real and the road back is slow.": "",
+  "Something stirs in %broname% that does not have a name in any tongue used around campfires. It is not strength - they have met stronger men who died ordinary deaths. It is closer to stubbornness worn so deep it has become something else. Whether that is enough to light a fire or merely enough to smell like smoke, the long night will say.": "",
+  "Steel bends to awakened will.": "",
+  "The Trial of Steel": "",
+  "The aura rebelled. %broname% sinks into a fevered sleep, body too tired for steel.": "",
+  "The battlefield kneels before a king.": "",
+  "The crown has been waiting for %broname% since before %broname% knew it existed. Not in any mystical sense - not fate, not prophecy. Something simpler and less comfortable: the aura in them was always this size. Every trial was a door they were built to fit. The long night ahead is not a question about whether they are worthy. It is a question about whether they are willing to carry the weight of something that was always going to be theirs.": "",
+  "The ember ignites.": "",
+  "The success roll: [color=#1e468f]": "",
+  "The trial turned %them_broname% aside.": "",
+  "There are names for what sits inside %broname%. Not titles - older than titles. The kind of word that belongs to bloodlines and cataclysms, spoken in rooms that have since burned down. The men who had it before were not all good men, and not all of them survived what it demanded. What %broname% does with it is still unwritten.": "",
+  "There is a phrase in an old tongue - four syllables that scholars argue over, that soldiers never bother to learn. It names the ones who were shaped for this work before they ever knew the work existed. Whisper it to no one. The aura in %broname% does not need the word to know what it is.": "",
+  "There is no peace in what %broname% is about to do. This is not the long night of early awakening, sitting still and listening. To break through to mastery is to turn the aura against itself - to force it past the shape it has settled into, past every limit %broname% has come to rely on. It will feel like tearing. The Trial of Steel does not ask for serenity at this threshold. It asks whether they are willing to be unmade and stand up from it.": "",
+  "There is no prophecy attached to %broname%. No one inscribed their name. The throne was built for someone else, probably - for the kind of man or woman who arrives in stories with a birthright and a clean sword. %broname% arrived with neither. What they have instead is every mile of road between the first trial and this one, every door that should have been the last one and was not. That is not a lesser path to the crown. It is the longer one.": "",
+  "What this attempt cost": "",
+  "[/b][/color]\\n\\n": "",
+  "[color=#1e468f][b]": "",
+  "[color=#8f1e1e][b]": "",
+  "\\n[color=#a99777]Failure consequence:[/color]": "",
+  "\\n[color=#a99777]Success chance:[/color]": "",
+  "\\n\\nWho will face the trial?": "",
+  "\\n\\n[color=#a99777]Potential:[/color]": "",
+  "attempted Tier": "",
+  "day(s).": "",
+  "day(s)[/color].": "",
+  "next attempt in": "",
+  "postponed - bonus now +": "",
+  "rejected the": "",
+  "to the trial.": "",
+  "trial - skipped until the next tier gate.": "",
+  "trial for": "",
+  "%name% is the last living descendant of a house that once raised an Aura King from the same blood. He carries that inheritance like a stone no one else can see - it does not slow him, but it is always there. The kingdom that shattered his family did not finish the work, and he has spent every year since ensuring that was a mistake. He will rebuild nothing. He will reclaim nothing but the right to make them understand what they destroyed.": "",
+  "Fallen Scion": "",
+  "The last of a fallen house": "",
+  "The northern kingdom that razed your house and your name": "",
+  "[p=c][img]gfx/ui/events/event_24.png[/img][/p][p]Your house was not the largest nor the most feared, but it held something the others did not. Three generations back, your grandfather\\'s grandfather stood before the empty throne and was found worthy. He rose to Aura King, and for a time the family name meant something the world was careful not to speak too carelessly. That era is gone. The rival kingdom moved when your house was weakest, in the grey years after the last King\\'s death, and they did not move with mercy. What they left you with is a name no one recognises, no walls to return to, and an aura in the blood that has been burning hotter every year since the fires cooled.[/p][p][color=#bcad8c]Awakened Heir:[/color] You begin alone at [color=#bcad8c]Level 4[/color], already at [color=#bcad8c]Aura Awakening[/color] - the first tier of ascension - with [color=#bcad8c]Sovereign Seed[/color] potential. The trial threshold at every tier comes to you at better odds than any other soul alive.\\n[color=#bcad8c]The Blood Remembers:[/color] High talent in [color=#bcad8c]Fatigue[/color], [color=#bcad8c]Melee Skill[/color], [color=#bcad8c]Melee Defense[/color], and [color=#bcad8c]Resolve[/color], and a famous two-handed weapon carried out of the ruin of the house.\\n[color=#c90000]A House of One:[/color] There is no company. You walk alone. If you fall, there is nothing left of the bloodline, and this story ends without an Aura King. There is no recovery from death.\\n[color=#c90000]Nothing Else Survived:[/color] The treasury burned with everything else. You begin with very little coin.[/p]": "",
+  "scripts/entity/tactical/player": "",
+  "scripts/entity/world/player_party": "",
+  "scripts/items/supplies/ground_grains_item": "",
+  "scripts/items/weapons/named/": "",
+  "scripts/scenarios/world/starting_scenario": "",
+  "scripts/skills/traits/player_character_trait": "",
+  "starts at Awakening with Sovereign Seed.": "",
+  "%[/color] damage received": "",
+  "Aura: Body Coating": "",
+  "Upkeep: [color=": "",
+  "Wrap your body in aura. A toggle - press to switch on, press again to switch off. While active, you take noticeably less damage and your defence rises. It drains stamina every turn; switching it off costs nothing.": "",
+  "[/color] fatigue per turn": "",
+  "]+5[/color] Melee and Ranged Defence": "",
+  "]Currently active[/color] - press again to switch off (free)": "",
+  "at combat start (no active aura effect).": "",
+  "scripts/skills/effects/aura_body_coating_effect": "",
+  "scripts/skills/skill": "",
+  "Aura: Dash": "",
+  "Dash to a foe up to two tiles away, ignoring Zone of Control, and finish the move with a strike doing +20% damage. Any enemy the warrior crossed mid-dash is left dazed.": "",
+  "Dazes any enemy the warrior crossed mid-dash": "",
+  "Ignores Zones of Control while dashing": "",
+  "Inflicts [color=": ""
+ },
+ "ctx": {
+  "This is the shape of their fear, grown at last to its full height. The Crown's Vanguard rides for you - sworn knights, a swordmaster's bright and patient steel, the king's own named champions beneath the great banner - sent for the single purpose of burying you, and the aura you carry, so deep that nothing can ever rise from it again. It is the same thoroughness that took your house. The same certainty. The same fire, only wearing better armour.[p]They came to end the last of the line. Stand, and show them what the last of the line became.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "[img]gfx/ui/events/event_183.png[/img]": [
+   "Text @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "Let them look.": [
+   "Text @ scripts/events/events/aura_rumour_of_king_event.nut",
+   "текст @ scripts/events/events/aura_rumour_of_king_event.nut"
+  ],
+  "The Rumour of a King": [
+   "Title @ scripts/events/events/aura_rumour_of_king_event.nut",
+   "текст @ scripts/events/events/aura_rumour_of_king_event.nut"
+  ],
+  "Word moves faster than boots on mud. %kingname% said nothing - they never do, afterwards - but the men were already speaking of it in low voices before the company cleared the next settlement's gate. Not bragging. Something closer to the way old soldiers talk around a fire when they have seen something they cannot unfold into words.\\n\\nMerchants on the road find reasons to look twice. A carter who would have haggled an hour over toll rates stepped aside without being asked. An innkeeper poured the first round without being told to. The company has felt the weight of reputation before. This is different. This is the weight of something that has no name in any law or ledger, and every person they pass seems to know it anyway.\\n\\n%kingname% has not changed. The road ahead has not changed. Only the world's idea of them has, and it did that without asking permission.": [
+   "Text @ scripts/events/events/aura_rumour_of_king_event.nut",
+   "текст @ scripts/events/events/aura_rumour_of_king_event.nut"
+  ],
+  "the new king": [
+   "KingName @ scripts/events/events/aura_rumour_of_king_event.nut",
+   "текст @ scripts/events/events/aura_rumour_of_king_event.nut"
+  ],
+  "A Crown Bestowed": [
+   "Title @ scripts/events/events/aura_test_king_event.nut",
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "A radiance you cannot name settles over the camp. Every warrior in the company feels it - a weight, a knowing, a crown unseen but unmistakable resting on their brow. The aura sleeping in their bones answers, and answers in full. Whatever potential they carried, whatever ladder they would have climbed, has been collapsed into a single instant. They are kings now, all of them.\\n\\n[i](Testing tool. The roster will be promoted to Aura King in one stroke.)[/i]": [
+   "Text @ scripts/events/events/aura_test_king_event.nut",
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "Forward.": [
+   "Text @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "Let the crown find them.": [
+   "Text @ scripts/events/events/aura_test_king_event.nut",
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "Not yet.": [
+   "Text @ scripts/events/events/aura_test_king_event.nut",
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "The crown has settled. [color=": [
+   "Text @ scripts/events/events/aura_test_king_event.nut",
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "[/color] warrior(s) now bear Aura King;": [
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "[/color] were already crowned or beyond reach.": [
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "\\n\\nReturn to the field and put every aura skill through its paces.": [
+   "текст @ scripts/events/events/aura_test_king_event.nut"
+  ],
+  "%kingname% had fought in": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "Bury him well.": [
+   "Text @ scripts/events/events/aura_throne_vacant_event.nut",
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "The Throne Stands Empty": [
+   "Title @ scripts/events/events/aura_throne_vacant_event.nut",
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "The men felt it before word reached them. Not grief - something quieter. The aura %kingname% had carried left the company the moment they did, clean as a door closing on a warm room. No echo. No warmth left behind.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "\\n\\n": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "\\n\\nNo one among them stands close enough to the threshold to call it theirs. The road is open, and longer than it looks.\\n\\nNo one stands ready - yet.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "\\n\\nOf those still standing, %successor% has walked furthest down that road. The ground between where they stand and where %kingname% stood is real - it does not close itself. The Trial of Steel answers no one's grief, only their will.\\n\\nThe throne waits.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "battles before the end - not long enough to be a legend, long enough to have earned the silence the men now give them.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "battles. That is what %kingname% carried to the end. A full count, by any road that matters - enough blood and ground to know what the crown weighed and to carry it anyway.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "battles. The men will argue about the number for years, because numbers that large stop feeling like counts and start feeling like accusations. %kingname% survived every one of them, until they did not.": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "no one": [
+   "текст @ scripts/events/events/aura_throne_vacant_event.nut"
+  ],
+  "%[/color] postponement bonus)": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% feels the call of the Trial of Steel.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% has paid in full. Brothers buried, wounds healed crooked, seasons of cold ground and worse food. Through all of it the aura kindled at the first trial did not go quiet - it pressed harder every time a blade found its mark and death looked away. Now it strains at its old limits, asking to wrap flesh as well as steel. Another long night waits. So does the cost of saying yes.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% is now": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% reached for the crown and the long night refused them. The cost is written into them now.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% reached too far and the spirit collapsed back into itself. The fall left more than wounds.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% rises a step higher.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%broname% was not born to this, and yet something chose them for it - not a god, not a bloodline, something older and less legible than either. The kind of choosing that reads more like pressure than favour: a weight placed on certain shoulders for reasons that were never explained and will not be. The men who carry that weight either break under it or arrive somewhere no one expected. Tonight is where %broname% finds out which.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "(includes [color=#1e468f]+": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  ", success [color=#1e468f]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Crown's Doubt - PERMANENT -2 Resolve": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Crown's Scar - PERMANENT -1 Resolve": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Crown's Tremor - PERMANENT -1 Melee Skill": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Crown's Weariness - PERMANENT -2 Maximum Fatigue": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- King's Judgment fell": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Sickness for 2 days\\n- -10% Maximum Fatigue while sick": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Sickness for 3 days\\n- Medium spiritual wound (-5 Melee/Ranged Skill, -8 Initiative for 3 days)": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Sickness for 5 days\\n- Severe spiritual wound (-10 Melee/Ranged Skill, -15 Initiative for 5 days)\\n- -10 Resolve for 5 days": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- Sickness for 7 days": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "- The trial turned them aside": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "A master walks among lesser men.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Against all fate, he seized the crown.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Attempt the trial.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Bear witness.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Certain men are touched by something older than ambition. Not blessed - the word blessing implies a hand that cares. What %broname% carries feels more like a debt placed on them by the world, something owed and not yet collected. The trial ahead is less a question than a reckoning.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Even kings may bleed before ascension.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "He reached for the throne of kings, and the throne cast him down.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Lately %broname% has felt something they cannot name - a pressure behind the ribs, a warmth that stirs when blood runs hot and the ground is slick with it. It is not pain. It is not courage. The old hands around the fire call it the Trial of Steel: sit through a long night and reach inward, and either something answers... or nothing does. The choice rests with %broname% now.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Leave them to their own time.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "More than one of your number stands at the threshold of the Trial of Steel tonight. Only one may sit the long night now. The rest must wait for their own time.\\n": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Most men carry nothing. They swing iron until the iron breaks them, and the world does not mourn the difference. That is not cruelty - it is the plain truth of what most auras amount to. If %broname% holds something worth naming, it has not yet shown itself. The long night will settle the question.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "No fire. No brothers nearby. %broname% knows better than to ask anyone to sit with them through this. The trial ahead is not a test of strength or will in any measure others could witness and name - it is the oldest silence, the one that has swallowed every man and woman who reached this far and found themselves unequal to what looked back. The throne does not come to those who seek it. Tonight %broname% will find out if it was ever theirs to begin with.\\n\\nAt the last camp before this, someone had scratched two lines into the bark of a dead elm - deep enough that the rot could not take them. A name %broname% did not recognise, and under it: [i]The crown chose me too. I was not ready. Perhaps you are.[/i] No date. No company mark. The tree had been dead a long time.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "No more trials for this brother for [color=#8f1e1e]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Postpone for now.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Reject the trial entirely.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "So be it.": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Something inside %them_broname% fractured tonight. The wound is real and the road back is slow.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Something stirs in %broname% that does not have a name in any tongue used around campfires. It is not strength - they have met stronger men who died ordinary deaths. It is closer to stubbornness worn so deep it has become something else. Whether that is enough to light a fire or merely enough to smell like smoke, the long night will say.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "Steel bends to awakened will.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The Trial of Steel": [
+   "Title @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The aura rebelled. %broname% sinks into a fevered sleep, body too tired for steel.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The battlefield kneels before a king.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The crown has been waiting for %broname% since before %broname% knew it existed. Not in any mystical sense - not fate, not prophecy. Something simpler and less comfortable: the aura in them was always this size. Every trial was a door they were built to fit. The long night ahead is not a question about whether they are worthy. It is a question about whether they are willing to carry the weight of something that was always going to be theirs.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The ember ignites.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The success roll: [color=#1e468f]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "The trial turned %them_broname% aside.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "There are names for what sits inside %broname%. Not titles - older than titles. The kind of word that belongs to bloodlines and cataclysms, spoken in rooms that have since burned down. The men who had it before were not all good men, and not all of them survived what it demanded. What %broname% does with it is still unwritten.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "There is a phrase in an old tongue - four syllables that scholars argue over, that soldiers never bother to learn. It names the ones who were shaped for this work before they ever knew the work existed. Whisper it to no one. The aura in %broname% does not need the word to know what it is.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "There is no peace in what %broname% is about to do. This is not the long night of early awakening, sitting still and listening. To break through to mastery is to turn the aura against itself - to force it past the shape it has settled into, past every limit %broname% has come to rely on. It will feel like tearing. The Trial of Steel does not ask for serenity at this threshold. It asks whether they are willing to be unmade and stand up from it.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "There is no prophecy attached to %broname%. No one inscribed their name. The throne was built for someone else, probably - for the kind of man or woman who arrives in stories with a birthright and a clean sword. %broname% arrived with neither. What they have instead is every mile of road between the first trial and this one, every door that should have been the last one and was not. That is not a lesser path to the crown. It is the longer one.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "What this attempt cost": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "[/b][/color]\\n\\n": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "[color=#1e468f][b]": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "[color=#8f1e1e][b]": [
+   "Text @ scripts/events/events/aura_trial_of_steel_event.nut",
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "\\n[color=#a99777]Failure consequence:[/color]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "\\n[color=#a99777]Success chance:[/color]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "\\n\\nWho will face the trial?": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "\\n\\n[color=#a99777]Potential:[/color]": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "attempted Tier": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "day(s).": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "day(s)[/color].": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "next attempt in": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "postponed - bonus now +": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "rejected the": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "to the trial.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "trial - skipped until the next tier gate.": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "trial for": [
+   "текст @ scripts/events/events/aura_trial_of_steel_event.nut"
+  ],
+  "%name% is the last living descendant of a house that once raised an Aura King from the same blood. He carries that inheritance like a stone no one else can see - it does not slow him, but it is always there. The kingdom that shattered his family did not finish the work, and he has spent every year since ensuring that was a mistake. He will rebuild nothing. He will reclaim nothing but the right to make them understand what they destroyed.": [
+   "RawDescription @ scripts/scenarios/world/aura_inheritor_scenario.nut",
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "Fallen Scion": [
+   "Name @ scripts/scenarios/world/aura_inheritor_scenario.nut",
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "The last of a fallen house": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "The northern kingdom that razed your house and your name": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "[p=c][img]gfx/ui/events/event_24.png[/img][/p][p]Your house was not the largest nor the most feared, but it held something the others did not. Three generations back, your grandfather\\'s grandfather stood before the empty throne and was found worthy. He rose to Aura King, and for a time the family name meant something the world was careful not to speak too carelessly. That era is gone. The rival kingdom moved when your house was weakest, in the grey years after the last King\\'s death, and they did not move with mercy. What they left you with is a name no one recognises, no walls to return to, and an aura in the blood that has been burning hotter every year since the fires cooled.[/p][p][color=#bcad8c]Awakened Heir:[/color] You begin alone at [color=#bcad8c]Level 4[/color], already at [color=#bcad8c]Aura Awakening[/color] - the first tier of ascension - with [color=#bcad8c]Sovereign Seed[/color] potential. The trial threshold at every tier comes to you at better odds than any other soul alive.\\n[color=#bcad8c]The Blood Remembers:[/color] High talent in [color=#bcad8c]Fatigue[/color], [color=#bcad8c]Melee Skill[/color], [color=#bcad8c]Melee Defense[/color], and [color=#bcad8c]Resolve[/color], and a famous two-handed weapon carried out of the ruin of the house.\\n[color=#c90000]A House of One:[/color] There is no company. You walk alone. If you fall, there is nothing left of the bloodline, and this story ends without an Aura King. There is no recovery from death.\\n[color=#c90000]Nothing Else Survived:[/color] The treasury burned with everything else. You begin with very little coin.[/p]": [
+   "Description @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/entity/tactical/player": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/entity/world/player_party": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/items/supplies/ground_grains_item": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/items/weapons/named/": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/scenarios/world/starting_scenario": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "scripts/skills/traits/player_character_trait": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "starts at Awakening with Sovereign Seed.": [
+   "текст @ scripts/scenarios/world/aura_inheritor_scenario.nut"
+  ],
+  "%[/color] damage received": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "Aura: Body Coating": [
+   "Name @ scripts/skills/actives/aura_body_coating_skill.nut",
+   "Name @ scripts/skills/effects/aura_body_coating_effect.nut",
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "Upkeep: [color=": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "Wrap your body in aura. A toggle - press to switch on, press again to switch off. While active, you take noticeably less damage and your defence rises. It drains stamina every turn; switching it off costs nothing.": [
+   "Description @ scripts/skills/actives/aura_body_coating_skill.nut",
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "[/color] fatigue per turn": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "]+5[/color] Melee and Ranged Defence": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "]Currently active[/color] - press again to switch off (free)": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "at combat start (no active aura effect).": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "scripts/skills/effects/aura_body_coating_effect": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "scripts/skills/skill": [
+   "текст @ scripts/skills/actives/aura_body_coating_skill.nut"
+  ],
+  "Aura: Dash": [
+   "Name @ scripts/skills/actives/aura_dash_skill.nut",
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "Dash to a foe up to two tiles away, ignoring Zone of Control, and finish the move with a strike doing +20% damage. Any enemy the warrior crossed mid-dash is left dazed.": [
+   "Description @ scripts/skills/actives/aura_dash_skill.nut",
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "Dazes any enemy the warrior crossed mid-dash": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "Ignores Zones of Control while dashing": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "Inflicts [color=": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ]
+ }
+}

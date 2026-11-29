@@ -1,0 +1,566 @@
+{
+ "chunk": "03",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "[/color] - [color=": "",
+  "[/color] damage on landing": "",
+  "scripts/skills/effects/dazed_effect": "",
+  "Aura: Ember": "",
+  "Lasts [color=": "",
+  "Plant a clinging ember of aura on a single foe. For two turns they accumulate fatigue and swing less accurately. The ember lingers an extra turn on any enemy already empowered by an active buff.": "",
+  "Target loses [color=": "",
+  "Target takes [color=": "",
+  "]+8[/color] Fatigue at the start of each of its turns": "",
+  "]-10[/color] Melee Skill": "",
+  "]2[/color] turns (3 if the target carries an active buff)": "",
+  "scripts/skills/effects/aura_ember_effect": "",
+  "-turn cooldown after use)[/color]": "",
+  "Charges left this battle: [color=": "",
+  "Dazes every enemy next to the target": "",
+  "Heavenbreaker": "",
+  "If the strike kills, recover [color=": "",
+  "Knocks the target back [color=": "",
+  "One strike that shakes the battlefield. A column of aura crashes down on a single foe - devastating, half-piercing armour, knocking them a tile back, and leaving everyone next to them dazed. Slaying the target floods the warrior with 30 stamina.": "",
+  "[/color] damage, of which [color=": "",
+  "[/color] ignores armour": "",
+  "]1[/color] tile if possible": "",
+  "]30[/color] Fatigue": "",
+  "aura_body_glow (fallback)": "",
+  "until ready)[/color]": "",
+  "Aura: Mending": "",
+  "Pour aura into a wounded body to close its hurts. Usable on yourself or an adjacent ally.": "",
+  "Restores [color=": "",
+  "[/color] Hitpoints": "",
+  "Aura: Pulse": "",
+  "Every adjacent enemy makes a Resolve check; failure begins [color=": "",
+  "Pushes every adjacent enemy [color=": "",
+  "Release a concussive pulse of aura. Every adjacent enemy must check their resolve or begin wavering, and is shoved one tile away from the warrior.": "",
+  "]1[/color] tile away from the warrior": "",
+  "]Wavering[/color]": "",
+  "Aura: Sense": "",
+  "Immune to the surround penalty": "",
+  "Push aura outward to read the battlefield. For two turns the warrior gains +15 Melee Defence and +10 Initiative, is immune to the surround penalty, and can sense hidden enemies within two tiles.": "",
+  "Senses hidden enemies within 2 tiles": "",
+  "]+10[/color] Initiative for 2 turns": "",
+  "]+15[/color] Melee Defence for 2 turns": "",
+  "scripts/skills/effects/aura_sense_effect": "",
+  "%[/color] of damage ignores armour": "",
+  "%[/color] total damage": "",
+  "Aura: Weapon Coating": "",
+  "Sheathe your weapon in aura. A toggle - press to switch on, press again to switch off. While active, your attacks hit harder, are more accurate, and a portion of every blow cuts straight past armour. It drains stamina every turn; switching it off costs nothing.": "",
+  "]+5[/color] Melee Skill": "",
+  "scripts/skills/effects/aura_weapon_coating_effect": "",
+  "Abyssal Crown": "",
+  "Enemies in [color=": "",
+  "Enemies within [color=": "",
+  "Passive - always active in battle": "",
+  "The crown's gravity is dread itself. While this warrior breathes on the battlefield, every enemy within two tiles falters one step in morale at the start of their turn, and any foe broken into flight will not rally again until the battle ends.": "",
+  "[/color] tiles lose [color=": "",
+  "]1 morale step[/color] at start of their turn": "",
+  "]Fleeing[/color] can no longer rally back while the King lives": "",
+  "%[/color] damage)": "",
+  "Blood Surge": "",
+  "Current surge: [color=": "",
+  "Each enemy this warrior cuts down feeds the aura: -15 fatigue immediately, and a stacking +10% damage that builds up to three stacks. The stacks burn off when the battle ends.": "",
+  "[/color] stacks": "",
+  "]+10%[/color] damage per stack, up to [color=": "",
+  "]-15[/color] Fatigue on every kill": "",
+  "The body is sheathed in aura, blunting incoming blows.": "",
+  "Below [color=": "",
+  "Cataclysm Heart": "",
+  "Now active: [color=": "",
+  "The wounded king is the dangerous king. As the warrior's flesh fails, the aura inside his chest answers in fury - blade, will, and guard all sharpen as the lifeblood ebbs, and no terror can shake him.": "",
+  "While active, immune to enemy morale-lowering effects": "",
+  "[/color] to all": "",
+  "]+20[/color] Damage": "",
+  "]+20[/color] Melee Def, [color=": "",
+  "]+20[/color] Melee Skill, [color=": "",
+  "]+20[/color] Resolve, [color=": "",
+  "]30%[/color] HP: bonuses peak at [color=": "",
+  "]50%[/color] HP: bonuses rise to [color=": "",
+  "]70%[/color] HP: [color=": "",
+  "A clinging ember of aura saps stamina and dulls the strikes of whoever it touches.": "",
+  "Turns remaining: [color=": "",
+  "[/color] Fatigue at the start of each turn": "",
+  "Crown\\'s Weariness": "",
+  "The King's Judgment drew the wind from this warrior's lungs. The body never fully recovers its old endurance.": "",
+  "]-2[/color] Maximum Fatigue (permanent)": "",
+  "Crown\\'s Tremor": "",
+  "The hand that reached for a king's burden cannot quite hold its old steel. A faint tremor lingers under every swing.": "",
+  "]-1[/color] Melee Skill (permanent)": "",
+  "Crown\\'s Doubt": "",
+  "Once a warrior reaches for the throne and is cast down, the steady hand never returns to its old certainty.": "",
+  "]-2[/color] Resolve (permanent)": "",
+  "Crown\\'s Scar": "",
+  "Touched by the King's Judgment and marked forever. The wound on the soul never fully closes; a faint chill lingers behind every act of courage.": "",
+  "]-1[/color] Resolve (permanent)": "",
+  "A Sovereign Seed - the rarest answer the Trial of Steel ever returns. Even the path to Aura King is open to this warrior with little resistance.": "",
+  "A faint ember sits beneath the ribs - real, if quiet. With the right trial it can be coaxed up the path of aura, though the road is long.": "",
+  "A genuine gift. The aura runs through this one like fire through dry grass; trials at every tier come noticeably easier.": "",
+  "Chosen by something - bloodline, providence, raw will. The aura answers more readily here than in most.": "",
+  "Current Tier:": "",
+  "Hidden Potential: Chosen": "",
+  "Hidden Potential: Dormant": "",
+  "Hidden Potential: Ember": "",
+  "Hidden Potential: Gifted": "",
+  "Hidden Potential: Sovereign Seed": "",
+  "Hidden Potential: Unrevealed": "",
+  "If you fail:": "",
+  "Next Trial:": "",
+  "Next chance opens at Level": "",
+  "Postponed. Next attempt in": "",
+  "Postponement Bonus: [color=": "",
+  "Recovering from a failed trial.": "",
+  "Rejected the previous tier.": "",
+  "Required Level:": "",
+  "Some warriors carry a hidden ember within. The Trial of Steel reveals how readily that ember answers the call.": "",
+  "Success Chance: [color=": "",
+  "The crown has already drawn blood. Each scar is a lesson it did not need to teach twice.": "",
+  "The path is complete.": "",
+  "There is barely a spark in this one. The Trial of Steel will reach for the aura and most likely come away empty - but persistence pays.": "",
+  "Trial Record:  Attempted": "",
+  "]A king already walks among the company.[/color]  The throne must be empty before this one may claim it.": "",
+  "away[/color])": "",
+  "day(s)[/color] until next attempt.": ""
+ },
+ "ctx": {
+  "[/color] - [color=": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "[/color] damage on landing": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "scripts/skills/effects/dazed_effect": [
+   "текст @ scripts/skills/actives/aura_dash_skill.nut"
+  ],
+  "Aura: Ember": [
+   "Name @ scripts/skills/actives/aura_ember_skill.nut",
+   "Name @ scripts/skills/effects/aura_ember_effect.nut",
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "Lasts [color=": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "Plant a clinging ember of aura on a single foe. For two turns they accumulate fatigue and swing less accurately. The ember lingers an extra turn on any enemy already empowered by an active buff.": [
+   "Description @ scripts/skills/actives/aura_ember_skill.nut",
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "Target loses [color=": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "Target takes [color=": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "]+8[/color] Fatigue at the start of each of its turns": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "]-10[/color] Melee Skill": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "]2[/color] turns (3 if the target carries an active buff)": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "scripts/skills/effects/aura_ember_effect": [
+   "текст @ scripts/skills/actives/aura_ember_skill.nut"
+  ],
+  "-turn cooldown after use)[/color]": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "Charges left this battle: [color=": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "Dazes every enemy next to the target": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "Heavenbreaker": [
+   "Name @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "If the strike kills, recover [color=": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "Knocks the target back [color=": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "One strike that shakes the battlefield. A column of aura crashes down on a single foe - devastating, half-piercing armour, knocking them a tile back, and leaving everyone next to them dazed. Slaying the target floods the warrior with 30 stamina.": [
+   "Description @ scripts/skills/actives/aura_heavenbreaker_skill.nut",
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "[/color] damage, of which [color=": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "[/color] ignores armour": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "]1[/color] tile if possible": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "]30[/color] Fatigue": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "aura_body_glow (fallback)": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "until ready)[/color]": [
+   "текст @ scripts/skills/actives/aura_heavenbreaker_skill.nut"
+  ],
+  "Aura: Mending": [
+   "Name @ scripts/skills/actives/aura_mending_skill.nut",
+   "текст @ scripts/skills/actives/aura_mending_skill.nut"
+  ],
+  "Pour aura into a wounded body to close its hurts. Usable on yourself or an adjacent ally.": [
+   "Description @ scripts/skills/actives/aura_mending_skill.nut",
+   "текст @ scripts/skills/actives/aura_mending_skill.nut"
+  ],
+  "Restores [color=": [
+   "текст @ scripts/skills/actives/aura_mending_skill.nut"
+  ],
+  "[/color] Hitpoints": [
+   "текст @ scripts/skills/actives/aura_mending_skill.nut"
+  ],
+  "Aura: Pulse": [
+   "Name @ scripts/skills/actives/aura_pulse_skill.nut",
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "Every adjacent enemy makes a Resolve check; failure begins [color=": [
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "Pushes every adjacent enemy [color=": [
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "Release a concussive pulse of aura. Every adjacent enemy must check their resolve or begin wavering, and is shoved one tile away from the warrior.": [
+   "Description @ scripts/skills/actives/aura_pulse_skill.nut",
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "]1[/color] tile away from the warrior": [
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "]Wavering[/color]": [
+   "текст @ scripts/skills/actives/aura_pulse_skill.nut"
+  ],
+  "Aura: Sense": [
+   "Name @ scripts/skills/actives/aura_sense_skill.nut",
+   "Name @ scripts/skills/effects/aura_sense_effect.nut",
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "Immune to the surround penalty": [
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "Push aura outward to read the battlefield. For two turns the warrior gains +15 Melee Defence and +10 Initiative, is immune to the surround penalty, and can sense hidden enemies within two tiles.": [
+   "Description @ scripts/skills/actives/aura_sense_skill.nut",
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "Senses hidden enemies within 2 tiles": [
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "]+10[/color] Initiative for 2 turns": [
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "]+15[/color] Melee Defence for 2 turns": [
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "scripts/skills/effects/aura_sense_effect": [
+   "текст @ scripts/skills/actives/aura_sense_skill.nut"
+  ],
+  "%[/color] of damage ignores armour": [
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "%[/color] total damage": [
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "Aura: Weapon Coating": [
+   "Name @ scripts/skills/actives/aura_weapon_coating_skill.nut",
+   "Name @ scripts/skills/effects/aura_weapon_coating_effect.nut",
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "Sheathe your weapon in aura. A toggle - press to switch on, press again to switch off. While active, your attacks hit harder, are more accurate, and a portion of every blow cuts straight past armour. It drains stamina every turn; switching it off costs nothing.": [
+   "Description @ scripts/skills/actives/aura_weapon_coating_skill.nut",
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "]+5[/color] Melee Skill": [
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "scripts/skills/effects/aura_weapon_coating_effect": [
+   "текст @ scripts/skills/actives/aura_weapon_coating_skill.nut"
+  ],
+  "Abyssal Crown": [
+   "Name @ scripts/skills/effects/aura_abyssal_crown.nut",
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "Enemies in [color=": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "Enemies within [color=": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "Passive - always active in battle": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "The crown's gravity is dread itself. While this warrior breathes on the battlefield, every enemy within two tiles falters one step in morale at the start of their turn, and any foe broken into flight will not rally again until the battle ends.": [
+   "Description @ scripts/skills/effects/aura_abyssal_crown.nut",
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "[/color] tiles lose [color=": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "]1 morale step[/color] at start of their turn": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "]Fleeing[/color] can no longer rally back while the King lives": [
+   "текст @ scripts/skills/effects/aura_abyssal_crown.nut"
+  ],
+  "%[/color] damage)": [
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "Blood Surge": [
+   "Name @ scripts/skills/effects/aura_bloodsurge.nut",
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "Current surge: [color=": [
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "Each enemy this warrior cuts down feeds the aura: -15 fatigue immediately, and a stacking +10% damage that builds up to three stacks. The stacks burn off when the battle ends.": [
+   "Description @ scripts/skills/effects/aura_bloodsurge.nut",
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "[/color] stacks": [
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "]+10%[/color] damage per stack, up to [color=": [
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "]-15[/color] Fatigue on every kill": [
+   "текст @ scripts/skills/effects/aura_bloodsurge.nut"
+  ],
+  "The body is sheathed in aura, blunting incoming blows.": [
+   "Description @ scripts/skills/effects/aura_body_coating_effect.nut",
+   "текст @ scripts/skills/effects/aura_body_coating_effect.nut"
+  ],
+  "Below [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "Cataclysm Heart": [
+   "Name @ scripts/skills/effects/aura_cataclysm_heart.nut",
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "Now active: [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "The wounded king is the dangerous king. As the warrior's flesh fails, the aura inside his chest answers in fury - blade, will, and guard all sharpen as the lifeblood ebbs, and no terror can shake him.": [
+   "Description @ scripts/skills/effects/aura_cataclysm_heart.nut",
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "While active, immune to enemy morale-lowering effects": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "[/color] to all": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]+20[/color] Damage": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]+20[/color] Melee Def, [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]+20[/color] Melee Skill, [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]+20[/color] Resolve, [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]30%[/color] HP: bonuses peak at [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]50%[/color] HP: bonuses rise to [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "]70%[/color] HP: [color=": [
+   "текст @ scripts/skills/effects/aura_cataclysm_heart.nut"
+  ],
+  "A clinging ember of aura saps stamina and dulls the strikes of whoever it touches.": [
+   "Description @ scripts/skills/effects/aura_ember_effect.nut",
+   "текст @ scripts/skills/effects/aura_ember_effect.nut"
+  ],
+  "Turns remaining: [color=": [
+   "текст @ scripts/skills/effects/aura_ember_effect.nut"
+  ],
+  "[/color] Fatigue at the start of each turn": [
+   "текст @ scripts/skills/effects/aura_ember_effect.nut"
+  ],
+  "Crown\\'s Weariness": [
+   "Name @ scripts/skills/effects/aura_judgment_fatigue.nut"
+  ],
+  "The King's Judgment drew the wind from this warrior's lungs. The body never fully recovers its old endurance.": [
+   "Description @ scripts/skills/effects/aura_judgment_fatigue.nut",
+   "текст @ scripts/skills/effects/aura_judgment_fatigue.nut"
+  ],
+  "]-2[/color] Maximum Fatigue (permanent)": [
+   "текст @ scripts/skills/effects/aura_judgment_fatigue.nut"
+  ],
+  "Crown\\'s Tremor": [
+   "Name @ scripts/skills/effects/aura_judgment_melee.nut"
+  ],
+  "The hand that reached for a king's burden cannot quite hold its old steel. A faint tremor lingers under every swing.": [
+   "Description @ scripts/skills/effects/aura_judgment_melee.nut",
+   "текст @ scripts/skills/effects/aura_judgment_melee.nut"
+  ],
+  "]-1[/color] Melee Skill (permanent)": [
+   "текст @ scripts/skills/effects/aura_judgment_melee.nut"
+  ],
+  "Crown\\'s Doubt": [
+   "Name @ scripts/skills/effects/aura_judgment_resolve.nut"
+  ],
+  "Once a warrior reaches for the throne and is cast down, the steady hand never returns to its old certainty.": [
+   "Description @ scripts/skills/effects/aura_judgment_resolve.nut",
+   "текст @ scripts/skills/effects/aura_judgment_resolve.nut"
+  ],
+  "]-2[/color] Resolve (permanent)": [
+   "текст @ scripts/skills/effects/aura_judgment_resolve.nut"
+  ],
+  "Crown\\'s Scar": [
+   "Name @ scripts/skills/effects/aura_judgment_scar.nut"
+  ],
+  "Touched by the King's Judgment and marked forever. The wound on the soul never fully closes; a faint chill lingers behind every act of courage.": [
+   "Description @ scripts/skills/effects/aura_judgment_scar.nut",
+   "текст @ scripts/skills/effects/aura_judgment_scar.nut"
+  ],
+  "]-1[/color] Resolve (permanent)": [
+   "текст @ scripts/skills/effects/aura_judgment_scar.nut"
+  ],
+  "A Sovereign Seed - the rarest answer the Trial of Steel ever returns. Even the path to Aura King is open to this warrior with little resistance.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "A faint ember sits beneath the ribs - real, if quiet. With the right trial it can be coaxed up the path of aura, though the road is long.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "A genuine gift. The aura runs through this one like fire through dry grass; trials at every tier come noticeably easier.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Chosen by something - bloodline, providence, raw will. The aura answers more readily here than in most.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Current Tier:": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Chosen": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Dormant": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Ember": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Gifted": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Sovereign Seed": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Hidden Potential: Unrevealed": [
+   "Name @ scripts/skills/effects/aura_potential.nut",
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "If you fail:": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Next Trial:": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Next chance opens at Level": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Postponed. Next attempt in": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Postponement Bonus: [color=": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Recovering from a failed trial.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Rejected the previous tier.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Required Level:": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Some warriors carry a hidden ember within. The Trial of Steel reveals how readily that ember answers the call.": [
+   "Description @ scripts/skills/effects/aura_potential.nut",
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Success Chance: [color=": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "The crown has already drawn blood. Each scar is a lesson it did not need to teach twice.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "The path is complete.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "There is barely a spark in this one. The Trial of Steel will reach for the aura and most likely come away empty - but persistence pays.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "Trial Record:  Attempted": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "]A king already walks among the company.[/color]  The throne must be empty before this one may claim it.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "away[/color])": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ],
+  "day(s)[/color] until next attempt.": [
+   "текст @ scripts/skills/effects/aura_potential.nut"
+  ]
+ }
+}

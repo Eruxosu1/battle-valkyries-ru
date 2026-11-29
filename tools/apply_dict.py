@@ -35,12 +35,19 @@ CYRILLIC = re.compile(r"[А-Яа-яЁё]")
 
 
 def main():
+    global SCAN_DIRS
     ap = argparse.ArgumentParser()
     ap.add_argument("--dict", action="append", required=True, help="Файл словаря (можно несколько)")
     ap.add_argument("--root", default=".", help="Папка мода")
+    ap.add_argument("--scan-dirs", help="Папки для обработки через запятую или auto (все папки в --root). "
+                                        "По умолчанию scripts,battle-valkyries,ui (для Battle Valkyries)")
     args = ap.parse_args()
 
     root = Path(args.root)
+    if args.scan_dirs == "auto":
+        SCAN_DIRS = [d.name for d in sorted(root.iterdir()) if d.is_dir() and d.name != "ru_changed"]
+    elif args.scan_dirs:
+        SCAN_DIRS = [d.strip() for d in args.scan_dirs.split(",") if d.strip()]
     entries, keys = {}, set()
     for d in args.dict:
         data = json.loads(Path(d).read_text(encoding="utf-8"))

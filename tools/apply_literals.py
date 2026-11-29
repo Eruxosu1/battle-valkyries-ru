@@ -157,6 +157,7 @@ def looks_translatable(s):
     t = s.strip()
     if len(t) < 4 or CYR.search(t):
         return False
+    t = re.sub(r"\[color=", "[color", t)           # фрагмент "[color=" перед подстановкой цвета - это текст подсказки
     if "\\" in t.replace("\\n", "") or re.search(r"[{}=<>]|://|\.(png|jpg|gif|css|js|nut|json|mp3|ogg|wav)\b|^[./#$@]", t):
         return False
     if re.fullmatch(r"[\w.\-:%]+", t) and " " not in t:      # идентификаторы, пути, события
@@ -189,15 +190,25 @@ def main():
     ap.add_argument("--include-short", action="store_true", help="Менять и одиночные слова (рискованно)")
     ap.add_argument("--extract", metavar="OUT.json", help="Не менять, а собрать непереведённые строки в новый кусок")
     ap.add_argument("--report", help="Куда писать отчёт")
+    ap.add_argument("--scan-dirs", help="Папки через запятую или auto (все папки в --root). "
+                                        "По умолчанию scripts,battle-valkyries,ui (для Battle Valkyries)")
+    ap.add_argument("--skip-file", action="append",
+                    help="Свой keep_english.json (можно несколько) вместо dict/keep_english.json и literals_skip.json")
     args = ap.parse_args()
 
     root = Path(args.root)
+    global SCAN_DIRS
+    if args.scan_dirs == "auto":
+        SCAN_DIRS = [d.name for d in sorted(root.iterdir()) if d.is_dir()]
+    elif args.scan_dirs:
+        SCAN_DIRS = [d.strip() for d in args.scan_dirs.split(",") if d.strip()]
     dicts = args.dict or (sorted((HERE / "dict").glob("ru_dict_batch*.json"))
                           + sorted((HERE / "dict" / "chunks").glob("chunk_*.json")))
     entries, all_keys = load_entries(dicts)
     skip = set()
-    for name in ("keep_english.json", "literals_skip.json"):
-        p = HERE / "dict" / name
+    skip_files = [Path(x) for x in args.skip_file] if args.skip_file else \
+        [HERE / "dict" / n for n in ("keep_english.json", "literals_skip.json")]
+    for p in skip_files:
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
             skip |= set(d.get("entries", d if isinstance(d, list) else {}))

@@ -1,0 +1,552 @@
+{
+ "chunk": "06",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Outside %town% a ragged banner has been nailed to a post by the road: black cloth, and a skull painted on it in white. Beneath it a peddler sits on an upturned cart, waiting for you as if he knew you would come.\\n\\n": "",
+  "Reward: Chaos Mind grants +": "",
+  "Somewhere a new black skull is being painted.": "",
+  "That night the wielder sleeps like the dead and wakes before dawn, rested as he has never been. The blade has learned to keep him on his feet.": "",
+  "The %party% are camped %where%. The black skull flies over them, and it will not be hard to find.": "",
+  "The %party% are gone, but their master did not die on the blade. The eye in the crossguard stays shut for days, and the wielder sleeps badly.\\n\\n": "",
+  "The black skull will show itself again another day.": "",
+  "The next black skull rises at": "",
+  "The peddler points down the road and is gone before you can pay him.\\n\\n": "",
+  "Their master lies dead on the blade and the last of the %party% under their own banner. You pull the black skull down and hold it to the blade, and the cloth blackens and crumbles to ash in your hands.\\n\\n": "",
+  "This part of the hunt failed. It will be offered again from tomorrow, in any town": "",
+  "You look where the peddler points, but there is nothing there. When you turn back, the post is bare.\\n\\n": "",
+  "of 3, opened at": "",
+  "%SPEECH_ON%A hundred souls. I keep what I take... but one I give back. Draw it when you are weak.%SPEECH_OFF%\\n\\n": "",
+  "%SPEECH_ON%I have a gift for you, and nowhere to put it. Make room.%SPEECH_OFF%\\n\\n": "",
+  "(in your stash, for the ammo slot)": "",
+  "Later.": "",
+  "Something lies on the ground beside the blade that was not there before: a single arrow of pale light, cold to the touch and humming faintly.": "",
+  "Take the Soul Arrow.": "",
+  "The Devourer's Gift": "",
+  "The eye in the crossguard is open. It has fed a hundred times now, and for the first time it seems almost content.\\n\\n": "",
+  "The eye in the crossguard opens and looks over your wagons, heaped with gear.\\n\\n": "",
+  "The next time the company stops to rest, the camp goes quiet all at once. The fire burns low and violet, and every man looks up at the same moment towards the blade.\\n\\n": "",
+  "Your stash is full. Free a slot and the blade will call again tomorrow.": "",
+  "A gold medallion taken from The Ten. Whoever wears it never walks alone: ten pale spirits march at his back, and from afar every eye counts them as men.": "",
+  "On the world map the company counts as at least a company of ten seasoned men (strength [color=": "",
+  "Only while a brother wears it": "",
+  "[/color]), so small and weak parties don't attack and keep away": "",
+  "scripts/items/accessory/accessory": "",
+  "A single arrow of pale violet light that was never fletched by any hand. The Devourer gave it up after its hundredth soul. Drawing it pulls something back out of the dark: breath, will, a few more heartbeats of strength.": "",
+  "Holds no arrows or bolts: takes the place of a quiver": "",
+  "Once per battle: [color=": "",
+  "Recharges after a battle for [color=": "",
+  "[/color] Action Points, for [color=": "",
+  "[/color] ammo from the company's supplies": "",
+  "]20[/color] fatigue": "",
+  "]Spent: recharges after the next battle[/color]": "",
+  "scripts/items/ammo/ammo": "",
+  "scripts/skills/actives/soul_arrow_skill": "",
+  "A pouch of rivets, leather straps, a hammer and a few patches of plate, packed by an armorer for mending on the field. Enough for one hasty repair in the thick of battle.": "",
+  "Costs [color=": "",
+  "Must be carried in a bag slot": "",
+  "Repairs up to [color=": "",
+  "[/color] armor: body armor first, the rest to the helmet": "",
+  "]3[/color] AP to use in battle. Single use": "",
+  "scripts/items/item": "",
+  "scripts/skills/actives/armor_fixer_skill": "",
+  "A violet-bound book that was never written by any hand. Its pages fill themselves with everything the blade is, and everything it asks.": "",
+  "Explains Chaos Mind, its skills, the Soul Arrow, the Armor Fixer and every Chaos perk in full": "",
+  "Lost or sold, it returns to the stash with Chaos Mind's next kill": "",
+  "Right-click to read, or press [color=": "",
+  "[/color] on the map or in battle": "",
+  "An arrow of pale violet light, the Devourer's gift for its hundredth soul.": "",
+  "More in the Chaos Guide ([color=": "",
+  "[/color] Action Points": "",
+  "]Spent: recharges after the next battle for": "",
+  "ammo[/color]": "",
+  "%[/color] damage.": "",
+  "A blade forged in a fever. The storm it releases knows no allegiance.": "",
+  "Awakens at": "",
+  "Black Skull: [color=": "",
+  "Changes form at": "",
+  "Chaos Mind, the Devourer": "",
+  "Read the Chaos Guide ([color=": "",
+  "[/color] max fatigue for the wielder": "",
+  "[/color]) for everything it does": "",
+  "]Cursed:[/color] its hits also wound everyone near the target and the wielder's nearby allies": "",
+  "scripts/items/weapons/greatsword": "",
+  "scripts/skills/actives/brother_sacrifice_skill": "",
+  "scripts/skills/actives/carnal_storage_skill": "",
+  "scripts/skills/actives/mass_sacrifice_skill": "",
+  "scripts/skills/effects/chaos_mind_effect": "",
+  "slain: [color=": "",
+  "weapons/legendary/chaos_mind": "",
+  "scripts/mods/msu/ui_screen": "",
+  "Hammer the worst dents out, lace the torn straps and rivet a patch over the gap. Not pretty, but it will hold.": "",
+  "Single use: the Armor Fixer is used up": "",
+  "Use Armor Fixer": "",
+  "]Nothing to repair[/color]": "",
+  "scripts/skills/skill": "",
+  "uses an Armor Fixer and repairs": "",
+  ", who dies,": "",
+  "A slain brother counts as a Chaos Mind kill": "",
+  "Every [color=": "",
+  "Kills an adjacent brother. Nothing saves him": "",
+  "Turn the blade on a brother-in-arms and let the eye drink. His blood becomes energy for Carnal Storage. Few forgive this, and none survive it.": "",
+  "[/color] hitpoints he loses become 1 energy": "",
+  "%[/color] damage": "",
+  "%[/color] damage until the end of the battle (up to": "",
+  "Blood: [color=": "",
+  "Fatigue: [color=": "",
+  "Flesh: one minor injury for [color=": "",
+  "Once fully unleashed, every": "",
+  "Stored: [color=": "",
+  "The eye in the crossguard hungers. Feed it with your exhaustion, your blood or your flesh, and it stores the offering as energy that can be unleashed as raw destructive force.": "",
+  "Unleash: spend": "",
+  "[/color] energy": "",
+  "[/color] energy, unleashed": "",
+  "[/color] fatigue per energy": "",
+  "[/color] hitpoints per energy": "",
+  "energy adds [color=": "",
+  "energy for [color=": "",
+  "Anyone standing in it pays [color=": "",
+  "Can be used once every": "",
+  "Drive the blade's hunger into the earth and tear it open. The dead claw up through the ring, and their wailing breaks the minds of all who stand in it.": "",
+  "Everyone inside, friend or foe, hears the Horrific Scream of a Geist. Those less resolute than you ([color=": "",
+  "Range of [color=": "",
+  "[/color] AP and [color=": "",
+  "[/color] fatigue per tile moved": "",
+  "[/color] tiles; the circle covers the target tile and the 6 around it for": "",
+  "[/color]) resist it worse, by the gap between you: the full gap in the centre, half on the ring": "",
+  "]Ready again in": "",
+  "]Requires Chaos Mind in hand[/color]": "",
+  "turns. Spares you and anyone with Chaos Protection": "",
+  "Lay a hand on a foe and push every ounce of your exhaustion into him. You stand fresh; he staggers under the weight.": "",
+  "Moves all your fatigue ([color=": "",
+  "[/color]) onto an adjacent enemy, up to his maximum. Yours drops to [color=": "",
+  "fatigue to": "",
+  "Kills every adjacent brother. Nothing saves them": "",
+  "Slain brothers count as Chaos Mind kills": ""
+ },
+ "ctx": {
+  "Outside %town% a ragged banner has been nailed to a post by the road: black cloth, and a skull painted on it in white. Beneath it a peddler sits on an upturned cart, waiting for you as if he knew you would come.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Reward: Chaos Mind grants +": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Somewhere a new black skull is being painted.": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "That night the wielder sleeps like the dead and wakes before dawn, rested as he has never been. The blade has learned to keep him on his feet.": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The %party% are camped %where%. The black skull flies over them, and it will not be hard to find.": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The %party% are gone, but their master did not die on the blade. The eye in the crossguard stays shut for days, and the wielder sleeps badly.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The black skull will show itself again another day.": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The next black skull rises at": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The peddler points down the road and is gone before you can pay him.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Their master lies dead on the blade and the last of the %party% under their own banner. You pull the black skull down and hold it to the blade, and the cloth blackens and crumbles to ash in your hands.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "This part of the hunt failed. It will be offered again from tomorrow, in any town": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "You look where the peddler points, but there is nothing there. When you turn back, the post is bare.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "of 3, opened at": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "%SPEECH_ON%A hundred souls. I keep what I take... but one I give back. Draw it when you are weak.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "%SPEECH_ON%I have a gift for you, and nowhere to put it. Make room.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "(in your stash, for the ammo slot)": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "Later.": [
+   "Text @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "Something lies on the ground beside the blade that was not there before: a single arrow of pale light, cold to the touch and humming faintly.": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "Take the Soul Arrow.": [
+   "Text @ scripts/events/events/chaos_mind_soul_arrow_event.nut",
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "The Devourer's Gift": [
+   "Title @ scripts/events/events/chaos_mind_soul_arrow_event.nut",
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "The eye in the crossguard is open. It has fed a hundred times now, and for the first time it seems almost content.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "The eye in the crossguard opens and looks over your wagons, heaped with gear.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "The next time the company stops to rest, the camp goes quiet all at once. The fire burns low and violet, and every man looks up at the same moment towards the blade.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "Your stash is full. Free a slot and the blade will call again tomorrow.": [
+   "текст @ scripts/events/events/chaos_mind_soul_arrow_event.nut"
+  ],
+  "A gold medallion taken from The Ten. Whoever wears it never walks alone: ten pale spirits march at his back, and from afar every eye counts them as men.": [
+   "Description @ scripts/items/accessory/aura_of_10_item.nut",
+   "текст @ scripts/items/accessory/aura_of_10_item.nut"
+  ],
+  "On the world map the company counts as at least a company of ten seasoned men (strength [color=": [
+   "текст @ scripts/items/accessory/aura_of_10_item.nut"
+  ],
+  "Only while a brother wears it": [
+   "текст @ scripts/items/accessory/aura_of_10_item.nut"
+  ],
+  "[/color]), so small and weak parties don't attack and keep away": [
+   "текст @ scripts/items/accessory/aura_of_10_item.nut"
+  ],
+  "scripts/items/accessory/accessory": [
+   "текст @ scripts/items/accessory/aura_of_10_item.nut"
+  ],
+  "A single arrow of pale violet light that was never fletched by any hand. The Devourer gave it up after its hundredth soul. Drawing it pulls something back out of the dark: breath, will, a few more heartbeats of strength.": [
+   "Description @ scripts/items/ammo/soul_arrow.nut",
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "Holds no arrows or bolts: takes the place of a quiver": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "Once per battle: [color=": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "Recharges after a battle for [color=": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "[/color] Action Points, for [color=": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "[/color] ammo from the company's supplies": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "]20[/color] fatigue": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "]Spent: recharges after the next battle[/color]": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "scripts/items/ammo/ammo": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "scripts/skills/actives/soul_arrow_skill": [
+   "текст @ scripts/items/ammo/soul_arrow.nut"
+  ],
+  "A pouch of rivets, leather straps, a hammer and a few patches of plate, packed by an armorer for mending on the field. Enough for one hasty repair in the thick of battle.": [
+   "Description @ scripts/items/misc/armor_fixer_item.nut",
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "Costs [color=": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "Must be carried in a bag slot": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "Repairs up to [color=": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "[/color] armor: body armor first, the rest to the helmet": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "]3[/color] AP to use in battle. Single use": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "scripts/items/item": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "scripts/skills/actives/armor_fixer_skill": [
+   "текст @ scripts/items/misc/armor_fixer_item.nut"
+  ],
+  "A violet-bound book that was never written by any hand. Its pages fill themselves with everything the blade is, and everything it asks.": [
+   "Description @ scripts/items/misc/chaos_guide_item.nut",
+   "текст @ scripts/items/misc/chaos_guide_item.nut"
+  ],
+  "Explains Chaos Mind, its skills, the Soul Arrow, the Armor Fixer and every Chaos perk in full": [
+   "текст @ scripts/items/misc/chaos_guide_item.nut"
+  ],
+  "Lost or sold, it returns to the stash with Chaos Mind's next kill": [
+   "текст @ scripts/items/misc/chaos_guide_item.nut"
+  ],
+  "Right-click to read, or press [color=": [
+   "текст @ scripts/items/misc/chaos_guide_item.nut"
+  ],
+  "[/color] on the map or in battle": [
+   "текст @ scripts/items/misc/chaos_guide_item.nut"
+  ],
+  "An arrow of pale violet light, the Devourer's gift for its hundredth soul.": [
+   "Description @ scripts/items/misc/soul_arrow_item.nut",
+   "текст @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "More in the Chaos Guide ([color=": [
+   "текст @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "[/color] Action Points": [
+   "текст @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "]Spent: recharges after the next battle for": [
+   "текст @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "ammo[/color]": [
+   "текст @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "%[/color] damage.": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "A blade forged in a fever. The storm it releases knows no allegiance.": [
+   "Description @ scripts/items/weapons/legendary/chaos_mind.nut",
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "Awakens at": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "Black Skull: [color=": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "Changes form at": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "Chaos Mind, the Devourer": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "Read the Chaos Guide ([color=": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "[/color] max fatigue for the wielder": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "[/color]) for everything it does": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "]Cursed:[/color] its hits also wound everyone near the target and the wielder's nearby allies": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/items/weapons/greatsword": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/skills/actives/brother_sacrifice_skill": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/skills/actives/carnal_storage_skill": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/skills/actives/mass_sacrifice_skill": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/skills/effects/chaos_mind_effect": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "slain: [color=": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "weapons/legendary/chaos_mind": [
+   "текст @ scripts/items/weapons/legendary/chaos_mind.nut"
+  ],
+  "scripts/mods/msu/ui_screen": [
+   "текст @ scripts/mods/chaos_mind/altar_screen.nut"
+  ],
+  "Hammer the worst dents out, lace the torn straps and rivet a patch over the gap. Not pretty, but it will hold.": [
+   "Description @ scripts/skills/actives/armor_fixer_skill.nut",
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  "Single use: the Armor Fixer is used up": [
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  "Use Armor Fixer": [
+   "Name @ scripts/skills/actives/armor_fixer_skill.nut",
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  "]Nothing to repair[/color]": [
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  "scripts/skills/skill": [
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  "uses an Armor Fixer and repairs": [
+   "текст @ scripts/skills/actives/armor_fixer_skill.nut"
+  ],
+  ", who dies,": [
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "A slain brother counts as a Chaos Mind kill": [
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "Every [color=": [
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "Kills an adjacent brother. Nothing saves him": [
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "Turn the blade on a brother-in-arms and let the eye drink. His blood becomes energy for Carnal Storage. Few forgive this, and none survive it.": [
+   "Description @ scripts/skills/actives/brother_sacrifice_skill.nut",
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "[/color] hitpoints he loses become 1 energy": [
+   "текст @ scripts/skills/actives/brother_sacrifice_skill.nut"
+  ],
+  "%[/color] damage": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "%[/color] damage until the end of the battle (up to": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Blood: [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Fatigue: [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Flesh: one minor injury for [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Once fully unleashed, every": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Stored: [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "The eye in the crossguard hungers. Feed it with your exhaustion, your blood or your flesh, and it stores the offering as energy that can be unleashed as raw destructive force.": [
+   "Description @ scripts/skills/actives/carnal_storage_skill.nut",
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Unleash: spend": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "[/color] energy": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "[/color] energy, unleashed": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "[/color] fatigue per energy": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "[/color] hitpoints per energy": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "energy adds [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "energy for [color=": [
+   "текст @ scripts/skills/actives/carnal_storage_skill.nut"
+  ],
+  "Anyone standing in it pays [color=": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "Can be used once every": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "Drive the blade's hunger into the earth and tear it open. The dead claw up through the ring, and their wailing breaks the minds of all who stand in it.": [
+   "Description @ scripts/skills/actives/chaos_circle_skill.nut",
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "Everyone inside, friend or foe, hears the Horrific Scream of a Geist. Those less resolute than you ([color=": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "Range of [color=": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "[/color] AP and [color=": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "[/color] fatigue per tile moved": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "[/color] tiles; the circle covers the target tile and the 6 around it for": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "[/color]) resist it worse, by the gap between you: the full gap in the centre, half on the ring": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "]Ready again in": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "]Requires Chaos Mind in hand[/color]": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "turns. Spares you and anyone with Chaos Protection": [
+   "текст @ scripts/skills/actives/chaos_circle_skill.nut"
+  ],
+  "Lay a hand on a foe and push every ounce of your exhaustion into him. You stand fresh; he staggers under the weight.": [
+   "Description @ scripts/skills/actives/fatigue_transfer_skill.nut",
+   "текст @ scripts/skills/actives/fatigue_transfer_skill.nut"
+  ],
+  "Moves all your fatigue ([color=": [
+   "текст @ scripts/skills/actives/fatigue_transfer_skill.nut"
+  ],
+  "[/color]) onto an adjacent enemy, up to his maximum. Yours drops to [color=": [
+   "текст @ scripts/skills/actives/fatigue_transfer_skill.nut"
+  ],
+  "fatigue to": [
+   "текст @ scripts/skills/actives/fatigue_transfer_skill.nut"
+  ],
+  "Kills every adjacent brother. Nothing saves them": [
+   "текст @ scripts/skills/actives/mass_sacrifice_skill.nut"
+  ],
+  "Slain brothers count as Chaos Mind kills": [
+   "текст @ scripts/skills/actives/mass_sacrifice_skill.nut"
+  ]
+ }
+}

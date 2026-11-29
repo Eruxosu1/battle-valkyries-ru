@@ -1,0 +1,278 @@
+{
+ "chunk": "07",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Spin the blade through everyone who stands beside you. The eye drinks from every one of them at once.": "",
+  "[/color] hitpoints they lose become 1 energy": "",
+  "in reach": "",
+  "Draw the Soul Arrow and drink what it carries. Strength floods back into tired limbs, for a moment.": "",
+  "Once per battle. Recharges after the battle for": "",
+  "[/color] Action Points this turn": "",
+  "]Spent[/color]": "",
+  "draws the Soul Arrow:": "",
+  "scripts/skills/effects/soul_arrow_effect": "",
+  "% damage (next in": "",
+  "%[/color] damage (unleashed": "",
+  "The eye of Chaos Mind holds the offerings of this character's body, ready to be turned into destructive force.": "",
+  "[/color] energy stored": "",
+  "energy adds +": "",
+  "Caught in a Chaos Circle": "",
+  "Grasping hands rise from the torn ground. Every step out of here is dragged and fought for.": "",
+  "[/color] Action Point per tile moved": "",
+  "[/color] Fatigue per tile moved": "",
+  "Chaos Circle Ward": "",
+  "In the Air": "",
+  "The dragon circles high above the battlefield. It can't be seen or hurt until it lands.": "",
+  "% damage after": "",
+  "Chaos Mind grows stronger: +": "",
+  "Fed Chaos Mind": "",
+  "blade awakens as Chaos Mind, the Devourer, after": "",
+  "blade has gorged on": "",
+  "souls and changes its form (+": "",
+  "%[/color] Hitpoints, Melee and Ranged Skill, Melee and Ranged Defense, Resolve and damage": "",
+  "Champion of His Men": "",
+  "Every man in his band stands behind him. He fights this duel with the strength of all of them.": "",
+  "Flees and cannot rally until the battle ends": "",
+  "Terrified by the Sacrifice": "",
+  "This character watched a brother cut down by his own for the blade. He runs, and nothing will make him stand and fight again in this battle.": "",
+  "Borrowed strength from the Soul Arrow. It fades when this turn ends.": "",
+  "Every swing that misses only makes him calmer. He reads the next one a little earlier.": "",
+  "[/color] Melee Defense": "",
+  "[/color] Ranged Defense": "",
+  "more for each attack that misses him, up to +": "",
+  "scripts/skills/actives/chaos_circle_skill": "",
+  "scripts/skills/actives/fatigue_transfer_skill": "",
+  ": IsAffectedByDyingAllies NOT FOUND, ally deaths still affect him.": "",
+  ": ignores dying allies.": "",
+  "scripts/skills/effects/used_to_it_effect": "",
+  "Choose who walks to the blade.": "",
+  "Not now": "",
+  "Offer them": "",
+  "use strict": "",
+  "% damage every": "",
+  "&nbsp;|&nbsp; Damage +": "",
+  "Fully unleashed": "",
+  "Suffer a random minor injury for": "",
+  "You have nothing left to sacrifice.": "",
+  "energy (next in": ""
+ },
+ "ctx": {
+  "Spin the blade through everyone who stands beside you. The eye drinks from every one of them at once.": [
+   "Description @ scripts/skills/actives/mass_sacrifice_skill.nut",
+   "текст @ scripts/skills/actives/mass_sacrifice_skill.nut"
+  ],
+  "[/color] hitpoints they lose become 1 energy": [
+   "текст @ scripts/skills/actives/mass_sacrifice_skill.nut"
+  ],
+  "in reach": [
+   "текст @ scripts/skills/actives/mass_sacrifice_skill.nut"
+  ],
+  "Draw the Soul Arrow and drink what it carries. Strength floods back into tired limbs, for a moment.": [
+   "Description @ scripts/skills/actives/soul_arrow_skill.nut",
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "Once per battle. Recharges after the battle for": [
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "[/color] Action Points this turn": [
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "]Spent[/color]": [
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "draws the Soul Arrow:": [
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "scripts/skills/effects/soul_arrow_effect": [
+   "текст @ scripts/skills/actives/soul_arrow_skill.nut"
+  ],
+  "% damage (next in": [
+   "текст @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "%[/color] damage (unleashed": [
+   "текст @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "The eye of Chaos Mind holds the offerings of this character's body, ready to be turned into destructive force.": [
+   "текст @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "[/color] energy stored": [
+   "текст @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "energy adds +": [
+   "текст @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "Caught in a Chaos Circle": [
+   "Name @ scripts/skills/effects/chaos_circle_effect.nut",
+   "текст @ scripts/skills/effects/chaos_circle_effect.nut"
+  ],
+  "Grasping hands rise from the torn ground. Every step out of here is dragged and fought for.": [
+   "текст @ scripts/skills/effects/chaos_circle_effect.nut"
+  ],
+  "[/color] Action Point per tile moved": [
+   "текст @ scripts/skills/effects/chaos_circle_effect.nut"
+  ],
+  "[/color] Fatigue per tile moved": [
+   "текст @ scripts/skills/effects/chaos_circle_effect.nut"
+  ],
+  "Chaos Circle Ward": [
+   "Name @ scripts/skills/effects/chaos_circle_ward_effect.nut",
+   "текст @ scripts/skills/effects/chaos_circle_ward_effect.nut"
+  ],
+  "In the Air": [
+   "Name @ scripts/skills/effects/chaos_mind_dragon_airborne_effect.nut",
+   "текст @ scripts/skills/effects/chaos_mind_dragon_airborne_effect.nut"
+  ],
+  "The dragon circles high above the battlefield. It can't be seen or hurt until it lands.": [
+   "Description @ scripts/skills/effects/chaos_mind_dragon_airborne_effect.nut",
+   "текст @ scripts/skills/effects/chaos_mind_dragon_airborne_effect.nut"
+  ],
+  "% damage after": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "Chaos Mind grows stronger: +": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "Fed Chaos Mind": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "blade awakens as Chaos Mind, the Devourer, after": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "blade has gorged on": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "souls and changes its form (+": [
+   "текст @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "%[/color] Hitpoints, Melee and Ranged Skill, Melee and Ranged Defense, Resolve and damage": [
+   "текст @ scripts/skills/effects/duel_leader_effect.nut"
+  ],
+  "Champion of His Men": [
+   "Name @ scripts/skills/effects/duel_leader_effect.nut",
+   "текст @ scripts/skills/effects/duel_leader_effect.nut"
+  ],
+  "Every man in his band stands behind him. He fights this duel with the strength of all of them.": [
+   "текст @ scripts/skills/effects/duel_leader_effect.nut"
+  ],
+  "Flees and cannot rally until the battle ends": [
+   "текст @ scripts/skills/effects/sacrifice_terror_effect.nut"
+  ],
+  "Terrified by the Sacrifice": [
+   "Name @ scripts/skills/effects/sacrifice_terror_effect.nut",
+   "текст @ scripts/skills/effects/sacrifice_terror_effect.nut"
+  ],
+  "This character watched a brother cut down by his own for the blade. He runs, and nothing will make him stand and fight again in this battle.": [
+   "текст @ scripts/skills/effects/sacrifice_terror_effect.nut"
+  ],
+  "Borrowed strength from the Soul Arrow. It fades when this turn ends.": [
+   "текст @ scripts/skills/effects/soul_arrow_effect.nut"
+  ],
+  "Every swing that misses only makes him calmer. He reads the next one a little earlier.": [
+   "текст @ scripts/skills/effects/used_to_it_effect.nut"
+  ],
+  "[/color] Melee Defense": [
+   "текст @ scripts/skills/effects/used_to_it_effect.nut"
+  ],
+  "[/color] Ranged Defense": [
+   "текст @ scripts/skills/effects/used_to_it_effect.nut"
+  ],
+  "more for each attack that misses him, up to +": [
+   "текст @ scripts/skills/effects/used_to_it_effect.nut"
+  ],
+  "scripts/skills/actives/chaos_circle_skill": [
+   "текст @ scripts/skills/perks/perk_chaos_circle.nut"
+  ],
+  "scripts/skills/actives/fatigue_transfer_skill": [
+   "текст @ scripts/skills/perks/perk_fatigue_transfer.nut"
+  ],
+  ": IsAffectedByDyingAllies NOT FOUND, ally deaths still affect him.": [
+   "текст @ scripts/skills/perks/perk_only_chaos_matters.nut"
+  ],
+  ": ignores dying allies.": [
+   "текст @ scripts/skills/perks/perk_only_chaos_matters.nut"
+  ],
+  "scripts/skills/effects/used_to_it_effect": [
+   "текст @ scripts/skills/perks/perk_used_to_it.nut"
+  ],
+  "Choose who walks to the blade.": [
+   "текст @ ui/mods/chaos_mind/altar.js"
+  ],
+  "Not now": [
+   "текст @ ui/mods/chaos_mind/altar.js"
+  ],
+  "Offer them": [
+   "текст @ ui/mods/chaos_mind/altar.js"
+  ],
+  "use strict": [
+   "текст @ ui/mods/chaos_mind/altar.js"
+  ],
+  "% damage every": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ],
+  "&nbsp;|&nbsp; Damage +": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ],
+  "Fully unleashed": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ],
+  "Suffer a random minor injury for": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ],
+  "You have nothing left to sacrifice.": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ],
+  "energy (next in": [
+   "текст @ ui/mods/chaos_mind/carnal_storage.js"
+  ]
+ }
+}

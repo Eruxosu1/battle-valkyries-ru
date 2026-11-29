@@ -1,0 +1,565 @@
+{
+ "chunk": "05",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Aura of 10 waits until the stash has a free slot": "",
+  "Kill all of The Ten, ten champions around": "",
+  "Killed The Ten": "",
+  "Never alone.": "",
+  "Ten champions ride together, and the town would sleep easier with them dead.": "",
+  "Ten named human champions, all in one party": "",
+  "You gain Aura of 10": "",
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% hears you out and pays without haggling.%SPEECH_ON%Ten champions. I'd have said it couldn't be done.%SPEECH_OFF%His eyes keep drifting to the space behind the wielder, as if he could almost see something standing there.}": "",
+  "[img]gfx/ui/events/event_140.png[/img]{The last of The Ten falls, and the field goes quiet. Around the neck of the first of them hangs a gold medallion, warm as a living thing.\\n\\nWhen the wielder lifts it, the air behind him fills with pale shapes. Ten of them, shields up, and they do not go away. Time to collect the pay in %townname%.}": "",
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% doesn't sit down.%SPEECH_ON%Ten riders. Champions, every one of them, sworn to ride together until one of them holds a blade worth the oath. They've been seen around %townname%, and they've heard of yours.%SPEECH_OFF%He looks at Chaos Mind for a long moment.%SPEECH_ON%They wear a medallion between them, gold. Whoever holds it never walks alone, they say. Kill all ten and keep it, for all I care. I'll add %reward% crowns so they never ride through here again.%SPEECH_OFF%}": "",
+  "{Not now. | Ten champions is too much for us right now.}": "",
+  "{Ten champions. Let's talk pay. | The %companyname% can do this, for the right price.}": "",
+  "A band under a black skull banner has come for the blade you carry. The town wants them gone.": "",
+  "Broke the black skull": "",
+  "Chaos Mind now grants +": "",
+  "Failed to break the black skull": "",
+  "Hunt down the": "",
+  "Next time, the blade.": "",
+  "The skull is broken.": "",
+  "Their leader must die to Chaos Mind": "",
+  "This part of the hunt will be offered again from tomorrow": "",
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% counts the crowns out himself, and doesn't look at the blade while he does.%SPEECH_ON%The roads are quiet again. Whatever that thing you carry is, it did its work.%SPEECH_OFF%}": "",
+  "[img]gfx/ui/events/event_140.png[/img]{Their master lies dead on the blade and the last of the %party% under their own banner. You pull the black skull down and hold it to the blade, and the cloth blackens and crumbles to ash in your hands.\\n\\nThat night the wielder sleeps like the dead and wakes before dawn, rested as he has never been. Time to collect the pay in %townname%.}": "",
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% has a ragged banner spread over his table: black cloth, a skull painted on it in white.%SPEECH_ON%They nailed this to a post outside our walls. The %party%. They make camp not far from here, and they say their master will break the blade you carry.%SPEECH_OFF%He glances at Chaos Mind and quickly away again.%SPEECH_ON%I don't care about your sword. I care that they're scaring off every trader on the road. Kill them, and kill their master, and %reward% crowns are yours.%SPEECH_OFF%At your side the eye in the crossguard opens, and it is hungry.}": "",
+  "[img]gfx/ui/events/event_143.png[/img]{The %party% are gone, but their master did not die on the blade. The eye in the crossguard stays shut, and %employer% will not pay for half a job.\\n\\nSomewhere a new black skull is being painted.}": "",
+  "max fatigue per +1% damage from kills": "",
+  "{Not now. | We'll deal with them another time.}": "",
+  "{The blade wants their master anyway. Let's talk pay. | The %companyname% can do this, for the right price.}": "",
+  "A red dragon has come down from the mountains, and the town is burning at its edges.": "",
+  "Dragonslayers.": "",
+  "It takes to the sky, and it breathes fire": "",
+  "Its hoard goes to whoever slays it": "",
+  "Slay the Red Dragon near": "",
+  "Slew the Red Dragon": "",
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% has already heard. Half the town lines the road to see the company come back.%SPEECH_ON%A dragon. They'll sing about this, you know. Badly, but they'll sing.%SPEECH_OFF%He pays in full, and doesn't haggle.}": "",
+  "[img]gfx/ui/events/event_140.png[/img]{The dragon is dead. It takes the whole company to lever its head off the ground, and the blade drinks so long from the wound that the wielder has to be pulled away.\\n\\nIn the ashes of its last fire lie the bones of everything it has eaten, and the gold it slept on. Time to collect the pay in %townname%.}": "",
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% doesn't sit. Through the window behind him, smoke still rises over the outlying farms.%SPEECH_ON%A dragon. A red one, big as a barn, with wings that blot out the sun. It burned three farms last night and took the cattle whole.%SPEECH_OFF%He looks at the blade at your side, and for once he doesn't look away.%SPEECH_ON%They say that thing of yours eats whatever it kills. Let it eat this. %reward% crowns, and whatever the beast sleeps on is yours.%SPEECH_OFF%}": "",
+  "{Not now. | Find someone else to feed it.}": "",
+  "{The blade has never tasted dragon. Let's talk pay. | The %companyname% will slay your dragon, for the right price.}": "",
+  "scripts/ai/tactical/agents/chaos_mind_red_dragon_agent": "",
+  "scripts/items/loot/lindwurm_hoard_item": "",
+  "scripts/items/misc/lindwurm_blood_item": "",
+  "scripts/items/misc/lindwurm_scales_item": "",
+  "Red Dragon's Head": "",
+  "Red Dragon's Tail": "",
+  "Red Dragon's Wing": "",
+  "scripts/ai/tactical/agents/chaos_mind_red_dragon_part_agent": "",
+  "A greatsword stands buried in the frozen ground. The snow around it is stained violet, and something in its hilt is watching.": "",
+  "scripts/entity/world/location": "",
+  "%SPEECH_ON%And where would you carry me? Make room first.%SPEECH_OFF%\\n\\n": "",
+  "%SPEECH_ON%Eight. Eight lives, freely given, and I am yours.%SPEECH_OFF%": "",
+  "%SPEECH_ON%You cannot spare what I ask. Come back with more men.%SPEECH_OFF%\\n\\n": "",
+  "A greatsword stands buried point-first in the ice, black as a hole in the world. The snow around it is stained violet, and no wind touches it.\\n\\n": "",
+  "Free a slot in your stash. No one was sacrificed.": "",
+  "In the crossguard an eye opens and finds you. Its voice is in every man's head at once, patient and hungry.\\n\\n": "",
+  "Leave.": "",
+  "Not now.": "",
+  "Offer eight brothers to the eye.": "",
+  "Only a cracked hollow in the ice remains where the blade once stood. The snow around it is still faintly violet.": "",
+  "Take Chaos Mind.": "",
+  "The chosen walk to the blade one by one. None of them run. When the last of them falls, the ice cracks and the greatsword slides free into your hands, warm as a living thing.\\n\\n": "",
+  "The eye looks over the company and closes again, unimpressed.\\n\\n": "",
+  "The eye watches your overloaded wagons with something like amusement.\\n\\n": "",
+  "The rest of the company will not meet your eyes for a long time.": "",
+  "You gain": "",
+  "You need at least %required% brothers who can be offered, and someone must be left to carry the blade. You have %eligible% who can be offered.": "",
+  "[img]gfx/ui/events/event_140.png[/img]": "",
+  "[img]gfx/ui/events/event_143.png[/img]": "",
+  "[img]gfx/ui/events/event_28.png[/img]": "",
+  "has been sacrificed": "",
+  "scripts/events/event": "",
+  "ui/items/": "",
+  "An old man at the well looks long at Chaos Mind.%SPEECH_ON%They've heard of that one. They wear a medallion between them, gold, and they say whoever holds it never walks alone. Kill all ten and it's yours. If you live.%SPEECH_OFF%\\n\\n": "",
+  "Another day, then.": "",
+  "Chaos Mind kills": "",
+  "Hunt The Ten.": "",
+  "In %town% the talk is all of ten riders. Champions every one of them, the taverners say, sworn to ride together until one of them holds a blade worth the oath.\\n\\n": "",
+  "Move out.": "",
+  "Opened at": "",
+  "Reward: Aura of 10, an amulet that makes the company count as ten seasoned men on the map": "",
+  "The Ten will be heard of again another day.": "",
+  "The Ten:": "",
+  "The eye in the crossguard opens. Two hundred and fifty souls, and it wants ten more.": "",
+  "The last of The Ten falls, and the field goes quiet. Around the neck of the first of them, the one who rode in front, hangs a gold medallion, warm as a living thing.\\n\\n": "",
+  "The old man points down the road.%SPEECH_ON%They ride %where%. You'll know them. Ten banners would be quieter.%SPEECH_OFF%": "",
+  "They are marked on the map. Press": "",
+  "When the wielder lifts it, the air behind him fills with pale shapes. Ten of them, shields up, and they do not go away.": "",
+  "You ride where the old man pointed, but the road is empty and the tracks lead nowhere.\\n\\n": "",
+  "the town": "",
+  "to see where they are": "",
+  "%SPEECH_ON%Send me your best! One of yours against me, and let the gods watch. Or are you all cowards?%SPEECH_OFF%\\n\\n": "",
+  "%SPEECH_ON%Then you all die together.%SPEECH_OFF%": "",
+  "%[/color] to all his combat stats (his men wear": "",
+  "%duelist% stands over the body of %leader%, chest heaving. For a long moment there is no sound at all.\\n\\n": "",
+  "%leader% raises his weapon over %duelist% and howls. His men take up the cry, and they come at you with their blood up.": "",
+  "A Challenge": "",
+  "Before the lines close, %leader% walks out alone into the open ground between you, weapon raised. Behind him his men bang their shields and roar.\\n\\n": "",
+  "By the time you have chosen, the challenger is nowhere to be seen.": "",
+  "Charge while they waver!": "",
+  "He carries himself like a man with an army at his back. Every bit of iron his men wear seems to stand behind him.": "",
+  "His men start the battle breaking": "",
+  "His men start the battle confident": "",
+  "It is over.": "",
+  "Refuse. We fight as a company.": "",
+  "Send ": "",
+  "Then the company roars. Across the field, his men look at one another, and you can see the fight going out of them.": "",
+  "To arms!": "",
+  "To battle!": "",
+  "Very well.": "",
+  "You shake your head. %leader% laughs and spits in the dirt, then walks back to his men.\\n\\n": "",
+  "[img]gfx/ui/events/event_35.png[/img]": "",
+  "[img]gfx/ui/events/event_87.png[/img]": "",
+  "fights the duel with [color=": "",
+  "the leader": "",
+  "your champion": "",
+  "%SPEECH_ON%They know what you carry. The %party% have come for it, and they make camp not far from here. Their master swears he will be the one to break the blade.%SPEECH_OFF%\\n\\n": "",
+  "At your side the eye in Chaos Mind's crossguard opens, and it is hungry.": "",
+  "Black Skull": "",
+  "Hunt them.": "",
+  "It grows.": ""
+ },
+ "ctx": {
+  "Aura of 10 waits until the stash has a free slot": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "Kill all of The Ten, ten champions around": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "Killed The Ten": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "Never alone.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "Ten champions ride together, and the town would sleep easier with them dead.": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "Ten named human champions, all in one party": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "You gain Aura of 10": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% hears you out and pays without haggling.%SPEECH_ON%Ten champions. I'd have said it couldn't be done.%SPEECH_OFF%His eyes keep drifting to the space behind the wielder, as if he could almost see something standing there.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_140.png[/img]{The last of The Ten falls, and the field goes quiet. Around the neck of the first of them hangs a gold medallion, warm as a living thing.\\n\\nWhen the wielder lifts it, the air behind him fills with pale shapes. Ten of them, shields up, and they do not go away. Time to collect the pay in %townname%.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% doesn't sit down.%SPEECH_ON%Ten riders. Champions, every one of them, sworn to ride together until one of them holds a blade worth the oath. They've been seen around %townname%, and they've heard of yours.%SPEECH_OFF%He looks at Chaos Mind for a long moment.%SPEECH_ON%They wear a medallion between them, gold. Whoever holds it never walks alone, they say. Kill all ten and keep it, for all I care. I'll add %reward% crowns so they never ride through here again.%SPEECH_OFF%}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "{Not now. | Ten champions is too much for us right now.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "{Ten champions. Let's talk pay. | The %companyname% can do this, for the right price.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ],
+  "A band under a black skull banner has come for the blade you carry. The town wants them gone.": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Broke the black skull": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Chaos Mind now grants +": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Failed to break the black skull": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Hunt down the": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Next time, the blade.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut",
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "The skull is broken.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut",
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Their leader must die to Chaos Mind": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "This part of the hunt will be offered again from tomorrow": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% counts the crowns out himself, and doesn't look at the blade while he does.%SPEECH_ON%The roads are quiet again. Whatever that thing you carry is, it did its work.%SPEECH_OFF%}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_140.png[/img]{Their master lies dead on the blade and the last of the %party% under their own banner. You pull the black skull down and hold it to the blade, and the cloth blackens and crumbles to ash in your hands.\\n\\nThat night the wielder sleeps like the dead and wakes before dawn, rested as he has never been. Time to collect the pay in %townname%.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% has a ragged banner spread over his table: black cloth, a skull painted on it in white.%SPEECH_ON%They nailed this to a post outside our walls. The %party%. They make camp not far from here, and they say their master will break the blade you carry.%SPEECH_OFF%He glances at Chaos Mind and quickly away again.%SPEECH_ON%I don't care about your sword. I care that they're scaring off every trader on the road. Kill them, and kill their master, and %reward% crowns are yours.%SPEECH_OFF%At your side the eye in the crossguard opens, and it is hungry.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_143.png[/img]{The %party% are gone, but their master did not die on the blade. The eye in the crossguard stays shut, and %employer% will not pay for half a job.\\n\\nSomewhere a new black skull is being painted.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "max fatigue per +1% damage from kills": [
+   "текст @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "{Not now. | We'll deal with them another time.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "{The blade wants their master anyway. Let's talk pay. | The %companyname% can do this, for the right price.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "A red dragon has come down from the mountains, and the town is burning at its edges.": [
+   "текст @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "Dragonslayers.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "It takes to the sky, and it breathes fire": [
+   "текст @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "Its hoard goes to whoever slays it": [
+   "текст @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "Slay the Red Dragon near": [
+   "текст @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "Slew the Red Dragon": [
+   "текст @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% has already heard. Half the town lines the road to see the company come back.%SPEECH_ON%A dragon. They'll sing about this, you know. Badly, but they'll sing.%SPEECH_OFF%He pays in full, and doesn't haggle.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_140.png[/img]{The dragon is dead. It takes the whole company to lever its head off the ground, and the blade drinks so long from the wound that the wielder has to be pulled away.\\n\\nIn the ashes of its last fire lie the bones of everything it has eaten, and the gold it slept on. Time to collect the pay in %townname%.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_143.png[/img]{%employer% doesn't sit. Through the window behind him, smoke still rises over the outlying farms.%SPEECH_ON%A dragon. A red one, big as a barn, with wings that blot out the sun. It burned three farms last night and took the cattle whole.%SPEECH_OFF%He looks at the blade at your side, and for once he doesn't look away.%SPEECH_ON%They say that thing of yours eats whatever it kills. Let it eat this. %reward% crowns, and whatever the beast sleeps on is yours.%SPEECH_OFF%}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "{Not now. | Find someone else to feed it.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "{The blade has never tasted dragon. Let's talk pay. | The %companyname% will slay your dragon, for the right price.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "scripts/ai/tactical/agents/chaos_mind_red_dragon_agent": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon.nut"
+  ],
+  "scripts/items/loot/lindwurm_hoard_item": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon.nut"
+  ],
+  "scripts/items/misc/lindwurm_blood_item": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon.nut"
+  ],
+  "scripts/items/misc/lindwurm_scales_item": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon.nut"
+  ],
+  "Red Dragon's Head": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon_part.nut"
+  ],
+  "Red Dragon's Tail": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon_part.nut"
+  ],
+  "Red Dragon's Wing": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon_part.nut"
+  ],
+  "scripts/ai/tactical/agents/chaos_mind_red_dragon_part_agent": [
+   "текст @ scripts/entity/tactical/enemies/chaos_mind_red_dragon_part.nut"
+  ],
+  "A greatsword stands buried in the frozen ground. The snow around it is stained violet, and something in its hilt is watching.": [
+   "текст @ scripts/entity/world/locations/chaos_mind_altar_location.nut"
+  ],
+  "scripts/entity/world/location": [
+   "текст @ scripts/entity/world/locations/chaos_mind_altar_location.nut"
+  ],
+  "%SPEECH_ON%And where would you carry me? Make room first.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "%SPEECH_ON%Eight. Eight lives, freely given, and I am yours.%SPEECH_OFF%": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "%SPEECH_ON%You cannot spare what I ask. Come back with more men.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "A greatsword stands buried point-first in the ice, black as a hole in the world. The snow around it is stained violet, and no wind touches it.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "Free a slot in your stash. No one was sacrificed.": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "In the crossguard an eye opens and finds you. Its voice is in every man's head at once, patient and hungry.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "Leave.": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "Not now.": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut",
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Offer eight brothers to the eye.": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut",
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "Only a cracked hollow in the ice remains where the blade once stood. The snow around it is still faintly violet.": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "Take Chaos Mind.": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut",
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "The chosen walk to the blade one by one. None of them run. When the last of them falls, the ice cracks and the greatsword slides free into your hands, warm as a living thing.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "The eye looks over the company and closes again, unimpressed.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "The eye watches your overloaded wagons with something like amusement.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "The rest of the company will not meet your eyes for a long time.": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "You gain": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "You need at least %required% brothers who can be offered, and someone must be left to carry the blade. You have %eligible% who can be offered.": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "[img]gfx/ui/events/event_140.png[/img]": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut",
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "[img]gfx/ui/events/event_143.png[/img]": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut",
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "[img]gfx/ui/events/event_28.png[/img]": [
+   "Text @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "has been sacrificed": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "scripts/events/event": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "ui/items/": [
+   "текст @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "An old man at the well looks long at Chaos Mind.%SPEECH_ON%They've heard of that one. They wear a medallion between them, gold, and they say whoever holds it never walks alone. Kill all ten and it's yours. If you live.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Another day, then.": [
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut",
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Chaos Mind kills": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Hunt The Ten.": [
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "In %town% the talk is all of ten riders. Champions every one of them, the taverners say, sworn to ride together until one of them holds a blade worth the oath.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Move out.": [
+   "Text @ scripts/events/events/chaos_mind_aura_event.nut",
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut",
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Opened at": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Reward: Aura of 10, an amulet that makes the company count as ten seasoned men on the map": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "The Ten will be heard of again another day.": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "The Ten:": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "The eye in the crossguard opens. Two hundred and fifty souls, and it wants ten more.": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "The last of The Ten falls, and the field goes quiet. Around the neck of the first of them, the one who rode in front, hangs a gold medallion, warm as a living thing.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "The old man points down the road.%SPEECH_ON%They ride %where%. You'll know them. Ten banners would be quieter.%SPEECH_OFF%": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "They are marked on the map. Press": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "When the wielder lifts it, the air behind him fills with pale shapes. Ten of them, shields up, and they do not go away.": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "You ride where the old man pointed, but the road is empty and the tracks lead nowhere.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "the town": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "to see where they are": [
+   "текст @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "%SPEECH_ON%Send me your best! One of yours against me, and let the gods watch. Or are you all cowards?%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "%SPEECH_ON%Then you all die together.%SPEECH_OFF%": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "%[/color] to all his combat stats (his men wear": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "%duelist% stands over the body of %leader%, chest heaving. For a long moment there is no sound at all.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "%leader% raises his weapon over %duelist% and howls. His men take up the cry, and they come at you with their blood up.": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "A Challenge": [
+   "Title @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Before the lines close, %leader% walks out alone into the open ground between you, weapon raised. Behind him his men bang their shields and roar.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "By the time you have chosen, the challenger is nowhere to be seen.": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Charge while they waver!": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "He carries himself like a man with an army at his back. Every bit of iron his men wear seems to stand behind him.": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "His men start the battle breaking": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "His men start the battle confident": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "It is over.": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Refuse. We fight as a company.": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Send ": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Then the company roars. Across the field, his men look at one another, and you can see the fight going out of them.": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "To arms!": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "To battle!": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "Very well.": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut",
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "You shake your head. %leader% laughs and spits in the dirt, then walks back to his men.\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "[img]gfx/ui/events/event_35.png[/img]": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "[img]gfx/ui/events/event_87.png[/img]": [
+   "Text @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "fights the duel with [color=": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "the leader": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "your champion": [
+   "текст @ scripts/events/events/chaos_mind_duel_event.nut"
+  ],
+  "%SPEECH_ON%They know what you carry. The %party% have come for it, and they make camp not far from here. Their master swears he will be the one to break the blade.%SPEECH_OFF%\\n\\n": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "At your side the eye in Chaos Mind's crossguard opens, and it is hungry.": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Black Skull": [
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "Hunt them.": [
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut",
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "It grows.": [
+   "Text @ scripts/events/events/chaos_mind_quest_event.nut",
+   "текст @ scripts/events/events/chaos_mind_quest_event.nut"
+  ]
+ }
+}

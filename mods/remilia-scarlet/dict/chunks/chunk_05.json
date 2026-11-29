@@ -1,0 +1,258 @@
+{
+ "chunk": "05",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "The blood of those you transform is also your burden. When the Kindred in your bloodline becomes thirsty, goes into a blood frenzy, or dies in that state, the weight weighs on you until you take care of your bloodline.": "",
+  "Your Kindred is safe and sound, and there is no burden on you.": "",
+  "[/color] - One of your blood died in agony Kindred": "",
+  "[/color], causing damage [color=": "",
+  "Melee and ranged skills [color=": "",
+  "The trajectory of fate was arbitrarily manipulated at the vampire lord's fingertips. With her absolute majesty, she turned the surroundings into an endless bloody carnival, making all mortal resistance futile.": "",
+  "]+3[/color] fatigue value": "",
+  "extraordinary existence": "",
+  "%; It will become invalid if it is separated from the adjacent area.": "",
+  ", actual [color=": "",
+  ", blood supply [color=": "",
+  ", but each blood-crazy offspring (≥70) will be +": "",
+  ", heavy burden of blood [color=": "",
+  ", melee damage": "",
+  ", melee skills": "",
+  ", melee/range skills and melee/range defense +": "",
+  ", the next generation’s bloodline is burdened -": "",
+  ", the upper limit of action points is at least": "",
+  ",RemiliaBlood ArtDamage +": "",
+  ";Every Bleeding enemy on the field causes all -": "",
+  ";Vampire Fork Melee hits itself when activated -": "",
+  "All attributes": "",
+  "Blood Pool: Currently available blood [color=#e63946]": "",
+  "Blood Tide up to [color=#e63946]": "",
+  "Blood Tide: Cumulative wake-up value of this field [color=#e63946]": "",
+  "Current moon phase bonus:": "",
+  "Current moon phase: [color=#e63946]": "",
+  "Daily Hunger and Thirst Growth: Basic [color=": "",
+  "Dependents who inherit the Scarlet Devil Mansion bloodline are still full of bloodline power and still receive all attribute bonuses that decrease with rank.": "",
+  "Hungry: [color=": "",
+  "Kindred": "",
+  "KindredMilitary Strength: For every [color=#e63946]2[/color] alive in the battle, the action point limit is Kindred [color=": "",
+  "Level: [color=#e63946]": "",
+  "Majesty: The melee skills and melee defense of enemies adjacent to Remilia are reduced.": "",
+  "Mistress of the Scarlet Devil Mansion(": "",
+  "Relieve blood thirst (after battle/daily): At the end of the battle, each surviving Blood Bag causes all -": "",
+  "Relieve blood thirst (in battle): Killing the enemy causes all Kindred -": "",
+  "The low-level Kindred whose bloodline is already thin will no longer receive the vampire attribute bonus, and only has the instinct of blood-sucking, Blood Pool and hunger and thirst.": "",
+  "The master of Scarlet Devil Mansion, the vampire of fate and blood. The first generation Kindred gets all attributes +10; Blood Tide will promote her to upgrade between the three stages of Young Moon, New Moon, and Red Moon. After the battle, the moon phase and Blood Pool reset.": "",
+  "The master of Scarlet Devil Mansion, the vampire of fate and blood. The first generation Kindred has all attributes +10, and can be upgraded between the three stages of Young Moon, New Moon, and Red Moon; after the battle, the moon phase and Blood Pool are reset.": "",
+  "[/color] (at least +1 daily)": "",
+  "[/color] enters New Moon, [color=#e63946]": "",
+  "[/color] enters Red Moon.": "",
+  "]+1[/color] (current [color=": "",
+  "scripts/skills/effects/remilia_blood_majesty_effect": "",
+  "scripts/skills/effects/remilia_hunger_display_effect": "",
+  "0.4rem 0.9rem": "",
+  "Blood Pool ... Blood Tide ...": "",
+  "use strict": ""
+ },
+ "ctx": {
+  "The blood of those you transform is also your burden. When the Kindred in your bloodline becomes thirsty, goes into a blood frenzy, or dies in that state, the weight weighs on you until you take care of your bloodline.": [
+   "Description @ scripts/skills/traits/remilia_responsibility_trait.nut",
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Your Kindred is safe and sound, and there is no burden on you.": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "[/color] - One of your blood died in agony Kindred": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "[/color], causing damage [color=": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Melee and ranged skills [color=": [
+   "текст @ scripts/skills/traits/remilia_rosenberg_family_trait.nut"
+  ],
+  "The trajectory of fate was arbitrarily manipulated at the vampire lord's fingertips. With her absolute majesty, she turned the surroundings into an endless bloody carnival, making all mortal resistance futile.": [
+   "Description @ scripts/skills/traits/remilia_rosenberg_family_trait.nut",
+   "текст @ scripts/skills/traits/remilia_rosenberg_family_trait.nut"
+  ],
+  "]+3[/color] fatigue value": [
+   "текст @ scripts/skills/traits/remilia_rosenberg_family_trait.nut"
+  ],
+  "extraordinary existence": [
+   "Name @ scripts/skills/traits/remilia_rosenberg_family_trait.nut",
+   "текст @ scripts/skills/traits/remilia_rosenberg_family_trait.nut"
+  ],
+  "%; It will become invalid if it is separated from the adjacent area.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", actual [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", blood supply [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", but each blood-crazy offspring (≥70) will be +": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", heavy burden of blood [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", melee damage": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", melee skills": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", melee/range skills and melee/range defense +": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", the next generation’s bloodline is burdened -": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ", the upper limit of action points is at least": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ",RemiliaBlood ArtDamage +": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ";Every Bleeding enemy on the field causes all -": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  ";Vampire Fork Melee hits itself when activated -": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "All attributes": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Blood Pool: Currently available blood [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Blood Tide up to [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Blood Tide: Cumulative wake-up value of this field [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Current moon phase bonus:": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Current moon phase: [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Daily Hunger and Thirst Growth: Basic [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Dependents who inherit the Scarlet Devil Mansion bloodline are still full of bloodline power and still receive all attribute bonuses that decrease with rank.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Hungry: [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Kindred": [
+   "Name @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "KindredMilitary Strength: For every [color=#e63946]2[/color] alive in the battle, the action point limit is Kindred [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Level: [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Majesty: The melee skills and melee defense of enemies adjacent to Remilia are reduced.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Mistress of the Scarlet Devil Mansion(": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Relieve blood thirst (after battle/daily): At the end of the battle, each surviving Blood Bag causes all -": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "Relieve blood thirst (in battle): Killing the enemy causes all Kindred -": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "The low-level Kindred whose bloodline is already thin will no longer receive the vampire attribute bonus, and only has the instinct of blood-sucking, Blood Pool and hunger and thirst.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "The master of Scarlet Devil Mansion, the vampire of fate and blood. The first generation Kindred gets all attributes +10; Blood Tide will promote her to upgrade between the three stages of Young Moon, New Moon, and Red Moon. After the battle, the moon phase and Blood Pool reset.": [
+   "Description @ scripts/skills/traits/remilia_trait.nut",
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "The master of Scarlet Devil Mansion, the vampire of fate and blood. The first generation Kindred has all attributes +10, and can be upgraded between the three stages of Young Moon, New Moon, and Red Moon; after the battle, the moon phase and Blood Pool are reset.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "[/color] (at least +1 daily)": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "[/color] enters New Moon, [color=#e63946]": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "[/color] enters Red Moon.": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "]+1[/color] (current [color=": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "scripts/skills/effects/remilia_blood_majesty_effect": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "scripts/skills/effects/remilia_hunger_display_effect": [
+   "текст @ scripts/skills/traits/remilia_trait.nut"
+  ],
+  "0.4rem 0.9rem": [
+   "текст @ ui/mods/remilia/remilia_pool_counter.js"
+  ],
+  "Blood Pool ... Blood Tide ...": [
+   "текст @ ui/mods/remilia/remilia_pool_counter.js"
+  ],
+  "use strict": [
+   "текст @ ui/mods/remilia/remilia_pool_counter.js"
+  ]
+ }
+}

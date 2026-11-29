@@ -1,0 +1,557 @@
+{
+ "chunk": "04",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "]Counterattacks whenever attacked[/color], whether the attack hits or misses": "",
+  "U.N.Owen (used)": "",
+  "Drained of blood": "",
+  "This creature is suffering from wounds caused by the blood demon Bleeding, next [color=": "",
+  "[/color] Health. The gorefiend drinks the blood that is shed.": "",
+  "[/color] lost every round during the round [color=": "",
+  "A withered body bound by the Vampires. It fights for you and oozes towards Blood Pool at the start of each of its turns [color=": "",
+  "[/color] blood.": "",
+  "Majesty": "",
+  "Melee Defense [color=": "",
+  "Suppressed by Mistress of the Scarlet Devil Mansion's Majesty, melee attack and melee defense decrease; they recover when leaving her side.": "",
+  "Blood Mark": "",
+  "This target is marked with blood. RemiliaThe damage dealt ignores armor.": "",
+  "Additional reply per round [color=": "",
+  "Blood and death, for the princess of the dead.": "",
+  "Only triggers Remilia; triggers when health drops below 30%, or when this hit would fall below that threshold.": "",
+  "Septet for a Dead Princess": "",
+  "Take all damage [color=": "",
+  "The morale of this battle is locked at [color=": "",
+  "[/color] points of fatigue": "",
+  "]Confident[/color]": "",
+  "The bright red moon protects her, reducing the damage she takes.": "",
+  "get hurt [color=": "",
+  "Unbearable hunger and thirst have caused this Kindred to completely lose control and attack the nearest living creature, friend or foe. Only higher-order Kindred could have suppressed it. Feed your Kindred before hunger and thirst devour them.": "",
+  "blood madness": "",
+  "scripts/ai/tactical/agents/charmed_player_agent": "",
+  "Gungnir is used": "",
+  "%[/color]. Daily hunger and thirst growth: Basic +": "",
+  "(Minimum +1 daily). Enemy death and Bleeding will relieve the hunger and thirst of all Kindred.": "",
+  ")[/color]. Current fix: Melee skills [color=": "",
+  ", Bloodline Burden +": "",
+  ", blood supply -": "",
+  "This Kindred is feeling horny.": "",
+  "This Kindred's thirst is [color=": "",
+  "[/color], melee damage [color=": "",
+  "Grace of the Night King is not effective: the maximum armor value of the equipment is not 0. This form only displays the stage and does not provide passive and stage Blood Art damage increase.": "",
+  "New Moon Form": "",
+  "New Moon rose, and the eldest lady finally started the game seriously.": "",
+  "RemiliaBlood Artdamage [color=": "",
+  "Remote defense [color=": "",
+  "Remote skills [color=": "",
+  "The upper limit of action points is fixed at least [color=": "",
+  "Far and near skills and far and near defense [color=": "",
+  "Nightless Castle": "",
+  "Nightless Castle under Red Moon overwhelmed this target, causing its offense and defense to drop across the board.": "",
+  "In this battle, Scarlet Nightless Castle has already happened once.": "",
+  "Scarlet Nightless Castle has been released": "",
+  "Additional melee skills [color=": "",
+  "Additional ranged skills [color=": "",
+  "Additional remote defense [color=": "",
+  "Extra melee defense [color=": "",
+  "Red Moon Form": "",
+  "Red Moon has risen.": "",
+  "Already played": "",
+  "Blood Art blood-sucking[color=": "",
+  "Damage taken reduced [color=": "",
+  "Not played": "",
+  "Septet for a Dead Princess (Played)": "",
+  "The chess piece switches to the corresponding stage [color=": "",
+  "] Double [/color] (when empty-handed: normal Blood Art 50%, heartbroken 100%)": "",
+  "] Morale is locked to self-confidence [/color], this battle will no longer waver": "",
+  "]Golden Eye Form[/color]": "",
+  "Escaped the stun, but lost": "",
+  "Resisted the stun, but fell into a daze instead.": "",
+  "This character is knocked unconscious by the pressure of Red Moon, which lasts [color=": "",
+  "[/color] turns, during which no action can be taken.": "",
+  "by virtue of": "",
+  "scripts/skills/effects/dazed_effect": "",
+  "%[/color] converted to treatment": "",
+  "Each time it takes effect, it reduces itself [color=": "",
+  "Kindred Temporarily exposes its fangs. Melee damage will restore its own health and use new Bleeding to quench its thirst.": "",
+  "Ranged damage and armor damage do not drain blood.": "",
+  "scripts/skills/perks/remilia_art_perk": "",
+  "Grace of the Night King": "",
+  "Maximum health value [color=": "",
+  "New Moon/Red Moon phase passive and Blood Art damage increase take effect.": "",
+  "Night King will not hide the moonlight in an iron shell. When not equipped with any armor, Remilia's three-stage form is completely released.": "",
+  "The active value is converted into Blood Art damage: [color=": "",
+  "The current total maximum armor value of the head and body: [color=": "",
+  "The total maximum armor value required for the head and body is [color=": "",
+  "]0[/color]; The current passive and stage Blood Art damage increase is not effective.": "",
+  "Main hand: [color=": "",
+  "New Moon and Red MoonBlood Art are available; RemiliaBlood Art can suck blood.": "",
+  "Pride of the Night King": "",
+  "She allowed Fan Tie to be a sideshow, but she would not allow the blood of fate to be attached to the weapon. New Moon and Red MoonBlood Art will only respond when no main or off-hand items are equipped.": "",
+  "When an adjacent unit's melee attack Remilia misses, Remilia will counterattack once Crimson Strike without consumption or fatigue.": "",
+  "When holding main or off-hand items, New Moon/Red MoonBlood Art and RemiliaBlood Art lifesteal are blocked. Young MoonBlood Art, Blood Bag and Grant Blood can still be used.": "",
+  "[/color], Deputy: [color=": "",
+  "% probability resistance)": "",
+  "%, stun resistance +100% (requires twice the proportion of damage to become disabled; there is": "",
+  "All attributes [color=": "",
+  "And [color=": "",
+  "Experience gained [color=": "",
+  "First Kindred: The Devil's Sister": "",
+  "Kill any unit to reset the timer and cancel it, [color=": "",
+  "The Basement Sister": "",
+  "The resident of the Scarlet Devil Mansion's basement, gifted with the power to \\\"destroy everything.\\\" Her strength and reason are equally extreme, so fear never shakes her. Destruction is her only sustenance; leave her too long without destroying anything, and that urge turns inward to gnaw at her.": "",
+  "[/color] will take effect if there is no kill for days": "",
+  "]Destroyer in Her Palm[/color]": "",
+  "]Effective[/color]: Maximum health -20%, active +10%, melee +10%": "",
+  "]Eternal Confidence[/color]: immune to all morale changes": "",
+  "]Extraordinary Being[/color]: Injury Threshold +": "",
+  "]Immune to night[/color]: unaffected by nighttime vision and ranged penalties": "",
+  "]Lifesteal is not required; kills with equipped weapons count as well.[/color]": "",
+  "days[/color]": "",
+  "scripts/skills/traits/character_trait": "",
+  "As night falls, the owner of Scarlet Devil Mansion takes back the power that belongs to the vampire. Gain moderate attack and defense, initiative and determination bonuses in night battles, and be immune to various abnormalities.": "",
+  "Basic vision is at least [color=": "",
+  "Immune to poisoning/Bleeding/fire/displacement/stun/entangle/mental attack/new injury/morale effect at night.": "",
+  "It is not currently night, and the combat bonus of Night King has not yet taken effect.": "",
+  "Night King": "",
+  "[/color], night extra [color=": "",
+  "] At night [/color], melee attack, ranged attack, and melee defense are increased by 10%, initiative value is increased by 10%, long-range defense is increased by 25%, determination is increased by 10%, and +3 long-range range hit correction is obtained.": "",
+  "%[/color], damaged [color=": "",
+  "Bloodline Burden": "",
+  "Bloodline Burden: [color=": "",
+  "Famous Blood Maniac)": "",
+  "Grief: [color=": "",
+  "It's in your blood": "",
+  "NameKindred suffers": ""
+ },
+ "ctx": {
+  "]Counterattacks whenever attacked[/color], whether the attack hits or misses": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "U.N.Owen (used)": [
+   "Name @ scripts/skills/effects/flandre_un_owen_used_effect.nut",
+   "текст @ scripts/skills/effects/flandre_un_owen_used_effect.nut"
+  ],
+  "Drained of blood": [
+   "KilledString @ scripts/skills/effects/remilia_bleed_effect.nut",
+   "текст @ scripts/skills/effects/remilia_bleed_effect.nut"
+  ],
+  "This creature is suffering from wounds caused by the blood demon Bleeding, next [color=": [
+   "текст @ scripts/skills/effects/remilia_bleed_effect.nut"
+  ],
+  "[/color] Health. The gorefiend drinks the blood that is shed.": [
+   "текст @ scripts/skills/effects/remilia_bleed_effect.nut"
+  ],
+  "[/color] lost every round during the round [color=": [
+   "текст @ scripts/skills/effects/remilia_bleed_effect.nut"
+  ],
+  "A withered body bound by the Vampires. It fights for you and oozes towards Blood Pool at the start of each of its turns [color=": [
+   "текст @ scripts/skills/effects/remilia_blood_bag_effect.nut"
+  ],
+  "[/color] blood.": [
+   "текст @ scripts/skills/effects/remilia_blood_bag_effect.nut"
+  ],
+  "Majesty": [
+   "Name @ scripts/skills/effects/remilia_blood_majesty_effect.nut"
+  ],
+  "Melee Defense [color=": [
+   "текст @ scripts/skills/effects/remilia_blood_majesty_effect.nut"
+  ],
+  "Suppressed by Mistress of the Scarlet Devil Mansion's Majesty, melee attack and melee defense decrease; they recover when leaving her side.": [
+   "текст @ scripts/skills/effects/remilia_blood_majesty_effect.nut"
+  ],
+  "Blood Mark": [
+   "Name @ scripts/skills/effects/remilia_blood_mark_effect.nut",
+   "текст @ scripts/skills/effects/remilia_blood_mark_effect.nut"
+  ],
+  "This target is marked with blood. RemiliaThe damage dealt ignores armor.": [
+   "текст @ scripts/skills/effects/remilia_blood_mark_effect.nut"
+  ],
+  "Additional reply per round [color=": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "Blood and death, for the princess of the dead.": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "Only triggers Remilia; triggers when health drops below 30%, or when this hit would fall below that threshold.": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "Septet for a Dead Princess": [
+   "Name @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut",
+   "Name @ scripts/skills/effects/remilia_septet_info_effect.nut",
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "Take all damage [color=": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "The morale of this battle is locked at [color=": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "[/color] points of fatigue": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "]Confident[/color]": [
+   "текст @ scripts/skills/effects/remilia_bloody_cataclysm_effect.nut"
+  ],
+  "The bright red moon protects her, reducing the damage she takes.": [
+   "текст @ scripts/skills/effects/remilia_forever_scarlet_effect.nut"
+  ],
+  "get hurt [color=": [
+   "текст @ scripts/skills/effects/remilia_forever_scarlet_effect.nut"
+  ],
+  "Unbearable hunger and thirst have caused this Kindred to completely lose control and attack the nearest living creature, friend or foe. Only higher-order Kindred could have suppressed it. Feed your Kindred before hunger and thirst devour them.": [
+   "текст @ scripts/skills/effects/remilia_frenzy_effect.nut"
+  ],
+  "blood madness": [
+   "Name @ scripts/skills/effects/remilia_frenzy_effect.nut",
+   "текст @ remilia/hunger.nut"
+  ],
+  "scripts/ai/tactical/agents/charmed_player_agent": [
+   "текст @ scripts/skills/effects/remilia_frenzy_effect.nut"
+  ],
+  "Gungnir is used": [
+   "Name @ scripts/skills/effects/remilia_gungnir_used_effect.nut",
+   "текст @ scripts/skills/effects/remilia_gungnir_used_effect.nut"
+  ],
+  "%[/color]. Daily hunger and thirst growth: Basic +": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  "(Minimum +1 daily). Enemy death and Bleeding will relieve the hunger and thirst of all Kindred.": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  ")[/color]. Current fix: Melee skills [color=": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  ", Bloodline Burden +": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  ", blood supply -": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  "This Kindred is feeling horny.": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  "This Kindred's thirst is [color=": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  "[/color], melee damage [color=": [
+   "текст @ scripts/skills/effects/remilia_hunger_display_effect.nut"
+  ],
+  "Grace of the Night King is not effective: the maximum armor value of the equipment is not 0. This form only displays the stage and does not provide passive and stage Blood Art damage increase.": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "New Moon Form": [
+   "Name @ scripts/skills/effects/remilia_new_moon_effect.nut",
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "New Moon rose, and the eldest lady finally started the game seriously.": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "RemiliaBlood Artdamage [color=": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "Remote defense [color=": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "Remote skills [color=": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "The upper limit of action points is fixed at least [color=": [
+   "текст @ scripts/skills/effects/remilia_new_moon_effect.nut"
+  ],
+  "Far and near skills and far and near defense [color=": [
+   "текст @ scripts/skills/effects/remilia_nightless_castle_effect.nut"
+  ],
+  "Nightless Castle": [
+   "Name @ scripts/skills/effects/remilia_nightless_castle_effect.nut",
+   "текст @ scripts/skills/effects/remilia_nightless_castle_effect.nut"
+  ],
+  "Nightless Castle under Red Moon overwhelmed this target, causing its offense and defense to drop across the board.": [
+   "текст @ scripts/skills/effects/remilia_nightless_castle_effect.nut"
+  ],
+  "In this battle, Scarlet Nightless Castle has already happened once.": [
+   "текст @ scripts/skills/effects/remilia_nightless_castle_used_effect.nut"
+  ],
+  "Scarlet Nightless Castle has been released": [
+   "Name @ scripts/skills/effects/remilia_nightless_castle_used_effect.nut",
+   "текст @ scripts/skills/effects/remilia_nightless_castle_used_effect.nut"
+  ],
+  "Additional melee skills [color=": [
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Additional ranged skills [color=": [
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Additional remote defense [color=": [
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Extra melee defense [color=": [
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Red Moon Form": [
+   "Name @ scripts/skills/effects/remilia_red_moon_effect.nut",
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Red Moon has risen.": [
+   "текст @ scripts/skills/effects/remilia_red_moon_effect.nut"
+  ],
+  "Already played": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "Blood Art blood-sucking[color=": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "Damage taken reduced [color=": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "Not played": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "Septet for a Dead Princess (Played)": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "The chess piece switches to the corresponding stage [color=": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "] Double [/color] (when empty-handed: normal Blood Art 50%, heartbroken 100%)": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "] Morale is locked to self-confidence [/color], this battle will no longer waver": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "]Golden Eye Form[/color]": [
+   "текст @ scripts/skills/effects/remilia_septet_info_effect.nut"
+  ],
+  "Escaped the stun, but lost": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "Resisted the stun, but fell into a daze instead.": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "This character is knocked unconscious by the pressure of Red Moon, which lasts [color=": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "[/color] turns, during which no action can be taken.": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "by virtue of": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "scripts/skills/effects/dazed_effect": [
+   "текст @ scripts/skills/effects/remilia_stunned_effect.nut"
+  ],
+  "%[/color] converted to treatment": [
+   "текст @ scripts/skills/effects/remilia_vampire_fork_effect.nut"
+  ],
+  "Each time it takes effect, it reduces itself [color=": [
+   "текст @ scripts/skills/effects/remilia_vampire_fork_effect.nut"
+  ],
+  "Kindred Temporarily exposes its fangs. Melee damage will restore its own health and use new Bleeding to quench its thirst.": [
+   "текст @ scripts/skills/effects/remilia_vampire_fork_effect.nut"
+  ],
+  "Ranged damage and armor damage do not drain blood.": [
+   "текст @ scripts/skills/effects/remilia_vampire_fork_effect.nut"
+  ],
+  "scripts/skills/perks/remilia_art_perk": [
+   "текст @ scripts/skills/perks/perk_remilia_ecstasy.nut"
+  ],
+  "Grace of the Night King": [
+   "Name @ scripts/skills/special/remilia_jigong_skill.nut",
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "Maximum health value [color=": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "New Moon/Red Moon phase passive and Blood Art damage increase take effect.": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "Night King will not hide the moonlight in an iron shell. When not equipped with any armor, Remilia's three-stage form is completely released.": [
+   "Description @ scripts/skills/special/remilia_jigong_skill.nut",
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "The active value is converted into Blood Art damage: [color=": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "The current total maximum armor value of the head and body: [color=": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "The total maximum armor value required for the head and body is [color=": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "]0[/color]; The current passive and stage Blood Art damage increase is not effective.": [
+   "текст @ scripts/skills/special/remilia_jigong_skill.nut"
+  ],
+  "Main hand: [color=": [
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "New Moon and Red MoonBlood Art are available; RemiliaBlood Art can suck blood.": [
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "Pride of the Night King": [
+   "Name @ scripts/skills/special/remilia_pride_skill.nut",
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "She allowed Fan Tie to be a sideshow, but she would not allow the blood of fate to be attached to the weapon. New Moon and Red MoonBlood Art will only respond when no main or off-hand items are equipped.": [
+   "Description @ scripts/skills/special/remilia_pride_skill.nut",
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "When an adjacent unit's melee attack Remilia misses, Remilia will counterattack once Crimson Strike without consumption or fatigue.": [
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "When holding main or off-hand items, New Moon/Red MoonBlood Art and RemiliaBlood Art lifesteal are blocked. Young MoonBlood Art, Blood Bag and Grant Blood can still be used.": [
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "[/color], Deputy: [color=": [
+   "текст @ scripts/skills/special/remilia_pride_skill.nut"
+  ],
+  "% probability resistance)": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "%, stun resistance +100% (requires twice the proportion of damage to become disabled; there is": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "All attributes [color=": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "And [color=": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "Experience gained [color=": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "First Kindred: The Devil's Sister": [
+   "Name @ scripts/skills/traits/flandre_trait.nut",
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "Kill any unit to reset the timer and cancel it, [color=": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "The Basement Sister": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "The resident of the Scarlet Devil Mansion's basement, gifted with the power to \\\"destroy everything.\\\" Her strength and reason are equally extreme, so fear never shakes her. Destruction is her only sustenance; leave her too long without destroying anything, and that urge turns inward to gnaw at her.": [
+   "Description @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "[/color] will take effect if there is no kill for days": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Destroyer in Her Palm[/color]": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Effective[/color]: Maximum health -20%, active +10%, melee +10%": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Eternal Confidence[/color]: immune to all morale changes": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Extraordinary Being[/color]: Injury Threshold +": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Immune to night[/color]: unaffected by nighttime vision and ranged penalties": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "]Lifesteal is not required; kills with equipped weapons count as well.[/color]": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "days[/color]": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "scripts/skills/traits/character_trait": [
+   "текст @ scripts/skills/traits/flandre_trait.nut"
+  ],
+  "As night falls, the owner of Scarlet Devil Mansion takes back the power that belongs to the vampire. Gain moderate attack and defense, initiative and determination bonuses in night battles, and be immune to various abnormalities.": [
+   "Description @ scripts/skills/traits/remilia_night_king_trait.nut",
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "Basic vision is at least [color=": [
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "Immune to poisoning/Bleeding/fire/displacement/stun/entangle/mental attack/new injury/morale effect at night.": [
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "It is not currently night, and the combat bonus of Night King has not yet taken effect.": [
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "Night King": [
+   "Name @ scripts/skills/traits/remilia_night_king_trait.nut",
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "[/color], night extra [color=": [
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "] At night [/color], melee attack, ranged attack, and melee defense are increased by 10%, initiative value is increased by 10%, long-range defense is increased by 25%, determination is increased by 10%, and +3 long-range range hit correction is obtained.": [
+   "текст @ scripts/skills/traits/remilia_night_king_trait.nut"
+  ],
+  "%[/color], damaged [color=": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Bloodline Burden": [
+   "Name @ scripts/skills/traits/remilia_responsibility_trait.nut",
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Bloodline Burden: [color=": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Famous Blood Maniac)": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "Grief: [color=": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "It's in your blood": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ],
+  "NameKindred suffers": [
+   "текст @ scripts/skills/traits/remilia_responsibility_trait.nut"
+  ]
+ }
+}

@@ -1,0 +1,553 @@
+{
+ "chunk": "04",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "the company owns Chaos Mind": "",
+  "tiles from that town, led by a champion. It's marked on the map with a ring, and other parties leave it alone.": "",
+  "times faster (the hidden enemy turn speed in Mod Settings), even in sight, so you don't wait on fifty skeletons walking one by one. Your brothers' turns run at normal speed.": "",
+  "scripts/mods/chaos_mind/notice_screen": "",
+  "Can't stand being near": "",
+  "Never loses morale when an ally dies. Cut off from his brothers: other units can't raise his morale, not even with Rally the Troops.": "",
+  "Nothing reaches him but the eye. Immunity against being charmed by Hexen and against the Horrific Scream of Geists.": "",
+  "Saw what": "",
+  "became in battle": "",
+  "butcher a brother for the blade": "",
+  "scripts/skills/actives/charm_skill": "",
+  "scripts/skills/actives/rally_the_troops": "",
+  "scripts/skills/effects/charmed_effect": "",
+  "scripts/skills/effects/sacrifice_terror_effect": "",
+  "scripts/skills/perks/": "",
+  "scripts/skills/perks/perk_inspiring_presence": "",
+  "scripts/skills/perks/perk_only_chaos_matters": "",
+  "(no champion roll: is Warriors of the North missing?).": "",
+  "Black Skull Brigands": "",
+  "Black Skull Reavers": "",
+  "Black Skull Warband": "",
+  "Black Skull check": "",
+  "Five brigand champions marching under a black skull. Their leader has sworn to take the blade that devours.": "",
+  "Fourteen orc champions under a black skull. Their warlord wants to feed the blade to his own gods.": "",
+  "Twelve northern champions under a black skull, come south for the blade they call the Hungry Iron.": "",
+  "a champion leader": "",
+  "its champions": "",
+  "item(s) wait for room in the stash.": "",
+  "saved items check": "",
+  "A seven-hex dragon boss: towns offer a contract to slay it once Chaos Mind has 750 kills, and Ctrl+Shift+D spawns one in any battle for testing. Off by default: it's experimental and can break battles. Off: no new dragon contracts and the test key does nothing; a dragon hunt already accepted goes on.": "",
+  "All experience brothers gain is multiplied by this. 1 is the normal game; raise it to level brothers quickly, e.g. for testing.": "",
+  "Attribute level-ups per level": "",
+  "Dev / Game breaking": "",
+  "Every town offers this many more recruits each time its recruits refresh (every few days). 0 is the normal game. Changing it in a campaign refreshes every town's recruits at once.": "",
+  "Extra content": "",
+  "Extra recruits per town": "",
+  "Hidden enemy turn speed": "",
+  "How many perk points a brother gets for each level that gives one. 1 is the normal game. Levels without a perk point stay without.": "",
+  "How many times a brother raises three attributes for each level he gains. 1 is the normal game; 2 (the default) lets him pick three attributes twice. Each extra time gets its own rolled values.": "",
+  "In every battle, an enemy that is out of sight when its turn starts plays that whole turn this many times faster, even if it walks into view and attacks. 1 is the normal game. Enemies in sight play at the normal enemy turn speed; your brothers at normal speed.": "",
+  "In every battle, an enemy you can see when its turn starts plays that whole turn this many times faster. 1 (the default) is the normal game. Your brothers and allies always play at normal speed; Army of the Past skeletons use the hidden enemy turn speed.": "",
+  "Leader duels (experimental)": "",
+  "No recruit costs more than this many crowns to hire. 0 (the default) leaves prices as they are. Their daily wage and the tryout fee don't change.": "",
+  "Normal enemy turn speed": "",
+  "Perk points per level": "",
+  "Red Dragon (experimental)": "",
+  "Saves load without the mod (experimental)": "",
+  "When saving, keep this mod's items, perks and contracts as plain data so the save still loads if the mod is removed; they come back when it's installed again. Off by default: its first version corrupted a save. Before the sword is claimed, saves always need the mod.": "",
+  "When you engage a party with a leader, he may challenge one of your men to a duel first. Off by default: duels have crashed the game at their first round. Turn on only to test them.": "",
+  "XP multiplier": "",
+  ", new one": "",
+  "NOT added: stash full": "",
+  "Soul Arrow check": "",
+  "sacrifice survivor check": "",
+  "scripts/items/misc/soul_arrow_item": "",
+  "Something of the troll's flesh has taken root in him. All his recovery is [color=": "",
+  "Troll Allegiance check": "",
+  "]+20%[/color]: fatigue recovered each turn in battle, hitpoints healed on the world map,": "",
+  "injuries healing, and healing from Vampire Allegiance.": "",
+  "scripts/skills/perks/perk_troll_allegiance": "",
+  "He has been swung at so often he barely notices anymore. Every attack, melee or ranged, that misses him gives [color=": "",
+  "]+10[/color]. Dodging attacks no longer costs him any fatigue.": "",
+  "]+1[/color] Melee and Ranged Defense until the battle ends, up to [color=": "",
+  "scripts/skills/perks/perk_used_to_it": "",
+  "%[/color] of the victim's maximum hitpoints,": "",
+  "He has sworn himself to something that drinks the dead. Every kill he makes heals him for [color=": "",
+  "never above his own maximum. Works with any weapon.": "",
+  "scripts/skills/perks/perk_vampire_allegiance": "",
+  "chaos_mind/altar": "",
+  "chaos_mind/armor_fixer": "",
+  "chaos_mind/army": "",
+  "chaos_mind/aura": "",
+  "chaos_mind/bosses": "",
+  "chaos_mind/carnal_storage": "",
+  "chaos_mind/chaos_armor": "",
+  "chaos_mind/chaos_circle": "",
+  "chaos_mind/chaos_protection": "",
+  "chaos_mind/cloud": "",
+  "chaos_mind/common": "",
+  "chaos_mind/contracts": "",
+  "chaos_mind/dragon": "",
+  "chaos_mind/duel": "",
+  "chaos_mind/fast_turns": "",
+  "chaos_mind/fatigue_transfer": "",
+  "chaos_mind/guide": "",
+  "chaos_mind/hooks/world_state": "",
+  "chaos_mind/notice": "",
+  "chaos_mind/only_chaos_matters": "",
+  "chaos_mind/quest": "",
+  "chaos_mind/save_safety": "",
+  "chaos_mind/settings": "",
+  "chaos_mind/soul_arrow": "",
+  "chaos_mind/troll_allegiance": "",
+  "chaos_mind/used_to_it": "",
+  "chaos_mind/vampire_allegiance": "",
+  "scripts/ai/tactical/agent": "",
+  "scripts/ai/tactical/behaviors/ai_chaos_mind_dragon": "",
+  "scripts/ai/tactical/behavior": "",
+  "(one battle each)": "",
+  "After the battle...": "",
+  "Back into the ground with them.": "",
+  "Back to %townname%.": "",
+  "Destroy the Army of the Past around": "",
+  "Destroyed the Army of the Past": "",
+  "Every skeleton the blade kills counts towards its kills": "",
+  "Negotiations": "",
+  "On your return...": "",
+  "Return to": "",
+  "The dead of an old war are marching again near the town. Hundreds of them.": "",
+  "You gain [color=": "",
+  "[/color] Crowns": "",
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% has heard already. The whole town has.%SPEECH_ON%They say the old battlefield is just bones again. Here, as promised.%SPEECH_OFF%}": "",
+  "[img]gfx/ui/events/event_29.png[/img]{%employer% speaks quietly, as if the dead could hear him.%SPEECH_ON%The old battlefield past %townname% won't stay buried. Skeletons, hundreds of them, in the rusted gear of a war nobody remembers. Each one is no great threat. All of them together are the end of this town.%SPEECH_OFF%He pushes a purse across the table.%SPEECH_ON%Break them, every last group, and %reward% crowns are yours.%SPEECH_OFF%The eye in Chaos Mind's crossguard opens. The dead have no souls left, but the blade will take what it can.}": "",
+  "[img]gfx/ui/events/event_46.png[/img]{The last of the dead falls apart, and this time the bones stay where they lie. The field is quiet. The blade hums, fed on whatever the old soldiers still had in them.\\n\\nTime to collect the pay in %townname%.}": "",
+  "plain skeletons, in groups of": "",
+  "scripts/contracts/contract": "",
+  "skeletons in": "",
+  "{Not now. | That's too many even for us.}": "",
+  "{The dead are easy prey. Let's talk pay. | The %companyname% can do this, for the right price.}": "",
+  "Also: Aura of 10, an amulet that makes the company count as ten seasoned men on the map": ""
+ },
+ "ctx": {
+  "the company owns Chaos Mind": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "tiles from that town, led by a champion. It's marked on the map with a ring, and other parties leave it alone.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "times faster (the hidden enemy turn speed in Mod Settings), even in sight, so you don't wait on fifty skeletons walking one by one. Your brothers' turns run at normal speed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "scripts/mods/chaos_mind/notice_screen": [
+   "текст @ chaos_mind/notice.nut"
+  ],
+  "Can't stand being near": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "Never loses morale when an ally dies. Cut off from his brothers: other units can't raise his morale, not even with Rally the Troops.": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "Nothing reaches him but the eye. Immunity against being charmed by Hexen and against the Horrific Scream of Geists.": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "Saw what": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "became in battle": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "butcher a brother for the blade": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/actives/charm_skill": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/actives/rally_the_troops": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/effects/charmed_effect": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/effects/sacrifice_terror_effect": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/perks/": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/perks/perk_inspiring_presence": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "scripts/skills/perks/perk_only_chaos_matters": [
+   "текст @ chaos_mind/only_chaos_matters.nut"
+  ],
+  "(no champion roll: is Warriors of the North missing?).": [
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Black Skull Brigands": [
+   "Name @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Black Skull Reavers": [
+   "Name @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Black Skull Warband": [
+   "Name @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Black Skull check": [
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Five brigand champions marching under a black skull. Their leader has sworn to take the blade that devours.": [
+   "Description @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Fourteen orc champions under a black skull. Their warlord wants to feed the blade to his own gods.": [
+   "Description @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "Twelve northern champions under a black skull, come south for the blade they call the Hungry Iron.": [
+   "Description @ chaos_mind/quest.nut",
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "a champion leader": [
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "its champions": [
+   "текст @ chaos_mind/quest.nut"
+  ],
+  "item(s) wait for room in the stash.": [
+   "текст @ chaos_mind/save_safety.nut"
+  ],
+  "saved items check": [
+   "текст @ chaos_mind/save_safety.nut"
+  ],
+  "A seven-hex dragon boss: towns offer a contract to slay it once Chaos Mind has 750 kills, and Ctrl+Shift+D spawns one in any battle for testing. Off by default: it's experimental and can break battles. Off: no new dragon contracts and the test key does nothing; a dragon hunt already accepted goes on.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "All experience brothers gain is multiplied by this. 1 is the normal game; raise it to level brothers quickly, e.g. for testing.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Attribute level-ups per level": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Dev / Game breaking": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Every town offers this many more recruits each time its recruits refresh (every few days). 0 is the normal game. Changing it in a campaign refreshes every town's recruits at once.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Extra content": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Extra recruits per town": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Hidden enemy turn speed": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "How many perk points a brother gets for each level that gives one. 1 is the normal game. Levels without a perk point stay without.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "How many times a brother raises three attributes for each level he gains. 1 is the normal game; 2 (the default) lets him pick three attributes twice. Each extra time gets its own rolled values.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "In every battle, an enemy that is out of sight when its turn starts plays that whole turn this many times faster, even if it walks into view and attacks. 1 is the normal game. Enemies in sight play at the normal enemy turn speed; your brothers at normal speed.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "In every battle, an enemy you can see when its turn starts plays that whole turn this many times faster. 1 (the default) is the normal game. Your brothers and allies always play at normal speed; Army of the Past skeletons use the hidden enemy turn speed.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Leader duels (experimental)": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "No recruit costs more than this many crowns to hire. 0 (the default) leaves prices as they are. Their daily wage and the tryout fee don't change.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Normal enemy turn speed": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Perk points per level": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Red Dragon (experimental)": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "Saves load without the mod (experimental)": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "When saving, keep this mod's items, perks and contracts as plain data so the save still loads if the mod is removed; they come back when it's installed again. Off by default: its first version corrupted a save. Before the sword is claimed, saves always need the mod.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "When you engage a party with a leader, he may challenge one of your men to a duel first. Off by default: duels have crashed the game at their first round. Turn on only to test them.": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  "XP multiplier": [
+   "текст @ chaos_mind/settings.nut"
+  ],
+  ", new one": [
+   "текст @ chaos_mind/soul_arrow.nut"
+  ],
+  "NOT added: stash full": [
+   "текст @ chaos_mind/soul_arrow.nut"
+  ],
+  "Soul Arrow check": [
+   "текст @ chaos_mind/soul_arrow.nut"
+  ],
+  "sacrifice survivor check": [
+   "текст @ chaos_mind/soul_arrow.nut"
+  ],
+  "scripts/items/misc/soul_arrow_item": [
+   "текст @ chaos_mind/soul_arrow.nut"
+  ],
+  "Something of the troll's flesh has taken root in him. All his recovery is [color=": [
+   "текст @ chaos_mind/troll_allegiance.nut"
+  ],
+  "Troll Allegiance check": [
+   "текст @ chaos_mind/troll_allegiance.nut"
+  ],
+  "]+20%[/color]: fatigue recovered each turn in battle, hitpoints healed on the world map,": [
+   "текст @ chaos_mind/troll_allegiance.nut"
+  ],
+  "injuries healing, and healing from Vampire Allegiance.": [
+   "текст @ chaos_mind/troll_allegiance.nut"
+  ],
+  "scripts/skills/perks/perk_troll_allegiance": [
+   "текст @ chaos_mind/troll_allegiance.nut"
+  ],
+  "He has been swung at so often he barely notices anymore. Every attack, melee or ranged, that misses him gives [color=": [
+   "текст @ chaos_mind/used_to_it.nut"
+  ],
+  "]+10[/color]. Dodging attacks no longer costs him any fatigue.": [
+   "текст @ chaos_mind/used_to_it.nut"
+  ],
+  "]+1[/color] Melee and Ranged Defense until the battle ends, up to [color=": [
+   "текст @ chaos_mind/used_to_it.nut"
+  ],
+  "scripts/skills/perks/perk_used_to_it": [
+   "текст @ chaos_mind/used_to_it.nut"
+  ],
+  "%[/color] of the victim's maximum hitpoints,": [
+   "текст @ chaos_mind/vampire_allegiance.nut"
+  ],
+  "He has sworn himself to something that drinks the dead. Every kill he makes heals him for [color=": [
+   "текст @ chaos_mind/vampire_allegiance.nut"
+  ],
+  "never above his own maximum. Works with any weapon.": [
+   "текст @ chaos_mind/vampire_allegiance.nut"
+  ],
+  "scripts/skills/perks/perk_vampire_allegiance": [
+   "текст @ chaos_mind/vampire_allegiance.nut"
+  ],
+  "chaos_mind/altar": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/armor_fixer": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/army": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/aura": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/bosses": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/carnal_storage": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/chaos_armor": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/chaos_circle": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/chaos_protection": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/cloud": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/common": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/contracts": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/dragon": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/duel": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/fast_turns": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/fatigue_transfer": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/guide": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/hooks/world_state": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/notice": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/only_chaos_matters": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/quest": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/save_safety": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/settings": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/soul_arrow": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/troll_allegiance": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/used_to_it": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "chaos_mind/vampire_allegiance": [
+   "текст @ scripts/!mods_preload/mod_chaos_mind.nut"
+  ],
+  "scripts/ai/tactical/agent": [
+   "текст @ scripts/ai/tactical/agents/chaos_mind_red_dragon_agent.nut"
+  ],
+  "scripts/ai/tactical/behaviors/ai_chaos_mind_dragon": [
+   "текст @ scripts/ai/tactical/agents/chaos_mind_red_dragon_agent.nut"
+  ],
+  "scripts/ai/tactical/behavior": [
+   "текст @ scripts/ai/tactical/behaviors/ai_chaos_mind_dragon.nut"
+  ],
+  "(one battle each)": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "After the battle...": [
+   "Title @ scripts/contracts/contracts/chaos_mind_army_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Back into the ground with them.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut",
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Back to %townname%.": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut",
+   "Text @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Text @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Destroy the Army of the Past around": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Destroyed the Army of the Past": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Every skeleton the blade kills counts towards its kills": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Negotiations": [
+   "Title @ scripts/contracts/contracts/chaos_mind_army_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "On your return...": [
+   "Title @ scripts/contracts/contracts/chaos_mind_army_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Title @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut"
+  ],
+  "Return to": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "The dead of an old war are marching again near the town. Hundreds of them.": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "You gain [color=": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "[/color] Crowns": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_04.png[/img]{%employer% has heard already. The whole town has.%SPEECH_ON%They say the old battlefield is just bones again. Here, as promised.%SPEECH_OFF%}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_29.png[/img]{%employer% speaks quietly, as if the dead could hear him.%SPEECH_ON%The old battlefield past %townname% won't stay buried. Skeletons, hundreds of them, in the rusted gear of a war nobody remembers. Each one is no great threat. All of them together are the end of this town.%SPEECH_OFF%He pushes a purse across the table.%SPEECH_ON%Break them, every last group, and %reward% crowns are yours.%SPEECH_OFF%The eye in Chaos Mind's crossguard opens. The dead have no souls left, but the blade will take what it can.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "[img]gfx/ui/events/event_46.png[/img]{The last of the dead falls apart, and this time the bones stay where they lie. The field is quiet. The blade hums, fed on whatever the old soldiers still had in them.\\n\\nTime to collect the pay in %townname%.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "plain skeletons, in groups of": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "scripts/contracts/contract": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "skeletons in": [
+   "текст @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "{Not now. | That's too many even for us.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "{The dead are easy prey. Let's talk pay. | The %companyname% can do this, for the right price.}": [
+   "Text @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Also: Aura of 10, an amulet that makes the company count as ten seasoned men on the map": [
+   "текст @ scripts/contracts/contracts/chaos_mind_aura_contract.nut"
+  ]
+ }
+}

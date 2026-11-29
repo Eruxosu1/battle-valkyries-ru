@@ -1,0 +1,571 @@
+{
+ "chunk": "03",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "- Target any visible tile 1 to 5 tiles away. The circle covers that tile and the 6 around it.": "",
+  "- The blade starts with 8 kills, one for each of them. This guide comes with it.": "",
+  "- The caster, and anyone with Chaos Protection: neither screamed at nor slowed.": "",
+  "- The cost: -": "",
+  "- The eye demands eight lives. You choose the eight brothers yourself in a window; Offer them unlocks once exactly eight are chosen.": "",
+  "- The fatigue he recovers each turn: 15 becomes": "",
+  "- The host stands in groups of": "",
+  "- The status effect Carnal Storage shows the energy stored and the current bonus.": "",
+  "- The status effect Used to It (+N) shows the current bonus.": "",
+  "- The sword goes to the stash first. If the stash is full, nothing happens and nobody dies.": "",
+  "- The wielder who did it is spared, as is anyone with Only Chaos Matters or Chaos Protection.": "",
+  "- Their turns play": "",
+  "- Unleash:": "",
+  "- Use Armor Fixer: 3 AP, no fatigue, single use. Repairs up to": "",
+  "- While any brother wears it, the company counts on the world map as at least a company of ten seasoned men (strength": "",
+  "- While wielding Chaos Mind, extra max fatigue for every +1% damage the blade has from kills: +": "",
+  "- Win: the leader is gone and his men start the battle Breaking.": "",
+  "- With less than": "",
+  "- You need at least eight eligible brothers and one more who stays. Your player character can never be offered.": "",
+  ": on the world map, where every boss is, nearest first: the game's legendary locations (also ones not found yet) and this mod's hunts while they run.": "",
+  ": open or close this guide, on the world map or in battle.": "",
+  ": which way The Frozen Eye lies, on the world map, until the sword is claimed. Afterwards, where the Black Skull's marked party is while you hunt it.": "",
+  "A contract that opens at": "",
+  "A field repair kit. Every armorer, north and south, sells up to 3.": "",
+  "A hunt that opens at": "",
+  "A legendary two-handed greatsword. It swings with Overhead Strike, Split and Swing, like any greatsword, and deals 100 to 120 base damage.": "",
+  "A skill granted by Chaos Mind. 0 AP. It opens a window where the wielder trades his own body for energy, and spends energy on damage.": "",
+  "A skill granted by Chaos Mind. 4 AP, 10 fatigue. Targets one adjacent brother.": "",
+  "A skill granted by Chaos Mind. 6 AP, 25 fatigue. Only usable while at least one brother stands next to the wielder.": "",
+  "A three-part contract against hosts of the dead. Each part opens with the blade's kills and is offered like the Black Skull: the next town you come to has it as a contract (purple banner, white skull).": "",
+  "A three-part hunt that opens as the blade feeds. Each part must be finished before the next.": "",
+  "AP and +": "",
+  "Action Points this turn, even when he is already at full AP.": "",
+  "After any Brother or Mass Sacrifice, every other brother on the field is Terrified by the Sacrifice.": "",
+  "All of them can be changed in Mod Settings.": "",
+  "All three parts are done.": "",
+  "Armor Fixer": "",
+  "Aura of 10": "",
+  "Brother Sacrifice": "",
+  "Carnal Storage": "",
+  "Chaos Armor": "",
+  "Chaos Circle": "",
+  "Chaos Guide": "",
+  "Chaos Guide check": "",
+  "Chaos Mind": "",
+  "Chaos Mind is buried point-first in a mound of snow far in the frozen north: The Frozen Eye. There is one in every campaign, on snow or snowy forest, at least 6 tiles from any settlement.": "",
+  "Chaos Mind killed and the company had no guide": "",
+  "Chaos Mind kills. Its reward is the amulet Aura of 10.": "",
+  "Chaos Mind kills: the next town you come to has it, with a purple banner. Slay the dragon, then return to be paid. It can't fail.": "",
+  "Chaos Protection": "",
+  "Ctrl+B": "",
+  "Fatigue Transfer": "",
+  "Hotkeys": "",
+  "If the wielder has Only Chaos Matters, the company hates him for it: see that perk.": "",
+  "Leader Duels": "",
+  "Mass Sacrifice": "",
+  "Melee Defense and +": "",
+  "Not tied to Chaos Mind, and off unless switched on in Mod Settings (Chaos Mind, Dev / Game breaking): duels have crashed the game. When you engage a hostile party that has a leader, he may step forward and challenge one of your men. Each party challenges at most once.": "",
+  "Not yet offered.": "",
+  "Now fighting part": "",
+  "Now hunting The Ten.": "",
+  "Now hunting: part": "",
+  "Only Chaos Matters": "",
+  "Open the Chaos Guide": "",
+  "Parts done:": "",
+  "Perk, tier 1.": "",
+  "Perk, tier 2. Works for any brother with any weapon; Chaos Mind isn't needed.": "",
+  "Perk, tier 3.": "",
+  "Perk, tier 3. Works for any brother; Chaos Mind isn't needed. All his recovery is +": "",
+  "Perk, tier 4. Works for any brother; Chaos Mind isn't needed.": "",
+  "Perk, tier 5. Only works while wielding Chaos Mind.": "",
+  "Perk, tier 6. Grants the skill Fatigue Transfer.": "",
+  "Perk, tier 7. Grants the skill Chaos Circle, usable only while wielding Chaos Mind.": "",
+  "Ranged Defense until the battle ends, up to": "",
+  "Resolve while he has the perk.": "",
+  "Sacrifice Terror": "",
+  "Soul Arrow": "",
+  "Switched off in Mod Settings (Dev / Game breaking).": "",
+  "The Black Skull": "",
+  "The Devourer's gift. The first time any Chaos Mind the company owns reaches 100 kills, the event The Devourer's Gift puts a Soul Arrow in the stash. Once per campaign. If the stash is full, it asks you to make room and tries again the next day.": "",
+  "The Frozen Eye": "",
+  "The Red Dragon is slain.": "",
+  "The Ten are dead; the amulet is yours.": "",
+  "The hunt is on.": "",
+  "Troll Allegiance": "",
+  "Used to It": "",
+  "Vampire Allegiance": "",
+  "Your blade gives its wielder +": "",
+  "Your blade has": "",
+  "after part 1, +": "",
+  "after part 2, +": "",
+  "after part 3 (rounded down). It grows as the blade keeps killing.": "",
+  "ammo from the company's supplies to recharge.": "",
+  "ammo it stays empty and tries again after the next battle.": "",
+  "armor: body armor first, the rest to the helmet. Never above maximum.": "",
+  "ctrl+g": "",
+  "energy for +": "",
+  "fatigue for 1 energy.": "",
+  "fatigue for every tile of that move. Someone walking in from outside pays nothing on that move, and is slowed from then on.": "",
+  "fatigue, once per battle. +": "",
+  "for 1), and every death counts as a kill for the blade.": "",
+  "group(s) left.": "",
+  "hexes checks morale, twice if close.": "",
+  "hexes in front of its head, and the ground burns for": "",
+  "hitpoints for 1 energy. It always leaves him at least 1 hitpoint.": "",
+  "hitpoints for 1.": "",
+  "kills, part 2 at": "",
+  "max fatigue.": "",
+  "near the town, each a battle of its own. Destroy every group to finish, then return to the town to be paid.": "",
+  "no cap": "",
+  "on the world map to see which way it lies and how far, until the sword is claimed.": "",
+  "rd turn it roars: every brother within": "",
+  "rounds. Stay beside it or behind it.": "",
+  "rounds: the round it's cast and the next two. Casting again moves it.": "",
+  "scripts/items/misc/chaos_guide_item": "",
+  "scripts/mods/chaos_mind/guide_screen": "",
+  "shows where it is.": "",
+  "skeletons. Part 2 at": "",
+  "stored energy automatically becomes another +": "",
+  "th turn, and when it first drops below two thirds and one third of its health, it takes to the sky: for a turn it can't be seen or hurt, then it lands again somewhere else.": ""
+ },
+ "ctx": {
+  "- Target any visible tile 1 to 5 tiles away. The circle covers that tile and the 6 around it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The blade starts with 8 kills, one for each of them. This guide comes with it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The caster, and anyone with Chaos Protection: neither screamed at nor slowed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The cost: -": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The eye demands eight lives. You choose the eight brothers yourself in a window; Offer them unlocks once exactly eight are chosen.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The fatigue he recovers each turn: 15 becomes": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The host stands in groups of": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The status effect Carnal Storage shows the energy stored and the current bonus.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The status effect Used to It (+N) shows the current bonus.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The sword goes to the stash first. If the stash is full, nothing happens and nobody dies.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- The wielder who did it is spared, as is anyone with Only Chaos Matters or Chaos Protection.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Their turns play": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Unleash:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Use Armor Fixer: 3 AP, no fatigue, single use. Repairs up to": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- While any brother wears it, the company counts on the world map as at least a company of ten seasoned men (strength": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- While wielding Chaos Mind, extra max fatigue for every +1% damage the blade has from kills: +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- Win: the leader is gone and his men start the battle Breaking.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- With less than": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "- You need at least eight eligible brothers and one more who stays. Your player character can never be offered.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ": on the world map, where every boss is, nearest first: the game's legendary locations (also ones not found yet) and this mod's hunts while they run.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ": open or close this guide, on the world map or in battle.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  ": which way The Frozen Eye lies, on the world map, until the sword is claimed. Afterwards, where the Black Skull's marked party is while you hunt it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A contract that opens at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A field repair kit. Every armorer, north and south, sells up to 3.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A hunt that opens at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A legendary two-handed greatsword. It swings with Overhead Strike, Split and Swing, like any greatsword, and deals 100 to 120 base damage.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A skill granted by Chaos Mind. 0 AP. It opens a window where the wielder trades his own body for energy, and spends energy on damage.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A skill granted by Chaos Mind. 4 AP, 10 fatigue. Targets one adjacent brother.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A skill granted by Chaos Mind. 6 AP, 25 fatigue. Only usable while at least one brother stands next to the wielder.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A three-part contract against hosts of the dead. Each part opens with the blade's kills and is offered like the Black Skull: the next town you come to has it as a contract (purple banner, white skull).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "A three-part hunt that opens as the blade feeds. Each part must be finished before the next.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "AP and +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Action Points this turn, even when he is already at full AP.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "After any Brother or Mass Sacrifice, every other brother on the field is Terrified by the Sacrifice.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "All of them can be changed in Mod Settings.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "All three parts are done.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Armor Fixer": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/items/misc/armor_fixer_item.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Aura of 10": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/contracts/contracts/chaos_mind_aura_contract.nut",
+   "Title @ scripts/events/events/chaos_mind_aura_event.nut"
+  ],
+  "Brother Sacrifice": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/actives/brother_sacrifice_skill.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Carnal Storage": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/actives/carnal_storage_skill.nut",
+   "Name @ scripts/skills/effects/carnal_storage_effect.nut"
+  ],
+  "Chaos Armor": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "Chaos Circle": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/actives/chaos_circle_skill.nut",
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "Chaos Guide": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/items/misc/chaos_guide_item.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Guide check": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Mind": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/!mods_preload/mod_chaos_mind.nut",
+   "Name @ scripts/skills/effects/chaos_mind_effect.nut"
+  ],
+  "Chaos Mind is buried point-first in a mound of snow far in the frozen north: The Frozen Eye. There is one in every campaign, on snow or snowy forest, at least 6 tiles from any settlement.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Mind killed and the company had no guide": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Mind kills. Its reward is the amulet Aura of 10.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Mind kills: the next town you come to has it, with a purple banner. Slay the dragon, then return to be paid. It can't fail.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Chaos Protection": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "Ctrl+B": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Fatigue Transfer": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/actives/fatigue_transfer_skill.nut",
+   "текст @ chaos_mind/fatigue_transfer.nut"
+  ],
+  "Hotkeys": [
+   "Title @ chaos_mind/guide.nut"
+  ],
+  "If the wielder has Only Chaos Matters, the company hates him for it: see that perk.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Leader Duels": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Mass Sacrifice": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/actives/mass_sacrifice_skill.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Melee Defense and +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Not tied to Chaos Mind, and off unless switched on in Mod Settings (Chaos Mind, Dev / Game breaking): duels have crashed the game. When you engage a hostile party that has a leader, he may step forward and challenge one of your men. Each party challenges at most once.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Not yet offered.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Now fighting part": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Now hunting The Ten.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Now hunting: part": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Only Chaos Matters": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Open the Chaos Guide": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Parts done:": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 1.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 2. Works for any brother with any weapon; Chaos Mind isn't needed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 3.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 3. Works for any brother; Chaos Mind isn't needed. All his recovery is +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 4. Works for any brother; Chaos Mind isn't needed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 5. Only works while wielding Chaos Mind.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 6. Grants the skill Fatigue Transfer.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Perk, tier 7. Grants the skill Chaos Circle, usable only while wielding Chaos Mind.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Ranged Defense until the battle ends, up to": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Resolve while he has the perk.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Sacrifice Terror": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Soul Arrow": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/items/ammo/soul_arrow.nut",
+   "Name @ scripts/items/misc/soul_arrow_item.nut"
+  ],
+  "Switched off in Mod Settings (Dev / Game breaking).": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "The Black Skull": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/contracts/contracts/chaos_mind_black_skull_contract.nut",
+   "Title @ scripts/events/events/chaos_mind_quest_event.nut"
+  ],
+  "The Devourer's gift. The first time any Chaos Mind the company owns reaches 100 kills, the event The Devourer's Gift puts a Soul Arrow in the stash. Once per campaign. If the stash is full, it asks you to make room and tries again the next day.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "The Frozen Eye": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/entity/world/locations/chaos_mind_altar_location.nut",
+   "Title @ scripts/events/events/chaos_mind_altar_event.nut"
+  ],
+  "The Red Dragon is slain.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "The Ten are dead; the amulet is yours.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "The hunt is on.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Troll Allegiance": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Used to It": [
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/skills/effects/used_to_it_effect.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Vampire Allegiance": [
+   "Title @ chaos_mind/guide.nut",
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Your blade gives its wielder +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "Your blade has": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "after part 1, +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "after part 2, +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "after part 3 (rounded down). It grows as the blade keeps killing.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "ammo from the company's supplies to recharge.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "ammo it stays empty and tries again after the next battle.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "armor: body armor first, the rest to the helmet. Never above maximum.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "ctrl+g": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "energy for +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "fatigue for 1 energy.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "fatigue for every tile of that move. Someone walking in from outside pays nothing on that move, and is slowed from then on.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "fatigue, once per battle. +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "for 1), and every death counts as a kill for the blade.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "group(s) left.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "hexes checks morale, twice if close.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "hexes in front of its head, and the ground burns for": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "hitpoints for 1 energy. It always leaves him at least 1 hitpoint.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "hitpoints for 1.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "kills, part 2 at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "max fatigue.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "near the town, each a battle of its own. Destroy every group to finish, then return to the town to be paid.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "no cap": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "on the world map to see which way it lies and how far, until the sword is claimed.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "rd turn it roars: every brother within": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "rounds. Stay beside it or behind it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "rounds: the round it's cast and the next two. Casting again moves it.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "scripts/items/misc/chaos_guide_item": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "scripts/mods/chaos_mind/guide_screen": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "shows where it is.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "skeletons. Part 2 at": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "stored energy automatically becomes another +": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "th turn, and when it first drops below two thirds and one third of its health, it takes to the sky: for a turn it can't be seen or hurt, then it lands again somewhere else.": [
+   "текст @ chaos_mind/guide.nut"
+  ]
+ }
+}

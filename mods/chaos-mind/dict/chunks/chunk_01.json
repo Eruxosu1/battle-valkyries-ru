@@ -1,0 +1,549 @@
+{
+ "chunk": "01",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Offered to The Frozen Eye": "",
+  "Show where The Frozen Eye is": "",
+  "The Frozen Eye is": "",
+  "The Frozen Eye: not in this world yet.": "",
+  "claimed Frozen Eye": "",
+  "claimed at The Frozen Eye": "",
+  "ctrl+f": "",
+  "of your company": "",
+  "right here": "",
+  "scripts/entity/world/locations/chaos_mind_altar_location": "",
+  "scripts/items/weapons/legendary/chaos_mind": "",
+  "scripts/mods/chaos_mind/altar_screen": "",
+  "misc/armor_fixer_item": "",
+  "scripts/entity/world/settlements/buildings/armorsmith_building": "",
+  "scripts/entity/world/settlements/buildings/armorsmith_oriental_building": "",
+  "scripts/items/misc/armor_fixer_item": "",
+  "Army of the Past": "",
+  "Army of the Past check": "",
+  "The dead of an old war, marching again in their thousands. These are the least of them, but there are very many.": "",
+  "its look": "",
+  "its skeletons": "",
+  "orders to hold": "",
+  "protection from other parties": "",
+  "scripts/entity/tactical/tactical_entity_manager": "",
+  "scripts/skills/effects/army_of_the_past_effect": "",
+  "Aura of 10 check": "",
+  "Ten champions who swore to ride together until one of them holds a blade worth the oath. They have heard of yours.": "",
+  "The Ten": "",
+  "The Ten are": "",
+  "a roaming order": "",
+  "its troops": "",
+  "scripts/ai/world/orders/roam_order": "",
+  "scripts/entity/world/player_party": "",
+  "scripts/items/accessory/aura_of_10_item": "",
+  "No bosses found in this world.": "",
+  "Show where every boss is (experimental)": "",
+  "The Black Skull:": "",
+  "ctrl+b": "",
+  "not found yet": "",
+  "this mod": "",
+  "this mod's hunt": "",
+  "% extra damage until the battle ends": "",
+  "Was sacrificed to Chaos Mind and lived": "",
+  "overflows the eye: +": "",
+  "scripts/entity/tactical/player": "",
+  "scripts/mods/chaos_mind/carnal_storage_screen": "",
+  "scripts/skills/effects/carnal_storage_effect": "",
+  "scripts/skills/injury/": "",
+  "The blade guards its wielder as jealously as it feeds on others. While wielding Chaos Mind, gain [color=": "",
+  "]+0.5%[/color] to [color=": "",
+  "]+1%[/color] damage per point.": "",
+  "]+1[/color] Melee Defense and [color=": "",
+  "]+1[/color] Ranged Defense for every +1% damage the blade has gained from kills, and the blade's Melee Skill scaling doubles from [color=": "",
+  "scripts/skills/perks/perk_chaos_armor": "",
+  "The lower his Resolve is than yours, the worse he resists it: the one in the centre feels the full gap, those around him half of it.": "",
+  "Unlocks the 'Chaos Circle' skill while wielding Chaos Mind: up to [color=": "",
+  "While it lasts, anyone standing in it pays [color=": "",
+  "]+1[/color] AP and [color=": "",
+  "]+3[/color] fatigue for every tile he moves. Can be used once every 3 turns.": "",
+  "]5[/color] tiles away, tear open a circle of 7 tiles for 3 rounds. Everyone caught in it, friend or foe, hears the Horrific Scream of a Geist.": "",
+  "for the check.": "",
+  "opens a Chaos Circle:": "",
+  "scripts/entity/tactical/actor": "",
+  "scripts/skills/actives/horrific_scream": "",
+  "scripts/skills/effects/chaos_circle_effect": "",
+  "scripts/skills/effects/chaos_circle_ward_effect": "",
+  "scripts/skills/effects/horrified_effect": "",
+  "scripts/skills/perks/perk_chaos_circle": "",
+  "vs the caster's": "",
+  "A ward of runes keeps the blade's hunger at bay. Immune to Chaos Mind's black cloud and its curse,": "",
+  "Holding the ward weighs on the mind: [color=": "",
+  "[/color] Resolve.": "",
+  "can't be sacrificed with Brother Sacrifice or Mass Sacrifice, and never flees from seeing a sacrifice.": "",
+  "scripts/skills/perks/perk_chaos_protection": "",
+  "Ctrl+F": "",
+  "Ctrl+G": "",
+  "scripts/states/world/asset_manager": "",
+  "selection ring": "",
+  "(blade kills": "",
+  "Chaos Mind contracts": "",
+  "active contract": "",
+  "all parts done": "",
+  "already slain or hunted (state": "",
+  "already won or running (state": "",
+  "declined or failed, back after day": "",
+  "declined, back after day": "",
+  "no Chaos Mind in roster or stash": "",
+  "scripts/contracts/contracts/chaos_mind_army_contract": "",
+  "scripts/contracts/contracts/chaos_mind_aura_contract": "",
+  "scripts/contracts/contracts/chaos_mind_black_skull_contract": "",
+  "scripts/contracts/contracts/chaos_mind_dragon_contract": "",
+  "scripts/entity/world/settlement": "",
+  "scripts/mods/chaos_mind/contract_icon_screen": "",
+  "switched off in Mod Settings": "",
+  "ui/chaos_mind/army_quest": "",
+  "ui/chaos_mind/town_quest": "",
+  "A red dragon has come down from the mountains. It is drawn to the blade that devours.": "",
+  "Battle test: spawn the Red Dragon (experimental)": "",
+  "Dragonfire burns here": "",
+  "Red Dragon": "",
+  "Red Dragon check": "",
+  "Red Dragons": "",
+  "The Red Dragon": "",
+  "The Red Dragon is": "",
+  "ctrl+shift+d": "",
+  "its dragon": "",
+  "scripts/entity/tactical/enemies/chaos_mind_red_dragon": "",
+  "scripts/entity/tactical/enemies/chaos_mind_red_dragon_part": "",
+  "scripts/skills/effects/chaos_mind_dragon_airborne_effect": "",
+  "scripts/states/tactical_state": "",
+  "% to challenge, rolled": "",
+  "scripts/skills/effects/duel_leader_effect": "",
+  "scripts/states/world_state": "",
+  "scripts/skills/skill_container": "",
+  "Unlocks the 'Fatigue Transfer' skill: for [color=": "",
+  "]0[/color] fatigue yourself. Can be used once every 3 turns.": "",
+  "]1[/color] AP, move all of your fatigue onto an adjacent enemy, up to his maximum, and drop to [color=": "",
+  "scripts/skills/perks/perk_fatigue_transfer": "",
+  "% chance to draw champions.": "",
+  "% damage and +": ""
+ },
+ "ctx": {
+  "Offered to The Frozen Eye": [
+   "KilledBy @ chaos_mind/altar.nut",
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "Show where The Frozen Eye is": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "The Frozen Eye is": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "The Frozen Eye: not in this world yet.": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "claimed Frozen Eye": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "claimed at The Frozen Eye": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "ctrl+f": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "of your company": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "right here": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "scripts/entity/world/locations/chaos_mind_altar_location": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "scripts/items/weapons/legendary/chaos_mind": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "scripts/mods/chaos_mind/altar_screen": [
+   "текст @ chaos_mind/altar.nut"
+  ],
+  "misc/armor_fixer_item": [
+   "текст @ chaos_mind/armor_fixer.nut"
+  ],
+  "scripts/entity/world/settlements/buildings/armorsmith_building": [
+   "текст @ chaos_mind/armor_fixer.nut"
+  ],
+  "scripts/entity/world/settlements/buildings/armorsmith_oriental_building": [
+   "текст @ chaos_mind/armor_fixer.nut"
+  ],
+  "scripts/items/misc/armor_fixer_item": [
+   "текст @ chaos_mind/armor_fixer.nut"
+  ],
+  "Army of the Past": [
+   "Name @ chaos_mind/army.nut",
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/contracts/contracts/chaos_mind_army_contract.nut"
+  ],
+  "Army of the Past check": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "The dead of an old war, marching again in their thousands. These are the least of them, but there are very many.": [
+   "Description @ chaos_mind/army.nut",
+   "текст @ chaos_mind/army.nut"
+  ],
+  "its look": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "its skeletons": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "orders to hold": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "protection from other parties": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "scripts/entity/tactical/tactical_entity_manager": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "scripts/skills/effects/army_of_the_past_effect": [
+   "текст @ chaos_mind/army.nut"
+  ],
+  "Aura of 10 check": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "Ten champions who swore to ride together until one of them holds a blade worth the oath. They have heard of yours.": [
+   "Description @ chaos_mind/aura.nut",
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "The Ten": [
+   "PartyName @ chaos_mind/aura.nut",
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "The Ten are": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "a roaming order": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "its troops": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "scripts/ai/world/orders/roam_order": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "scripts/entity/world/player_party": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "scripts/items/accessory/aura_of_10_item": [
+   "текст @ chaos_mind/aura.nut"
+  ],
+  "No bosses found in this world.": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "Show where every boss is (experimental)": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "The Black Skull:": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "ctrl+b": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "not found yet": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "this mod": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "this mod's hunt": [
+   "текст @ chaos_mind/bosses.nut"
+  ],
+  "% extra damage until the battle ends": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "Was sacrificed to Chaos Mind and lived": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "overflows the eye: +": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "scripts/entity/tactical/player": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "scripts/mods/chaos_mind/carnal_storage_screen": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "scripts/skills/effects/carnal_storage_effect": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "scripts/skills/injury/": [
+   "текст @ chaos_mind/carnal_storage.nut"
+  ],
+  "The blade guards its wielder as jealously as it feeds on others. While wielding Chaos Mind, gain [color=": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "]+0.5%[/color] to [color=": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "]+1%[/color] damage per point.": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "]+1[/color] Melee Defense and [color=": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "]+1[/color] Ranged Defense for every +1% damage the blade has gained from kills, and the blade's Melee Skill scaling doubles from [color=": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "scripts/skills/perks/perk_chaos_armor": [
+   "текст @ chaos_mind/chaos_armor.nut"
+  ],
+  "The lower his Resolve is than yours, the worse he resists it: the one in the centre feels the full gap, those around him half of it.": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "Unlocks the 'Chaos Circle' skill while wielding Chaos Mind: up to [color=": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "While it lasts, anyone standing in it pays [color=": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "]+1[/color] AP and [color=": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "]+3[/color] fatigue for every tile he moves. Can be used once every 3 turns.": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "]5[/color] tiles away, tear open a circle of 7 tiles for 3 rounds. Everyone caught in it, friend or foe, hears the Horrific Scream of a Geist.": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "for the check.": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "opens a Chaos Circle:": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/entity/tactical/actor": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/skills/actives/horrific_scream": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/skills/effects/chaos_circle_effect": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/skills/effects/chaos_circle_ward_effect": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/skills/effects/horrified_effect": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "scripts/skills/perks/perk_chaos_circle": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "vs the caster's": [
+   "текст @ chaos_mind/chaos_circle.nut"
+  ],
+  "A ward of runes keeps the blade's hunger at bay. Immune to Chaos Mind's black cloud and its curse,": [
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "Holding the ward weighs on the mind: [color=": [
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "[/color] Resolve.": [
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "can't be sacrificed with Brother Sacrifice or Mass Sacrifice, and never flees from seeing a sacrifice.": [
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "scripts/skills/perks/perk_chaos_protection": [
+   "текст @ chaos_mind/chaos_protection.nut"
+  ],
+  "Ctrl+F": [
+   "текст @ chaos_mind/common.nut"
+  ],
+  "Ctrl+G": [
+   "текст @ chaos_mind/common.nut"
+  ],
+  "scripts/states/world/asset_manager": [
+   "текст @ chaos_mind/common.nut"
+  ],
+  "selection ring": [
+   "текст @ chaos_mind/common.nut"
+  ],
+  "(blade kills": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "Chaos Mind contracts": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "active contract": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "all parts done": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "already slain or hunted (state": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "already won or running (state": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "declined or failed, back after day": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "declined, back after day": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "no Chaos Mind in roster or stash": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/contracts/contracts/chaos_mind_army_contract": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/contracts/contracts/chaos_mind_aura_contract": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/contracts/contracts/chaos_mind_black_skull_contract": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/contracts/contracts/chaos_mind_dragon_contract": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/entity/world/settlement": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "scripts/mods/chaos_mind/contract_icon_screen": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "switched off in Mod Settings": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "ui/chaos_mind/army_quest": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "ui/chaos_mind/town_quest": [
+   "текст @ chaos_mind/contracts.nut"
+  ],
+  "A red dragon has come down from the mountains. It is drawn to the blade that devours.": [
+   "Description @ chaos_mind/dragon.nut",
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "Battle test: spawn the Red Dragon (experimental)": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "Dragonfire burns here": [
+   "Tooltip @ chaos_mind/dragon.nut",
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "Red Dragon": [
+   "Name @ chaos_mind/dragon.nut",
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "Red Dragon check": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "Red Dragons": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "The Red Dragon": [
+   "PartyName @ chaos_mind/dragon.nut",
+   "Title @ chaos_mind/guide.nut",
+   "Name @ scripts/contracts/contracts/chaos_mind_dragon_contract.nut"
+  ],
+  "The Red Dragon is": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "ctrl+shift+d": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "its dragon": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "scripts/entity/tactical/enemies/chaos_mind_red_dragon": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "scripts/entity/tactical/enemies/chaos_mind_red_dragon_part": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "scripts/skills/effects/chaos_mind_dragon_airborne_effect": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "scripts/states/tactical_state": [
+   "текст @ chaos_mind/dragon.nut"
+  ],
+  "% to challenge, rolled": [
+   "текст @ chaos_mind/duel.nut"
+  ],
+  "scripts/skills/effects/duel_leader_effect": [
+   "текст @ chaos_mind/duel.nut"
+  ],
+  "scripts/states/world_state": [
+   "текст @ chaos_mind/duel.nut"
+  ],
+  "scripts/skills/skill_container": [
+   "текст @ chaos_mind/fast_turns.nut"
+  ],
+  "Unlocks the 'Fatigue Transfer' skill: for [color=": [
+   "текст @ chaos_mind/fatigue_transfer.nut"
+  ],
+  "]0[/color] fatigue yourself. Can be used once every 3 turns.": [
+   "текст @ chaos_mind/fatigue_transfer.nut"
+  ],
+  "]1[/color] AP, move all of your fatigue onto an adjacent enemy, up to his maximum, and drop to [color=": [
+   "текст @ chaos_mind/fatigue_transfer.nut"
+  ],
+  "scripts/skills/perks/perk_fatigue_transfer": [
+   "текст @ chaos_mind/fatigue_transfer.nut"
+  ],
+  "% chance to draw champions.": [
+   "текст @ chaos_mind/guide.nut"
+  ],
+  "% damage and +": [
+   "текст @ chaos_mind/guide.nut"
+  ]
+ }
+}

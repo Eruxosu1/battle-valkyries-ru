@@ -1,0 +1,552 @@
+{
+ "chunk": "01",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "(deterministic, same result on every reload).": "",
+  "(persistent appearance).": "",
+  ") near the player.": "",
+  "); deferring ~0.7s.": "",
+  "A rival kingdom marching to hunt the company": "",
+  "Aura Awakening": "",
+  "Aura King": "",
+  "Aura Master": "",
+  "Aura Power - Knight\\'s Aura": "",
+  "Aura Rejection: Sickness 2 days, -10% Max Fatigue while sick": "",
+  "Aura Warrior": "",
+  "Cooldown until day": "",
+  "EnableCrownsHunt toggle OFF": "",
+  "EnableTrialEvent toggle OFF": "",
+  "King's Patrol": "",
+  "King, raised": "",
+  "Medium injury": "",
+  "PERMANENT Crown's Doubt (-2 Resolve)": "",
+  "PERMANENT Crown's Scar (-1 Resolve)": "",
+  "PERMANENT Crown's Tremor (-1 Melee Skill)": "",
+  "PERMANENT Crown's Weariness (-2 Max Fatigue)": "",
+  "Resolve loss": "",
+  "Royal Hunters": "",
+  "Royal Patrol": "",
+  "Royal War Detachment": "",
+  "Royal War Party": "",
+  "Severe injury": "",
+  "Sickness 7d": "",
+  "Soldiers of a rival kingdom, marching to hunt the company down.": "",
+  "Soul Collapse: Sickness 5 days, Severe injury, -10 Resolve for 7 days": "",
+  "Sovereign Seed": "",
+  "Spiritual Fracture: Sickness 3 days, random Medium injury": "",
+  "The Crown's Vanguard": "",
+  "To bear the will of kings": "",
+  "To know death and rise above fear": "",
+  "To stand firm in battle": "",
+  "d (until day": "",
+  "has no skill container, cannot apply consequences.": "",
+  "hunt party": "",
+  "no World": "",
+  "no World.Flags": "",
+  "no eligible brothers": "",
+  "scripts/ai/world/orders/intercept_order": "",
+  "scripts/skills/actives/aura_body_coating_skill": "",
+  "scripts/skills/actives/aura_dash_skill": "",
+  "scripts/skills/actives/aura_ember_skill": "",
+  "scripts/skills/actives/aura_heavenbreaker_skill": "",
+  "scripts/skills/actives/aura_mending_skill": "",
+  "scripts/skills/actives/aura_pulse_skill": "",
+  "scripts/skills/actives/aura_sense_skill": "",
+  "scripts/skills/actives/aura_weapon_coating_skill": "",
+  "scripts/skills/effects/aura_abyssal_crown": "",
+  "scripts/skills/effects/aura_bloodsurge": "",
+  "scripts/skills/effects/aura_cataclysm_heart": "",
+  "scripts/skills/effects/aura_judgment_fatigue": "",
+  "scripts/skills/effects/aura_judgment_melee": "",
+  "scripts/skills/effects/aura_judgment_resolve": "",
+  "scripts/skills/effects/aura_judgment_scar": "",
+  "scripts/skills/effects/aura_potential": "",
+  "scripts/skills/effects/aura_power": "",
+  "scripts/skills/effects/aura_resolute": "",
+  "scripts/skills/effects/aura_trial_injury": "",
+  "scripts/skills/effects/aura_trial_resolve_loss": "",
+  "scripts/skills/effects/aura_trial_sickness": "",
+  "scripts/skills/effects/aura_unbroken_form": "",
+  "scripts/skills/effects/aura_undying": "",
+  "scripts/skills/perks/perk_nine_lives": "",
+  "still alive on map": "",
+  "the Aura King": "",
+  "the Last Heir": "",
+  "to Master, skipped": "",
+  "troops added, commander": "",
+  "factions/cultist_faction": "",
+  "scripts/entity/world/cultist_party": "",
+  "contracts/contracts/decisive_battle_b_contract": "",
+  ", Chosen:": "",
+  ", Ember:": "",
+  ", Gifted:": "",
+  ", Sovereign Seed:": "",
+  "Aura Fatigue Upkeep": "",
+  "Aura Power": "",
+  "Aura Power Multiplier": "",
+  "Days Between Trials": "",
+  "Days between Trial of Steel events in the world-event lottery (separate from a brother's own failure cooldown).": "",
+  "Developer tool. May permanently alter campaign progression. Instantly promotes every brother to Aura King and makes all trials auto-succeed. Save your game first.": "",
+  "Enable Trial of Steel": "",
+  "Recovery tool for debugging and stuck events. Despawns the hunt army and clears leftover Crown's Hunt flags. REQUIRES Test Mode to be ON - the hunt is mandatory on the Last Heir origin and cannot be cleared during normal play.": "",
+  "Reset Crown's Hunt State": "",
+  "Spawns an encounter immediately. Save your game first. Fires the Crown's Hunt at the tier set above (warning event + that tier's army). Close settings after toggling; toggle OFF then ON to repeat.": "",
+  "Test - Crown's Hunt": "",
+  "Test - Crown's Hunt Tier": "",
+  "Test Mode": "",
+  "Trial Candidates": "",
+  "Trial Priority": "",
+  "Trial Success Bonus": "",
+  "When enabled, the Trial of Steel event fires periodically so brothers can attempt to ascend.": "",
+  "entity/tactical/actor": "",
+  "entity/tactical/player": "",
+  "skills/perks/perk_nine_lives": "",
+  "states/tactical_state": "",
+  "states/world_state": "",
+  "Blood of the Last House": "",
+  "The line did not end there.": "",
+  "They will remember.": "",
+  "[img]gfx/ui/events/event_24.png[/img]You came out of the ruins with one thing they forgot to burn. The weapon was your grandfather\\'s grandfather\\'s - you had seen it your whole life on a wall that no longer exists, in a hall that no longer stands. You do not remember deciding to take it. You only remember that your hands found it in the dark and did not let go.[p]The aura found you some time after that. Not in a dramatic hour - no vision, no voice, no moment that would make a good story later. It arrived the way cold does, or grief: gradually, and then completely. It has been burning hotter every year since the fires cooled, and lately it burns hot enough that you are done pretending it is anything other than what it is. Your grandfather\\'s grandfather was [color=#bcad8c]Sovereign Seed[/color], or so the old accounts say. Whatever that is, you carry it too.[/p][p]You are not thinking about rebuilding the house. You are not thinking about reclaiming land or titles or any of the rest of the things that men with houses think about. You are thinking about the kingdom to the north, and the particular face of the man who gave the order, and the fact that you are still here and still moving and have not yet made them regret what they left alive.[/p][p]One man. One weapon. One aura that has not yet found its ceiling.[/p]": "",
+  "[img]gfx/ui/events/event_24.png[/img]Your house was not the largest, and it was not the most feared. But three generations back, your grandfather\\'s grandfather stood before the empty throne and was found worthy. The aura that had slept in the bloodline for no one knows how many years rose in him on that night and did not stop rising. He became the Aura King - not by conquest, not by birth, but by the simple terrible fact that the power chose him and he did not break under it. For a time the family name meant something that people were careful not to speak too carelessly.[p]The last King of your line died without an heir old enough to hold what he had built. There is no mystery in what followed. The rival kingdom to the north had been patient for years - patient in the way of men who know they are waiting for a door to open rather than forcing one. They moved in the grey season after the King\\'s death, when the house was at its weakest and the world had not yet decided whether to mourn or step in. They did not move with mercy. They moved with fire, and with the particular thoroughness of men who want to make sure there is nothing left to grow back.[/p][p]Your family is gone. The house is gone. The name is gone - not merely forgotten, but burned away by people who understood that a ruined name cannot raise an army. They were not wrong. They were, in that calculation, almost completely right.[/p]": "",
+  "scripts/events/event": "",
+  "ui/banners/": "",
+  "Let them live with it.": "",
+  "The Crown's Hunt, Ended": "",
+  "[img]gfx/ui/events/event_24.png[/img]The Crown's Vanguard does not retreat - that is not a thing the Vanguard was built to do - so it ends the only way it can: in the mud, to the last named knight, beneath a banner that has no one left to carry it. You stand in the quiet afterward and understand, before any messenger could put it into words, that this was the last of them.[p]Word will climb north the way bad news always does. Not that a company won a battle - the crown loses battles and forgets them by morning - but that the thing they burned a house to prevent, the thing they sent their finest swords to put back into the ground, walked off the field again. They spent a generation certain you were dead. They spent a war certain they could correct the oversight. They were wrong both times, and men in high stone rooms do not send a third army to be proven wrong a third time.[/p][p]The hunt is over. Not because they forgave the bloodline, and not because they have stopped fearing it - but because they have finally, correctly, become more afraid of you than they are willing to pay to be rid of you.[/p][p]Your house was burned so that nothing could ever rise from it. Something did. Let them live with it.[/p]": "",
+  "Brace yourselves.": "",
+  "It begins the way it ended, last time: with riders in the north's colours, and a silence where a name used to be. A patrol, no more - footmen moving down the roads with the unhurried confidence of men who do not yet believe what they have been sent to confirm. Somewhere in a high stone room a rumour was heard, that the old blood did not all burn, and could not quite be believed. So they sent a few servants to check whether the fire was truly out.[p]They will find that it is not. And then the rumour will stop being a rumour.[/p]": "",
+  "Now the knights come, and you can read the kingdom's mind in the make of the force it sends. This one remembers what your bloodline was - that three generations back a son of your house stood before an empty throne and rose, and did not break, and became the kind of thing kingdoms are built to prevent. Hedge knights ride heavy in the column. A patrol is what they send for a man. This is what they send for an heir.[p]They are right to be afraid. They were always right to be afraid. That is why they used fire.[/p]": "",
+  "The Crown's Hunt": "",
+  "The Crown's Hunt -": "",
+  "The Crown's Hunt - ": "",
+  "The rumour has a shape now. Somewhere your face was described to the wrong person, or your blade was recognised, or you only stood too long in the light - and word climbed, the way water finds the low door, until it reached someone with the authority to be afraid. A royal patrol works the roads in earnest this time, and a sergeant rides at its head asking after your company by the very name they believed they had burned away.[p]Let them look. Let them find what survived the fire.[/p]": "",
+  "They are done being careful. A full war detachment marches under the royal standard - plate and warhorses, a master archer to open your line from afar, and at its head a named blade the heralds will call Sir before he tries to put it through you. These are the men a crown sends when it wants a bloodline ended and witnessed, so the story can be told correctly this time. They did the work poorly once.[p]They have come to do it properly. So have you.[/p]": "",
+  "They have stopped pretending this is the ordinary business of keeping roads quiet. The north has put hunters on you - a column under the king's banner, a greatsword swinging at the head of it - and they march in a straight grim line that bends toward you and nothing else. The man who gave an order, years ago, has been told the order did not take. He is not a patient man tonight.[p]Good. Patience was always the thing that made him dangerous.[/p]": ""
+ },
+ "ctx": {
+  "(deterministic, same result on every reload).": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "(persistent appearance).": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  ") near the player.": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "); deferring ~0.7s.": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "A rival kingdom marching to hunt the company": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura Awakening": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura King": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura Master": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura Power - Knight\\'s Aura": [
+   "Name @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura Rejection: Sickness 2 days, -10% Max Fatigue while sick": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Aura Warrior": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Cooldown until day": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "EnableCrownsHunt toggle OFF": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "EnableTrialEvent toggle OFF": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "King's Patrol": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "King, raised": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Medium injury": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "PERMANENT Crown's Doubt (-2 Resolve)": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "PERMANENT Crown's Scar (-1 Resolve)": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "PERMANENT Crown's Tremor (-1 Melee Skill)": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "PERMANENT Crown's Weariness (-2 Max Fatigue)": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Resolve loss": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Royal Hunters": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Royal Patrol": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Royal War Detachment": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Royal War Party": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Severe injury": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Sickness 7d": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Soldiers of a rival kingdom, marching to hunt the company down.": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Soul Collapse: Sickness 5 days, Severe injury, -10 Resolve for 7 days": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Sovereign Seed": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "Spiritual Fracture: Sickness 3 days, random Medium injury": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "The Crown's Vanguard": [
+   "Label @ scripts/!mods_preload/!aura_config.nut",
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "To bear the will of kings": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "To know death and rise above fear": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "To stand firm in battle": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "d (until day": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "has no skill container, cannot apply consequences.": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "hunt party": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "no World": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "no World.Flags": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "no eligible brothers": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/ai/world/orders/intercept_order": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_body_coating_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_dash_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_ember_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_heavenbreaker_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_mending_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_pulse_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_sense_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/actives/aura_weapon_coating_skill": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_abyssal_crown": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_bloodsurge": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_cataclysm_heart": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_judgment_fatigue": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_judgment_melee": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_judgment_resolve": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_judgment_scar": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_potential": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_power": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_resolute": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_trial_injury": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_trial_resolve_loss": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_trial_sickness": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_unbroken_form": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/effects/aura_undying": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "scripts/skills/perks/perk_nine_lives": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "still alive on map": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "the Aura King": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "the Last Heir": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "to Master, skipped": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "troops added, commander": [
+   "текст @ scripts/!mods_preload/!aura_config.nut"
+  ],
+  "factions/cultist_faction": [
+   "текст @ scripts/!mods_preload/aura_davkul_compat.nut"
+  ],
+  "scripts/entity/world/cultist_party": [
+   "текст @ scripts/!mods_preload/aura_davkul_compat.nut"
+  ],
+  "contracts/contracts/decisive_battle_b_contract": [
+   "текст @ scripts/!mods_preload/aura_fantasybro_contract_compat.nut"
+  ],
+  ", Chosen:": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  ", Ember:": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  ", Gifted:": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  ", Sovereign Seed:": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Aura Fatigue Upkeep": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Aura Power": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Aura Power Multiplier": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Days Between Trials": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Days between Trial of Steel events in the world-event lottery (separate from a brother's own failure cooldown).": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Developer tool. May permanently alter campaign progression. Instantly promotes every brother to Aura King and makes all trials auto-succeed. Save your game first.": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Enable Trial of Steel": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Recovery tool for debugging and stuck events. Despawns the hunt army and clears leftover Crown's Hunt flags. REQUIRES Test Mode to be ON - the hunt is mandatory on the Last Heir origin and cannot be cleared during normal play.": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Reset Crown's Hunt State": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Spawns an encounter immediately. Save your game first. Fires the Crown's Hunt at the tier set above (warning event + that tier's army). Close settings after toggling; toggle OFF then ON to repeat.": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Test - Crown's Hunt": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Test - Crown's Hunt Tier": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Test Mode": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Trial Candidates": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Trial Priority": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Trial Success Bonus": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "When enabled, the Trial of Steel event fires periodically so brothers can attempt to ascend.": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "entity/tactical/actor": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "entity/tactical/player": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "skills/perks/perk_nine_lives": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "states/tactical_state": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "states/world_state": [
+   "текст @ scripts/!mods_preload/mod_aurapower.nut"
+  ],
+  "Blood of the Last House": [
+   "Title @ scripts/events/events/aura_blood_intro_event.nut",
+   "Name @ scripts/scenarios/world/aura_inheritor_scenario.nut",
+   "текст @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "The line did not end there.": [
+   "Text @ scripts/events/events/aura_blood_intro_event.nut",
+   "текст @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "They will remember.": [
+   "Text @ scripts/events/events/aura_blood_intro_event.nut",
+   "текст @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "[img]gfx/ui/events/event_24.png[/img]You came out of the ruins with one thing they forgot to burn. The weapon was your grandfather\\'s grandfather\\'s - you had seen it your whole life on a wall that no longer exists, in a hall that no longer stands. You do not remember deciding to take it. You only remember that your hands found it in the dark and did not let go.[p]The aura found you some time after that. Not in a dramatic hour - no vision, no voice, no moment that would make a good story later. It arrived the way cold does, or grief: gradually, and then completely. It has been burning hotter every year since the fires cooled, and lately it burns hot enough that you are done pretending it is anything other than what it is. Your grandfather\\'s grandfather was [color=#bcad8c]Sovereign Seed[/color], or so the old accounts say. Whatever that is, you carry it too.[/p][p]You are not thinking about rebuilding the house. You are not thinking about reclaiming land or titles or any of the rest of the things that men with houses think about. You are thinking about the kingdom to the north, and the particular face of the man who gave the order, and the fact that you are still here and still moving and have not yet made them regret what they left alive.[/p][p]One man. One weapon. One aura that has not yet found its ceiling.[/p]": [
+   "Text @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "[img]gfx/ui/events/event_24.png[/img]Your house was not the largest, and it was not the most feared. But three generations back, your grandfather\\'s grandfather stood before the empty throne and was found worthy. The aura that had slept in the bloodline for no one knows how many years rose in him on that night and did not stop rising. He became the Aura King - not by conquest, not by birth, but by the simple terrible fact that the power chose him and he did not break under it. For a time the family name meant something that people were careful not to speak too carelessly.[p]The last King of your line died without an heir old enough to hold what he had built. There is no mystery in what followed. The rival kingdom to the north had been patient for years - patient in the way of men who know they are waiting for a door to open rather than forcing one. They moved in the grey season after the King\\'s death, when the house was at its weakest and the world had not yet decided whether to mourn or step in. They did not move with mercy. They moved with fire, and with the particular thoroughness of men who want to make sure there is nothing left to grow back.[/p][p]Your family is gone. The house is gone. The name is gone - not merely forgotten, but burned away by people who understood that a ruined name cannot raise an army. They were not wrong. They were, in that calculation, almost completely right.[/p]": [
+   "Text @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "scripts/events/event": [
+   "текст @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "ui/banners/": [
+   "текст @ scripts/events/events/aura_blood_intro_event.nut"
+  ],
+  "Let them live with it.": [
+   "Text @ scripts/events/events/aura_crown_concluded_event.nut",
+   "текст @ scripts/events/events/aura_crown_concluded_event.nut"
+  ],
+  "The Crown's Hunt, Ended": [
+   "Title @ scripts/events/events/aura_crown_concluded_event.nut",
+   "текст @ scripts/events/events/aura_crown_concluded_event.nut"
+  ],
+  "[img]gfx/ui/events/event_24.png[/img]The Crown's Vanguard does not retreat - that is not a thing the Vanguard was built to do - so it ends the only way it can: in the mud, to the last named knight, beneath a banner that has no one left to carry it. You stand in the quiet afterward and understand, before any messenger could put it into words, that this was the last of them.[p]Word will climb north the way bad news always does. Not that a company won a battle - the crown loses battles and forgets them by morning - but that the thing they burned a house to prevent, the thing they sent their finest swords to put back into the ground, walked off the field again. They spent a generation certain you were dead. They spent a war certain they could correct the oversight. They were wrong both times, and men in high stone rooms do not send a third army to be proven wrong a third time.[/p][p]The hunt is over. Not because they forgave the bloodline, and not because they have stopped fearing it - but because they have finally, correctly, become more afraid of you than they are willing to pay to be rid of you.[/p][p]Your house was burned so that nothing could ever rise from it. Something did. Let them live with it.[/p]": [
+   "Text @ scripts/events/events/aura_crown_concluded_event.nut"
+  ],
+  "Brace yourselves.": [
+   "Text @ scripts/events/events/aura_rival_challenge_event.nut",
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "It begins the way it ended, last time: with riders in the north's colours, and a silence where a name used to be. A patrol, no more - footmen moving down the roads with the unhurried confidence of men who do not yet believe what they have been sent to confirm. Somewhere in a high stone room a rumour was heard, that the old blood did not all burn, and could not quite be believed. So they sent a few servants to check whether the fire was truly out.[p]They will find that it is not. And then the rumour will stop being a rumour.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "Now the knights come, and you can read the kingdom's mind in the make of the force it sends. This one remembers what your bloodline was - that three generations back a son of your house stood before an empty throne and rose, and did not break, and became the kind of thing kingdoms are built to prevent. Hedge knights ride heavy in the column. A patrol is what they send for a man. This is what they send for an heir.[p]They are right to be afraid. They were always right to be afraid. That is why they used fire.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "The Crown's Hunt": [
+   "Title @ scripts/events/events/aura_rival_challenge_event.nut",
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "The Crown's Hunt -": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "The Crown's Hunt - ": [
+   "Title @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "The rumour has a shape now. Somewhere your face was described to the wrong person, or your blade was recognised, or you only stood too long in the light - and word climbed, the way water finds the low door, until it reached someone with the authority to be afraid. A royal patrol works the roads in earnest this time, and a sergeant rides at its head asking after your company by the very name they believed they had burned away.[p]Let them look. Let them find what survived the fire.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "They are done being careful. A full war detachment marches under the royal standard - plate and warhorses, a master archer to open your line from afar, and at its head a named blade the heralds will call Sir before he tries to put it through you. These are the men a crown sends when it wants a bloodline ended and witnessed, so the story can be told correctly this time. They did the work poorly once.[p]They have come to do it properly. So have you.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ],
+  "They have stopped pretending this is the ordinary business of keeping roads quiet. The north has put hunters on you - a column under the king's banner, a greatsword swinging at the head of it - and they march in a straight grim line that bends toward you and nothing else. The man who gave an order, years ago, has been told the order did not take. He is not a patient man tonight.[p]Good. Patience was always the thing that made him dangerous.[/p]": [
+   "текст @ scripts/events/events/aura_rival_challenge_event.nut"
+  ]
+ }
+}

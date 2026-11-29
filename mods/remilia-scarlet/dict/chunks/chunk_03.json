@@ -1,0 +1,554 @@
+{
+ "chunk": "03",
+ "_comment": "Заполни ru для каждого английского ключа. Пустая строка = не переведено. Инструкция: docs/ADDON_TRANSLATION.md",
+ "apply_to_keys": [
+  "Analysis",
+  "BackgroundDescription",
+  "BackgroundName",
+  "Brief",
+  "Caption",
+  "ChallengeOption",
+  "ChallengeText",
+  "Description",
+  "EffectLabel",
+  "Ending",
+  "EnemyText",
+  "KilledString",
+  "Label",
+  "LocationDescription",
+  "LocationName",
+  "Message",
+  "Name",
+  "RevealOption",
+  "RevealText",
+  "RewardText",
+  "Special",
+  "Summary",
+  "TabName",
+  "Text",
+  "Title",
+  "TraitDescription",
+  "TraitName",
+  "TraitTooltip",
+  "VictoryText",
+  "Desc",
+  "Intro",
+  "KingName",
+  "FallenKingName",
+  "SuccessorName",
+  "Origin",
+  "RawDescription",
+  "PartyName",
+  "LeaderName",
+  "CorpseName",
+  "Tooltip",
+  "KilledBy",
+  "HunterName",
+  "HunterLodgeName",
+  "RosenbergName",
+  "OriginTitle",
+  "OriginDescription",
+  "ShortDescription",
+  "ActionText"
+ ],
+ "entries": {
+  "Rosenberg The clan's ancestral blade, a fencing sword forged from pitch black steel, thirsts for blood like its wielder. It repairs itself with the blood of the dead.": "",
+  "scripts/items/weapons/fencing_sword": "",
+  "[p=c][img]gfx/ui/events/flandre_origin.png[/img][/p][p]You are Flandre Scarlet, the resident of the Scarlet Devil Mansion's basement. For four hundred and ninety-five years, you have counted every crack in the ceiling.\\n\\nYour sister says that things outside break when touched. Now you have come out, not for revenge, but to see with your own eyes what \\\"breaks at a touch\\\" truly means.\\n\\n[color=#bcad8c]The Devil's Sister:[/color] Start alone as Flandre. She never wavers and is immune to all morale changes.\\n[color=#bcad8c]Forbidden Destruction Impulse:[/color] Remove all armor and weapons to double maximum Hitpoints, gain Action Points, and unlock her unique abilities.\\n[color=#bcad8c]Destroyer in Her Palm:[/color] If she goes too long without destroying anything, that urge begins to consume her instead.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": "",
+  "scripts/items/supplies/ground_grains_item": "",
+  "scripts/scenarios/world/starting_scenario": "",
+  "Awakened as low-level Kindred": "",
+  "Fourth-Generation Kindred": "",
+  "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]You are no elder, only a fourth-generation Kindred, turned by another and abandoned to the long night. You have hunger and a handful of Blood Arts, but none of a First Kindred's power and no elder nearby to restrain your bloodlust.\\n\\n[color=#bcad8c]Fourth-Generation Kindred:[/color] Start alone as a low-ranking bloodfiend with weaker attributes and only basic Blood Arts. Severe hunger can drive you into a blood frenzy.\\n[color=#bcad8c]Lone Start:[/color] A random level-4 character with 3 perk points, alone.\\n[color=#bcad8c]For those seeking a harsher road.[/color][/p]": "",
+  "Awakening as the original Kindred": "",
+  "Scarlet Mist Incident": "",
+  "[p=c][img]gfx/ui/events/remilia_origin.png[/img][/p][p]You are Remilia Scarlet, mistress of the Scarlet Devil Mansion and progenitor of this vampire bloodline. Foreign battlefields are harsher than Gensokyo, but blood still answers your command. It will awaken the Red Moon, mistress of the Nightless Castle.\\n\\n[color=#bcad8c]Scarlet Mist Incident:[/color] Start alone as Remilia, with the Blood Pool, Blood Bags, and three combat phases.\\n[color=#bcad8c]First Kindred Majesty:[/color] The First Kindred gains +30 to all attributes and grows stronger with each phase.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": "",
+  "Visitors from the Scarlet Devil Mansion": "",
+  "[p=c][img]gfx/ui/events/scarlet_sisters_origin.png[/img][/p][p]Red mist spills across a foreign border as the two mistresses of the Scarlet Devil Mansion step out together. The elder sister seeks victories less likely to bore her; the younger wants to see what it means for something to \\\"break at a touch.\\\"\\n\\n[color=#bcad8c]Visitors from the Scarlet Devil Mansion:[/color] Start with Remilia and Flandre.\\n[color=#bcad8c]Elder Sister:[/color] The Blood Pool, Blood Bags, and three combat phases; blood awakens the Red Moon.\\n[color=#bcad8c]Younger Sister:[/color] Never wavers, and her destructive power is unlocked only by removing equipment.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": "",
+  "scripts/skills/skill": "",
+  "%[/color] (ratio of damage done to armor)": "",
+  "%[/color] (the proportion of directly hitting life regardless of armor)": "",
+  "%[/color] and try to stun": "",
+  "About recovery [color=": "",
+  "Also applies Blood Mark for [color=": "",
+  "Around the drop point Bleeding: [color=": "",
+  "Bleeding：[color=": "",
+  "Blood ArtPower increases with level; exceeds [color=": "",
+  "Blood Mark lasts [color=": "",
+  "Can only be used once per battle.": "",
+  "Can only be used once per battle. Will not move position.": "",
+  "Consumption [color=#e63946]": "",
+  "Fixed damage, not affected by level, attribute and stage damage increase.": "",
+  "Gungnir always ignores armor; other Remilia Blood Arts ignore armor against Bleeding or Blood Marked targets": "",
+  "Higher attack skills": "",
+  "Ignores armor against Bleeding or Blood Marked targets; has no inherent armor damage or armor penetration bonus": "",
+  "It can only be cast after the [/color] stage.": "",
+  "Need to enter [color=": "",
+  "Only the original Kindred can be cast.": "",
+  "Pride of the Night King is not in effect: New Moon and Red MoonBlood Art cannot be cast when holding items in the main or off-hand hands.": "",
+  "RangeBleeding:[color=": "",
+  "This battle has already begun Scarlet Nightless Castle.": "",
+  "Weaken the enemy's offense and defense [color=": "",
+  "Will be converted into additional damage.": "",
+  "[/color] Blood (the shortfall is paid by health points)": "",
+  "[/color] damage": "",
+  "[/color] health": "",
+  "[/color] life/turn, duration [color=": "",
+  "[/color] of": "",
+  "[/color] turns; Remilia ignores armor when attacking Blood Mark targets": "",
+  "ca. [color=": "",
+  "scripts/skills/effects/remilia_blood_mark_effect": "",
+  "scripts/skills/effects/remilia_forever_scarlet_effect": "",
+  "scripts/skills/effects/remilia_gungnir_used_effect": "",
+  "scripts/skills/effects/remilia_nightless_castle_effect": "",
+  "scripts/skills/effects/remilia_stunned_effect": "",
+  "Blood Bag": "",
+  "Not available when [/color]": "",
+  "Oozing toward Blood Pool every turn [color=": "",
+  "Raise temporary Blood Bag from a nearby corpse. It fights for you, oozing blood into Blood Pool each turn, and disappears when the battle is over. Can consume any spawned corpse.": "",
+  "[/color] blood": "",
+  "[/color] health; health below [color=": "",
+  "Convert target to [color=": "",
+  "Converted: [color=": "",
+  "Give blood": "",
+  "Give blood to your companions and transform them into low-level Kindred. Kindred will be hungry, thirsty, and blood-crazed, but its pain and death will not drag down Remilia.": "",
+  "%[/color] Converts to healing, lasting [color=": "",
+  "Applies [color= when dealing life damage": "",
+  "Awakens a brief melee vampiric instinct. In the next few rounds, the melee health damage of the offspring Kindred will restore its own health and tear the prey into supplies of Bleeding.": "",
+  "Blood Pool Insufficient: Current [color=#e63946]": "",
+  "Each time it takes effect, the spell's Kindred is reduced by [color=": "",
+  "Melee health damage [color=": "",
+  "Only affects health damage caused by melee combat; ranged damage and armor damage do not drain blood.": "",
+  "Vampire Fork": "",
+  "[/color] A little thirsty": "",
+  "[/color] points Bleeding for [color=": "",
+  "scripts/skills/backgrounds/character_background": "",
+  "Remilia·Scarlet, the owner of Scarlet Devil Mansion, is also the source of this vampire clan. The battlefield in a foreign land is rougher than in Gensokyo, but blood will still respond to her orders. The blood will awaken Red Moon, the Lord of Nightless Castle.": "",
+  "A low-level Kindred far away from the source of his bloodline. He was transformed by others and wandered alone. Although not as powerful as the elders, the blood will still answer the call, and Blood Art will eventually be learned over the years.": "",
+  "WanderingKindred": "",
+  "Destroyer in Her Palm": "",
+  "Initiative [color=": "",
+  "It has been too long since she destroyed anything. The urge has not faded; it has merely turned around and begun to gnaw at her instead.": "",
+  "Maximum Hitpoints [color=": "",
+  "Melee skills [color=": "",
+  "]Killing any unit removes it[/color]. Lifesteal is not required; kills with equipped weapons count as well.": "",
+  "%[/color] is restored as Hitpoints": "",
+  "(increased to [color=": "",
+  "Activation condition: [color=": "",
+  "All seven unique skills [color=": "",
+  "All unique skills inflict [color=": "",
+  "Armor and weapons keep the urge contained. As long as she wears any of them, she is merely an unusually strong ordinary person.": "",
+  "Current Status: [color=": "",
+  "Forbidden Destruction Impulse": "",
+  "Forbidden Destruction Impulse (not in effect)": "",
+  "Hitpoint damage dealt by unique skills [color=": "",
+  "Maximum Action Points [color=": "",
+  "]Head and body armor must both be 0, with both hands empty[/color]": "",
+  "]Remove all armor and weapons to restore every effect above[/color]": "",
+  "]double bleeding[/color] (for": "",
+  "]double injury checks[/color]": "",
+  "turns) and make [color=": "",
+  "Extra Recovery per Turn [color=": "",
+  "Near-Death Response": "",
+  "Pain does not make her retreat. It shakes loose the final lock instead. The closer she is to death, the more dangerous she becomes.": "",
+  "]No damage reduction[/color]": "",
+  "]Pursuit[/color]: after each active attack, make one additional attack at no cost": "",
+  "]in full[/color] is restored as Hitpoints": "",
+  "%[/color] or less": "",
+  "%[/color], still need to lose [color=": "",
+  "Current [color=": "",
+  "If still in Phase One, [color=": "",
+  "Near-Death Response (triggered)": "",
+  "Not Triggered": "",
+  "Pain will not make her retreat. The true danger begins when she is close to breaking.": "",
+  "The exclusive skill blood-stealing is upgraded to [color=": "",
+  "The lock has already broken. The closer she is to death, the more dangerous she becomes.": "",
+  "Trigger: Hitpoints fall to [color=": "",
+  "[/color] (once per battle; resets after combat)": "",
+  "]No damage reduction[/color]. This is an offensive last stand, not a defensive one.": "",
+  "]enter Phase Two immediately[/color]": "",
+  "Everything aimed at her is reflected unchanged. Whether it hits is irrelevant; making the attack is the price.": "",
+  "Only one counterattack can trigger per incoming attack; counterattacks do not trigger Pursuit.": "",
+  "Remaining: [color=": "",
+  "The counterattack uses [color=": "",
+  "]Cerberus Scissors[/color], also piercing 2 tiles and [color=": ""
+ },
+ "ctx": {
+  "Rosenberg The clan's ancestral blade, a fencing sword forged from pitch black steel, thirsts for blood like its wielder. It repairs itself with the blood of the dead.": [
+   "Description @ scripts/items/weapons/remilia_finsterfang.nut",
+   "текст @ scripts/items/weapons/remilia_finsterfang.nut"
+  ],
+  "scripts/items/weapons/fencing_sword": [
+   "текст @ scripts/items/weapons/remilia_finsterfang.nut"
+  ],
+  "[p=c][img]gfx/ui/events/flandre_origin.png[/img][/p][p]You are Flandre Scarlet, the resident of the Scarlet Devil Mansion's basement. For four hundred and ninety-five years, you have counted every crack in the ceiling.\\n\\nYour sister says that things outside break when touched. Now you have come out, not for revenge, but to see with your own eyes what \\\"breaks at a touch\\\" truly means.\\n\\n[color=#bcad8c]The Devil's Sister:[/color] Start alone as Flandre. She never wavers and is immune to all morale changes.\\n[color=#bcad8c]Forbidden Destruction Impulse:[/color] Remove all armor and weapons to double maximum Hitpoints, gain Action Points, and unlock her unique abilities.\\n[color=#bcad8c]Destroyer in Her Palm:[/color] If she goes too long without destroying anything, that urge begins to consume her instead.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": [
+   "Description @ scripts/scenarios/world/flandre_origin_scenario.nut"
+  ],
+  "scripts/items/supplies/ground_grains_item": [
+   "текст @ scripts/scenarios/world/flandre_origin_scenario.nut"
+  ],
+  "scripts/scenarios/world/starting_scenario": [
+   "текст @ scripts/scenarios/world/flandre_origin_scenario.nut"
+  ],
+  "Awakened as low-level Kindred": [
+   "текст @ scripts/scenarios/world/remilia_fourth_kindred_scenario.nut"
+  ],
+  "Fourth-Generation Kindred": [
+   "Name @ scripts/scenarios/world/remilia_fourth_kindred_scenario.nut",
+   "текст @ scripts/scenarios/world/remilia_fourth_kindred_scenario.nut"
+  ],
+  "[p=c][img]gfx/ui/events/event_80.png[/img][/p][p]You are no elder, only a fourth-generation Kindred, turned by another and abandoned to the long night. You have hunger and a handful of Blood Arts, but none of a First Kindred's power and no elder nearby to restrain your bloodlust.\\n\\n[color=#bcad8c]Fourth-Generation Kindred:[/color] Start alone as a low-ranking bloodfiend with weaker attributes and only basic Blood Arts. Severe hunger can drive you into a blood frenzy.\\n[color=#bcad8c]Lone Start:[/color] A random level-4 character with 3 perk points, alone.\\n[color=#bcad8c]For those seeking a harsher road.[/color][/p]": [
+   "Description @ scripts/scenarios/world/remilia_fourth_kindred_scenario.nut"
+  ],
+  "Awakening as the original Kindred": [
+   "текст @ scripts/scenarios/world/remilia_origin_scenario.nut"
+  ],
+  "Scarlet Mist Incident": [
+   "Name @ scripts/scenarios/world/remilia_origin_scenario.nut",
+   "текст @ scripts/scenarios/world/remilia_origin_scenario.nut"
+  ],
+  "[p=c][img]gfx/ui/events/remilia_origin.png[/img][/p][p]You are Remilia Scarlet, mistress of the Scarlet Devil Mansion and progenitor of this vampire bloodline. Foreign battlefields are harsher than Gensokyo, but blood still answers your command. It will awaken the Red Moon, mistress of the Nightless Castle.\\n\\n[color=#bcad8c]Scarlet Mist Incident:[/color] Start alone as Remilia, with the Blood Pool, Blood Bags, and three combat phases.\\n[color=#bcad8c]First Kindred Majesty:[/color] The First Kindred gains +30 to all attributes and grows stronger with each phase.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": [
+   "Description @ scripts/scenarios/world/remilia_origin_scenario.nut"
+  ],
+  "Visitors from the Scarlet Devil Mansion": [
+   "Name @ scripts/scenarios/world/scarlet_sisters_scenario.nut",
+   "текст @ scripts/scenarios/world/scarlet_sisters_scenario.nut"
+  ],
+  "[p=c][img]gfx/ui/events/scarlet_sisters_origin.png[/img][/p][p]Red mist spills across a foreign border as the two mistresses of the Scarlet Devil Mansion step out together. The elder sister seeks victories less likely to bore her; the younger wants to see what it means for something to \\\"break at a touch.\\\"\\n\\n[color=#bcad8c]Visitors from the Scarlet Devil Mansion:[/color] Start with Remilia and Flandre.\\n[color=#bcad8c]Elder Sister:[/color] The Blood Pool, Blood Bags, and three combat phases; blood awakens the Red Moon.\\n[color=#bcad8c]Younger Sister:[/color] Never wavers, and her destructive power is unlocked only by removing equipment.\\n[color=#bcad8c]Based on:[/color] New Company.[/p]": [
+   "Description @ scripts/scenarios/world/scarlet_sisters_scenario.nut"
+  ],
+  "scripts/skills/skill": [
+   "текст @ scripts/skills/actives/flandre_blood_bat_skill.nut"
+  ],
+  "%[/color] (ratio of damage done to armor)": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "%[/color] (the proportion of directly hitting life regardless of armor)": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "%[/color] and try to stun": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "About recovery [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Also applies Blood Mark for [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Around the drop point Bleeding: [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Bleeding：[color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Blood ArtPower increases with level; exceeds [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Blood Mark lasts [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Can only be used once per battle.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Can only be used once per battle. Will not move position.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Consumption [color=#e63946]": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Fixed damage, not affected by level, attribute and stage damage increase.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Gungnir always ignores armor; other Remilia Blood Arts ignore armor against Bleeding or Blood Marked targets": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Higher attack skills": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Ignores armor against Bleeding or Blood Marked targets; has no inherent armor damage or armor penetration bonus": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "It can only be cast after the [/color] stage.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Need to enter [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Only the original Kindred can be cast.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Pride of the Night King is not in effect: New Moon and Red MoonBlood Art cannot be cast when holding items in the main or off-hand hands.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "RangeBleeding:[color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "This battle has already begun Scarlet Nightless Castle.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Weaken the enemy's offense and defense [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Will be converted into additional damage.": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] Blood (the shortfall is paid by health points)": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] damage": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] health": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] life/turn, duration [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] of": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "[/color] turns; Remilia ignores armor when attacking Blood Mark targets": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "ca. [color=": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "scripts/skills/effects/remilia_blood_mark_effect": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "scripts/skills/effects/remilia_forever_scarlet_effect": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "scripts/skills/effects/remilia_gungnir_used_effect": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "scripts/skills/effects/remilia_nightless_castle_effect": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "scripts/skills/effects/remilia_stunned_effect": [
+   "текст @ scripts/skills/actives/remilia_ancestral_skill.nut"
+  ],
+  "Blood Bag": [
+   "Name @ scripts/skills/actives/remilia_blood_bag_skill.nut",
+   "Name @ scripts/skills/effects/remilia_blood_bag_effect.nut",
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "Not available when [/color]": [
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "Oozing toward Blood Pool every turn [color=": [
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "Raise temporary Blood Bag from a nearby corpse. It fights for you, oozing blood into Blood Pool each turn, and disappears when the battle is over. Can consume any spawned corpse.": [
+   "Description @ scripts/skills/actives/remilia_blood_bag_skill.nut",
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "[/color] blood": [
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "[/color] health; health below [color=": [
+   "текст @ scripts/skills/actives/remilia_blood_bag_skill.nut"
+  ],
+  "Convert target to [color=": [
+   "текст @ scripts/skills/actives/remilia_embrace_skill.nut"
+  ],
+  "Converted: [color=": [
+   "текст @ scripts/skills/actives/remilia_embrace_skill.nut"
+  ],
+  "Give blood": [
+   "Name @ scripts/skills/actives/remilia_embrace_skill.nut",
+   "текст @ scripts/skills/actives/remilia_embrace_skill.nut"
+  ],
+  "Give blood to your companions and transform them into low-level Kindred. Kindred will be hungry, thirsty, and blood-crazed, but its pain and death will not drag down Remilia.": [
+   "Description @ scripts/skills/actives/remilia_embrace_skill.nut",
+   "текст @ scripts/skills/actives/remilia_embrace_skill.nut"
+  ],
+  "%[/color] Converts to healing, lasting [color=": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Applies [color= when dealing life damage": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Awakens a brief melee vampiric instinct. In the next few rounds, the melee health damage of the offspring Kindred will restore its own health and tear the prey into supplies of Bleeding.": [
+   "Description @ scripts/skills/actives/remilia_vampire_fork_skill.nut",
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Blood Pool Insufficient: Current [color=#e63946]": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Each time it takes effect, the spell's Kindred is reduced by [color=": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Melee health damage [color=": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Only affects health damage caused by melee combat; ranged damage and armor damage do not drain blood.": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "Vampire Fork": [
+   "Name @ scripts/skills/actives/remilia_vampire_fork_skill.nut",
+   "Name @ scripts/skills/effects/remilia_vampire_fork_effect.nut",
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "[/color] A little thirsty": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "[/color] points Bleeding for [color=": [
+   "текст @ scripts/skills/actives/remilia_vampire_fork_skill.nut"
+  ],
+  "scripts/skills/backgrounds/character_background": [
+   "текст @ scripts/skills/backgrounds/flandre_scarlet_background.nut"
+  ],
+  "Remilia·Scarlet, the owner of Scarlet Devil Mansion, is also the source of this vampire clan. The battlefield in a foreign land is rougher than in Gensokyo, but blood will still respond to her orders. The blood will awaken Red Moon, the Lord of Nightless Castle.": [
+   "текст @ scripts/skills/backgrounds/remilia_elder_kindred_background.nut"
+  ],
+  "A low-level Kindred far away from the source of his bloodline. He was transformed by others and wandered alone. Although not as powerful as the elders, the blood will still answer the call, and Blood Art will eventually be learned over the years.": [
+   "текст @ scripts/skills/backgrounds/remilia_wandering_kindred_background.nut"
+  ],
+  "WanderingKindred": [
+   "Name @ scripts/skills/backgrounds/remilia_wandering_kindred_background.nut"
+  ],
+  "Destroyer in Her Palm": [
+   "Name @ scripts/skills/effects/flandre_destroyer_effect.nut",
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "Initiative [color=": [
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "It has been too long since she destroyed anything. The urge has not faded; it has merely turned around and begun to gnaw at her instead.": [
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "Maximum Hitpoints [color=": [
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "Melee skills [color=": [
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "]Killing any unit removes it[/color]. Lifesteal is not required; kills with equipped weapons count as well.": [
+   "текст @ scripts/skills/effects/flandre_destroyer_effect.nut"
+  ],
+  "%[/color] is restored as Hitpoints": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "(increased to [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Activation condition: [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "All seven unique skills [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "All unique skills inflict [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Armor and weapons keep the urge contained. As long as she wears any of them, she is merely an unusually strong ordinary person.": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Current Status: [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Forbidden Destruction Impulse": [
+   "Name @ scripts/skills/effects/flandre_impulse_effect.nut",
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Forbidden Destruction Impulse (not in effect)": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Hitpoint damage dealt by unique skills [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Maximum Action Points [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "]Head and body armor must both be 0, with both hands empty[/color]": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "]Remove all armor and weapons to restore every effect above[/color]": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "]double bleeding[/color] (for": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "]double injury checks[/color]": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "turns) and make [color=": [
+   "текст @ scripts/skills/effects/flandre_impulse_effect.nut"
+  ],
+  "Extra Recovery per Turn [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "Near-Death Response": [
+   "Name @ scripts/skills/effects/flandre_reaction_effect.nut",
+   "Name @ scripts/skills/effects/flandre_reaction_info_effect.nut",
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "Pain does not make her retreat. It shakes loose the final lock instead. The closer she is to death, the more dangerous she becomes.": [
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "]No damage reduction[/color]": [
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "]Pursuit[/color]: after each active attack, make one additional attack at no cost": [
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "]in full[/color] is restored as Hitpoints": [
+   "текст @ scripts/skills/effects/flandre_reaction_effect.nut"
+  ],
+  "%[/color] or less": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "%[/color], still need to lose [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Current [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "If still in Phase One, [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Near-Death Response (triggered)": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Not Triggered": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Pain will not make her retreat. The true danger begins when she is close to breaking.": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "The exclusive skill blood-stealing is upgraded to [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "The lock has already broken. The closer she is to death, the more dangerous she becomes.": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Trigger: Hitpoints fall to [color=": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "[/color] (once per battle; resets after combat)": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "]No damage reduction[/color]. This is an offensive last stand, not a defensive one.": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "]enter Phase Two immediately[/color]": [
+   "текст @ scripts/skills/effects/flandre_reaction_info_effect.nut"
+  ],
+  "Everything aimed at her is reflected unchanged. Whether it hits is irrelevant; making the attack is the price.": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "Only one counterattack can trigger per incoming attack; counterattacks do not trigger Pursuit.": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "Remaining: [color=": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "The counterattack uses [color=": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ],
+  "]Cerberus Scissors[/color], also piercing 2 tiles and [color=": [
+   "текст @ scripts/skills/effects/flandre_refraction_effect.nut"
+  ]
+ }
+}
