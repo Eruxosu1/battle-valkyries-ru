@@ -136,6 +136,26 @@
 			Day = ::World.getTime().Days
 		};
 	},
+	// True if any company member is a Battle Valkyrie (roster, reserve or wounded). Falls back to true with a warning
+	// when the roster API cannot be read, so the gate never silently blocks attacks. Verify in the log.
+	function hasValkyrie()
+	{
+		try
+		{
+			local roster = ::World.getPlayerRoster().getAll();
+			foreach (b in roster)
+			{
+				local id = b.getBackground().getID();
+				if (typeof id == "string" && id.find("valkyrie") != null) return true;
+			}
+			return false;
+		}
+		catch (e)
+		{
+			::BVDemonNight.warn("valkyrie check unavailable (" + e + "); assuming yes");
+			return true;
+		}
+	},
 	function onNightfall( _tile )
 	{
 		local bv = ::BVDemonNight;
@@ -145,6 +165,8 @@
 		local region = bv.getFlag("region", "");
 		if (region == "") { bv.log("Nightfall day " + days + ": no region yet"); return; }
 		if (this.isInsideTown()) { bv.log("Nightfall day " + days + ": company is inside a town - no attack, counter unchanged"); return; }
+		if (days < bv.setting("AttackStartDay") && bv.setting("DebugForceNight") <= 0) { bv.log("Nightfall day " + days + ": before day " + bv.setting("AttackStartDay") + " - no attack"); return; }
+		if (bv.setting("RequireValkyrie") == true && !this.hasValkyrie()) { bv.log("Nightfall day " + days + ": no Battle Valkyrie in company - no attack"); return; }
 		local night = bv.getFlag("nights", 0) + 1;
 		local forced = bv.setting("DebugForceNight");
 		if (forced > 0) night = forced;

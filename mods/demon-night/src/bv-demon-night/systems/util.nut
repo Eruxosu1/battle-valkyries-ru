@@ -54,8 +54,11 @@
 		if (item != null)
 		{
 			local id = item.getID();
-			local prefix = ::BVDemonNight.Config.SignatureWeaponIDPrefix;
-			if (typeof id == "string" && id.find(prefix) == 0) return true;
+			if (typeof id == "string")
+			{
+				foreach (prefix in ::BVDemonNight.Config.SignatureWeaponIDPrefixes)
+					if (id.find(prefix) == 0) return true;
+			}
 		}
 	}
 	catch (e) {}

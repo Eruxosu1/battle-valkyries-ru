@@ -5,6 +5,8 @@
 		EnableDemonNight = true,
 		DryRun = true,               // true = only log decisions (milestone 1). Milestone 2 turns spawning on.
 		AttackIntervalNights = 2,
+		AttackStartDay = 30,         // no attacks before this game day (rule from design review)
+		RequireValkyrie = true,      // attacks only if the company owns at least one Battle Valkyrie (roster or reserve)
 		NearCityTiles = 6,
 		RegionLeaveHours = 12,
 		DebugLog = true,
@@ -53,7 +55,8 @@
 	},
 	// A damage source counts as "valkyrie-lethal" (can kill demons) when its item ID starts with this prefix,
 	// or the skill is a Battle Valkyries managed runtime skill. See docs/COMBAT_RULES.md.
-	SignatureWeaponIDPrefix = "mod_battle_valkyries.weapon.",
+	// Item ID prefixes of Battle Valkyries signature weapons (log: Gungnir = mod_battle_valkyries.item.grail_gungnir).
+	SignatureWeaponIDPrefixes = [ "mod_battle_valkyries.weapon.", "mod_battle_valkyries.item.grail_" ],
 	// Valkyrie skill IDs that count as lethal (filled from the [o] diagnostics in the damage meter log).
 	ValkyrieSkillIDs = [],
 	FlagPrefix = "mod_bv_demon_night."
