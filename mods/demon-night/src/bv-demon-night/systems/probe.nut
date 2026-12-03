@@ -43,7 +43,7 @@
 		foreach (n in _names)
 		{
 			local found = false;
-			try { found = (n in _object); } catch (e) { found = false; }
+			try { found = (_object[n] != null); } catch (e) { found = false; }
 			if (found) ok.push(n); else missing.push(n);
 		}
 		local a = "", b = "";

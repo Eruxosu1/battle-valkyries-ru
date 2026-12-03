@@ -46,13 +46,15 @@
 	],
 	// VERIFY real names with the probe log (::Const.World.TerrainType) before trusting. Unknown names are logged once.
 	RegionByTerrain = {
-		winter = [ "Snow", "SnowAndForest", "Tundra" ],
-		green = [ "Plains", "Farmland", "Forest", "LeaveForest", "AutumnForest", "Hills", "Swamp" ],
-		desert = [ "Desert", "Oasis", "Steppe" ],
+		winter = [ "Snow", "SnowyForest", "Tundra" ],
+		green = [ "Plains", "Farmland", "Forest", "LeaveForest", "AutumnForest", "Hills", "Swamp", "SwampForest", "SwampGreen" ],
+		desert = [ "Desert", "Oasis", "Steppe", "Badlands" ],
 		neutral = [ "Mountains", "Shore", "Ocean", "Impassable", "Urban" ]
 	},
 	// A damage source counts as "valkyrie-lethal" (can kill demons) when its item ID starts with this prefix,
 	// or the skill is a Battle Valkyries managed runtime skill. See docs/COMBAT_RULES.md.
 	SignatureWeaponIDPrefix = "mod_battle_valkyries.weapon.",
+	// Valkyrie skill IDs that count as lethal (filled from the [o] diagnostics in the damage meter log).
+	ValkyrieSkillIDs = [],
 	FlagPrefix = "mod_bv_demon_night."
 };

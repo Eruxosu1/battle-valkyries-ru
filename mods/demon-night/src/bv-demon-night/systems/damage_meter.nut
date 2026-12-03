@@ -12,6 +12,22 @@
 		catch (e) {}
 		return total;
 	},
+	function flushBattle()
+	{
+		this.flush();
+		this.Data = null;
+		this.Round = -1;
+	},
+	Described = {},
+	function describeOrdinary( _skill, _name )
+	{
+		if (_name in this.Described) return;
+		this.Described[_name] <- true;
+		local sid = "?", iid = "?", itype = "?";
+		try { sid = _skill.getID(); } catch (e) {}
+		try { local it = _skill.getItem(); if (it != null) { iid = it.getID(); itype = it.getItemType(); } } catch (e) {}
+		::logInfo("[Demon Night][Meter] classify [o]: name=\"" + _name + "\" skillID=" + sid + " itemID=" + iid + " itemType=" + itype);
+	},
 	function fresh()
 	{
 		return { Lethal = 0.0, Ordinary = 0.0, ArmorLethal = 0.0, ArmorOrdinary = 0.0, Hits = 0, MaxHit = 0.0, MaxHitSkill = "", Skills = {} };
@@ -43,6 +59,7 @@
 		local name = "?";
 		try { name = _skill != null ? _skill.getName() : "?"; } catch (e) {}
 		name += lethal ? "[L]" : "[o]";
+		if (!lethal) this.describeOrdinary(_skill, name);
 		local d = this.Data;
 		d.Hits += 1;
 		if (lethal) { d.Lethal += _hpDelta; d.ArmorLethal += _armorDelta; }

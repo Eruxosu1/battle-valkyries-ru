@@ -6,6 +6,10 @@
 	{
 		local result = __original();
 		local bv = ::BVDemonNight;
+		if (this.m.CombatProperties == null && bv.Meter.Data != null)
+		{
+			try { bv.Meter.flushBattle(); } catch (e) { bv.warn("meter flush error: " + e); }
+		}
 		if (this.m.IsGameOver || this.m.CombatProperties != null) return result;
 		local now = ::Time.getRealTimeF();
 		if (now < bv.PollState.LastPoll || now - bv.PollState.LastPoll >= 0.5)

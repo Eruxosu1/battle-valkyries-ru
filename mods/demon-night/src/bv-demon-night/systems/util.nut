@@ -42,6 +42,12 @@
 	if (bv == null) return false;
 	try { if (bv.isBattleValkyriesManagedRuntimeSkill(_skill)) return true; }
 	catch (e) {}
+	local sid = null;
+	try { sid = _skill.getID(); } catch (e) {}
+	if (typeof sid == "string")
+	{
+		foreach (known in ::BVDemonNight.Config.ValkyrieSkillIDs) if (known == sid) return true;
+	}
 	try
 	{
 		local item = _skill.getItem();
