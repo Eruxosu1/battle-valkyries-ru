@@ -1,9 +1,17 @@
-// Data-driven tuning. Values mirror docs/SPEC.md. Change here, not in code.
+// Data-driven tuning. Mirrors docs/SPEC.md and docs/COMBAT_RULES.md. Change values here, not in code.
 ::BVDemonNight.Config <- {
-	AttackIntervalNights = 2,
-	NearCityTiles = 6,
-	RegionLeaveHours = 12,
-	MinNightLeftFraction = 0.25,
+	// Defaults for MSU settings (used when MSU has no stored value).
+	Settings = {
+		EnableDemonNight = true,
+		DryRun = true,               // true = only log decisions (milestone 1). Milestone 2 turns spawning on.
+		AttackIntervalNights = 2,
+		NearCityTiles = 6,
+		RegionLeaveHours = 12,
+		DebugLog = true,
+		DebugProbe = true,           // dump game constants/class lists to log.html once per session
+		DebugDamageMeter = false,    // per-round damage log (calibration of demon HP/caps)
+		DebugForceNight = 0          // >0: next nightfall behaves as night N and always attacks
+	},
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 22,
 	ShadowPerValkyrie = 2,
@@ -12,24 +20,39 @@
 	WaveRounds = [1, 6, 11, 16],
 	ScaleCapNight = 30,
 	ScalePerNight = 0.04,
+	MuzanNight = 15,
 	Stages = [
 		{ ID = "S1", MinNight = 1,  MaxNight = 3 },
 		{ ID = "S2", MinNight = 4,  MaxNight = 7 },
 		{ ID = "S3", MinNight = 8,  MaxNight = 14 },
 		{ ID = "S4", MinNight = 15, MaxNight = 9999 }
 	],
-	// Moons by night in S3: [minNight, count]
-	MoonCountByNight = [ [8, 1], [10, 2], [12, 3], [14, 4] ],
+	// Moons by night in S3: [minNight, count]; S4 = all moons. Order of Moons[] = order of appearance (lower first).
+	MoonCountByNight = [ [8, 1], [10, 2], [12, 4], [14, 6] ],
+	// 12 ranks as in canon: Upper 6 (rank 6 = duo of two bodies) + Lower 6. Placeholder = name to be confirmed by the user.
 	Moons = [
-		"enmu", "rui", "kaigaku", "daki", "gyutaro",          // lower
-		"hantengu", "gyokko", "akaza", "doma", "kokushibo"   // upper
+		{ Key = "lower_6", Rank = "Lower 6", Name = "Kaigaku",   Bodies = 1, Placeholder = false },
+		{ Key = "lower_5", Rank = "Lower 5", Name = "Rui",       Bodies = 1, Placeholder = false },
+		{ Key = "lower_4", Rank = "Lower 4", Name = "Lower Moon Four", Bodies = 1, Placeholder = true },
+		{ Key = "lower_3", Rank = "Lower 3", Name = "Lower Moon Three", Bodies = 1, Placeholder = true },
+		{ Key = "lower_2", Rank = "Lower 2", Name = "Lower Moon Two",  Bodies = 1, Placeholder = true },
+		{ Key = "lower_1", Rank = "Lower 1", Name = "Enmu",      Bodies = 1, Placeholder = false },
+		{ Key = "upper_6", Rank = "Upper 6", Name = "Daki and Gyutaro", Bodies = 2, Placeholder = false },
+		{ Key = "upper_5", Rank = "Upper 5", Name = "Gyokko",    Bodies = 1, Placeholder = false },
+		{ Key = "upper_4", Rank = "Upper 4", Name = "Hantengu",  Bodies = 1, Placeholder = false },
+		{ Key = "upper_3", Rank = "Upper 3", Name = "Akaza",     Bodies = 1, Placeholder = false },
+		{ Key = "upper_2", Rank = "Upper 2", Name = "Doma",      Bodies = 1, Placeholder = false },
+		{ Key = "upper_1", Rank = "Upper 1", Name = "Kokushibo", Bodies = 1, Placeholder = false }
 	],
-	// VERIFY real names via ::Const.World.TerrainType before use (ARCHITECTURE 5).
+	// VERIFY real names with the probe log (::Const.World.TerrainType) before trusting. Unknown names are logged once.
 	RegionByTerrain = {
 		winter = [ "Snow", "SnowAndForest", "Tundra" ],
 		green = [ "Plains", "Farmland", "Forest", "LeaveForest", "AutumnForest", "Hills", "Swamp" ],
 		desert = [ "Desert", "Oasis", "Steppe" ],
 		neutral = [ "Mountains", "Shore", "Ocean", "Impassable", "Urban" ]
 	},
+	// A damage source counts as "valkyrie-lethal" (can kill demons) when its item ID starts with this prefix,
+	// or the skill is a Battle Valkyries managed runtime skill. See docs/COMBAT_RULES.md.
+	SignatureWeaponIDPrefix = "mod_battle_valkyries.weapon.",
 	FlagPrefix = "mod_bv_demon_night."
 };

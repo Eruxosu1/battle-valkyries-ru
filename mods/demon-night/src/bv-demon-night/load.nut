@@ -1,4 +1,12 @@
-// Load order matters: config first, then systems, then hooks.
+// Load order matters: config -> utilities -> systems -> settings -> hooks.
 ::include("bv-demon-night/config/demon_night_config.nut");
-// TODO (milestone 1): systems/region_state.nut, systems/attack_schedule.nut, hooks/world_state.nut
-// TODO (milestone 2): systems/attack_spawn.nut, hooks/tactical_state.nut, hooks/tactical_entity_manager.nut
+::include("bv-demon-night/systems/util.nut");
+::include("bv-demon-night/systems/probe.nut");
+::include("bv-demon-night/systems/region_state.nut");
+::include("bv-demon-night/systems/damage_meter.nut");
+::include("bv-demon-night/config/mod_settings.nut");
+::include("bv-demon-night/hooks/world_state.nut");
+::include("bv-demon-night/hooks/actor_damage.nut");
+::BVDemonNight.Probe.runStatic();
+// Milestone 2: systems/attack_spawn.nut, hooks/tactical_state.nut, hooks/tactical_entity_manager.nut
+// Milestone 3: demon damage rules in hooks/actor_damage.nut

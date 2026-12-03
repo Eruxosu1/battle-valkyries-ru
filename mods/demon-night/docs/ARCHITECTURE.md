@@ -53,6 +53,15 @@
 - **Отступление Лун (раунд 22)**: не использовать `MoraleState.Fleeing` (это паника, BV везде проверяет `getMoraleState() == Fleeing` как «недееспособен»). **[проверить]** ванильное поведение `scripts/ai/tactical/behaviors/ai_flee.nut` и как беглецы покидают карту; сделать своё поведение `bv_dn_retreat` на его основе без смены морали.
 - **[проверено]** Спавн существ в бою: `::Tactical.spawnEntity("scripts/entity/tactical/enemies/battle_valkyries/<скрипт>", X, Y)` (`painted_harbor_controller.nut`). Для волн.
 
+## 6b. Урон: как отличить валькирию от брата, и где ставить правила
+- **[проверено]** Урон навыков валькирий проходит через `::BattleValkyries.applyValkyrieFixedDamage(...)` (`BV:systems/valkyrie_combat_helpers.nut`); BV нормализует «фиксированный» урон внутри `item_container.onBeforeDamageReceived` **после** всех колбэков предметов. Значит, правила демонов нельзя строить на предварительном масштабировании `_hitInfo`: они ставятся **вокруг** оригинального `actor.onDamageReceived` (COMBAT_RULES §8).
+- **[проверено]** Источник: `::BattleValkyries.isBattleValkyriesManagedRuntimeSkill(skill)`; именные оружия валькирий - предметы с ID `mod_battle_valkyries.weapon.*` (31 скрипт в `BV:scripts/items/weapons/battle_valkyries/`). Реализовано в `src/bv-demon-night/systems/util.nut` (`isDemonLethalSource`).
+- **[проверено]** Запечатывание навыков: эффект на актёре с функцией `blocksValkyrieSkillUse(skill)` (`BV:systems/valkyrie_skill_use_blockers.nut`).
+- **[проверено]** Временный контроль над юнитами: `::BattleValkyries.acquireValkyrieTemporaryPlayerControl(...)` (`BV:systems/valkyrie_temporary_control.nut`, образец - Olga/Kafka).
+
+## 6c. Зонд (probe)
+Ванильные скрипты игры в открытом доступе не лежат, поэтому недостающие факты берём из самой игры: `systems/probe.nut` пишет в `log.html` строки `[Demon Night][Probe]`: типы местности, константы ИИ, список скриптов ИИ-поведений/агентов, наличие нужных методов у `World.State`, актёра, `Tactical`. Запуск: этап 0, настройка «Probe game constants» (по умолчанию включена). Результат закрывает пометки **[проверить]**.
+
 ## 7. Теневые валькирии (самый рискованный узел)
 - **[проверено]** Навыки валькирий - **данные**: `::BattleValkyries.ValkyrieSkillCatalog[key]` с полями `RuntimeScript, Name, Description, Icon, Kind (active/passive), Lifetime, Learnable, Tags, Requirements, Spec{AP,Fatigue,Min,Max,Target,Cooldown,Damage,Resolve,Armor,Pierce,Hit,Melee,Weapon,...}` (`BV:config/*_skill_catalog.nut`). Шаблон валькирии: `::BattleValkyries.Valkyries[id]` (`BaseAttributes`, `SkillLoadout`, `SkinID`, ...), скин: `::BattleValkyries.Skins[skinID]` (`Brush`, `DeathBrush`).
 - **[проверено]** Создание навыка: `::BattleValkyries.createValkyrieRuntimeSkill(actor, key)` возвращает `{Success, RuntimeSkill}`; требует только, чтобы у актёра были `getSkills()` и `getFlags()` (`BV:systems/valkyrie_skill_service.nut`). Кто игрок-валькирия: `::BattleValkyries.isActorValkyrie(actor)`, id: `::BattleValkyries.getActorValkyrieID(actor)`.

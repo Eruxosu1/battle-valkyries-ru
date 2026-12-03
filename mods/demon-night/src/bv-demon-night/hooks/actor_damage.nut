@@ -1,0 +1,16 @@
+// One hook point for everything that needs to see damage dealt to an actor.
+// Milestone 1: damage meter only. Milestone 3 adds the demon damage rules (docs/COMBAT_RULES.md) here.
+::BVDemonNight.MH.hook("scripts/entity/tactical/actor", function(q) {
+	q.onDamageReceived = @(__original) function( _attacker, _skill, _hitInfo )
+	{
+		local meter = ::BVDemonNight.Meter;
+		if (!meter.enabled()) return __original(_attacker, _skill, _hitInfo);
+		::BVDemonNight.Probe.runTactical(this);
+		local hp0 = this.getHitpoints();
+		local armor0 = meter.armorOf(this);
+		local result = __original(_attacker, _skill, _hitInfo);
+		try { meter.record(this, _attacker, _skill, hp0 - this.getHitpoints(), armor0 - meter.armorOf(this)); }
+		catch (e) { ::BVDemonNight.warn("meter error: " + e); }
+		return result;
+	};
+});
