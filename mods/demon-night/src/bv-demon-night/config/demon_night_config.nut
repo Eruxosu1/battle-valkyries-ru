@@ -28,7 +28,7 @@
 	LowerMoonSlots = 6,
 	LowerMoonNamePool = [ "Кагэра", "Ёкуми", "Тэнрю", "Исаго", "Мукай", "Сэнъя", "Хаябуса", "Тэцукэ", "Гороку", "Иримэ", "Дзюбэй", "Ракуто", "Сэйка", "Нагарэ", "Ёрумэ", "Тайсэй", "Рэйгэн", "Хосэки", "Мацугэ", "Кагуро", "Тэнмэй", "Ансэй", "Фурими", "Ямагэ", "Аракуро", "Сойма", "Кисараги", "Тонэко", "Вакэда", "Гэцурэн", "Итэки", "Мидори", "Сэйран", "Ёдзаку", "Кинуэ", "Дзэмон", "Ханэда", "Ракуё", "Ширанэ", "Тэрамэ", "Оборо", "Сакана", "Кодзи", "Ёмоги", "Хикэн", "Судзумэ", "Кагэтора", "Сэйгэн", "Мидзуэ", "Кайрю" ],
 	// World-map attack party (stage 2b).
-	DemonPartyScript = "scripts/entity/world/parties/battle_valkyries_enemy_test_party", // BV's own party script (enemy_expansion.nut); stationary by default, pursuit is added by an intercept order
+	DemonPartyScript = "scripts/entity/world/parties/battle_valkyries_disaster_party", // BV pursuit party (disaster wheel). The enemy test party is STATIONARY and ignores intercept orders.
 	DemonFaction = "Undead",          // ::Const.FactionType name (design choice, confirm)
 	DemonSpeedMult = 1.6,             // multiplier on ::Const.World.MovementSettings.Speed
 	DemonWorldRing = [ 4, 8 ],        // tiles from the company on the world map (same as the disaster wheel)

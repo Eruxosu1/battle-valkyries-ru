@@ -28,7 +28,7 @@
 	function chaseLog()
 	{
 		this.Ticks++;
-		if (this.Ticks % 60 != 0 || this.Active.len() == 0) return;
+		if (this.Ticks % 10 != 0 || this.Active.len() == 0) return;
 		local pp = ::World.State.getPlayer().getTile().Coords;
 		foreach (p in this.Active)
 		{
