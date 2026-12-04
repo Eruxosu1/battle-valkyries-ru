@@ -1,0 +1,84 @@
+// Stage 2b: world-map attack. One hostile demon party is spawned on the world map and pursues the company
+// with an intercept order (same mechanism as the Battle Valkyries disaster wheel). Contact starts the battle.
+// Ambush placement on the tactical map is a separate step (not in this file).
+// Patterns copied from battle-valkyries/systems/disaster_wheel.nut and systems/enemy_expansion.nut.
+::BVDemonNight.Demon <- {
+
+	// Tile ring around the company, BFS from the company tile (same rules as the disaster wheel).
+	function spawnTile( _reserved )
+	{
+		local c = ::BVDemonNight.Config;
+		local origin = ::World.State.getPlayer().getTile();
+		local nav = ::World.getNavigator();
+		local settings = nav.createSettings();
+		settings.ActionPointCosts = ::Const.World.TerrainTypeNavCost_Flat;
+		local queue = [origin], seen = {}, occupied = clone _reserved, shift = ::Math.rand(0, 5);
+		seen[origin.ID] <- true;
+		foreach (entity in ::World.getAllEntitiesVisibleAtPos(::World.State.getPlayer().getPos(), 1000.0))
+			if (entity != null && entity.isAlive()) occupied[entity.getTile().ID] <- true;
+		for (local i = 0; i < queue.len() && i < 300; ++i)
+		{
+			local tile = queue[i], distance = origin.getDistanceTo(tile);
+			if (distance >= c.DemonWorldRing[0] && distance <= c.DemonWorldRing[1] && !tile.IsOccupied && !(tile.ID in occupied)
+				&& tile.Type != ::Const.World.TerrainType.Ocean && tile.Type != ::Const.World.TerrainType.Shore
+				&& !nav.findPath(origin, tile, settings, 0).isEmpty()) return tile;
+			if (distance < c.DemonWorldRing[1]) for (local step = 0; step < 6; ++step)
+			{
+				local direction = (step + shift) % 6;
+				if (!tile.hasNextTile(direction)) continue;
+				local next = tile.getNextTile(direction);
+				if (!(next.ID in seen)) { seen[next.ID] <- true; queue.push(next); }
+			}
+		}
+		return null;
+	}
+
+	// Spawns one attack party with `_squad` troops and sends it after the company.
+	// Returns the party, or null. Troops are PLACEHOLDERS (vanilla BanditThug) until demon troop scripts exist.
+	function spawnAttack( _squad, _day )
+	{
+		local c = ::BVDemonNight.Config;
+		local tile = this.spawnTile({});
+		if (tile == null) { ::BVDemonNight.warn("no free tile in ring " + c.DemonWorldRing[0] + "-" + c.DemonWorldRing[1] + "; no attack"); return null; }
+
+		local faction = ::World.FactionManager.getFactionOfType(::Const.FactionType[c.DemonFaction]);
+		local party = null;
+		try
+		{
+			party = ::World.spawnEntity(c.DemonPartyScript, tile.Coords.X, tile.Coords.Y);
+			party.setFaction(faction.getID());
+			party.setName("Демоны");
+			party.setDescription("Ночная атака демонов. Гонятся за отрядом.");
+			party.getFlags().set("BVDemonParty", true);
+			party.getFlags().set("BVDemonDay", _day);
+
+			for (local i = 0; i < _squad; i++)
+			{
+				if (!(c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops)) throw "placeholder troop template missing";
+				local troop = clone ::Const.World.Spawn.Troops[c.DemonTroopPlaceholder];
+				troop.Variant = 0;
+				::Const.World.Common.addTroop(party, { Type = troop }, false, 0);
+			}
+			party.updateStrength();
+
+			// Speed: same API Aura Power uses (party.setMovementSpeed on the base world speed).
+			try { party.setMovementSpeed(::Const.World.MovementSettings.Speed * c.DemonSpeedMult); }
+			catch (e) { ::BVDemonNight.warn("setMovementSpeed failed (" + e + "); demons move at normal speed"); }
+
+			// Pursuit: intercept the company (same calls as the disaster wheel).
+			local order = ::new("scripts/ai/world/orders/intercept_order");
+			order.setTarget(::World.State.getPlayer());
+			party.getController().clearOrders();
+			party.getController().addOrder(order);
+
+			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
+			return party;
+		}
+		catch (e)
+		{
+			if (party != null) party.die();
+			::logError("[Demon Night] attack party failed: " + e);
+			return null;
+		}
+	}
+};

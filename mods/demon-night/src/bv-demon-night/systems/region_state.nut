@@ -251,6 +251,15 @@
 		catch (e) { bv.warn("plan build failed: " + e); }
 		bv.SpawnProbe.run();
 		if (bv.setting("DryRun") == true) return;
+		try
+		{
+			local day2 = ::World.getTime().Days;
+			local vk2 = bv.Region.countValkyries();
+			local b2 = bv.Plan.build(_plan, day2, vk2);
+			bv.Demon.spawnAttack(b2.squad, day2);
+			return;
+		}
+		catch (e) { bv.warn("attack spawn failed: " + e); }
 		bv.warn("Spawning is not implemented yet (milestone 2); nothing was spawned");
 	}
 };

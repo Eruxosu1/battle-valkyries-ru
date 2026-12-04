@@ -27,6 +27,12 @@
 	// A name is retired when its lower moon dies, so that name never returns in this save.
 	LowerMoonSlots = 6,
 	LowerMoonNamePool = [ "Кагэра", "Ёкуми", "Тэнрю", "Исаго", "Мукай", "Сэнъя", "Хаябуса", "Тэцукэ", "Гороку", "Иримэ", "Дзюбэй", "Ракуто", "Сэйка", "Нагарэ", "Ёрумэ", "Тайсэй", "Рэйгэн", "Хосэки", "Мацугэ", "Кагуро", "Тэнмэй", "Ансэй", "Фурими", "Ямагэ", "Аракуро", "Сойма", "Кисараги", "Тонэко", "Вакэда", "Гэцурэн", "Итэки", "Мидори", "Сэйран", "Ёдзаку", "Кинуэ", "Дзэмон", "Ханэда", "Ракуё", "Ширанэ", "Тэрамэ", "Оборо", "Сакана", "Кодзи", "Ёмоги", "Хикэн", "Судзумэ", "Кагэтора", "Сэйгэн", "Мидзуэ", "Кайрю" ],
+	// World-map attack party (stage 2b).
+	DemonPartyScript = "scripts/entity/world/parties/battle_valkyries_enemy_test_party", // BV's own party script (enemy_expansion.nut); stationary by default, pursuit is added by an intercept order
+	DemonFaction = "Undead",          // ::Const.FactionType name (design choice, confirm)
+	DemonSpeedMult = 1.6,             // multiplier on ::Const.World.MovementSettings.Speed
+	DemonWorldRing = [ 4, 8 ],        // tiles from the company on the world map (same as the disaster wheel)
+	DemonTroopPlaceholder = "BanditThug", // PLACEHOLDER: vanilla troop until demon troop scripts exist
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)
