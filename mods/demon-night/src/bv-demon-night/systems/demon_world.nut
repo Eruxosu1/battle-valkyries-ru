@@ -91,14 +91,14 @@
 		if (c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops) return;
 		// Start from a complete vanilla troop (it carries every field the world code reads, e.g. Row when
 		// the party is serialized) and override only what is demon-specific.
-		local base = clone ::Const.World.Spawn.Troops.BanditThug;
-		base.ID = this.entityTypeId();   // mod_legends uses troop.ID as an index into an array sized Const.EntityType.len()
-		base.Script = c.DemonTacticalScript;
-		base.Strength = 60;
-		base.Cost = 0;
-		base.Variant = 0;
-		base.Name = "Демон";
-		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- base;
+		local troop = clone ::Const.World.Spawn.Troops.BanditThug;
+		troop.ID = this.entityTypeId();   // mod_legends uses troop.ID as an index into an array sized Const.EntityType.len()
+		troop.Script = c.DemonTacticalScript;
+		troop.Strength = 60;
+		troop.Cost = 0;
+		troop.Variant = 0;
+		troop.Name = "Демон";
+		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- troop;
 		::logInfo("[Demon Night][Troop] registered " + c.DemonTroopPlaceholder + " -> " + c.DemonTacticalScript);
 	},
 
