@@ -4,6 +4,46 @@
 // Patterns copied from battle-valkyries/systems/disaster_wheel.nut and systems/enemy_expansion.nut.
 ::BVDemonNight.Demon <- {
 
+	// Parties spawned by this mod in the current session (not saved; cleaned at dawn).
+	Active = [],
+	Ticks = 0,
+
+	// Dawn: attackers that did not reach the company disappear. Parties in battle are left alone.
+	function dawnCleanup()
+	{
+		local removed = 0, kept = 0;
+		foreach (p in this.Active)
+		{
+			if (p == null) continue;
+			local inBattle = false;
+			try { inBattle = (p.isInCombat != null && p.isInCombat()); } catch (e) { inBattle = false; }
+			if (inBattle) { kept++; continue; }
+			try { p.die(); removed++; } catch (e) { ::BVDemonNight.warn("dawn cleanup failed: " + e); }
+		}
+		this.Active = [];
+		::logInfo("[Demon Night][Dawn] removed=" + removed + " kept_in_battle=" + kept);
+	}
+
+	// Periodic chase diagnostic: distance between the company and each attacking party.
+	function chaseLog()
+	{
+		this.Ticks++;
+		if (this.Ticks % 60 != 0 || this.Active.len() == 0) return;
+		local me = ::World.State.getPlayer();
+		local pp = me.getPos();
+		foreach (p in this.Active)
+		{
+			if (p == null) continue;
+			try
+			{
+				local q = p.getPos();
+				local d = ::Math.sqrt((q.X - pp.X) * (q.X - pp.X) + (q.Y - pp.Y) * (q.Y - pp.Y));
+				::logInfo("[Demon Night][Chase] party=" + p.getID() + " at " + q.X + "," + q.Y + " company at " + pp.X + "," + pp.Y + " dist=" + d.tointeger() + " orders=" + p.getController().getOrders().len());
+			}
+			catch (e) { ::logInfo("[Demon Night][Chase] read failed: " + e); }
+		}
+	}
+
 	// Tile ring around the company, BFS from the company tile (same rules as the disaster wheel).
 	function spawnTile( _reserved )
 	{
@@ -60,6 +100,7 @@
 				::Const.World.Common.addTroop(party, { Type = troop }, false, 0);
 			}
 			party.updateStrength();
+			this.Active.push(party);
 
 			// Speed: same API Aura Power uses (party.setMovementSpeed on the base world speed).
 			try { party.setMovementSpeed(::Const.World.MovementSettings.Speed * c.DemonSpeedMult); }
@@ -71,7 +112,9 @@
 			party.getController().clearOrders();
 			party.getController().addOrder(order);
 
-			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
+			local pp = ::World.State.getPlayer().getPos();
+			local dx = tile.Coords.X - pp.X, dy = tile.Coords.Y - pp.Y;
+			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " company at " + pp.X + "," + pp.Y + " dist=" + ::Math.sqrt(dx * dx + dy * dy).tointeger() + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
 			return party;
 		}
 		catch (e)

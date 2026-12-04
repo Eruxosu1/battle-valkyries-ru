@@ -223,6 +223,8 @@
 		local wasDay = bv.getFlag("was_day", true);
 		bv.setFlag("was_day", isDay);
 		if (wasDay && !isDay) this.onNightfall(tile);
+		if (!wasDay && isDay) bv.Demon.dawnCleanup();
+		bv.Demon.chaseLog();
 	}
 };
 
