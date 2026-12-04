@@ -29,16 +29,15 @@
 	{
 		this.Ticks++;
 		if (this.Ticks % 60 != 0 || this.Active.len() == 0) return;
-		local me = ::World.State.getPlayer();
-		local pp = me.getPos();
+		local pp = ::World.State.getPlayer().getTile().Coords;
 		foreach (p in this.Active)
 		{
 			if (p == null) continue;
 			try
 			{
-				local q = p.getPos();
-				local d = ::Math.max(::Math.abs(q.X - pp.X), ::Math.abs(q.Y - pp.Y)); // Chebyshev tile distance
-				::logInfo("[Demon Night][Chase] party=" + p.getID() + " at " + q.X + "," + q.Y + " company at " + pp.X + "," + pp.Y + " dist=" + d.tointeger() + " orders=" + p.getController().getOrders().len());
+				local q = p.getTile().Coords;
+				local d = ::Math.max(::Math.abs(q.X - pp.X), ::Math.abs(q.Y - pp.Y));
+				::logInfo("[Demon Night][Chase] party=" + p.getID() + " tile " + q.X + "," + q.Y + " company tile " + pp.X + "," + pp.Y + " dist=" + d + " orders=" + p.getController().getOrders().len());
 			}
 			catch (e) { ::logInfo("[Demon Night][Chase] read failed: " + e); }
 		}
@@ -100,6 +99,7 @@
 				::Const.World.Common.addTroop(party, { Type = troop }, false, 0);
 			}
 			party.updateStrength();
+			party.setVisibleInFogOfWar(true);
 			this.Active.push(party);
 
 			// Speed: same API Aura Power uses (party.setMovementSpeed on the base world speed).
@@ -112,9 +112,9 @@
 			party.getController().clearOrders();
 			party.getController().addOrder(order);
 
-			local pp = ::World.State.getPlayer().getPos();
-			local dist = ::Math.max(::Math.abs(tile.Coords.X - pp.X), ::Math.abs(tile.Coords.Y - pp.Y));
-			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " company at " + pp.X + "," + pp.Y + " dist=" + dist + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
+			local pt = ::World.State.getPlayer().getTile().Coords;
+			local dist = ::Math.max(::Math.abs(tile.Coords.X - pt.X), ::Math.abs(tile.Coords.Y - pt.Y));
+			::logInfo("[Demon Night][Attack] party spawned at tile " + tile.Coords.X + "," + tile.Coords.Y + " company at tile " + pt.X + "," + pt.Y + " dist=" + dist + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
 			return party;
 		}
 		catch (e)
