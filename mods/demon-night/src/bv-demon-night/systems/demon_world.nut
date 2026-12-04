@@ -37,7 +37,7 @@
 			try
 			{
 				local q = p.getPos();
-				local d = ::Math.sqrt((q.X - pp.X) * (q.X - pp.X) + (q.Y - pp.Y) * (q.Y - pp.Y));
+				local d = ::Math.max(::Math.abs(q.X - pp.X), ::Math.abs(q.Y - pp.Y)); // Chebyshev tile distance
 				::logInfo("[Demon Night][Chase] party=" + p.getID() + " at " + q.X + "," + q.Y + " company at " + pp.X + "," + pp.Y + " dist=" + d.tointeger() + " orders=" + p.getController().getOrders().len());
 			}
 			catch (e) { ::logInfo("[Demon Night][Chase] read failed: " + e); }
@@ -113,8 +113,8 @@
 			party.getController().addOrder(order);
 
 			local pp = ::World.State.getPlayer().getPos();
-			local dx = tile.Coords.X - pp.X, dy = tile.Coords.Y - pp.Y;
-			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " company at " + pp.X + "," + pp.Y + " dist=" + ::Math.sqrt(dx * dx + dy * dy).tointeger() + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
+			local dist = ::Math.max(::Math.abs(tile.Coords.X - pp.X), ::Math.abs(tile.Coords.Y - pp.Y));
+			::logInfo("[Demon Night][Attack] party spawned at " + tile.Coords.X + "," + tile.Coords.Y + " company at " + pp.X + "," + pp.Y + " dist=" + dist + " squad=" + _squad + " faction=" + c.DemonFaction + " day=" + _day);
 			return party;
 		}
 		catch (e)
