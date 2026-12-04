@@ -13,6 +13,23 @@
 	function reset() { this.Armed = false; this.Pending = 0; this.PartyID = null; this.CurrentVision = null; },
 
 	// 75% of demon battles: BattleVision (4). 25%: BattleVisionShort (3). Rolled once per battle.
+	// One-shot probe for the knockback stage: which move/position calls exist on a company unit and its tile.
+	KnockbackProbed = false,
+	function probeKnockback( _unit )
+	{
+		if (this.KnockbackProbed || _unit == null) return;
+		this.KnockbackProbed = true;
+		local names = [ "setTile", "moveTo", "setPos", "getPos", "getTile", "setDirection", "getDirection", "getFaction", "isAlive", "isPlayerControlled" ];
+		local present = [], missing = [];
+		foreach (n in names) { local ok = false; try { ok = (_unit[n] != null); } catch (e) {} if (ok) present.push(n); else missing.push(n); }
+		local tnames = [ "hasNextTile", "getNextTile", "getDistanceTo", "getDirectionTo", "IsEmpty", "IsOccupied", "Coords", "Level", "Type" ];
+		local tpresent = [], tmissing = [];
+		local t = _unit.getTile();
+		foreach (n in tnames) { local ok = false; try { ok = (t[n] != null); } catch (e) {} if (ok) tpresent.push(n); else tmissing.push(n); }
+		::logInfo("[Demon Night][Knockback] unit present: " + ::BVDemonNight.Plan.join(present) + " | MISSING: " + ::BVDemonNight.Plan.join(missing));
+		::logInfo("[Demon Night][Knockback] tile present: " + ::BVDemonNight.Plan.join(tpresent) + " | MISSING: " + ::BVDemonNight.Plan.join(tmissing));
+	},
+
 	function rollVision()
 	{
 		local c = ::BVDemonNight.Config;
@@ -48,6 +65,7 @@
 
 		// 1) Darkness first: company vision is capped, so the ring below really is out of sight.
 		this.rollVision();
+		if (players.len() > 0) this.probeKnockback(players[0]);
 		this.applyDarkness(players);
 
 		// 2) Ambush ring.
