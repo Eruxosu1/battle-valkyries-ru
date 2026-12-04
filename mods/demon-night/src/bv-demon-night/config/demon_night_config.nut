@@ -14,13 +14,21 @@
 		DebugDamageMeter = false,    // per-round damage log (calibration of demon HP/caps)
 		DebugForceNight = 0          // >0: next nightfall behaves as night N and always attacks
 	},
+	// Ordinary demons: fixed HP cap, no HP inflation. Escalation comes from smarter AI, squads and evolution.
+	OrdinaryHPMax = 1500,
+	// Evolution into "Nachzehrer" (feeds on fallen bodies). Only in battles where demons are being pushed back.
+	EvolveWhenPushedBack = true,
+	// Attack deployment: ring around the company, not visible on the first turn.
+	SpawnRingTiles = [ 8, 14 ],   // VERIFY: distance from company; closer than 8 is too close, further than 14 too far
+	SpawnHiddenFromPlayer = true,
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)
 	// Difficulty ramp: demon HP multiplier. Ordinary demons scale with company strength; moons and Muzan are fixed bosses.
 	HPScale = { StartDay = 30, StartMult = 0.6, FullDay = 75, FullMult = 1.0 },
-	// Shadow valkyries copy the player's valkyrie level and stats at spawn time.
+	// Shadow valkyries copy the player's valkyrie level, stats, skills, own equipment and named weapons at spawn time.
 	ShadowCopiesPlayer = true,
+	ShadowCopyNamedWeapons = true,
 	// Late game: chance of a second upper moon in one attack (design review: 10-15%, late game only).
 	DoubleUpperFromDay = 300,
 	DoubleUpperChance = 0.12,

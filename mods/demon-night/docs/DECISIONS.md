@@ -38,3 +38,13 @@ conflicts with SPEC.md or COMBAT_RULES.md, this file wins; update the older doc 
 ## Open
 - The exact meaning of "day 300" is assumed to be game day 300.
 - Shadow copy: exact stat copy (including gear?) is not decided. Assume stats and skills only.
+
+## Added after the second review
+- Day 300 is game day 300 (confirmed).
+- Shadow valkyries copy level, stats, skills, own equipment and named weapons (ShadowCopyNamedWeapons).
+- Ordinary demons come in mixed squads with subgroups and ability variants. HP cap 1 500 (OrdinaryHPMax). No HP inflation with company strength. Company strength (КПД) affects squad size, composition and AI aggression, not HP.
+- Evolution: when the company easily beats ordinary demons, they can evolve in battle into Nachzehrer. Their ability to feed on fallen bodies is unlocked only in battles where demons are being pushed back (EvolveWhenPushedBack).
+- Moons arrive with an escort of ordinary demons.
+- Attack encircles the company; no line-up against the company wall.
+- Start positions: anywhere on the map at a moderate distance (SpawnRingTiles, to verify in play). Attackers must not be visible to the company on the first turn (SpawnHiddenFromPlayer).
+- Demons may move fast and act with several actions, to attack and retreat rather than walk up in a crowd (design note from first review).
