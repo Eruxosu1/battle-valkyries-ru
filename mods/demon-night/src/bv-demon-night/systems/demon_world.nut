@@ -91,7 +91,9 @@
 			party.getFlags().set("BVDemonParty", true);
 			party.getFlags().set("BVDemonDay", _day);
 
-			for (local i = 0; i < _squad; i++)
+			party.getFlags().set("BVDemonSquad", _squad);
+			local vanilla = _squad < c.DemonVanillaTroops ? _squad : c.DemonVanillaTroops;
+			for (local i = 0; i < vanilla; i++)
 			{
 				if (!(c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops)) throw "placeholder troop template missing";
 				local troop = clone ::Const.World.Spawn.Troops[c.DemonTroopPlaceholder];

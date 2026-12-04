@@ -6,10 +6,12 @@
 ::include("bv-demon-night/systems/attack_plan.nut");
 ::include("bv-demon-night/systems/spawn_probe.nut");
 ::include("bv-demon-night/systems/demon_world.nut");
+::include("bv-demon-night/systems/demon_ambush.nut");
 ::include("bv-demon-night/systems/damage_meter.nut");
 ::include("bv-demon-night/config/mod_settings.nut");
 ::include("bv-demon-night/hooks/world_state.nut");
 ::include("bv-demon-night/hooks/actor_damage.nut");
+::include("bv-demon-night/hooks/tactical_ambush.nut");
 ::BVDemonNight.Probe.runStatic();
 // Milestone 2: systems/attack_spawn.nut, hooks/tactical_state.nut, hooks/tactical_entity_manager.nut
 // Milestone 3: demon damage rules in hooks/actor_damage.nut

@@ -33,6 +33,11 @@
 	DemonSpeedMult = 1.6,             // multiplier on ::Const.World.MovementSettings.Speed
 	DemonWorldRing = [ 4, 8 ],        // tiles from the company on the world map (same as the disaster wheel)
 	DemonTroopPlaceholder = "BanditThug", // PLACEHOLDER: vanilla troop until demon troop scripts exist
+	// Ambush (tactical stage). The world party keeps a few vanilla troops for the map and fight; the rest of the
+	// squad is placed around the company's units when the battle starts (surround, not a wall).
+	DemonVanillaTroops = 2,
+	AmbushRing = [ 2, 4 ],            // tiles from each company unit
+	AmbushFaction = "Undead",         // ::Const.Faction name, same as the world party
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)
