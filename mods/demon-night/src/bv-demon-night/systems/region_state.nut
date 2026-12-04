@@ -156,6 +156,25 @@
 			return true;
 		}
 	},
+	// Number of Battle Valkyries in the roster (0 if the API cannot be read; logged).
+	function countValkyries()
+	{
+		try
+		{
+			local n = 0;
+			foreach (b in ::World.getPlayerRoster().getAll())
+			{
+				local id = b.getBackground().getID();
+				if (typeof id == "string" && id.find("valkyrie") != null) n++;
+			}
+			return n;
+		}
+		catch (e)
+		{
+			::BVDemonNight.warn("valkyrie count unavailable (" + e + ")");
+			return 0;
+		}
+	},
 	function onNightfall( _tile )
 	{
 		local bv = ::BVDemonNight;
@@ -214,6 +233,14 @@
 		local text = "ATTACK PLANNED night " + _plan.Night + ", region " + _plan.Region + ", stage " + _plan.Stage
 			+ ", moons " + _plan.Moons + (_plan.Muzan ? ", MUZAN" : "") + (_plan.NearCity ? ", near city" : "");
 		::logInfo("[Demon Night] " + text + (bv.setting("DryRun") == true ? " (dry run)" : ""));
+		try
+		{
+			local day = ::World.getTime().Days;
+			local vk = bv.Region.countValkyries();
+			local b = bv.Plan.build(_plan, day, vk);
+			::logInfo("[Demon Night][Plan] day=" + day + " valkyries=" + vk + " squad=" + b.squad + " ordinaryHP=" + b.ordinaryHP + " shadows=" + b.shadows + " doubleUpper=" + b.doubleUpper + " ringTiles=" + b.ring.len());
+		}
+		catch (e) { bv.warn("plan build failed: " + e); }
 		if (bv.setting("DryRun") == true) return;
 		bv.warn("Spawning is not implemented yet (milestone 2); nothing was spawned");
 	}
