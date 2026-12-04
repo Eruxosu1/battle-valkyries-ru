@@ -92,12 +92,14 @@
 		// Start from a complete vanilla troop (it carries every field the world code reads, e.g. Row when
 		// the party is serialized) and override only what is demon-specific.
 		local troop = clone ::Const.World.Spawn.Troops.BanditThug;
-		troop.ID = this.entityTypeId();   // mod_legends uses troop.ID as an index into an array sized Const.EntityType.len()
-		troop.Script = c.DemonTacticalScript;
-		troop.Strength = 60;
-		troop.Cost = 0;
-		troop.Variant = 0;
-		troop.Name = "Демон";
+		// Squirrel: plain assignment to a key the table does not have raises "the index ... does not exist".
+		// rawset creates the key when it is missing and overwrites it when it exists.
+		troop.rawset("ID", this.entityTypeId());   // mod_legends uses troop.ID as an index into an array sized Const.EntityType.len()
+		troop.rawset("Script", c.DemonTacticalScript);
+		troop.rawset("Strength", 60);
+		troop.rawset("Cost", 0);
+		troop.rawset("Variant", 0);
+		troop.rawset("Name", "Демон");
 		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- troop;
 		::logInfo("[Demon Night][Troop] registered " + c.DemonTroopPlaceholder + " -> " + c.DemonTacticalScript);
 	},
