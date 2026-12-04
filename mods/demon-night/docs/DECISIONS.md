@@ -48,3 +48,9 @@ conflicts with SPEC.md or COMBAT_RULES.md, this file wins; update the older doc 
 - Attack encircles the company; no line-up against the company wall.
 - Start positions: anywhere on the map at a moderate distance (SpawnRingTiles, to verify in play). Attackers must not be visible to the company on the first turn (SpawnHiddenFromPlayer).
 - Demons may move fast and act with several actions, to attack and retreat rather than walk up in a crowd (design note from first review).
+
+## Added after combat tests 0.5.x (see TACTICS.md)
+- In demon battles the company sees at most 3-4 tiles (BattleVision = 4). Demons are placed out of sight (5-7 tiles) around the company as a group.
+- Some demons are ranged (up to 12 tiles). They can hold position for the first 6 rounds to force the company to split; if ranged attacks are ineffective they switch to melee pressure.
+- The company must find ranged demons by direction hints (trace), which pulls units away from the group; ordinary demons ambush separated units from the dark and vanish.
+- Demons that are not attacking hide in the dark area (outside the company's vision) by default.

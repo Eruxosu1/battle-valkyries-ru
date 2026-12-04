@@ -36,7 +36,18 @@
 	// Ambush (tactical stage). The world party keeps a few vanilla troops for the map and fight; the rest of the
 	// squad is placed around the company's units when the battle starts (surround, not a wall).
 	DemonVanillaTroops = 2,
-	AmbushRing = [ 2, 4 ],            // tiles from each company unit
+	// Darkness (docs/TACTICS.md): in a demon battle the company sees only this many tiles. Everything beyond is black.
+	BattleVision = 4,
+	// Ambush units start HIDDEN: distance from the NEAREST company unit must be > BattleVision. Placed by compass
+	// sectors around the company's centre, so the company is surrounded as a group, not each unit in a line.
+	AmbushHideDist = [ 5, 7 ],
+	AmbushSectors = 8,
+	// Reserved for the demon AI (milestone 3, see docs/TACTICS.md). Not used by code yet.
+	RangedDemonRange = 12,            // ranged demons shoot from this far, out of sight
+	RangedHoldRounds = 6,             // ranged demons hold fire/position this many rounds to force the company to split
+	RangedInefficientHitRate = 0.25,  // below this share of useful hits over 2 rounds -> switch to melee pressure
+	IsolatedTargetRadius = 3,         // a company unit with no ally within this radius is "isolated" (prey)
+	PounceGroup = [ 2, 4 ],           // demons that jump one isolated target together, then vanish into the dark
 	AmbushFaction = "Undead",         // ::Const.Faction name, same as the world party
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
