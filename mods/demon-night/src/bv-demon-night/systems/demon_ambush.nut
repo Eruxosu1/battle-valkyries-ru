@@ -72,7 +72,7 @@
 		local need = this.Pending - c.DemonVanillaTroops;
 		if (need <= 0) return;
 		local tiles = this.hiddenTiles(players, need);
-		local script = ::Const.World.Spawn.Troops[c.DemonTroopPlaceholder].Script;
+		local script = c.DemonTacticalScript;
 		local placed = 0;
 		foreach (tile in tiles)
 		{
