@@ -4,6 +4,7 @@
 ::include("bv-demon-night/systems/probe.nut");
 ::include("bv-demon-night/systems/region_state.nut");
 ::include("bv-demon-night/systems/attack_plan.nut");
+::include("bv-demon-night/systems/spawn_probe.nut");
 ::include("bv-demon-night/systems/damage_meter.nut");
 ::include("bv-demon-night/config/mod_settings.nut");
 ::include("bv-demon-night/hooks/world_state.nut");

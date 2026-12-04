@@ -15,7 +15,12 @@
 		if (now < bv.PollState.LastPoll || now - bv.PollState.LastPoll >= 0.5)
 		{
 			bv.PollState.LastPoll = now;
-			if (this.m.MenuStack != null && !this.m.MenuStack.hasBacksteps())
+			if (this.m.MenuStack != null && this.m.MenuStack.hasBacksteps())
+			{
+				bv.PollState.MenuBlocked <- ("MenuBlocked" in bv.PollState) ? bv.PollState.MenuBlocked + 1 : 1;
+				if (bv.PollState.MenuBlocked % 200 == 1) ::logInfo("[Demon Night][Tick] skipped: menu stack has backsteps (count=" + bv.PollState.MenuBlocked + ")");
+			}
+			else
 			{
 				try
 				{

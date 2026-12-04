@@ -212,6 +212,13 @@
 		if (tile == null) return;
 		this.updateRegion(tile);
 		local isDay = ::World.getTime().IsDaytime;
+		// Daily heartbeat: proves the tick runs and shows the state a nightfall would use.
+		local hbDay = ::World.getTime().Days;
+		if (bv.getFlag("hb_day", -1) != hbDay)
+		{
+			bv.setFlag("hb_day", hbDay);
+			::logInfo("[Demon Night][Tick] day=" + hbDay + " isDay=" + isDay + " region=" + bv.getFlag("region", "?") + " nights=" + bv.getFlag("nights", 0) + " lastNightDay=" + bv.getFlag("last_night_day", -1) + " valkyries=" + this.countValkyries());
+		}
 		if (!bv.hasFlag("was_day")) { bv.setFlag("was_day", isDay); return; }
 		local wasDay = bv.getFlag("was_day", true);
 		bv.setFlag("was_day", isDay);
@@ -242,6 +249,7 @@
 			::logInfo("[Demon Night][Plan] day=" + day + " valkyries=" + vk + " squad=" + b.squad + " ordinaryHP=" + b.ordinaryHP + " shadows=" + b.shadows + " doubleUpper=" + b.doubleUpper + " ringTiles=" + b.ring.len());
 		}
 		catch (e) { bv.warn("plan build failed: " + e); }
+		bv.SpawnProbe.run();
 		if (bv.setting("DryRun") == true) return;
 		bv.warn("Spawning is not implemented yet (milestone 2); nothing was spawned");
 	}
