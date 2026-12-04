@@ -78,7 +78,7 @@
 		local c = ::BVDemonNight.Config;
 		if (c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops) return;
 		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- {
-			ID = "bv_demon_night.demon_ordinary",
+			ID = c.DemonTroopPlaceholder,   // mod_legends looks the troop up by ID in Const.World.Spawn.Troops: ID must equal the table key
 			Script = c.DemonTacticalScript,
 			Strength = 60,
 			Cost = 0,

@@ -2,7 +2,7 @@
 ::BVDemonNight <- {
 	ID = "mod_bv_demon_night",
 	Name = "Demon Night",
-	Version = "0.6.5",
+	Version = "0.6.6",
 	MH = null,
 	Mod = null,
 	Active = false
