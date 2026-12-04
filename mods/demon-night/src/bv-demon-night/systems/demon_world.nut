@@ -72,13 +72,25 @@
 		return null;
 	}
 
+	// Numeric entity type for the troop (mod_legends does ++entityTypes[t.ID]). Reuses an existing
+	// enemy type so no new entity type is needed; falls back to the last index of the enum.
+	function entityTypeId()
+	{
+		local et = ::Const.EntityType;
+		foreach (name in [ "ZombieKnight", "Zombie", "BanditThug" ])
+		{
+			if (name in et) return et[name];
+		}
+		return et.len() - 1;
+	}
+
 	// Troop template for the world party: a demon tactical entity instead of a bandit.
 	function ensureTroopTemplate()
 	{
 		local c = ::BVDemonNight.Config;
 		if (c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops) return;
 		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- {
-			ID = c.DemonTroopPlaceholder,   // mod_legends looks the troop up by ID in Const.World.Spawn.Troops: ID must equal the table key
+			ID = this.entityTypeId(),   // mod_legends uses troop.ID as an index into an array sized Const.EntityType.len()
 			Script = c.DemonTacticalScript,
 			Strength = 60,
 			Cost = 0,
