@@ -9,7 +9,7 @@
 	q.setupEntity = @(__original) function(actor, troop)
 	{
 		local result = __original(actor, troop);
-		::BVDemonNight.Ambush.onSetupEntity(troop);
+		::BVDemonNight.Ambush.onSetupEntity(actor, troop);
 		return result;
 	};
 });

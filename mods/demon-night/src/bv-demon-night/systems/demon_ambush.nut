@@ -5,16 +5,18 @@
 
 	Pending = 0,          // squad size of a demon party whose troops entered this battle
 	PartyID = null,
+	Faction = null,       // real tactical faction of the demon party's actors (taken from a placed actor)
 
 	function reset() { this.Armed = false; this.Pending = 0; this.PartyID = null; },
 
 	// Called for every troop placed in battle (tactical_entity_manager.setupEntity). A demon-party troop
 	// marks the battle as a demon battle; the ambush itself waits for the company's onCombatStart.
-	function onSetupEntity(_troop)
+	function onSetupEntity(_actor, _troop)
 	{
 		if (!("Party" in _troop) || _troop.Party == null || _troop.Party.isNull()) return;
 		local party = _troop.Party;
 		if (party.getFlags().get("BVDemonParty") != true) return;
+		try { this.Faction = _actor.getFaction(); } catch (e) { ::BVDemonNight.warn("cannot read demon actor faction: " + e); }
 		if (this.PartyID == party.getID()) return;
 		this.PartyID = party.getID();
 		this.Armed = false;
@@ -47,7 +49,10 @@
 			try { a = ::Tactical.spawnEntity(script, tile.Coords.X, tile.Coords.Y); }
 			catch (e) { ::BVDemonNight.warn("ambush spawn failed: " + e); break; }
 			if (a == null) continue;
-			try { a.setFaction(::Const.Faction.Undead); } catch (e) {}
+			// Same faction as the demon party's actors (Battle Valkyries uses the boss's getFaction() for its guards).
+			local f = this.Faction != null ? this.Faction : ::Const.Faction.Undead;
+			try { a.setFaction(f); }
+			catch (e) { ::BVDemonNight.warn("ambush setFaction failed: " + e); }
 			placed++;
 		}
 		::logInfo("[Demon Night][Ambush] placed=" + placed + " of need=" + need + " around company units=" + players.len());
