@@ -18,7 +18,7 @@ this.bv_dn_darkness_effect <- this.inherit("scripts/skills/skill", {
 
 	function onUpdate( _properties )
 	{
-		local cap = ::BVDemonNight.Config.BattleVision;
+		local cap = ::BVDemonNight.Ambush.CurrentVision != null ? ::BVDemonNight.Ambush.CurrentVision : ::BVDemonNight.Config.BattleVision;
 		if (_properties.Vision > cap) _properties.Vision = cap;
 	}
 });

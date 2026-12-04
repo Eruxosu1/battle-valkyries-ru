@@ -8,7 +8,17 @@
 	PartyID = null,
 	Faction = null,       // real tactical faction of the demon party's actors (taken from a placed actor)
 
-	function reset() { this.Armed = false; this.Pending = 0; this.PartyID = null; },
+	CurrentVision = null,   // vision cap of the current demon battle (rolled in onPlayerCombatStart)
+
+	function reset() { this.Armed = false; this.Pending = 0; this.PartyID = null; this.CurrentVision = null; },
+
+	// 75% of demon battles: BattleVision (4). 25%: BattleVisionShort (3). Rolled once per battle.
+	function rollVision()
+	{
+		local c = ::BVDemonNight.Config;
+		this.CurrentVision = (::Math.rand(1, 100) <= c.BattleVisionShortChance) ? c.BattleVisionShort : c.BattleVision;
+		::logInfo("[Demon Night][Vision] roll cap=" + this.CurrentVision + " (short chance " + c.BattleVisionShortChance + "%)");
+	},
 
 	// Called for every troop placed in battle (tactical_entity_manager.setupEntity). A demon-party troop
 	// marks the battle as a demon battle; the ambush itself waits for the company's onCombatStart.
@@ -37,6 +47,7 @@
 		if (players.len() == 0) return;
 
 		// 1) Darkness first: company vision is capped, so the ring below really is out of sight.
+		this.rollVision();
 		this.applyDarkness(players);
 
 		// 2) Ambush ring.
@@ -76,7 +87,7 @@
 			}
 			catch (e) { ::BVDemonNight.warn("darkness failed on a unit: " + e); }
 		}
-		::logInfo("[Demon Night][Darkness] cap=" + ::BVDemonNight.Config.BattleVision + " applied=" + ok + " of " + _players.len() + " last unit vision=" + vision);
+		::logInfo("[Demon Night][Darkness] cap=" + this.CurrentVision + " applied=" + ok + " of " + _players.len() + " last unit vision=" + vision);
 	},
 
 	// Free tiles that no company unit can see (distance to the NEAREST unit in AmbushHideDist), spread over compass

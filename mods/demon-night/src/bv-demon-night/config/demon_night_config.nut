@@ -42,6 +42,9 @@
 	// sectors around the company's centre, so the company is surrounded as a group, not each unit in a line.
 	AmbushHideDist = [ 5, 7 ],
 	AmbushSectors = 8,
+	// Vision roll per demon battle (design decision): 75% BattleVision (4), 25% BattleVisionShort (3).
+	BattleVisionShort = 3,
+	BattleVisionShortChance = 25,   // percent
 	// Reserved for the demon AI (milestone 3, see docs/TACTICS.md). Not used by code yet.
 	RangedDemonRange = 12,            // ranged demons shoot from this far, out of sight
 	RangedHoldRounds = 6,             // ranged demons hold fire/position this many rounds to force the company to split
