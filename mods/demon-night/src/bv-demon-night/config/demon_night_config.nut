@@ -15,7 +15,17 @@
 		DebugForceNight = 0          // >0: next nightfall behaves as night N and always attacks
 	},
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
-	MoonRetreatRound = 22,
+	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
+	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)
+	// Difficulty ramp: demon HP multiplier. Ordinary demons scale with company strength; moons and Muzan are fixed bosses.
+	HPScale = { StartDay = 30, StartMult = 0.6, FullDay = 75, FullMult = 1.0 },
+	// Shadow valkyries copy the player's valkyrie level and stats at spawn time.
+	ShadowCopiesPlayer = true,
+	// Late game: chance of a second upper moon in one attack (design review: 10-15%, late game only).
+	DoubleUpperFromDay = 300,
+	DoubleUpperChance = 0.12,
+	// Moons remember which valkyries hurt them and prioritise those next time (persists in world flags).
+	MoonMemory = true,
 	ShadowPerValkyrie = 2,
 	ShadowCap = 12,
 	MaxEnemiesOnMap = 28,
