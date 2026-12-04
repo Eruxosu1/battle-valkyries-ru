@@ -78,6 +78,7 @@
 		local c = ::BVDemonNight.Config;
 		if (c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops) return;
 		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- {
+			ID = "bv_demon_night.demon_ordinary",
 			Script = c.DemonTacticalScript,
 			Strength = 60,
 			Cost = 0,
