@@ -19,6 +19,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		p.Hitpoints = hp;
 		this.m.Hitpoints = hp;
 		this.m.CurrentProperties = clone p;
+		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
 	}
 
 	// Demons do not carry weapons. The parent would hand out a random weapon set.

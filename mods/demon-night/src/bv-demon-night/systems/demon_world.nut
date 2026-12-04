@@ -72,6 +72,21 @@
 		return null;
 	}
 
+	// Troop template for the world party: a demon tactical entity instead of a bandit.
+	function ensureTroopTemplate()
+	{
+		local c = ::BVDemonNight.Config;
+		if (c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops) return;
+		::Const.World.Spawn.Troops[c.DemonTroopPlaceholder] <- {
+			Script = c.DemonTacticalScript,
+			Strength = 60,
+			Cost = 0,
+			Variant = 0,
+			Name = "Демон"
+		};
+		::logInfo("[Demon Night][Troop] registered " + c.DemonTroopPlaceholder + " -> " + c.DemonTacticalScript);
+	},
+
 	// Spawns one attack party with `_squad` troops and sends it after the company.
 	// Returns the party, or null. Troops are PLACEHOLDERS (vanilla BanditThug) until demon troop scripts exist.
 	function spawnAttack( _squad, _day )
@@ -93,6 +108,7 @@
 
 			party.getFlags().set("BVDemonSquad", _squad);
 			local vanilla = _squad < c.DemonVanillaTroops ? _squad : c.DemonVanillaTroops;
+			this.ensureTroopTemplate();
 			for (local i = 0; i < vanilla; i++)
 			{
 				if (!(c.DemonTroopPlaceholder in ::Const.World.Spawn.Troops)) throw "placeholder troop template missing";

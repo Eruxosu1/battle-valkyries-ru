@@ -12,6 +12,7 @@
 ::include("bv-demon-night/hooks/world_state.nut");
 ::include("bv-demon-night/hooks/actor_damage.nut");
 ::include("bv-demon-night/hooks/tactical_ambush.nut");
+::include("bv-demon-night/hooks/training_origin.nut");
 ::BVDemonNight.Probe.runStatic();
 // Milestone 2: systems/attack_spawn.nut, hooks/tactical_state.nut, hooks/tactical_entity_manager.nut
 // Milestone 3: demon damage rules in hooks/actor_damage.nut

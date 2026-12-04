@@ -32,7 +32,8 @@
 	DemonFaction = "Undead",          // ::Const.FactionType name (design choice, confirm)
 	DemonSpeedMult = 1.6,             // multiplier on ::Const.World.MovementSettings.Speed
 	DemonWorldRing = [ 4, 8 ],        // tiles from the company on the world map (same as the disaster wheel)
-	DemonTroopPlaceholder = "BanditThug", // PLACEHOLDER: vanilla troop for the world party until demon troop scripts exist
+	DemonTroopPlaceholder = "DemonOrdinary", // world-party troop: registered at runtime by systems/demon_world.nut (Script = demon_ordinary)
+	TrainingScenarioEnabled = true,   // adds the "Тренировка демонов" origin to the scenario list
 	// Tactical unit placed by the ambush: the demon entity (no weapons, own skills). Missing file = placed=0 in the log.
 	DemonTacticalScript = "scripts/entity/tactical/enemies/demon_night/demon_ordinary",
 	// Ambush (tactical stage). The world party keeps a few vanilla troops for the map and fight; the rest of the
