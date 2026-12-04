@@ -165,6 +165,7 @@
 			foreach (b in ::World.getPlayerRoster().getAll())
 			{
 				local id = b.getBackground().getID();
+				::logInfo("[Demon Night][Roster] name=" + b.getName() + " backgroundID=" + id);
 				if (typeof id == "string" && id.find("valkyrie") != null) n++;
 			}
 			return n;

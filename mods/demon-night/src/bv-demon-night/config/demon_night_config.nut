@@ -21,6 +21,12 @@
 	// Attack deployment: ring around the company, not visible on the first turn.
 	SpawnRingTiles = [ 8, 14 ],   // VERIFY: distance from company; closer than 8 is too close, further than 14 too far
 	SpawnHiddenFromPlayer = true,
+	// Upper moons (6), fixed names, in rank order. Kaigaku is 6th after Daki and Gyutaro died (design review).
+	UpperMoonNames = [ "Кокушибо", "Доума", "Аказа", "Накиме", "Гёкко", "Кайгаку" ],
+	// Lower moon names: 50 pool. A lower slot gets a random name that is not alive and not retired.
+	// A name is retired when its lower moon dies, so that name never returns in this save.
+	LowerMoonSlots = 6,
+	LowerMoonNamePool = [ "Кагэра", "Ёкуми", "Тэнрю", "Исаго", "Мукай", "Сэнъя", "Хаябуса", "Тэцукэ", "Гороку", "Иримэ", "Дзюбэй", "Ракуто", "Сэйка", "Нагарэ", "Ёрумэ", "Тайсэй", "Рэйгэн", "Хосэки", "Мацугэ", "Кагуро", "Тэнмэй", "Ансэй", "Фурими", "Ямагэ", "Аракуро", "Сойма", "Кисараги", "Тонэко", "Вакэда", "Гэцурэн", "Итэки", "Мидори", "Сэйран", "Ёдзаку", "Кинуэ", "Дзэмон", "Ханэда", "Ракуё", "Ширанэ", "Тэрамэ", "Оборо", "Сакана", "Кодзи", "Ёмоги", "Хикэн", "Судзумэ", "Кагэтора", "Сэйгэн", "Мидзуэ", "Кайрю" ],
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)

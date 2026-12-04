@@ -4,9 +4,45 @@
 ::BVDemonNight.Plan <- {
 
 	// Moon roster. Upper names are placeholders until the designer confirms them (VERIFY).
-	Moons = {
-		lower = [ "enmu", "rui", "kaigaku", "lower_4", "lower_5", "lower_6" ],
-		upper = [ "upper_1", "upper_2", "upper_3", "upper_4", "upper_5", "daki_gyutaro" ],
+	// Retired lower names are kept in World.Flags so a save never reuses a dead moon's name.
+	function retiredNames()
+	{
+		local cur = ::World.Flags.get("mod_bv_demon_night.names.retired");
+		return (typeof cur == "string" && cur.len() > 0) ? split(cur, ",") : [];
+	},
+
+	function retireName( _name )
+	{
+		local list = this.retiredNames();
+		foreach (v in list) if (v == _name) return;
+		list.push(_name);
+		::World.Flags.set("mod_bv_demon_night.names.retired", this.join(list));
+	},
+
+	// Picks `_count` lower-moon names: not alive, not retired, not repeated. Deterministic from `_seed`.
+	// Returns fewer names only if the pool is exhausted (logged by the caller).
+	function pickLowerNames( _count, _alive, _seed )
+	{
+		local pool = ::BVDemonNight.Config.LowerMoonNamePool;
+		local retired = this.retiredNames();
+		local free = [];
+		foreach (n in pool)
+		{
+			local taken = false;
+			foreach (a in _alive) if (a == n) taken = true;
+			foreach (r in retired) if (r == n) taken = true;
+			if (!taken) free.push(n);
+		}
+		local out = [];
+		local seed = _seed;
+		while (out.len() < _count && free.len() > 0)
+		{
+			seed = (seed * 31 + 7) % 1000003;
+			local i = seed % free.len();
+			out.push(free[i]);
+			free.remove(i);
+		}
+		return out;
 	},
 
 	// Ordinary squad size grows with the company, capped. VERIFY against play.
@@ -101,6 +137,8 @@
 			shadows = this.shadowCount(_valkyries),
 			ring = this.ringOffsets(squad, _day),
 			moons = _plan.Moons,
+			upperNames = ::BVDemonNight.Config.UpperMoonNames,
+			lowerNames = this.pickLowerNames(::BVDemonNight.Config.LowerMoonSlots, [], _day),
 			muzan = _plan.Muzan,
 			doubleUpper = (_day >= ::BVDemonNight.Config.DoubleUpperFromDay && ::BVDemonNight.Config.DoubleUpperChance > 0.0),
 		};
