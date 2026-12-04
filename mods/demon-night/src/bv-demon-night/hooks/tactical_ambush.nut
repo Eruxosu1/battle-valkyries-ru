@@ -5,6 +5,14 @@
 		return __original();
 	};
 });
+::BVDemonNight.MH.hook("scripts/entity/tactical/tactical_entity_manager", function(q) {
+	q.setupEntity = @(__original) function(actor, troop)
+	{
+		local result = __original(actor, troop);
+		::BVDemonNight.Ambush.onSetupEntity(troop);
+		return result;
+	};
+});
 ::BVDemonNight.MH.hook("scripts/entity/tactical/player", function(q) {
 	q.onCombatStart = @(__original) function()
 	{

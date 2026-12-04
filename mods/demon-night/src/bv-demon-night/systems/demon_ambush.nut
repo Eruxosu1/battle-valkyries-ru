@@ -3,22 +3,32 @@
 ::BVDemonNight.Ambush <- {
 	Armed = false,
 
-	function reset() { this.Armed = false; },
+	Pending = 0,          // squad size of a demon party whose troops entered this battle
+	PartyID = null,
+
+	function reset() { this.Armed = false; this.Pending = 0; this.PartyID = null; },
+
+	// Called for every troop placed in battle (tactical_entity_manager.setupEntity). A demon-party troop
+	// marks the battle as a demon battle; the ambush itself waits for the company's onCombatStart.
+	function onSetupEntity(_troop)
+	{
+		if (!("Party" in _troop) || _troop.Party == null || _troop.Party.isNull()) return;
+		local party = _troop.Party;
+		if (party.getFlags().get("BVDemonParty") != true) return;
+		if (this.PartyID == party.getID()) return;
+		this.PartyID = party.getID();
+		this.Armed = false;
+		this.Pending = party.getFlags().get("BVDemonSquad");
+		::logInfo("[Demon Night][Ambush] demon party in battle id=" + this.PartyID + " squad=" + this.Pending);
+	},
 
 	function onPlayerCombatStart()
 	{
-		if (this.Armed) return;
+		if (this.Armed || this.Pending <= 0) return;
 		local c = ::BVDemonNight.Config;
-		local party = null;
-		foreach (p in ::BVDemonNight.Demon.Active)
-		{
-			if (p == null) continue;
-			try { if (p.isAlive() && p.isInCombat()) { party = p; break; } } catch (e) {}
-		}
-		if (party == null) return;
 		this.Armed = true;
 
-		local need = party.getFlags().get("BVDemonSquad") - c.DemonVanillaTroops;
+		local need = this.Pending - c.DemonVanillaTroops;
 		if (need <= 0) return;
 		local players = [];
 		try { players = ::Tactical.Entities.getInstancesOfFaction(::Const.Faction.Player); }
