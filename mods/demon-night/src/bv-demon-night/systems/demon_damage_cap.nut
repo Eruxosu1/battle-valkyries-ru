@@ -16,9 +16,19 @@
 	},
 
 	// Called after the damage was applied. `_hpBefore` is the HP before the hit.
+	// True when this demon has already lost its whole round allowance (the cap is reached this round).
+	function exhausted( _actor )
+	{
+		local f = _actor.getFlags();
+		if (f.get("BVDemonCapRound") != ::Time.getRound()) return false;
+		local cap = (this.shareOf(_actor) * _actor.getHitpointsMax()).tointeger();
+		return f.get("BVDemonCapLoss") >= cap;
+	},
+
 	function apply( _actor, _hpBefore )
 	{
 		if (_actor == null || _actor.getFlags().get("BVDemon") != true) return;
+		if (this.exhausted(_actor)) return;
 		local r = ::Time.getRound();
 		local f = _actor.getFlags();
 		if (f.get("BVDemonCapRound") != r) { f.set("BVDemonCapRound", r); f.set("BVDemonCapLoss", 0); }
