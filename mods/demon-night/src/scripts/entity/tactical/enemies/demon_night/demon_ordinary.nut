@@ -19,6 +19,10 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		p.Hitpoints = hp;
 		this.m.Hitpoints = hp;
 		this.m.CurrentProperties = clone p;
+		// Career stats and other mods (Battle Valkyries shield adapter, career_stats) read a Statistics table on
+		// the actor. Demons do not have one, so their attacks raised "the index 'Statistics' does not exist" mid-fight.
+		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
+		if (!("Statistics" in this.m)) this.m.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
 	}
 
