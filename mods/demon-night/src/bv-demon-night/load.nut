@@ -15,6 +15,7 @@
 ::include("bv-demon-night/hooks/world_state.nut");
 ::include("bv-demon-night/hooks/actor_damage.nut");
 ::include("bv-demon-night/hooks/tactical_ambush.nut");
+::include("bv-demon-night/hooks/demon_ranged_ai.nut");
 ::include("bv-demon-night/hooks/training_origin.nut");
 ::include("bv-demon-night/hooks/training_battle_menu.nut");
 ::BVDemonNight.Probe.runStatic();
