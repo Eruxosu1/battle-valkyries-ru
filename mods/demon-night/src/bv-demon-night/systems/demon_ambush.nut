@@ -66,6 +66,7 @@
 		// 1) Darkness first: company vision is capped, so the ring below really is out of sight.
 		this.rollVision();
 		if (players.len() > 0) this.probeKnockback(players[0]);
+		if (players.len() > 0) ::BVDemonNight.MovementProbe.run(players[0]);
 		this.applyDarkness(players);
 
 		// 2) Ambush ring.

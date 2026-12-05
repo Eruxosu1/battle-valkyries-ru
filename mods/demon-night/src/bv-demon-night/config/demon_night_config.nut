@@ -38,7 +38,7 @@
 	DemonTrainingCount = 6,           // demons placed in the training battle
 	// Far shot (stage 3): share of ordinary demons that carry it, wait rounds, reach in tiles.
 	DemonRangedChance = 25,           // percent of ordinary demons
-	DemonRangedWaitRounds = 6,        // the shot is not used before this battle round
+	DemonRangedWaitRounds = 0,        // 0: ranged demons fire from round 1 (designer decision, TACTICS.md section 13)
 	DemonRangedMaxRange = 12,         // tiles
 	// Early ranged fire and the ineffectiveness test (TACTICS.md section 13). Not implemented yet.
 	RangedIneffectiveShare = 0.15,    // ranged damage in the first 3-4 rounds below 15% of total enemy HP => melee supports
@@ -53,6 +53,9 @@
 	DemonAttackPerDemonMax = 6,
 	DemonRangedPerDemon = [ 2, 3 ],
 	DemonRangedFamilies = 10,        // ranged families, 2-3 skills each (TACTICS.md section 13.1)
+	DemonSpecialSkillsLower = 1,     // unique (special) skills per tier, added later with the full pool
+	DemonSpecialSkillsUpper = 3,
+	DemonSpecialSkillsMuzan = 6,
 	// Tactical unit placed by the ambush: the demon entity (no weapons, own skills). Missing file = placed=0 in the log.
 	DemonTacticalScript = "scripts/entity/tactical/enemies/demon_night/demon_ordinary",
 	// Ambush (tactical stage). The world party keeps a few vanilla troops for the map and fight; the rest of the
