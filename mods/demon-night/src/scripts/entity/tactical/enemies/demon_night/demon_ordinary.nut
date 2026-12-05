@@ -65,9 +65,9 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 	// Hit chance rule: once this round's damage allowance is spent, enemies hit this demon only by luck (5%).
 	// Raising the defense lowers the hit chance for every caller (tooltip and the actual roll alike), whatever
 	// other mods do to the chance. Own class method: the demon's getDefense replaces the parent's for this class only.
-	function getDefense(...)
+	function getDefense( _attackingEntity = null, _skill = null, _properties = null )
 	{
-		local d = this.zombie_knight.getDefense();
+		local d = this.zombie_knight.getDefense(_attackingEntity, _skill, _properties);
 		try { if (::BVDemonNight.DamageCap.exhausted(this)) return d + 1000; } catch (e) {}
 		return d;
 	}

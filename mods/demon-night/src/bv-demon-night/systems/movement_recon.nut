@@ -62,6 +62,27 @@
 			::logInfo("[Demon Night][MoveRecon] test1 skipped: no free adjacent tile");
 		}
 
+		// Setup for test 2: if no company unit is adjacent, walk the demon to a free tile next to one (logged).
+		local adjacentToCompany = false;
+		foreach (u in company)
+		{
+			foreach (t in this.neighbours(d.getTile()))
+			{
+				if (!t.IsEmpty && t.getEntity() == u) adjacentToCompany = true;
+			}
+		}
+		if (!adjacentToCompany && company.len() > 0)
+		{
+			foreach (t in this.neighbours(company[0].getTile()))
+			{
+				if (t.IsEmpty)
+				{
+					try { d.setTile(t); ::logInfo("[Demon Night][MoveRecon] setup: demon moved next to " + company[0].getName() + " at " + t.Coords.X + "," + t.Coords.Y); } catch (e) { ::logInfo("[Demon Night][MoveRecon] setup error: " + e); }
+					break;
+				}
+			}
+		}
+
 		// Test 2: an adjacent tile held by a company unit.
 		local occupiedBy = null;
 		local occTile = null;
