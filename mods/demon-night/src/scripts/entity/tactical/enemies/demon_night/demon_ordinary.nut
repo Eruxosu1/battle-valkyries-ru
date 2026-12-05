@@ -18,6 +18,8 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		local p = this.m.BaseProperties;
 		p.Hitpoints = hp;
 		this.m.Hitpoints = hp;
+		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
+		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
 		this.m.CurrentProperties = clone p;
 		// Career stats and other mods (Battle Valkyries shield adapter, career_stats) read a Statistics table on
 		// the actor. Demons do not have one, so their attacks raised "the index 'Statistics' does not exist" mid-fight.

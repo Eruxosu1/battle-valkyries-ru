@@ -38,6 +38,10 @@
 	DemonTrainingCount = 6,           // demons placed in the training battle
 	// Far shot (stage 3): share of ordinary demons that carry it, wait rounds, reach in tiles.
 	DemonRangedChance = 25,           // percent of ordinary demons
+	DemonRangedMinChance = 25,        // ranged demons do not shoot at a target they hit less often than this (percent), unless desperate
+	DemonStatSpread = 0.2,            // each demon's stat = company base x random(1 - 0.2 .. 1 + 0.2)
+	DemonStatTopN = 3,                // the base is the average of the N strongest valkyries
+	DemonStatLagSwap = 30,            // company melee minus ranged at or above this swaps the ranged demon's stats
 	DemonRangedWaitRounds = 0,        // 0: ranged demons fire from round 1 (designer decision, TACTICS.md section 13)
 	DemonRangedMaxRange = 12,         // tiles
 	DemonRevealOnShot = false,        // false: a demon that shoots from the dark stays hidden (vanilla archers are revealed)

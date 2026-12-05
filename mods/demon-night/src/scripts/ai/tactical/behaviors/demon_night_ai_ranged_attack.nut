@@ -119,41 +119,62 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 	{
 		local bestSkills;
 		local bestTarget;
+		local bestChance = 0;
 		local bestScore = -9000.0;
 		local bestOpponentsAdjacent = 0;
 		local myTile = _entity.getTile();
+		local minChance = ::BVDemonNight.Config.DemonRangedMinChance;
 
+		// Pass 1: every target this demon could shoot, with the real hit chance (skill.getHitchance) and distance.
+		local cands = [];
 		foreach( target in _targets )
 		{
-			if (target.Actor.isNull())
-			{
-				continue;
-			}
-
+			if (target.Actor.isNull()) continue;
 			local targetTile = target.Actor.getTile();
-
-			if (!targetTile.IsVisibleForEntity)
-			{
-				continue;
-			}
-
+			if (!targetTile.IsVisibleForEntity) continue;
 			local skills = [];
-
 			foreach( s in _skills )
 			{
 				if (s.isInRange(targetTile) && s.onVerifyTarget(_entity.getTile(), targetTile))
 				{
-					skills.push({
-						Skill = s,
-						Score = 0.0
-					});
+					skills.push({ Skill = s, Score = 0.0 });
 				}
 			}
+			if (skills.len() == 0) continue;
+			local chance = 50;
+			try { chance = skills[0].Skill.getHitchance(target.Actor); } catch (e) { chance = 50; }
+			cands.push({ Target = target, Skills = skills, Tile = targetTile, Chance = chance, Dist = myTile.getDistanceTo(targetTile) });
+		}
 
-			if (skills.len() == 0)
+		// Desperate: the only target left, or a target right next to the demon while every other one is far away.
+		// Only then does a demon shoot at a target below DemonRangedMinChance.
+		local desperate = false;
+		if (cands.len() == 1)
+		{
+			desperate = true;
+		}
+		else if (cands.len() > 1)
+		{
+			local nearest = 999;
+			local farthestOther = 0;
+			foreach( c in cands )
 			{
-				continue;
+				if (c.Dist < nearest) nearest = c.Dist;
 			}
+			foreach( c in cands )
+			{
+				if (c.Dist > nearest) farthestOther = this.Math.max(farthestOther, c.Dist);
+			}
+			desperate = nearest <= 2 && farthestOther > 6;
+		}
+
+		// Pass 2: score the candidates by value x hit chance.
+		foreach( c in cands )
+		{
+			local target = c.Target;
+			local targetTile = c.Tile;
+			local skills = c.Skills;
+			if (c.Chance < minChance && !desperate) continue;
 
 			local alliesAdjacent = 0;
 			local opponentsAdjacent = 0;
@@ -169,13 +190,9 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 			{
 				for( local i = 0; i < this.Const.Direction.COUNT; i = ++i )
 				{
-					if (!targetTile.hasNextTile(i))
-					{
-					}
-					else
+					if (targetTile.hasNextTile(i))
 					{
 						local tile = targetTile.getNextTile(i);
-
 						if (tile.IsEmpty)
 						{
 						}
@@ -201,17 +218,22 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 				score = score * (1.0 + (1.0 - this.Math.minf(1.0, this.queryActorTurnsNearTarget(target.Actor, myTile, _entity).Turns)) * this.Const.AI.Behavior.AttackDangerMult);
 			}
 
+			// Value x real hit chance: a target the demon barely hits is worth little, whatever its value.
+			score = score * this.Math.maxf(0.05, c.Chance / 100.0);
+
 			if (score > bestScore && (this.getProperties().TargetPriorityHittingAlliesMult >= 1.0 || alliesAdjacent <= this.Const.AI.Behavior.AttackRangedMaxAlliesAdjacent))
 			{
 				bestTarget = target;
 				bestScore = score;
 				bestSkills = skills;
 				bestOpponentsAdjacent = opponentsAdjacent;
+				bestChance = c.Chance;
 			}
 		}
 
 		if (bestTarget != null)
 		{
+			::logInfo("[Demon Night][AI] ranged pick target=" + bestTarget.Actor.getName() + " chance=" + bestChance + " desperate=" + desperate);
 			this.m.TargetTile = bestTarget.Actor.getTile();
 			local chance = 0;
 			local highestScore = 0;
