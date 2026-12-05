@@ -31,6 +31,33 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 			::logInfo("[Demon Night][Ranged] far shot granted to " + this.getName());
 		}
 		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
+		this.assignDemonAgent();
+	}
+
+	// Own AI agent (scripts/ai/tactical/agents/demon_night_agent). Same assignment order as Battle Valkyries uses in
+	// valkyrie_temporary_control.nut (setActor + setAIAgent). On any error the vanilla zombie_knight agent stays.
+	function assignDemonAgent()
+	{
+		if (!::BVDemonNight.Config.DemonCustomAgent) return;
+		try
+		{
+			local agent = this.new("scripts/ai/tactical/agents/demon_night_agent");
+			agent.setActor(this);
+			if (this.getFlags().get("BVDemonRanged") == true)
+			{
+				agent.m.Properties.IsRangedUnit = true;
+				agent.m.Properties.EngageRangeMin = 3;
+				agent.m.Properties.EngageRangeMax = ::BVDemonNight.Config.DemonRangedMaxRange;
+				agent.m.Properties.EngageRangeIdeal = ::BVDemonNight.Config.DemonRangedIdealRange;
+				agent.m.Properties.BehaviorMult[::Const.AI.Behavior.ID.EngageMelee] = 0.25;
+			}
+			this.setAIAgent(agent);
+			::logInfo("[Demon Night][AI] demon agent assigned to " + this.getID() + " ranged=" + (this.getFlags().get("BVDemonRanged") == true));
+		}
+		catch (e)
+		{
+			::logInfo("[Demon Night][AI] demon agent FAILED, vanilla agent kept: " + e);
+		}
 	}
 
 	// Demons do not carry weapons. The parent would hand out a random weapon set.

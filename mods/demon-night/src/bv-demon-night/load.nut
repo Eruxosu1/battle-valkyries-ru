@@ -1,5 +1,6 @@
 // Load order matters: config -> utilities -> systems -> settings -> hooks.
 ::include("bv-demon-night/config/demon_night_config.nut");
+::include("bv-demon-night/systems/ai_registry.nut");
 ::include("bv-demon-night/systems/util.nut");
 ::include("bv-demon-night/systems/probe.nut");
 ::include("bv-demon-night/systems/region_state.nut");

@@ -39,19 +39,13 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 		p.RangedSkill = 70;
 	}
 
-	// Not before the wait is over: the first rounds are for the company to split.
+	// Not before the wait is over (DemonRangedWaitRounds = 0: usable from round 1).
+	// v0.9.1: the old per-round diagnostic wrote this.m.LastLog, a key that was never declared; in Squirrel that raises
+	// "the index 'LastLog' does not exist" on every call and froze the demon's turn. The diagnostics now live in
+	// the AI behaviour (demon_night_ai_ranged_attack) and this method has no side effects.
 	function isUsable()
 	{
-		local ok = this.skill.isUsable() && ::Time.getRound() > ::BVDemonNight.Config.DemonRangedWaitRounds;
-		// Diagnostics: one line per demon per round, so the log shows whether the AI ever considers the shot.
-		local user = this.getContainer() != null ? this.getContainer().getActor() : null;
-		local key = user != null ? ("" + user.getID()) : "?";
-		if (!("LastLog" in this.m) || this.m.LastLog != ::Time.getRound())
-		{
-			this.m.LastLog = ::Time.getRound();
-			::logInfo("[Demon Night][Ranged] round=" + ::Time.getRound() + " user=" + key + " usable=" + ok);
-		}
-		return ok;
+		return this.skill.isUsable() && ::Time.getRound() > ::BVDemonNight.Config.DemonRangedWaitRounds;
 	}
 
 	function onVerifyTarget(_originTile, _targetTile)
