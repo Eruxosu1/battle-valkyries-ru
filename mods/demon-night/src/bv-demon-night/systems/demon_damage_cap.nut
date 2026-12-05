@@ -1,0 +1,44 @@
+// Stage 3 (rules): per-round damage cap for demons (COMBAT_RULES / design review).
+// A demon cannot lose more than a fixed share of its max HP in one battle round, however much damage hits it.
+// Ordinary 35%, lower moon 16%, upper moon 11%, Muzan 7%. Only ordinary demons exist right now.
+// The loss beyond the cap is given back with setHitpoints (probe: setHitpoints present on actors).
+::BVDemonNight.DamageCap <- {
+
+	function shareOf( _actor )
+	{
+		local kind = "ordinary";
+		try { kind = _actor.getFlags().get("BVDemonKind"); } catch (e) {}
+		local c = ::BVDemonNight.Config.DemonRoundCap;
+		if (kind == "lower") return c.Lower;
+		if (kind == "upper") return c.Upper;
+		if (kind == "muzan") return c.Muzan;
+		return c.Ordinary;
+	},
+
+	// Called after the damage was applied. `_hpBefore` is the HP before the hit.
+	function apply( _actor, _hpBefore )
+	{
+		if (_actor == null || _actor.getFlags().get("BVDemon") != true) return;
+		local r = ::Time.getRound();
+		local f = _actor.getFlags();
+		if (f.get("BVDemonCapRound") != r) { f.set("BVDemonCapRound", r); f.set("BVDemonCapLoss", 0); }
+		local now = _actor.getHitpoints();
+		local loss = _hpBefore - now;
+		if (loss <= 0) return;
+		local prev = f.get("BVDemonCapLoss");
+		local cap = (this.shareOf(_actor) * _actor.getHitpointsMax()).tointeger();
+		local total = prev + loss;
+		if (total > cap)
+		{
+			local allowed = cap - prev;
+			if (allowed < 0) allowed = 0;
+			_actor.setHitpoints(_hpBefore - allowed);
+			::logInfo("[Demon Night][Cap] round=" + r + " loss=" + loss + " capped to " + allowed + " (cap " + cap + " of max " + _actor.getHitpointsMax() + ")");
+			f.set("BVDemonCapLoss", cap);
+		}
+		else
+		{
+			f.set("BVDemonCapLoss", total);
+		}
+	}
+};
