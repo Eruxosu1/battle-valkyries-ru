@@ -42,8 +42,16 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 	// Not before the wait is over: the first rounds are for the company to split.
 	function isUsable()
 	{
-		if (!this.skill.isUsable()) return false;
-		return ::Time.getRound() > ::BVDemonNight.Config.DemonRangedWaitRounds;
+		local ok = this.skill.isUsable() && ::Time.getRound() > ::BVDemonNight.Config.DemonRangedWaitRounds;
+		// Diagnostics: one line per demon per round, so the log shows whether the AI ever considers the shot.
+		local user = this.getContainer() != null ? this.getContainer().getActor() : null;
+		local key = user != null ? ("" + user.getID()) : "?";
+		if (!("LastLog" in this.m) || this.m.LastLog != ::Time.getRound())
+		{
+			this.m.LastLog = ::Time.getRound();
+			::logInfo("[Demon Night][Ranged] round=" + ::Time.getRound() + " user=" + key + " usable=" + ok);
+		}
+		return ok;
 	}
 
 	function onVerifyTarget(_originTile, _targetTile)

@@ -28,6 +28,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		{
 			this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_far_shot_skill"));
 			this.getFlags().set("BVDemonRanged", true);
+			::logInfo("[Demon Night][Ranged] far shot granted to " + this.getName());
 		}
 		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
 	}
