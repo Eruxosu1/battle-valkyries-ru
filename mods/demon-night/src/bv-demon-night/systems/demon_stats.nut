@@ -65,9 +65,9 @@
 	function rollOrdinary( _list, _stat )
 	{
 		local spread = ::BVDemonNight.Config.DemonStatSpread;
-		local base = this.topAverage(_list, _stat, ::BVDemonNight.Config.DemonStatTopN);
-		if (base == null) return null;
-		return base * this.rollRange(1.0 - spread, 1.0 + spread);
+		local baseVal = this.topAverage(_list, _stat, ::BVDemonNight.Config.DemonStatTopN);
+		if (baseVal == null) return null;
+		return baseVal * this.rollRange(1.0 - spread, 1.0 + spread);
 	}
 
 	// Moon tiers: best brother's value x factor range.
