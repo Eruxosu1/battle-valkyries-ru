@@ -4,13 +4,19 @@
 	q.onDamageReceived = @(__original) function( _attacker, _skill, _hitInfo )
 	{
 		local meter = ::BVDemonNight.Meter;
-		if (!meter.enabled()) return __original(_attacker, _skill, _hitInfo);
+		if (!meter.enabled())
+		{
+			local r0 = __original(_attacker, _skill, _hitInfo);
+			try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
+			return r0;
+		}
 		::BVDemonNight.Probe.runTactical(this);
 		local hp0 = this.getHitpoints();
 		local armor0 = meter.armorOf(this);
 		local result = __original(_attacker, _skill, _hitInfo);
 		try { meter.record(this, _attacker, _skill, hp0 - this.getHitpoints(), armor0 - meter.armorOf(this)); }
 		catch (e) { ::BVDemonNight.warn("meter error: " + e); }
+		try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 		return result;
 	};
 });
