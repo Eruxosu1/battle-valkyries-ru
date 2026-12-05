@@ -79,7 +79,9 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 	{
 		if (this.m.IsFirstExecuted)
 		{
-			if (this.m.TargetTile.getEntity().isPlayerControlled() && _entity.isHiddenToPlayer())
+			// The vanilla ranged behaviour reveals a hidden shooter when it fires at the player. Demons keep to the dark
+			// (TACTICS.md: the company finds the shooter by the shot direction), so this is off unless DemonRevealOnShot.
+			if (::BVDemonNight.Config.DemonRevealOnShot && this.m.TargetTile.getEntity().isPlayerControlled() && _entity.isHiddenToPlayer())
 			{
 				_entity.setDiscovered(true);
 				_entity.getTile().addVisibilityForFaction(this.Const.Faction.Player);

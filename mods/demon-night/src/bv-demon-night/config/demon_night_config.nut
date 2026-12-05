@@ -40,6 +40,8 @@
 	DemonRangedChance = 25,           // percent of ordinary demons
 	DemonRangedWaitRounds = 0,        // 0: ranged demons fire from round 1 (designer decision, TACTICS.md section 13)
 	DemonRangedMaxRange = 12,         // tiles
+	DemonRevealOnShot = false,        // false: a demon that shoots from the dark stays hidden (vanilla archers are revealed)
+	DemonAIVerbose = true,            // true: vanilla AI writes "* name: ..." lines (which behaviour each unit chose); test builds only
 	DemonCustomAgent = true,          // true: demons use scripts/ai/tactical/agents/demon_night_agent; false: vanilla zombie_knight agent
 	DemonRangedIdealRange = 8,       // tiles the AI keeps from its target (hooks/demon_ranged_ai.nut)
 	// Per-round damage cap, share of max HP lost in one round (systems/demon_damage_cap.nut).
