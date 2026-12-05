@@ -13,6 +13,7 @@ this.demon_night_training <- this.inherit("scripts/scenarios/tactical/scenario_t
 		this.initStash();
 		this.Tactical.Entities.makeEnemiesKnownToAI();
 		this.Tactical.getCamera().Level = 1;
+		::BVDemonNight.MovementRecon.runTraining();
 	}
 
 	function initMap()
