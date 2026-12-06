@@ -48,6 +48,13 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 	function isUsable()
 	{
 		if (!this.skill.isUsable()) return false;
+		// The movement pool must cover the cost: otherwise the pick chooses a move that onUse then refuses,
+		// and the demon repeats the same pick every turn without moving (1384 picks, 1 move in the last log).
+		try
+		{
+			if (this.movePool(this.getContainer().getActor()) < this.m.ActionPointCost) return false;
+		}
+		catch (e) {}
 		if (this.m.Once && this.m.UsedThisBattle) return false;
 		return ::Time.getRound() - this.m.LastRound >= this.m.Cooldown;
 	},
