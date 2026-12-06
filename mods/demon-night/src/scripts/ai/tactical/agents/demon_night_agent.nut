@@ -13,7 +13,10 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 		local id = this.Const.AI.Behavior.ID.DemonNightMove;
 		try
 		{
-			this.m.Properties.BehaviorMult.rawset(id, 1.0);
+			// BehaviorMult is an array indexed by behaviour ID (Legends assigns BehaviorMult[ID] directly). It has no rawset.
+			local bm = this.m.Properties.BehaviorMult;
+			while (bm.len() <= id) bm.push(1.0);
+			bm[id] = 1.0;
 			::logInfo("[Demon Night][AI] BehaviorMult[" + id + "] set for the movement behaviour");
 		}
 		catch (e)
