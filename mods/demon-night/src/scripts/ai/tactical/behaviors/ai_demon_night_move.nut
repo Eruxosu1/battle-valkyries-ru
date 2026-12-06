@@ -34,7 +34,6 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 		for (local i = 0; i < queue.len() && i < 220; i++)
 		{
 			local t = queue[i];
-			if (_origin.getDistanceTo(t) >= 1) continue;
 			for (local dir = 0; dir < 6; dir++)
 			{
 				if (!t.hasNextTile(dir)) continue;
@@ -74,6 +73,15 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 	{
 		this.m.Pick = null;
 		local p = this.pick(_entity);
+		if (p == null && ("m" in _entity) && ("MoveSkills" in _entity.m))
+		{
+			local r = ::Time.getRound();
+			if (!("LastNote" in _entity.m) || _entity.m.LastNote != r)
+			{
+				_entity.m.rawset("LastNote", r);
+				::logInfo("[Demon Night][Move] none: " + _entity.getName() + " nearest=" + this.nearestCompanyDistance(_entity.getTile()) + " skills=" + _entity.m.MoveSkills.len());
+			}
+		}
 		if (p == null) return this.Const.AI.Behavior.Score.Zero;
 		this.m.Pick = p;
 		return this.Const.AI.Behavior.Score.DemonNightMove;
