@@ -66,7 +66,13 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 			}
 		}
 		// Equal distance is allowed: a sideways step to a better flank (the diagnostic showed fitting tiles at the same range).
-		if (best == null || bestD > this.nearestCompanyDistance(origin)) return null;
+		local here = this.nearestCompanyDistance(origin);
+		if (best == null || bestD > here)
+		{
+			::logInfo("[Demon Night][Move] pick empty: " + _entity.getName() + " best=" + (best == null ? "null" : bestD) + " here=" + here);
+			return null;
+		}
+		::logInfo("[Demon Night][Move] pick: " + _entity.getName() + " " + best.Skill.getName() + " to " + best.Tile.Coords.X + "," + best.Tile.Coords.Y + " dist " + bestD + " (here " + here + ")");
 		return best;
 	},
 
