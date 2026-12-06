@@ -6,7 +6,8 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 			"bv_demon_night.active.far_shot"
 		],
 		LastLogRound = -1,
-		SelectedSkill = null
+		SelectedSkill = null,
+		MovePick = null
 	},
 	function create()
 	{
