@@ -15,7 +15,21 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 		this.behavior.create();
 	}
 
+	// Movement lives in this evaluated behaviour: the engine never asks the separate movement behaviour
+	// (no [Move] eval in the logs), but it does ask this one. Without a shot, a demon uses a movement skill.
 	function onEvaluate( _entity )
+	{
+		this.m.MovePick = null;
+		local shot = this.evaluateShot(_entity);
+		if (shot != this.Const.AI.Behavior.Score.Zero) return shot;
+		local mv = this.new("scripts/ai/tactical/behaviors/ai_demon_night_move");
+		local mp = mv.pick(_entity);
+		if (mp == null) return this.Const.AI.Behavior.Score.Zero;
+		this.m.MovePick = mp;
+		return this.Const.AI.Behavior.Score.DemonNightMove;
+	}
+
+	function evaluateShot( _entity )
 	{
 		this.m.TargetTile = null;
 		this.m.SelectedSkill = null;
@@ -77,6 +91,14 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 
 	function onExecute( _entity )
 	{
+		if (this.m.MovePick != null)
+		{
+			local mp = this.m.MovePick;
+			this.m.MovePick = null;
+			::logInfo("[Demon Night][Move] " + _entity.getName() + " uses " + mp.Skill.getName() + " -> " + mp.Tile.Coords.X + "," + mp.Tile.Coords.Y);
+			mp.Skill.onUse(_entity, mp.Tile);
+			return true;
+		}
 		if (this.m.IsFirstExecuted)
 		{
 			// The vanilla ranged behaviour reveals a hidden shooter when it fires at the player. Demons keep to the dark
