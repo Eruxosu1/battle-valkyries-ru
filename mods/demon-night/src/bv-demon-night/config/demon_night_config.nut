@@ -89,7 +89,7 @@
 	AmbushFaction = "Undead",         // ::Const.Faction name, same as the world party
 	MovementRecon = false,
 	TestMovePack = true,              // test: every demon placed gets one unique movement skill (systems/movement_pack.nut)
-	DemonTrainingCount = 15,             // training battle only: logs setTile / action point behaviour once (systems/movement_recon.nut)
+	DemonTrainingCount = 8,           // 8 demons x 2 movement skills = all 15 covered in one battle (the 16-demon battle froze while loading)             // training battle only: logs setTile / action point behaviour once (systems/movement_recon.nut)
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)

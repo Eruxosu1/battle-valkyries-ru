@@ -13,15 +13,19 @@
 	function grant( _actor )
 	{
 		if (!::BVDemonNight.Config.TestMovePack) return false;
-		local id = this.Ids[this.Next % this.Ids.len()];
-		this.Next++;
+		// Two skills per demon (the design rule is 2-4 per demon): with 8 demons the 15 skills are all covered.
 		_actor.m.rawset("MoveSkills", []);
-		local sk = _actor.getSkills().getSkillByID("bv_demon_night.move.shadow_step");
-		if (sk != null) _actor.getSkills().remove(sk);
-		local s = ::new(this.classOf(id));
-		_actor.getSkills().add(s);
-		_actor.m.MoveSkills.push(s);
-		::logInfo("[Demon Night][MovePack] " + _actor.getName() + " gets " + s.getName());
+		local old = _actor.getSkills().getSkillByID("bv_demon_night.move.shadow_step");
+		if (old != null) _actor.getSkills().remove(old);
+		for (local k = 0; k < 2; k++)
+		{
+			local id = this.Ids[this.Next % this.Ids.len()];
+			this.Next++;
+			local s = ::new(this.classOf(id));
+			_actor.getSkills().add(s);
+			_actor.m.MoveSkills.push(s);
+			::logInfo("[Demon Night][MovePack] " + _actor.getName() + " gets " + s.getName());
+		}
 		return true;
 	}
 };
