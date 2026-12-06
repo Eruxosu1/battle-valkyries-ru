@@ -69,6 +69,27 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 		return best;
 	},
 
+	// Why no movement: counts usable skills and candidate tiles (diagnostic only, called when pick() is empty).
+	function diag( _entity )
+	{
+		if (!("MoveSkills" in _entity.m)) return "no MoveSkills";
+		local origin = _entity.getTile();
+		local usable = 0;
+		local tiles = 0;
+		local fits = 0;
+		foreach (skill in _entity.m.MoveSkills)
+		{
+			if (!skill.isUsable()) continue;
+			usable++;
+			foreach (t in this.reachable(origin, skill.m.MaxRange))
+			{
+				tiles++;
+				if (skill.onVerifyTarget(origin, t)) fits++;
+			}
+		}
+		return "nearest=" + this.nearestCompanyDistance(origin) + " usable=" + usable + " tiles=" + tiles + " fits=" + fits + " ap=" + _entity.getActionPoints();
+	}
+
 	function onEvaluate( _entity )
 	{
 		this.m.Pick = null;

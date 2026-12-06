@@ -25,7 +25,16 @@ this.demon_night_ai_ranged_attack <- this.inherit("scripts/ai/tactical/behavior"
 		if (shot != this.Const.AI.Behavior.Score.Zero) return shot;
 		local mv = this.new("scripts/ai/tactical/behaviors/ai_demon_night_move");
 		local mp = mv.pick(_entity);
-		if (mp == null) return this.Const.AI.Behavior.Score.Zero;
+		if (mp == null)
+		{
+			local r = ::Time.getRound();
+			if (!("LastMoveNote" in _entity.m) || _entity.m.LastMoveNote != r)
+			{
+				_entity.m.rawset("LastMoveNote", r);
+				::logInfo("[Demon Night][Move] none: " + _entity.getName() + " " + mv.diag(_entity));
+			}
+			return this.Const.AI.Behavior.Score.Zero;
+		}
 		this.m.MovePick = mp;
 		return this.Const.AI.Behavior.Score.DemonNightMove;
 	}
