@@ -69,3 +69,11 @@ Get-ChildItem "D:\battle-valkyries\battle-valkyries-ru\mods" -Recurse -Filter *.
 - Почему бой зависает при спавне 15–16 демонов: нужно знать, останавливается ли движок на `Spawned Entity` или на `setTile`.
 - Видимость и раскрытие стрелка при выстреле (методы актёра по `[MoveProbe]`-стиль зондажу).
 - Правило 5% после исчерпания лимита: минимум шанса в движке.
+
+
+## 8. Ванильный контейнер навыков (проверено по исходнику `skill_container.nut`)
+- Списки: `query(filter, includeHidden, ordered)`, `queryActives()`, `querySortedByOrder(filter)`, `getAllSkillsOfType(filter)`.
+- Поиск: `getSkillByID(id)`, `hasSkill(skillOrID)`, `getAllSkillsByID(id)`, `getNumOfSkill(id)`.
+- Удаление: `remove(skill)`, `removeByID(id)`, `removeAllByID(id)`, `removeByType(type)`.
+- Хуки жизненного цикла: `onTurnStart`, `onRoundEnd`, `onDeath(_fatalityType)`, `onTargetHit`, `onTargetKilled`.
+- Статистика мира — `this.World.Statistics` (контейнер, `addFallen`, `getFlags()`). Ошибка `index 'Statistics'` возникает там, где этот объект не виден: см. TACTICS 24.
