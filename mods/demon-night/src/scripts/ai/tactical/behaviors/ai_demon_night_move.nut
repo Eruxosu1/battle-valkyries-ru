@@ -65,7 +65,8 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 				if (d < bestD) { bestD = d; best = { Skill = skill, Tile = t }; }
 			}
 		}
-		if (best == null || bestD >= this.nearestCompanyDistance(origin)) return null;
+		// Equal distance is allowed: a sideways step to a better flank (the diagnostic showed fitting tiles at the same range).
+		if (best == null || bestD > this.nearestCompanyDistance(origin)) return null;
 		return best;
 	},
 
