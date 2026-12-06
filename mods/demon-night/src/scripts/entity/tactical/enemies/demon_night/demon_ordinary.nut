@@ -3,6 +3,7 @@
 // skills are their own (added in stage 3). HP comes from the mod config (OrdinaryHPMax, capped).
 this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knight", {
 	m = {},
+	Statistics = { Kills = 0, Hits = 0, Damage = 0 },
 	function create()
 	{
 		this.zombie_knight.create();
@@ -25,6 +26,8 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		// the actor. Demons do not have one, so their attacks raised "the index 'Statistics' does not exist" mid-fight.
 		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		if (!("Statistics" in this.m)) this.m.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
+		// Movement skill (stage 3, first one implemented): every ordinary demon has Shadow Step for now.
+		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_shadow_step_skill"));
 		// A share of the ordinary demons carries the far shot (stage 3).
 		if (::Math.rand(1, 100) <= ::BVDemonNight.Config.DemonRangedChance)
 		{
