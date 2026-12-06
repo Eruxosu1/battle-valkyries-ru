@@ -50,9 +50,17 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 
 	function pick( _entity )
 	{
-		if (!("m" in _entity) || !("MoveSkills" in _entity.m)) return null;
+		if (!("m" in _entity) || !("MoveSkills" in _entity.m))
+		{
+			::logInfo("[Demon Night][Move] pick exit: no MoveSkills");
+			return null;
+		}
 		local origin = _entity.getTile();
-		if (this.nearestCompanyDistance(origin) <= 1) return null;
+		if (this.nearestCompanyDistance(origin) <= 1)
+		{
+			::logInfo("[Demon Night][Move] pick exit: adjacent to company");
+			return null;
+		}
 		local best = null;
 		local bestD = 999;
 		foreach (skill in _entity.m.MoveSkills)
