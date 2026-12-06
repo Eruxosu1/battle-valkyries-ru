@@ -72,6 +72,11 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 	function onEvaluate( _entity )
 	{
 		this.m.Pick = null;
+		if (("m" in _entity) && !(("LastEval" in _entity.m) && _entity.m.LastEval == ::Time.getRound()))
+		{
+			_entity.m.rawset("LastEval", ::Time.getRound());
+			::logInfo("[Demon Night][Move] eval " + _entity.getName() + " round=" + ::Time.getRound() + " hasSkills=" + ("MoveSkills" in _entity.m));
+		}
 		local p = this.pick(_entity);
 		if (p == null && ("m" in _entity) && ("MoveSkills" in _entity.m))
 		{
