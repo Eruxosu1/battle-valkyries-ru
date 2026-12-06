@@ -106,6 +106,20 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 		return "nearest=" + this.nearestCompanyDistance(origin) + " bestFit=" + best + " usable=" + usable + " tiles=" + tiles + " fits=" + fits + " pool=" + _entity.getFlags().get("BVDemonMovePool");
 	}
 
+	// Probe (v0.9.27): is the engine calling this behaviour at all, and with what multiplier and list position?
+	function evaluate( _entity )
+	{
+		local r = ::Time.getRound();
+		local mult = "?";
+		try { mult = this.getProperties().BehaviorMult[this.m.ID]; } catch (e) { mult = "err " + e; }
+		if (!("EvalLog" in this.m) || this.m.EvalLog != r)
+		{
+			this.m.EvalLog <- r;
+			::logInfo("[Demon Night][Move] evaluate() called: " + _entity.getName() + " round=" + r + " mult=" + mult + " id=" + this.m.ID);
+		}
+		return this.behavior.evaluate(_entity);
+	}
+
 	function onEvaluate( _entity )
 	{
 		this.m.Pick = null;
