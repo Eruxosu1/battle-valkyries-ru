@@ -8,6 +8,18 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 	function create()
 	{
 		this.agent.create();
+		// The engine scales every behaviour by Properties.BehaviorMult[ID]. Our movement behaviour has a new ID that
+		// the table does not know, so it was never evaluated (no [Move] eval lines). Give it a neutral multiplier.
+		local id = this.Const.AI.Behavior.ID.DemonNightMove;
+		try
+		{
+			this.m.Properties.BehaviorMult.rawset(id, 1.0);
+			::logInfo("[Demon Night][AI] BehaviorMult[" + id + "] set for the movement behaviour");
+		}
+		catch (e)
+		{
+			::logWarning("[Demon Night][AI] could not set BehaviorMult for the movement behaviour: " + e);
+		}
 		this.m.ID = ::Const.AI.Agent.ID.DemonNight;
 		this.m.Properties.TargetPriorityHitchanceMult = 0.5;
 		this.m.Properties.TargetPriorityHitpointsMult = 0.3;
