@@ -7,7 +7,7 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		LastRound = -10,
 		UsedThisBattle = false,
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 4,
 		Cooldown = 2,
 		Once = false,
@@ -26,6 +26,24 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		this.m.MinRange = this.m.MinRange;
 		this.m.MaxRange = this.m.MaxRange;
 	},
+
+	// Separate movement pool (designer): demons spend action points on attacks and a separate movement pool on
+	// movement skills. The pool refills every round to DemonMovePool.
+	function movePool( _user )
+	{
+		local f = _user.getFlags();
+		if (f.get("BVDemonMovePoolRound") != ::Time.getRound())
+		{
+			f.set("BVDemonMovePoolRound", ::Time.getRound());
+			f.set("BVDemonMovePool", ::BVDemonNight.Config.DemonMovePool);
+		}
+		return f.get("BVDemonMovePool");
+	}
+
+	function spendMovePool( _user, _cost )
+	{
+		_user.getFlags().set("BVDemonMovePool", this.movePool(_user) - _cost);
+	}
 
 	function isUsable()
 	{
@@ -68,8 +86,9 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		local origin = _user.getTile();
 		if (!this.onVerifyTarget(origin, _targetTile)) return false;
 		local ap = _user.getActionPoints();
-		if (ap < this.m.ActionPointCost) return false;
-		_user.setActionPoints(ap - this.m.ActionPointCost);
+		local pool = this.movePool(_user);
+		if (pool < this.m.ActionPointCost) return false;
+		this.spendMovePool(_user, this.m.ActionPointCost);
 		_user.setTile(_targetTile);
 		this.m.LastRound = ::Time.getRound();
 		if (this.m.Once) this.m.UsedThisBattle = true;

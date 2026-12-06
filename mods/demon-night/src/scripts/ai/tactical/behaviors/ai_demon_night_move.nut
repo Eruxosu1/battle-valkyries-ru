@@ -88,7 +88,16 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 				if (skill.onVerifyTarget(origin, t)) fits++;
 			}
 		}
-		return "nearest=" + this.nearestCompanyDistance(origin) + " usable=" + usable + " tiles=" + tiles + " fits=" + fits + " ap=" + _entity.getActionPoints();
+		local best = 999;
+		foreach (skill in _entity.m.MoveSkills)
+		{
+			if (!skill.isUsable()) continue;
+			foreach (t in this.reachable(origin, skill.m.MaxRange))
+			{
+				if (skill.onVerifyTarget(origin, t)) { local d = this.nearestCompanyDistance(t); if (d < best) best = d; }
+			}
+		}
+		return "nearest=" + this.nearestCompanyDistance(origin) + " bestFit=" + best + " usable=" + usable + " tiles=" + tiles + " fits=" + fits + " pool=" + _entity.getFlags().get("BVDemonMovePool");
 	}
 
 	function onEvaluate( _entity )

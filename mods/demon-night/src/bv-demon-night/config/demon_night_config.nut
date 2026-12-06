@@ -37,6 +37,7 @@
 	TrainingBattleEnabled = true,     // adds the training battle (id 50) to the "Выбор сценария" list
 	DemonTrainingCount = 6,           // demons placed in the training battle
 	// Far shot (stage 3): share of ordinary demons that carry it, wait rounds, reach in tiles.
+	DemonMovePool = 4,                // separate movement points per round (designer: attack uses AP, movement a pool)
 	DemonRangedChance = 25,           // percent of ordinary demons
 	DemonRangedMinChance = 25,        // ranged demons do not shoot at a target they hit less often than this (percent), unless desperate
 	DemonStatSpread = 0.2,            // each demon's stat = company base x random(1 - 0.2 .. 1 + 0.2)
