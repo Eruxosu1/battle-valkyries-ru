@@ -48,9 +48,16 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 		return queue;
 	},
 
+	// The actor reaches behaviours through a weak reference: `"m" in actor` is false for it, but `actor.m` works.
+	// So test the field itself, guarded by try, instead of the membership of "m".
+	function hasMoveSkills( _entity )
+	{
+		try { return ("MoveSkills" in _entity.m); } catch (e) { return false; }
+	}
+
 	function pick( _entity )
 	{
-		if (!("m" in _entity) || !("MoveSkills" in _entity.m))
+		if (!this.hasMoveSkills(_entity))
 		{
 			::logInfo("[Demon Night][Move] pick exit: no MoveSkills");
 			return null;
@@ -131,7 +138,7 @@ this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
 	function onEvaluate( _entity )
 	{
 		this.m.Pick = null;
-		if (("m" in _entity) && !(("LastEval" in _entity.m) && _entity.m.LastEval == ::Time.getRound()))
+		if (this.hasMoveSkills(_entity) && !(("LastEval" in _entity.m) && _entity.m.LastEval == ::Time.getRound()))
 		{
 			_entity.m.rawset("LastEval", ::Time.getRound());
 			::logInfo("[Demon Night][Move] eval " + _entity.getName() + " round=" + ::Time.getRound() + " hasSkills=" + ("MoveSkills" in _entity.m));
