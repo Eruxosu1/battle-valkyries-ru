@@ -87,7 +87,9 @@
 	IsolatedTargetRadius = 3,         // a company unit with no ally within this radius is "isolated" (prey)
 	PounceGroup = [ 2, 4 ],           // demons that jump one isolated target together, then vanish into the dark
 	AmbushFaction = "Undead",         // ::Const.Faction name, same as the world party
-	MovementRecon = true,             // training battle only: logs setTile / action point behaviour once (systems/movement_recon.nut)
+	MovementRecon = false,
+	TestMovePack = true,              // test: every demon placed gets one unique movement skill (systems/movement_pack.nut)
+	DemonTrainingCount = 15,             // training battle only: logs setTile / action point behaviour once (systems/movement_recon.nut)
 	BattleRounds = 25,          // dawn at the start of round BattleRounds + 1
 	MoonRetreatRound = 24,       // upper moons start fleeing on round 24: invulnerable and escape 100% (design review)
 	DawnRound = 25,              // surviving to round 25 = company victory, remaining demons die (lower moons only if caught)

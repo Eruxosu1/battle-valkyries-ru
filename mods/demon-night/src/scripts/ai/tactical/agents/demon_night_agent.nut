@@ -49,6 +49,7 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 		this.addBehavior(engage);
 
 		// The ranged attack itself.
+		this.addBehavior(this.new("scripts/ai/tactical/behaviors/ai_demon_night_move"));
 		this.addBehavior(this.new("scripts/ai/tactical/behaviors/demon_night_ai_ranged_attack"));
 	}
 

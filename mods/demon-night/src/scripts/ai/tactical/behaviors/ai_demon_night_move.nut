@@ -1,0 +1,97 @@
+// Demon Night movement AI: a demon with no company unit next to it moves with its movement skills toward the
+// company. Among all movement skills and free destination tiles it picks the tile closest to the nearest
+// company unit. Movement is always through a skill (never a walk). Demons already touching the company do not move
+// here: the melee and ranged behaviours handle that.
+this.ai_demon_night_move <- this.inherit("scripts/ai/tactical/behavior", {
+	m = {
+		Pick = null
+	},
+
+	function create()
+	{
+		this.m.ID = this.Const.AI.Behavior.ID.DemonNightMove;
+		this.m.Order = this.Const.AI.Behavior.Order.DemonNightMove;
+		this.behavior.create();
+	},
+
+	function nearestCompanyDistance( _tile )
+	{
+		local best = 999;
+		foreach (u in this.Tactical.Entities.getInstancesOfFaction(this.Const.Faction.Player))
+		{
+			local d = _tile.getDistanceTo(u.getTile());
+			if (d < best) best = d;
+		}
+		return best;
+	},
+
+	// Every free tile within MaxRange of the demon (breadth first, bounded).
+	function reachable( _origin, _maxRange )
+	{
+		local queue = [ _origin ];
+		local seen = {};
+		seen[_origin.ID] <- true;
+		for (local i = 0; i < queue.len() && i < 220; i++)
+		{
+			local t = queue[i];
+			if (_origin.getDistanceTo(t) >= 1) continue;
+			for (local dir = 0; dir < 6; dir++)
+			{
+				if (!t.hasNextTile(dir)) continue;
+				local n = t.getNextTile(dir);
+				if (!(n.ID in seen) && _origin.getDistanceTo(n) <= _maxRange)
+				{
+					seen[n.ID] <- true;
+					queue.push(n);
+				}
+			}
+		}
+		return queue;
+	},
+
+	function pick( _entity )
+	{
+		if (!("m" in _entity) || !("MoveSkills" in _entity.m)) return null;
+		local origin = _entity.getTile();
+		if (this.nearestCompanyDistance(origin) <= 1) return null;
+		local best = null;
+		local bestD = 999;
+		foreach (skill in _entity.m.MoveSkills)
+		{
+			if (!skill.isUsable()) continue;
+			foreach (t in this.reachable(origin, skill.m.MaxRange))
+			{
+				if (!skill.onVerifyTarget(origin, t)) continue;
+				local d = this.nearestCompanyDistance(t);
+				if (d < bestD) { bestD = d; best = { Skill = skill, Tile = t }; }
+			}
+		}
+		if (best == null || bestD >= this.nearestCompanyDistance(origin)) return null;
+		return best;
+	},
+
+	function onEvaluate( _entity )
+	{
+		this.m.Pick = null;
+		local p = this.pick(_entity);
+		if (p == null) return this.Const.AI.Behavior.Score.Zero;
+		this.m.Pick = p;
+		return this.Const.AI.Behavior.Score.DemonNightMove;
+	},
+
+	function onExecute( _entity )
+	{
+		try
+		{
+			local p = this.m.Pick != null ? this.m.Pick : this.pick(_entity);
+			this.m.Pick = null;
+			if (p == null) return false;
+			return p.Skill.onUse(_entity, p.Tile);
+		}
+		catch (e)
+		{
+			::logError("[Demon Night][AI] move failed: " + e);
+			return false;
+		}
+	}
+});

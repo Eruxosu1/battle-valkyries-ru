@@ -11,6 +11,7 @@
 ::include("bv-demon-night/systems/knockback.nut");
 ::include("bv-demon-night/systems/demon_stats.nut");
 ::include("bv-demon-night/systems/movement_recon.nut");
+::include("bv-demon-night/systems/movement_pack.nut");
 ::include("bv-demon-night/systems/demon_damage_cap.nut");
 ::include("bv-demon-night/systems/movement_probe.nut");
 ::include("bv-demon-night/systems/damage_meter.nut");

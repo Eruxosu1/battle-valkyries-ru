@@ -2,6 +2,15 @@
 // Demons are their own faction of units, not zombies, so they get their own agent ID.
 if (!("DemonNight" in ::Const.AI.Agent.ID)) ::Const.AI.Agent.ID.DemonNight <- "agent.bv_demon_night";
 
+// Movement behaviour (stage 3): its own behaviour ID, order and score.
+if (!("DemonNightMove" in ::Const.AI.Behavior.ID))
+{
+	::Const.AI.Behavior.ID.DemonNightMove <- ::Const.AI.Behavior.ID.COUNT;
+	::Const.AI.Behavior.ID.COUNT = ::Const.AI.Behavior.ID.COUNT + 1;
+}
+::Const.AI.Behavior.Order.DemonNightMove <- 2;
+::Const.AI.Behavior.Score.DemonNightMove <- 2000;
+
 // Test builds: let the AI log which behaviour each unit picked (the behaviours already check Const.AI.VerboseMode).
 if (::BVDemonNight.Config.DemonAIVerbose)
 {
