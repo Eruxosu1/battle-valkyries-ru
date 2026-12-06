@@ -65,9 +65,14 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 	// Hit chance rule: once this round's damage allowance is spent, enemies hit this demon only by luck (5%).
 	// Raising the defense lowers the hit chance for every caller (tooltip and the actual roll alike), whatever
 	// other mods do to the chance. Own class method: the demon's getDefense replaces the parent's for this class only.
-	function getDefense( _attackingEntity = null, _skill = null, _properties = null )
+	function getDefense(...)
 	{
-		local d = this.zombie_knight.getDefense(_attackingEntity, _skill, _properties);
+		// Declares no parameters (the engine rejects a descendant that adds required ones); forwards exactly three
+		// arguments, which is what the Battle Valkyries wrapper of the parent expects.
+		local a = vargv.len() > 0 ? vargv[0] : null;
+		local b = vargv.len() > 1 ? vargv[1] : null;
+		local c = vargv.len() > 2 ? vargv[2] : null;
+		local d = this.zombie_knight.getDefense(a, b, c);
 		try { if (::BVDemonNight.DamageCap.exhausted(this)) return d + 1000; } catch (e) {}
 		return d;
 	}

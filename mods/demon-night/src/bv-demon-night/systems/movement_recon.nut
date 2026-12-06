@@ -96,6 +96,10 @@
 		}
 		if (occTile != null)
 		{
+			// Known from the first run: setTile onto an occupied tile STACKS both units on that tile (no refusal).
+			// So test 2 is no longer executed. The movement skill must check IsEmpty before every move.
+			::logInfo("[Demon Night][MoveRecon] test2 not executed: setTile does not check occupancy (stacking seen in run 2); skills must check IsEmpty");
+			return;
 			local before = d.getTile();
 			local apBefore = this.ap(d);
 			local ok = true;
