@@ -60,8 +60,8 @@ this.demon_night_training <- this.inherit("scripts/scenarios/tactical/scenario_t
 		local count = ::BVDemonNight.Config.DemonTrainingCount;
 		for (local i = 0; i < count; i++)
 		{
-			entity = this.spawnEntity("scripts/entity/tactical/enemies/demon_night/demon_ordinary", 17, 19, 14, 17);
-			entity.setFaction(::Const.Faction.Undead);
+			entity = this.spawnEntity("scripts/entity/tactical/enemies/demon_night/demon_ordinary", 12, 24, 4, 20);
+			if (entity != null) entity.setFaction(::Const.Faction.Undead);
 		}
 	}
 
@@ -69,13 +69,20 @@ this.demon_night_training <- this.inherit("scripts/scenarios/tactical/scenario_t
 	{
 		local x = 0;
 		local y = 0;
-		while (1)
+		// Bounded search: the old endless loop froze the battle when the area was full (15 demons in a 3x4 area).
+		local found = false;
+		for (local attempt = 0; attempt < 600 && !found; attempt++)
 		{
 			x = this.Math.rand(_minX, _maxX);
 			y = this.Math.rand(_minY, _maxY) - x / 2;
 			if (this.Tactical.getTile(x, y).IsOccupiedByActor) continue;
 			if (!this.Tactical.getTile(x, y).IsEmpty) this.Tactical.getTile(x, y).removeObject();
-			if (this.Tactical.getTile(x, y).IsEmpty) break;
+			if (this.Tactical.getTile(x, y).IsEmpty) found = true;
+		}
+		if (!found)
+		{
+			::logInfo("[Demon Night][Training] no free tile for " + _script + " in the area; skipped");
+			return null;
 		}
 		return this.Tactical.spawnEntity(_script, x, y);
 	}
