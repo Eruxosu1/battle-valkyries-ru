@@ -6,7 +6,8 @@
 
 	function install()
 	{
-		local S = ::World.Statistics;
+		// Reading a missing key throws in Squirrel, so test for the slot first.
+		local S = ("Statistics" in ::World) ? ::World.Statistics : null;
 		if (S == null)
 		{
 			// Test battles (training scenario) have no campaign, so World.Statistics does not exist. A brother's death
