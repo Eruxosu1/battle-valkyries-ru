@@ -27,6 +27,10 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		if (!("Statistics" in this.m)) this.m.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		// Movement skill (stage 3, first one implemented): every ordinary demon has Shadow Step for now.
+		// Demon melee skills (pack 1): every ordinary demon has the three.
+		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_claw_skill"));
+		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_gale_skill"));
+		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_feed_skill"));
 		if (!::BVDemonNight.MovePack.grant(this))
 		{
 			this.m.MoveSkills <- [];

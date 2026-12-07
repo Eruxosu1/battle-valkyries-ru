@@ -65,6 +65,22 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 
 		// The ranged attack itself.
 		this.addBehavior(this.new("scripts/ai/tactical/behaviors/ai_demon_night_move"));
+		// Demon melee skills (stage 3, pack 1): the vanilla default attack behaviour uses only the skills listed in
+		// PossibleSkills, so the demon's own melee skills are added there.
+		try
+		{
+			foreach (b in this.m.Behaviors)
+			{
+				if (b.m.ID == this.Const.AI.Behavior.ID.AttackDefault)
+				{
+					b.m.PossibleSkills.extend([ "bv_demon_night.attack.claw", "bv_demon_night.attack.gale", "bv_demon_night.attack.feed" ]);
+				}
+			}
+		}
+		catch (e)
+		{
+			::logWarning("[Demon Night][AI] could not add demon melee skills to attack default: " + e);
+		}
 		::logInfo("[Demon Night][AI] move behaviour added to demon agent");
 		this.addBehavior(this.new("scripts/ai/tactical/behaviors/demon_night_ai_ranged_attack"));
 	}
