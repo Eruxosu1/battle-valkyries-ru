@@ -22,6 +22,7 @@
 ::include("bv-demon-night/hooks/demon_ranged_ai.nut");
 ::include("bv-demon-night/hooks/training_origin.nut");
 ::include("bv-demon-night/hooks/fallen_probe.nut");
+::include("bv-demon-night/hooks/actor_compat.nut");
 ::include("bv-demon-night/hooks/training_battle_menu.nut");
 ::BVDemonNight.Probe.runStatic();
 // Milestone 2: systems/attack_spawn.nut, hooks/tactical_state.nut, hooks/tactical_entity_manager.nut
