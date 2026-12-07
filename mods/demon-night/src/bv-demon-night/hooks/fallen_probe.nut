@@ -7,7 +7,20 @@
 	function install()
 	{
 		local S = ::World.Statistics;
-		if (S == null || this.WrappedFor == S) return;
+		if (S == null)
+		{
+			// Test battles (training scenario) have no campaign, so World.Statistics does not exist. A brother's death
+			// then fails inside addFallen and the brother stays on the field with negative HP. A no-op stub keeps the
+			// death valid. Campaign battles have the real object and are not touched.
+			local stub = {
+				function addFallen( _fallen ) { ::logInfo("[Demon Night][Fallen] stub addFallen (no campaign)"); }
+				function getFlags() { return { function get( k ) { return 0; } function set( k, v ) {} function increment( k, v = 1 ) {} }; }
+			};
+			::World.rawset("Statistics", stub);
+			S = ::World.Statistics;
+			::logInfo("[Demon Night][Fallen] World.Statistics missing (test battle): stub installed");
+		}
+		if (this.WrappedFor == S) return;
 		local orig = S.addFallen;
 		S.addFallen = function (_fallen)
 		{
