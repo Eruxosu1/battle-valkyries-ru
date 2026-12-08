@@ -27,6 +27,25 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		if (!("Statistics" in this.m)) this.m.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		// Movement skill (stage 3, first one implemented): every ordinary demon has Shadow Step for now.
+		// Demons use only their own skills: remove the vanilla active skills the base class gave them.
+		// Source: skill_container.nut (queryActives, remove). Our skills all have IDs starting with "bv_demon_night.".
+		try
+		{
+			local removed = 0;
+			foreach (ref in this.getSkills().queryActives())
+			{
+				local sk = ref;
+				local id = sk.getID();
+				if (typeof id == "string" && id.find("bv_demon_night.") == 0) continue;
+				this.getSkills().remove(sk);
+				removed++;
+			}
+			::logInfo("[Demon Night][Skills] vanilla active skills removed: " + removed);
+		}
+		catch (e)
+		{
+			::logWarning("[Demon Night][Skills] could not remove vanilla skills: " + e);
+		}
 		// Demon melee skills (pack 1): every ordinary demon has the three.
 		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_claw_skill"));
 		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_gale_skill"));
