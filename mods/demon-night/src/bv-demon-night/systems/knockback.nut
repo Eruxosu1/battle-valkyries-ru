@@ -19,7 +19,11 @@
 		if (_target == null || _shooter == null) return;
 		if (!this.isDemon(_shooter)) return;
 		try { if (!_target.isAlliedWithPlayer()) return; } catch (e) { return; }
+		// A brother killed by this very hit has no tile any more: getTile() returns null, and calling a method on it
+		// raised a critical exception. Check both ends before any geometry.
+		if (!_target.isAlive() || !_shooter.isAlive()) return;
 		local tShooter = _shooter.getTile(), tTarget = _target.getTile();
+		if (tShooter == null || tTarget == null) return;
 		local dist = tShooter.getDistanceTo(tTarget);
 		if (dist < this.MinRange) return;
 		local dir = tShooter.getDirectionTo(tTarget);
