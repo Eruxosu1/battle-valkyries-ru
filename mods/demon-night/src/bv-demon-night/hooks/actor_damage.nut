@@ -19,6 +19,12 @@
 		try { ::BVDemonNight.DamageCap.apply(this, hpBefore); } catch (e) { ::BVDemonNight.warn("cap error: " + e); }
 		try { meter.record(this, _attacker, _skill, hp0 - this.getHitpoints(), armor0 - meter.armorOf(this)); }
 		catch (e) { ::BVDemonNight.warn("meter error: " + e); }
+		// Diagnostic (v0.9.38): a unit whose HP is 0 or less after a hit but is still alive keeps taking turns.
+		// Log the state so the next battle shows which hit left it on the field and which skill did it.
+		if (this.getHitpoints() <= 0)
+		{
+			::logInfo("[Demon Night][Death] " + this.getName() + " hp=" + this.getHitpoints() + " alive=" + this.isAlive() + " attacker=" + (_attacker != null ? _attacker.getName() : "null") + " skill=" + (_skill != null ? _skill.getName() : "null"));
+		}
 		try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 		return result;
 	};
