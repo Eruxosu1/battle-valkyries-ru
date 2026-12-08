@@ -28,7 +28,9 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 	function onDeath( _killer, _skill, _tile, _fatalityType )
 	{
 		::BVDemonNight.Fx.dust(_tile);
-		this.zombie_knight.onDeath(_killer, _skill, _tile, _fatalityType);
+		// Skip the zombie onDeath: it lays the corpse decals (bust_*_dead, spawnDetail with DetailFlag.Corpse, zombie.nut
+		// lines 98-332), which is the body left on the field. Demons call the actor base directly.
+		try { this.actor.onDeath(_killer, _skill, _tile, _fatalityType); } catch (e) { ::BVDemonNight.warn("actor onDeath failed: " + e); }
 		try { ::BVDemonNight.DustFade.start(this); } catch (e) { ::BVDemonNight.warn("dust fade failed: " + e); }
 		try
 		{
