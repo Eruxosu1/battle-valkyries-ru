@@ -16,6 +16,8 @@
 	},
 	// Ordinary demons: fixed HP cap, no HP inflation. Escalation comes from smarter AI, squads and evolution.
 	OrdinaryHPMax = 1500,
+	FxEnabled = true,             // visual effects: movement, strikes, demon death (systems/fx.nut)
+	OrdinaryXPMult = 1.0,         // extra factor on top of the HP ratio (see demon_ordinary onInit)         // experience for killing an ordinary demon = the inherited (zombie knight) value x this
 	// Evolution into "Nachzehrer" (feeds on fallen bodies). Only in battles where demons are being pushed back.
 	EvolveWhenPushedBack = true,
 	// Attack deployment: ring around the company, not visible on the first turn.

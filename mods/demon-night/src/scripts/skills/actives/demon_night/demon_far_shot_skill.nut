@@ -63,6 +63,8 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 		if (!this.onVerifyTarget(_user.getTile(), _targetTile)) return false;
 		local target = _targetTile.getEntity();
 		::logInfo("[Demon Night][Far shot] " + _user.getName() + " -> " + target.getName() + " dist=" + _user.getTile().getDistanceTo(_targetTile));
+		::BVDemonNight.Fx.shotFrom(_user.getTile());
+		::BVDemonNight.Fx.shotTo(_targetTile);
 		this.attackEntity(_user, target, false);
 		return true;
 	}

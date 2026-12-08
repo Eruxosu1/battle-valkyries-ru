@@ -4,7 +4,9 @@
 // Patterns copied from battle-valkyries/systems/disaster_wheel.nut and systems/enemy_expansion.nut.
 ::BVDemonNight.Demon <- {
 
-	// Parties spawned by this mod in the current session (not saved; cleaned at dawn).
+	// IDs of parties spawned by this mod in the current session (not saved; cleaned at dawn).
+	// IDs, not object references: after a battle the engine frees the destroyed party, and touching a freed
+	// native object is a critical exception that try/catch cannot stop (crash after the first campaign battle).
 	Active = [],
 	Ticks = 0,
 
@@ -12,8 +14,9 @@
 	function dawnCleanup()
 	{
 		local removed = 0, kept = 0;
-		foreach (p in this.Active)
+		foreach (id in this.Active)
 		{
+			local p = this.resolve(id);
 			if (p == null) continue;
 			local inBattle = false;
 			try { inBattle = (p.isInCombat != null && p.isInCombat()); } catch (e) { inBattle = false; }
@@ -24,15 +27,27 @@
 		::logInfo("[Demon Night][Dawn] removed=" + removed + " kept_in_battle=" + kept);
 	}
 
+	// Party by ID, or null when it no longer exists (destroyed in battle, removed, battle running).
+	function resolve( _id )
+	{
+		local p = null;
+		try { p = ::World.getEntityByID(_id); } catch (e) { p = null; }
+		if (p == null || ::isNull(p)) return null;
+		return p;
+	}
+
 	// Periodic chase diagnostic: distance between the company and each attacking party.
 	function chaseLog()
 	{
 		this.Ticks++;
 		if (this.Ticks % 10 != 0 || this.Active.len() == 0) return;
 		local pp = ::World.State.getPlayer().getTile().Coords;
-		foreach (p in this.Active)
+		local alive = [];
+		foreach (id in this.Active)
 		{
+			local p = this.resolve(id);
 			if (p == null) continue;
+			alive.push(id);
 			try
 			{
 				local q = p.getTile().Coords;
@@ -41,6 +56,7 @@
 			}
 			catch (e) { ::logInfo("[Demon Night][Chase] read failed: " + e); }
 		}
+		this.Active = alive;
 	}
 
 	// Tile ring around the company, BFS from the company tile (same rules as the disaster wheel).
@@ -135,7 +151,7 @@
 			}
 			party.updateStrength();
 			party.setVisibleInFogOfWar(true);
-			this.Active.push(party);
+			this.Active.push(party.getID());
 
 			// Speed: same API Aura Power uses (party.setMovementSpeed on the base world speed).
 			try { party.setMovementSpeed(::Const.World.MovementSettings.Speed * c.DemonSpeedMult); }

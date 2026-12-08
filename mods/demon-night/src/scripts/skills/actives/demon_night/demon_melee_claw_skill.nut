@@ -39,6 +39,7 @@ this.demon_melee_claw_skill <- this.inherit("scripts/skills/skill", {
 	function onUse( _user, _targetTile )
 	{
 		if (!this.onVerifyTarget(_user.getTile(), _targetTile)) return false;
+		::BVDemonNight.Fx.strike(_targetTile);
 		this.attackEntity(_user, _targetTile.getEntity(), false);
 		return true;
 	}

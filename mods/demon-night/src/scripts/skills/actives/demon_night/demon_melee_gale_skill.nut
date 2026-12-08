@@ -40,6 +40,7 @@ this.demon_melee_gale_skill <- this.inherit("scripts/skills/skill", {
 	{
 		if (!this.onVerifyTarget(_user.getTile(), _targetTile)) return false;
 		local target = _targetTile.getEntity();
+		::BVDemonNight.Fx.strike(_targetTile);
 		this.attackEntity(_user, target, false);
 		// Arc: the other company units next to the target.
 		for (local dir = 0; dir < 6; dir++)
@@ -50,6 +51,7 @@ this.demon_melee_gale_skill <- this.inherit("scripts/skills/skill", {
 			local other = t.getEntity();
 			if (other.isAlliedWith(_user)) continue;
 			if (_user.getTile().getDistanceTo(t) > 2) continue;
+			::BVDemonNight.Fx.strike(t);
 			this.attackEntity(_user, other, false);
 		}
 		return true;

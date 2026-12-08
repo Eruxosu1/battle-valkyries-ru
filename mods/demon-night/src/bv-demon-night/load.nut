@@ -2,6 +2,7 @@
 ::include("bv-demon-night/config/demon_night_config.nut");
 ::include("bv-demon-night/systems/ai_registry.nut");
 ::include("bv-demon-night/systems/util.nut");
+::include("bv-demon-night/systems/fx.nut");
 ::include("bv-demon-night/systems/probe.nut");
 ::include("bv-demon-night/systems/region_state.nut");
 ::include("bv-demon-night/systems/attack_plan.nut");

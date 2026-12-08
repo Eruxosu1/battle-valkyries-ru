@@ -10,6 +10,24 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		this.getFlags().set("BVDemon", true);
 		this.getFlags().set("BVDemonKind", "ordinary");
 		this.m.Name = "Демон";
+		// Demons never rise as zombies (the vanilla zombie corpse rises at the start of a round).
+		try { this.m.ResurrectionChance <- 0; this.m.ResurrectionValue <- 0.0; } catch (e) {}
+	}
+
+	// A fallen demon leaves nothing behind: no corpse, so nothing can resurrect it (canon: the body turns to dust).
+	function onDeath( _killer, _skill, _tile, _fatalityType )
+	{
+		::BVDemonNight.Fx.dust(_tile);
+		this.zombie_knight.onDeath(_killer, _skill, _tile, _fatalityType);
+		try
+		{
+			if (_tile != null && _tile.Properties.has("Corpse"))
+			{
+				_tile.Properties.remove("Corpse");
+				::logInfo("[Demon Night][Death] demon corpse removed (no resurrection) at " + _tile.X + "," + _tile.Y);
+			}
+		}
+		catch (e) { ::BVDemonNight.warn("corpse removal failed: " + e); }
 	}
 
 	function onInit()
@@ -17,11 +35,21 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		this.zombie_knight.onInit();
 		local hp = ::BVDemonNight.Config.OrdinaryHPMax;
 		local p = this.m.BaseProperties;
+		local zombieHP = p.Hitpoints;   // the inherited zombie knight hit points, before the demon override
 		p.Hitpoints = hp;
 		this.m.Hitpoints = hp;
 		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
 		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
 		this.m.CurrentProperties = clone p;
+		try
+		{
+			local oldXP = this.m.XP;
+			// Experience follows hit points: the zombie knight value times (demon HP / zombie knight HP).
+			local ratio = zombieHP > 0 ? hp.tofloat() / zombieHP : 1.0;
+			this.m.XP = ::Math.max(oldXP, ::Math.floor(oldXP * ratio * ::BVDemonNight.Config.OrdinaryXPMult));
+			if (!("XPLogged" in ::BVDemonNight)) { ::BVDemonNight.XPLogged <- true; ::logInfo("[Demon Night][XP] per demon: zombie xp=" + oldXP + " zombie hp=" + zombieHP + " demon hp=" + hp + " -> xp=" + this.m.XP); }
+		}
+		catch (e) { ::BVDemonNight.warn("xp set failed: " + e); }
 		// Career stats and other mods (Battle Valkyries shield adapter, career_stats) read a Statistics table on
 		// the actor. Demons do not have one, so their attacks raised "the index 'Statistics' does not exist" mid-fight.
 		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });

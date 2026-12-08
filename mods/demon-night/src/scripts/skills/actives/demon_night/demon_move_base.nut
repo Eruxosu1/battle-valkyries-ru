@@ -96,7 +96,9 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		local pool = this.movePool(_user);
 		if (pool < this.m.ActionPointCost) return false;
 		this.spendMovePool(_user, this.m.ActionPointCost);
+		::BVDemonNight.Fx.vanish(origin);
 		_user.setTile(_targetTile);
+		::BVDemonNight.Fx.appear(_targetTile);
 		this.m.LastRound = ::Time.getRound();
 		if (this.m.Once) this.m.UsedThisBattle = true;
 		::logInfo("[Demon Night][Move] " + _user.getName() + " " + this.getName() + " " + origin.Coords.X + "," + origin.Coords.Y + " -> " + _targetTile.Coords.X + "," + _targetTile.Coords.Y + " AP " + ap + " -> " + _user.getActionPoints());
