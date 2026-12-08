@@ -1,0 +1,116 @@
+// Demon Night registry (TZ sections 2-4, stage 1). DATA ONLY: no skills are granted from here yet.
+// Four independent axes: family (body and fighting style), clan (unique abilities), stage (I wild/clan base,
+// II awakened, III evolved; stages are development, not ranks), and the allowed skill pools.
+// Clans belong to exactly one family; a clan demon gets its family pools plus its own clan abilities only.
+::BVDemonNight.Registry <- {
+
+	Families = {
+		carnivore = {
+			Name = "Плотоядные",
+			Clans = [ "01", "07", "09" ],
+			Move = [ "bv_demon_night.move.shadow_step", "bv_demon_night.move.moon_leap", "bv_demon_night.move.vanish_strike" ],
+			Attacks = [ "Когтистый разрез", "Разрывающий укус", "Рассечение двумя когтями", "Хищный прыжок", "Раздирающий вихрь" ],
+			RangedAttack = "Кровавый сгусток"
+		},
+		oni = {
+			Name = "Они",
+			Clans = [ "02", "03", "04", "05" ],
+			Move = [ "bv_demon_night.move.double_step", "bv_demon_night.move.wind_echo", "bv_demon_night.move.frost_stride" ],
+			Attacks = [ "Сокрушающий кулак", "Таран рогами", "Багровый разлом", "Размашистый удар", "Удар с прыжка" ],
+			RangedAttack = "Багровый удар"
+		},
+		grotesque = {
+			Name = "Гротескные",
+			Clans = [ "06" ],
+			Move = [ "bv_demon_night.move.slime_sink", "bv_demon_night.move.kraken_rush", "bv_demon_night.move.pull_thread" ],
+			Attacks = [ "Щупальцевый удар", "Многорукий разрыв", "Органический захват", "Веер конечностей", "Выстрел наростом" ],
+			RangedAttack = "Выстрел наростом"
+		},
+		ocular = {
+			Name = "Окоморфы",
+			Clans = [ "08", "10", "11", "14", "15" ],
+			Move = [ "bv_demon_night.move.shade_swap", "bv_demon_night.move.ghost_ring", "bv_demon_night.move.rift" ],
+			Attacks = [ "Глазное копьё", "Множественный выстрел", "Слежение за целью", "Пасть бездны", "Град глаз" ],
+			RangedAttack = "Глазное копьё"
+		},
+		florid = {
+			Name = "Флориды",
+			Clans = [ "12", "13" ],
+			Move = [ "bv_demon_night.move.mist_glide", "bv_demon_night.move.night_crossing", "bv_demon_night.move.behind_shadow" ],
+			Attacks = [ "Корневой удар", "Хлыст лианы", "Ядовитое цветение", "Цветочная ловушка", "Шипастый залп" ],
+			RangedAttack = "Шипастый залп"
+		}
+	},
+
+	Clans = {
+		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ] },
+		"02" = { Name = "Рогатый", Family = "oni", Abilities = [ "Таран рогами", "Пробивной удар" ] },
+		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом" ] },
+		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ] },
+		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ] },
+		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ] },
+		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ] },
+		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ] },
+		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус" ] },
+		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ] },
+		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ] },
+		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ] },
+		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение", "Споры кошмара" ] },
+		"14" = { Name = "Многоглазая бездна", Family = "ocular", Abilities = [ "Глазастый разлом", "Бездонное поле" ] },
+		"15" = { Name = "Тысячеглазый ужас", Family = "ocular", Abilities = [ "Всевидящее проклятие", "Око разрушения" ] }
+	},
+
+	Stages = [ "I", "II", "III" ],
+	MovePoolPerRound = 4,
+
+	// A profile is the demon's type: family always; clan optional (wild demons have none); stage I by default.
+	function profile( _family, _clan = null, _stage = "I" )
+	{
+		local f = this.Families[_family];
+		return {
+			Family = _family,
+			FamilyName = f.Name,
+			Clan = _clan,
+			ClanName = _clan != null ? this.Clans[_clan].Name : null,
+			Stage = _stage,
+			FamilyMove = f.Move,
+			FamilyAttacks = f.Attacks,
+			FamilyRanged = f.RangedAttack,
+			ClanAbilities = _clan != null ? this.Clans[_clan].Abilities : [],
+			MovePoolPerRound = this.MovePoolPerRound
+		};
+	},
+
+	// Checks the catalogue: 5 families, 15 clans, each clan in exactly one family and listed there. Returns errors.
+	function validate()
+	{
+		local errors = [];
+		local seen = {};
+		foreach (fid, f in this.Families)
+		{
+			foreach (c in f.Clans)
+			{
+				if (!(c in this.Clans)) { errors.push("family " + fid + " lists unknown clan " + c); continue; }
+				if (c in seen) errors.push("clan " + c + " in two families");
+				seen[c] <- fid;
+				if (this.Clans[c].Family != fid) errors.push("clan " + c + " family mismatch");
+			}
+		}
+		foreach (c, d in this.Clans)
+		{
+			if (!(c in seen)) errors.push("clan " + c + " not in any family");
+		}
+		if (this.Families.len() != 5) errors.push("expected 5 families");
+		if (this.Clans.len() != 15) errors.push("expected 15 clans");
+		return errors;
+	}
+};
+
+// Load-time check (logged once): the catalogue must be consistent before any profile is used.
+try
+{
+	local errs = ::BVDemonNight.Registry.validate();
+	if (errs.len() == 0) ::logInfo("[Demon Night][Registry] ok: 5 families, 15 clans");
+	else foreach (e in errs) ::logWarning("[Demon Night][Registry] " + e);
+}
+catch (e) { ::logWarning("[Demon Night][Registry] check failed: " + e); }

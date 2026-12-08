@@ -53,6 +53,13 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		this.m.Hitpoints = hp;
 		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
 		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
+		// Profile (stage 1): family and stage only; no skill is granted from it yet (test grants stay as they are).
+		try
+		{
+			this.m.Profile <- ::BVDemonNight.Registry.profile("carnivore", null, "I");
+			::logInfo("[Demon Night][Profile] " + this.m.Profile.FamilyName + " stage " + this.m.Profile.Stage);
+		}
+		catch (e) { ::BVDemonNight.warn("profile failed: " + e); }
 		this.m.CurrentProperties = clone p;
 		try
 		{
