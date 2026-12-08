@@ -10,6 +10,7 @@
 			Clans = [ "01", "07", "09" ],
 			Move = [ "bv_demon_night.move.shadow_step", "bv_demon_night.move.moon_leap", "bv_demon_night.move.vanish_strike" ],
 			Attacks = [ "Когтистый разрез", "Разрывающий укус", "Рассечение двумя когтями", "Хищный прыжок", "Раздирающий вихрь" ],
+			AttackIds = [ "bv_demon_night.attack.carnivore.claw_cut", "bv_demon_night.attack.carnivore.bite", "bv_demon_night.attack.carnivore.twin_claw", "bv_demon_night.attack.carnivore.pounce", "bv_demon_night.attack.carnivore.whirl" ],
 			RangedAttack = "Кровавый сгусток"
 		},
 		oni = {

@@ -5,7 +5,7 @@ this.demon_move_moon_leap <- this.inherit("scripts/skills/actives/demon_night/de
 		Name = "Прыжок Луны",
 		Description = "Прыжок Луны: перемещение демона (approx: no landing hit).",
 		Mode = "free",
-		MinRange = 3,
+		MinRange = 1,
 		MaxRange = 4,
 		Cost = 4,
 		Cooldown = 2,

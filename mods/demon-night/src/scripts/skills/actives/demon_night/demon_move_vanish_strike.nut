@@ -5,7 +5,7 @@ this.demon_move_vanish_strike <- this.inherit("scripts/skills/actives/demon_nigh
 		Name = "Исчезновение и Удар",
 		Description = "Исчезновение и Удар: перемещение демона (approx: no strike on arrival).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 5,
 		Cost = 4,
 		Cooldown = 3,

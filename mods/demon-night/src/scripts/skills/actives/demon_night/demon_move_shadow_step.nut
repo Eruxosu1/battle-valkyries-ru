@@ -5,7 +5,7 @@ this.demon_move_shadow_step <- this.inherit("scripts/skills/actives/demon_night/
 		Name = "Теневой Шаг",
 		Description = "Теневой Шаг: перемещение демона (exact).",
 		Mode = "line",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 4,
 		Cost = 3,
 		Cooldown = 2,
