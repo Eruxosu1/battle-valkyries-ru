@@ -14,11 +14,22 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		try { this.m.ResurrectionChance <- 0; this.m.ResurrectionValue <- 0.0; } catch (e) {}
 	}
 
+	// Death fade (TZ 22): removal from the field waits for the dust fade, which then calls the real removal.
+	function removeFromMap()
+	{
+		if (("DustFading" in this.m) && this.m.DustFading && !(("DustDone" in this.m) && this.m.DustDone))
+		{
+			return;
+		}
+		this.zombie_knight.removeFromMap();
+	}
+
 	// A fallen demon leaves nothing behind: no corpse, so nothing can resurrect it (canon: the body turns to dust).
 	function onDeath( _killer, _skill, _tile, _fatalityType )
 	{
 		::BVDemonNight.Fx.dust(_tile);
 		this.zombie_knight.onDeath(_killer, _skill, _tile, _fatalityType);
+		try { ::BVDemonNight.DustFade.start(this); } catch (e) { ::BVDemonNight.warn("dust fade failed: " + e); }
 		try
 		{
 			if (_tile != null && _tile.Properties.has("Corpse"))
