@@ -44,15 +44,15 @@
 	},
 
 	Clans = {
-		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ] },
+		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ], AbilityIds = [ "bv_demon_night.clan.01.blood_bite", "bv_demon_night.clan.01.hunt_dash" ] },
 		"02" = { Name = "Рогатый", Family = "oni", Abilities = [ "Таран рогами", "Пробивной удар" ] },
 		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом" ] },
 		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ] },
 		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ] },
 		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ] },
-		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ] },
+		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ] },
 		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ] },
-		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус" ] },
+		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ] },
 		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ] },
 		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ] },
 		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ] },
