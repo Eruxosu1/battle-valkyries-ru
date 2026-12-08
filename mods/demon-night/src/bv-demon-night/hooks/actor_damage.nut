@@ -21,9 +21,12 @@
 		catch (e) { ::BVDemonNight.warn("meter error: " + e); }
 		// Diagnostic (v0.9.38): a unit whose HP is 0 or less after a hit but is still alive keeps taking turns.
 		// Log the state so the next battle shows which hit left it on the field and which skill did it.
-		if (this.getHitpoints() <= 0)
+		// A unit at 0 HP or less that is still alive (bleeding and other damage over time skip the vanilla kill):
+		// finish the death with the vanilla kill(), which is the same call the normal hit path makes.
+		if (this.getHitpoints() <= 0 && this.isAlive())
 		{
-			::logInfo("[Demon Night][Death] " + this.getName() + " hp=" + this.getHitpoints() + " alive=" + this.isAlive() + " attacker=" + (_attacker != null ? _attacker.getName() : "null") + " skill=" + (_skill != null ? _skill.getName() : "null"));
+			::logInfo("[Demon Night][Death] forced kill: " + this.getName() + " hp=" + this.getHitpoints() + " attacker=" + (_attacker != null ? _attacker.getName() : "null") + " skill=" + (_skill != null ? _skill.getName() : "null"));
+			try { this.kill(_attacker, _skill, this.Const.FatalityType.None); } catch (e) { ::BVDemonNight.warn("forced kill failed: " + e); }
 		}
 		try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 		return result;
