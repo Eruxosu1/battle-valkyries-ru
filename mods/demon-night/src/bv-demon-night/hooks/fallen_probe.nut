@@ -16,6 +16,7 @@
 			local stub = {
 				function addFallen( _fallen ) { ::logInfo("[Demon Night][Fallen] stub addFallen (no campaign)"); }
 				function getFlags() { return { function get( k ) { return 0; } function set( k, v ) {} function increment( k, v = 1 ) {} }; }
+				function getFallen() { return []; }
 			};
 			::World.rawset("Statistics", stub);
 			S = ::World.Statistics;
