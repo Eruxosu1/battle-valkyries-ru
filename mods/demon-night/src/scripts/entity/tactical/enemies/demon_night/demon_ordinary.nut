@@ -32,11 +32,14 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		try
 		{
 			local removed = 0;
-			foreach (ref in this.getSkills().queryActives())
+			// queryActives() skips hidden skills, and the vanilla bite is hidden: query everything, including hidden.
+			foreach (ref in this.getSkills().query(0x7FFFFFFF, true))
 			{
 				local sk = ref;
+				if (!sk.isActive()) continue;
 				local id = sk.getID();
 				if (typeof id == "string" && id.find("bv_demon_night.") == 0) continue;
+				::logInfo("[Demon Night][Skills] remove vanilla: " + id);
 				this.getSkills().remove(sk);
 				removed++;
 			}
