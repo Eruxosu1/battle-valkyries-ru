@@ -5,7 +5,7 @@ this.demon_move_mist_glide <- this.inherit("scripts/skills/actives/demon_night/d
 		Name = "Скольжение Тумана",
 		Description = "Скольжение Тумана: перемещение демона (approx: passes obstacles, no terrain rule).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 2,
 		Cost = 2,
 		Cooldown = 2,

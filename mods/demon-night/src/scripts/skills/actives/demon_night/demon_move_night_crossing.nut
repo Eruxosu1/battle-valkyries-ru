@@ -5,7 +5,7 @@ this.demon_move_night_crossing <- this.inherit("scripts/skills/actives/demon_nig
 		Name = "Перекрёсток Ночи",
 		Description = "Перекрёсток Ночи: перемещение демона (approx: no darkness rule).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 3,
 		Cost = 2,
 		Cooldown = 2,

@@ -42,6 +42,7 @@
 			Clans = [ "12", "13" ],
 			Move = [ "bv_demon_night.move.mist_glide", "bv_demon_night.move.night_crossing", "bv_demon_night.move.behind_shadow" ],
 			Attacks = [ "Корневой удар", "Хлыст лианы", "Ядовитое цветение", "Цветочная ловушка", "Шипастый залп" ],
+			AttackIds = [ "bv_demon_night.attack.florid.root_strike", "bv_demon_night.attack.florid.vine_whip", "bv_demon_night.attack.florid.poison_bloom", "bv_demon_night.attack.florid.bloom_trap", "bv_demon_night.attack.florid.thorn_volley" ],
 			RangedAttack = "Шипастый залп"
 		}
 	},
@@ -58,8 +59,8 @@
 		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ] },
 		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ], AbilityIds = [ "bv_demon_night.clan.10.thousand_gazes", "bv_demon_night.clan.10.projectile_barrage" ] },
 		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ], AbilityIds = [ "bv_demon_night.clan.11.open_abyss", "bv_demon_night.clan.11.devouring_hurl" ] },
-		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ] },
-		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение", "Споры кошмара" ] },
+		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ], AbilityIds = [ "bv_demon_night.clan.12.bloom_restore", "bv_demon_night.clan.12.root_seize" ] },
+		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение кошмара", "Споры кошмара" ], AbilityIds = [ "bv_demon_night.clan.13.nightmare_bloom", "bv_demon_night.clan.13.nightmare_spores" ] },
 		"14" = { Name = "Многоглазая бездна", Family = "ocular", Abilities = [ "Глазастый разлом", "Бездонное поле" ], AbilityIds = [ "bv_demon_night.clan.14.gaze_rift", "bv_demon_night.clan.14.bottomless_field" ] },
 		"15" = { Name = "Тысячеглазый ужас", Family = "ocular", Abilities = [ "Всевидящее проклятие", "Око разрушения" ], AbilityIds = [ "bv_demon_night.clan.15.all_seeing_curse", "bv_demon_night.clan.15.eye_of_ruin" ] }
 	},
