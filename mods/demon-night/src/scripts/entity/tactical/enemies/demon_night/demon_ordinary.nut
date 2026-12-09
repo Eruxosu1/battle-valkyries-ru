@@ -60,6 +60,8 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 			::logInfo("[Demon Night][Profile] " + this.m.Profile.FamilyName + " stage " + this.m.Profile.Stage);
 		}
 		catch (e) { ::BVDemonNight.warn("profile failed: " + e); }
+		// Clan marker (awakening applies to clan demons only). Wild demons (no clan) keep no marker.
+		if (this.m.Profile != null && this.m.Profile.Clan != null) this.getFlags().set("BVDemonClan", this.m.Profile.Clan);
 		this.m.CurrentProperties = clone p;
 		try
 		{

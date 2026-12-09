@@ -12,6 +12,7 @@
 ::include("bv-demon-night/systems/knockback.nut");
 ::include("bv-demon-night/systems/dust_fade.nut");
 ::include("bv-demon-night/systems/demon_registry.nut");
+::include("bv-demon-night/systems/awakening.nut");
 ::include("bv-demon-night/systems/demon_stats.nut");
 ::include("bv-demon-night/systems/movement_recon.nut");
 ::include("bv-demon-night/systems/movement_pack.nut");
