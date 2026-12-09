@@ -49,15 +49,15 @@
 	},
 
 	Clans = {
-		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ], AbilityIds = [ "bv_demon_night.clan.01.blood_bite", "bv_demon_night.clan.01.hunt_dash" ] },
+		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ], AbilityIds = [ "bv_demon_night.clan.01.blood_bite", "bv_demon_night.clan.01.hunt_dash" ], AbilityIdsII = [ "bv_demon_night.clan.01.blood_bite_ii", "bv_demon_night.clan.01.hunt_dash_ii" ] },
 		"02" = { Name = "Рогатый", Family = "oni", Abilities = [ "Таран рогами ярости", "Пробивной удар" ], AbilityIds = [ "bv_demon_night.clan.02.horn_ram_fury", "bv_demon_night.clan.02.piercing_blow" ] },
 		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом крови" ], AbilityIds = [ "bv_demon_night.clan.03.bloody_claws", "bv_demon_night.clan.03.crimson_split" ] },
 		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ], AbilityIds = [ "bv_demon_night.clan.04.ash_leap", "bv_demon_night.clan.04.slash" ] },
 		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ], AbilityIds = [ "bv_demon_night.clan.05.demonic_grasp", "bv_demon_night.clan.05.purple_wave" ] },
 		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ], AbilityIds = [ "bv_demon_night.clan.06.tentacle_grip", "bv_demon_night.clan.06.many_arms" ] },
-		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ] },
+		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ], AbilityIdsII = [ "bv_demon_night.clan.07.shadow_walk_ii", "bv_demon_night.clan.07.shadow_strike_ii" ] },
 		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ], AbilityIds = [ "bv_demon_night.clan.08.all_seeing_mark", "bv_demon_night.clan.08.eye_shot" ] },
-		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ] },
+		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ], AbilityIdsII = [ "bv_demon_night.clan.09.meat_grinder_ii", "bv_demon_night.clan.09.rending_bite_ii" ] },
 		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ], AbilityIds = [ "bv_demon_night.clan.10.thousand_gazes", "bv_demon_night.clan.10.projectile_barrage" ] },
 		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ], AbilityIds = [ "bv_demon_night.clan.11.open_abyss", "bv_demon_night.clan.11.devouring_hurl" ] },
 		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ], AbilityIds = [ "bv_demon_night.clan.12.bloom_restore", "bv_demon_night.clan.12.root_seize" ] },
