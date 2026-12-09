@@ -5,7 +5,7 @@ this.demon_move_double_step <- this.inherit("scripts/skills/actives/demon_night/
 		Name = "Двойной Шаг",
 		Description = "Двойной Шаг: перемещение демона (approx: one 2-tile step, not two steps).",
 		Mode = "line",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 2,
 		Cost = 2,
 		Cooldown = 3,

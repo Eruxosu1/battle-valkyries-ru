@@ -5,7 +5,7 @@ this.demon_move_wind_echo <- this.inherit("scripts/skills/actives/demon_night/de
 		Name = "Эхо Ветра",
 		Description = "Эхо Ветра: перемещение демона (approx: no darkness rule).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 6,
 		Cost = 4,
 		Cooldown = 3,

@@ -18,6 +18,7 @@
 			Clans = [ "02", "03", "04", "05" ],
 			Move = [ "bv_demon_night.move.double_step", "bv_demon_night.move.wind_echo", "bv_demon_night.move.frost_stride" ],
 			Attacks = [ "Сокрушающий кулак", "Таран рогами", "Багровый разлом", "Размашистый удар", "Удар с прыжка" ],
+			AttackIds = [ "bv_demon_night.attack.oni.crushing_fist", "bv_demon_night.attack.oni.horn_ram", "bv_demon_night.attack.oni.crimson_rift", "bv_demon_night.attack.oni.wide_swing", "bv_demon_night.attack.oni.jump_strike" ],
 			RangedAttack = "Багровый удар"
 		},
 		grotesque = {
@@ -45,14 +46,14 @@
 
 	Clans = {
 		"01" = { Name = "Обыкновенный", Family = "carnivore", Abilities = [ "Кровавый укус", "Охотничий рывок" ], AbilityIds = [ "bv_demon_night.clan.01.blood_bite", "bv_demon_night.clan.01.hunt_dash" ] },
-		"02" = { Name = "Рогатый", Family = "oni", Abilities = [ "Таран рогами", "Пробивной удар" ] },
-		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом" ] },
-		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ] },
-		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ] },
+		"02" = { Name = "Рогатый", Family = "oni", Abilities = [ "Таран рогами ярости", "Пробивной удар" ], AbilityIds = [ "bv_demon_night.clan.02.horn_ram_fury", "bv_demon_night.clan.02.piercing_blow" ] },
+		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом крови" ], AbilityIds = [ "bv_demon_night.clan.03.bloody_claws", "bv_demon_night.clan.03.crimson_split" ] },
+		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ], AbilityIds = [ "bv_demon_night.clan.04.ash_leap", "bv_demon_night.clan.04.slash" ] },
+		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ], AbilityIds = [ "bv_demon_night.clan.05.demonic_grasp", "bv_demon_night.clan.05.purple_wave" ] },
 		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ] },
 		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ] },
 		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ] },
-		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ] },
+		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ] },
 		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ] },
 		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ] },
 		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ] },

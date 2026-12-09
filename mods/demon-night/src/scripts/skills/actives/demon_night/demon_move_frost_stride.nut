@@ -5,7 +5,7 @@ this.demon_move_frost_stride <- this.inherit("scripts/skills/actives/demon_night
 		Name = "Ледяная Поступь",
 		Description = "Ледяная Поступь: перемещение демона (exact: straight line).",
 		Mode = "line",
-		MinRange = 4,
+		MinRange = 1,
 		MaxRange = 6,
 		Cost = 4,
 		Cooldown = 3,
