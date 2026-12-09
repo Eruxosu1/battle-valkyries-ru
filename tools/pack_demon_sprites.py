@@ -19,7 +19,8 @@ Usage:  py tools\pack_demon_sprites.py --src "портреты\обычные д
 Options: --out DIR (default build\demon_sprites)  --max-size N (default 256)  --keep-bg  --nut PATH  --dry-run
 Needs Pillow:  py -m pip install pillow
 """
-import argparse, json, os, re, sys
+import argparse, json, os, re, sys, warnings
+warnings.filterwarnings("ignore", category=DeprecationWarning)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_NUT = os.path.join(ROOT, "mods", "demon-night", "src", "bv-demon-night", "config", "demon_sprites.nut")
@@ -53,7 +54,8 @@ def classify(path, in_wild_dir):
         return None
     clan = "%02d" % int(m.group(1))
     low = name.lower()
-    stage = "III" if low.startswith("эволюц") else ("II" if low.startswith("пробужд") else "I")
+    # "Эволюция" and the typo "Эвалюция" both mean stage III
+    stage = "III" if low.startswith(("эво", "эва")) else ("II" if low.startswith("пробужд") else "I")
     return "clan.%s.%s" % (clan, stage)
 
 

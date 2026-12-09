@@ -95,3 +95,10 @@ src/
   bv-demon-night/hooks/                          world_state, tactical_state, setupEntity
   gfx/ ...                                       заглушки/арт
 ```
+
+
+## Спрайты и упаковка (проверено)
+- **[проверено]** Файлы игры распакованы в `D:\BBros_work`; мод-кит с `bbrusher.exe` - `D:\bbkit\bbros\bin`.
+- **[проверено]** `bbrusher pack <file.brush> <dir>` требует `sprites.xml` в папке; формат берётся из `bbrusher unpack` готовой кисти.
+- **[проверено]** Портреты демонов подготавливает `tools/pack_demon_sprites.py` (38 из 60 спрайтов на 2026-12-09, 97.5 МБ -> 5 МБ).
+- **[не проверено]** Как бюст-спрайт встанет по размеру и положению в бою (настройка `DemonSpriteScale` / `DemonSpriteOffsetY`).
