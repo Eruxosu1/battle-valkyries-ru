@@ -59,6 +59,7 @@
 			f.set("BVCocoonRound", null);
 			f.set("BVDemonEvolved", true);
 			try { _actor.m.Profile.Stage = "III"; } catch (e) {}
+			::BVDemonNight.Awaken.scaleStats(_actor, ::BVDemonNight.Config.EvolveStatMult);
 			this.Battle++;
 			::logInfo("[Demon Night][Evolve] cocoon broke: " + _actor.getName() + " is evolved (" + this.Battle + "/" + this.Limit + ")");
 			return;

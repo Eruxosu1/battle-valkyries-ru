@@ -46,7 +46,8 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 	function onInit()
 	{
 		this.zombie_knight.onInit();
-		local hp = ::BVDemonNight.Config.OrdinaryHPMax;
+		// Hit points: the planned value +-15% per demon (random), so demons differ at the start.
+		local hp = (::BVDemonNight.Config.OrdinaryHPMax * ::BVDemonNight.Stats.rollRange(1.0 - ::BVDemonNight.Config.HPVariance, 1.0 + ::BVDemonNight.Config.HPVariance)).tointeger();
 		local p = this.m.BaseProperties;
 		local zombieHP = p.Hitpoints;   // the inherited zombie knight hit points, before the demon override
 		p.Hitpoints = hp;

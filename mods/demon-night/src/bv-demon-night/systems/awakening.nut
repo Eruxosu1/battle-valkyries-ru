@@ -55,8 +55,28 @@
 		_actor.getFlags().set("BVDemonAwakened", true);
 		_actor.getFlags().set("BVDemonAwakenRound", ::Time.getRound());
 		try { _actor.m.Profile.Stage = "II"; } catch (e) {}
+		this.scaleStats(_actor, ::BVDemonNight.Config.AwakenStatMult);
 		::logInfo("[Demon Night][Awaken] " + _label + " check passed: " + _actor.getName() + " awakened (" + this.Battle + "/" + this.Limit + ")");
 		return true;
+	},
+
+	// Stats of a demon scaled by a factor: all combat and base stats EXCEPT hit points (TZ / design rule).
+	function scaleStats( _actor, _factor )
+	{
+		local cp = _actor.m.CurrentProperties;
+		local names = [ "MeleeSkill", "RangedSkill", "MeleeDefense", "RangedDefense", "Initiative", "Stamina", "Bravery" ];
+		local parts = [];
+		foreach (n in names)
+		{
+			try
+			{
+				local before = cp[n];
+				cp[n] = this.Math.round(before * _factor);
+				parts.push(n + " " + before + "->" + cp[n]);
+			}
+			catch (e) {}
+		}
+		::logInfo("[Demon Night][Stats] scaled x" + _factor + " " + _actor.getName() + ": " + ::BVDemonNight.Plan.join(parts));
 	},
 
 	// Damage bonus for an awakened demon (applied to its own attacks when the skill reads it).

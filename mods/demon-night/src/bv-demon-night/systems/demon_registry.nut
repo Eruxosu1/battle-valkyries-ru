@@ -38,6 +38,7 @@
 			Move = [ "bv_demon_night.move.shade_swap", "bv_demon_night.move.ghost_ring", "bv_demon_night.move.rift" ],
 			Attacks = [ "Глазное копьё", "Множественный выстрел", "Слежение за целью", "Пасть бездны", "Град глаз" ],
 			AttackIds = [ "bv_demon_night.attack.ocular.eye_lance", "bv_demon_night.attack.ocular.multi_shot", "bv_demon_night.attack.ocular.target_lock", "bv_demon_night.attack.ocular.maw_abyss", "bv_demon_night.attack.ocular.eye_hail" ],
+			AttackIdsII = [ "bv_demon_night.attack.ocular.eye_lance_ii", "bv_demon_night.attack.ocular.multi_shot_ii", "bv_demon_night.attack.ocular.target_lock_ii", "bv_demon_night.attack.ocular.maw_abyss_ii", "bv_demon_night.attack.ocular.eye_hail_ii" ],
 			RangedAttack = "Глазное копьё"
 		},
 		florid = {
@@ -58,14 +59,14 @@
 		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ], AbilityIds = [ "bv_demon_night.clan.05.demonic_grasp", "bv_demon_night.clan.05.purple_wave" ], AbilityIdsII = [ "bv_demon_night.clan.05.demonic_grasp_ii", "bv_demon_night.clan.05.purple_wave_ii" ] },
 		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ], AbilityIds = [ "bv_demon_night.clan.06.tentacle_grip", "bv_demon_night.clan.06.many_arms" ], AbilityIdsII = [ "bv_demon_night.clan.06.tentacle_grip_ii", "bv_demon_night.clan.06.many_arms_ii" ] },
 		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ], AbilityIdsII = [ "bv_demon_night.clan.07.shadow_walk_ii", "bv_demon_night.clan.07.shadow_strike_ii" ] },
-		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ], AbilityIds = [ "bv_demon_night.clan.08.all_seeing_mark", "bv_demon_night.clan.08.eye_shot" ] },
+		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ], AbilityIds = [ "bv_demon_night.clan.08.all_seeing_mark", "bv_demon_night.clan.08.eye_shot" ], AbilityIdsII = [ "bv_demon_night.clan.08.all_seeing_mark_ii", "bv_demon_night.clan.08.eye_shot_ii" ] },
 		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ], AbilityIdsII = [ "bv_demon_night.clan.09.meat_grinder_ii", "bv_demon_night.clan.09.rending_bite_ii" ] },
-		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ], AbilityIds = [ "bv_demon_night.clan.10.thousand_gazes", "bv_demon_night.clan.10.projectile_barrage" ] },
-		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ], AbilityIds = [ "bv_demon_night.clan.11.open_abyss", "bv_demon_night.clan.11.devouring_hurl" ] },
+		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ], AbilityIds = [ "bv_demon_night.clan.10.thousand_gazes", "bv_demon_night.clan.10.projectile_barrage" ], AbilityIdsII = [ "bv_demon_night.clan.10.thousand_gazes_ii", "bv_demon_night.clan.10.projectile_barrage_ii" ] },
+		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ], AbilityIds = [ "bv_demon_night.clan.11.open_abyss", "bv_demon_night.clan.11.devouring_hurl" ], AbilityIdsII = [ "bv_demon_night.clan.11.open_abyss_ii", "bv_demon_night.clan.11.devouring_hurl_ii" ] },
 		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ], AbilityIds = [ "bv_demon_night.clan.12.bloom_restore", "bv_demon_night.clan.12.root_seize" ] },
 		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение кошмара", "Споры кошмара" ], AbilityIds = [ "bv_demon_night.clan.13.nightmare_bloom", "bv_demon_night.clan.13.nightmare_spores" ] },
-		"14" = { Name = "Многоглазая бездна", Family = "ocular", Abilities = [ "Глазастый разлом", "Бездонное поле" ], AbilityIds = [ "bv_demon_night.clan.14.gaze_rift", "bv_demon_night.clan.14.bottomless_field" ] },
-		"15" = { Name = "Тысячеглазый ужас", Family = "ocular", Abilities = [ "Всевидящее проклятие", "Око разрушения" ], AbilityIds = [ "bv_demon_night.clan.15.all_seeing_curse", "bv_demon_night.clan.15.eye_of_ruin" ] }
+		"14" = { Name = "Многоглазая бездна", Family = "ocular", Abilities = [ "Глазастый разлом", "Бездонное поле" ], AbilityIds = [ "bv_demon_night.clan.14.gaze_rift", "bv_demon_night.clan.14.bottomless_field" ], AbilityIdsII = [ "bv_demon_night.clan.14.gaze_rift_ii", "bv_demon_night.clan.14.bottomless_field_ii" ] },
+		"15" = { Name = "Тысячеглазый ужас", Family = "ocular", Abilities = [ "Всевидящее проклятие", "Око разрушения" ], AbilityIds = [ "bv_demon_night.clan.15.all_seeing_curse", "bv_demon_night.clan.15.eye_of_ruin" ], AbilityIdsII = [ "bv_demon_night.clan.15.all_seeing_curse_ii", "bv_demon_night.clan.15.eye_of_ruin_ii" ] }
 	},
 
 	Stages = [ "I", "II", "III" ],
