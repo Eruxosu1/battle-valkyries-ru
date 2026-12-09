@@ -47,6 +47,7 @@
 			Move = [ "bv_demon_night.move.mist_glide", "bv_demon_night.move.night_crossing", "bv_demon_night.move.behind_shadow" ],
 			Attacks = [ "Корневой удар", "Хлыст лианы", "Ядовитое цветение", "Цветочная ловушка", "Шипастый залп" ],
 			AttackIds = [ "bv_demon_night.attack.florid.root_strike", "bv_demon_night.attack.florid.vine_whip", "bv_demon_night.attack.florid.poison_bloom", "bv_demon_night.attack.florid.bloom_trap", "bv_demon_night.attack.florid.thorn_volley" ],
+			AttackIdsII = [ "bv_demon_night.attack.florid.root_strike_ii", "bv_demon_night.attack.florid.vine_whip_ii", "bv_demon_night.attack.florid.poison_bloom_ii", "bv_demon_night.attack.florid.bloom_trap_ii", "bv_demon_night.attack.florid.thorn_volley_ii" ],
 			RangedAttack = "Шипастый залп"
 		}
 	},
@@ -63,8 +64,8 @@
 		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ], AbilityIdsII = [ "bv_demon_night.clan.09.meat_grinder_ii", "bv_demon_night.clan.09.rending_bite_ii" ] },
 		"10" = { Name = "Тысячеглазый", Family = "ocular", Abilities = [ "Тысяча взглядов", "Град снарядов" ], AbilityIds = [ "bv_demon_night.clan.10.thousand_gazes", "bv_demon_night.clan.10.projectile_barrage" ], AbilityIdsII = [ "bv_demon_night.clan.10.thousand_gazes_ii", "bv_demon_night.clan.10.projectile_barrage_ii" ] },
 		"11" = { Name = "Глазастая пасть", Family = "ocular", Abilities = [ "Раскрытая бездна", "Пожирающий бросок" ], AbilityIds = [ "bv_demon_night.clan.11.open_abyss", "bv_demon_night.clan.11.devouring_hurl" ], AbilityIdsII = [ "bv_demon_night.clan.11.open_abyss_ii", "bv_demon_night.clan.11.devouring_hurl_ii" ] },
-		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ], AbilityIds = [ "bv_demon_night.clan.12.bloom_restore", "bv_demon_night.clan.12.root_seize" ] },
-		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение кошмара", "Споры кошмара" ], AbilityIds = [ "bv_demon_night.clan.13.nightmare_bloom", "bv_demon_night.clan.13.nightmare_spores" ] },
+		"12" = { Name = "Цветущий мертвец", Family = "florid", Abilities = [ "Цветочное восстановление", "Корневой захват" ], AbilityIds = [ "bv_demon_night.clan.12.bloom_restore", "bv_demon_night.clan.12.root_seize" ], AbilityIdsII = [ "bv_demon_night.clan.12.bloom_restore_ii", "bv_demon_night.clan.12.root_seize_ii" ] },
+		"13" = { Name = "Цветочный кошмар", Family = "florid", Abilities = [ "Ядовитое цветение кошмара", "Споры кошмара" ], AbilityIds = [ "bv_demon_night.clan.13.nightmare_bloom", "bv_demon_night.clan.13.nightmare_spores" ], AbilityIdsII = [ "bv_demon_night.clan.13.nightmare_bloom_ii", "bv_demon_night.clan.13.nightmare_spores_ii" ] },
 		"14" = { Name = "Многоглазая бездна", Family = "ocular", Abilities = [ "Глазастый разлом", "Бездонное поле" ], AbilityIds = [ "bv_demon_night.clan.14.gaze_rift", "bv_demon_night.clan.14.bottomless_field" ], AbilityIdsII = [ "bv_demon_night.clan.14.gaze_rift_ii", "bv_demon_night.clan.14.bottomless_field_ii" ] },
 		"15" = { Name = "Тысячеглазый ужас", Family = "ocular", Abilities = [ "Всевидящее проклятие", "Око разрушения" ], AbilityIds = [ "bv_demon_night.clan.15.all_seeing_curse", "bv_demon_night.clan.15.eye_of_ruin" ], AbilityIdsII = [ "bv_demon_night.clan.15.all_seeing_curse_ii", "bv_demon_night.clan.15.eye_of_ruin_ii" ] }
 	},
