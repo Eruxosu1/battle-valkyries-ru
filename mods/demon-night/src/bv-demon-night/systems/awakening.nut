@@ -53,6 +53,7 @@
 		}
 		this.Battle++;
 		_actor.getFlags().set("BVDemonAwakened", true);
+		_actor.getFlags().set("BVDemonAwakenRound", ::Time.getRound());
 		try { _actor.m.Profile.Stage = "II"; } catch (e) {}
 		::logInfo("[Demon Night][Awaken] " + _label + " check passed: " + _actor.getName() + " awakened (" + this.Battle + "/" + this.Limit + ")");
 		return true;

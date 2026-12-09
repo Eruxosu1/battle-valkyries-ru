@@ -11,6 +11,7 @@
 			try { ::BVDemonNight.DamageCap.apply(this, hpBefore); } catch (e) { ::BVDemonNight.warn("cap error: " + e); }
 			try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 			try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
+			try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
 			return r0;
 		}
 		::BVDemonNight.Probe.runTactical(this);
@@ -31,6 +32,7 @@
 		}
 		try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 		try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
+		try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
 		return result;
 	};
 });
