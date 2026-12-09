@@ -5,7 +5,7 @@ this.demon_move_shade_swap <- this.inherit("scripts/skills/actives/demon_night/d
 		Name = "Обмен Тени",
 		Description = "Обмен Тени: перемещение демона (approx: moves, does not swap places).",
 		Mode = "line",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 3,
 		Cost = 3,
 		Cooldown = 3,

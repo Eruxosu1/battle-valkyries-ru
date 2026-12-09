@@ -5,10 +5,10 @@ this.demon_move_rift <- this.inherit("scripts/skills/actives/demon_night/demon_m
 		Name = "Раскол Пространства",
 		Description = "Раскол Пространства: перемещение демона (approx: once per battle, no vision rule).",
 		Mode = "free",
-		MinRange = 4,
+		MinRange = 1,
 		MaxRange = 8,
 		Cost = 5,
-		Cooldown = 99,
+		Cooldown = 1,
 		Once = true
 	},
 

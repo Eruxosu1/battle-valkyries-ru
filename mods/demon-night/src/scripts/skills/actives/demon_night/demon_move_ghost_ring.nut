@@ -5,7 +5,7 @@ this.demon_move_ghost_ring <- this.inherit("scripts/skills/actives/demon_night/d
 		Name = "Призрачный Круг",
 		Description = "Призрачный Круг: перемещение демона (approx: any tile at range 2, not a ring around the target).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 2,
 		Cost = 2,
 		Cooldown = 2,
