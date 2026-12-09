@@ -32,6 +32,9 @@ this.demon_absorb_skill <- this.inherit("scripts/skills/skill", {
 
 	function onVerifyTarget( _originTile, _targetTile )
 	{
+		// Only awakened demons can feed (awakened = stage II, TZ 5).
+		local u = this.getContainer().getActor();
+		if (u == null || u.getFlags().get("BVDemonAwakened") != true) return false;
 		if (_targetTile == null || !_targetTile.IsEmpty) return false;
 		if (!this.corpseAt(_targetTile)) return false;
 		local d = _originTile.getDistanceTo(_targetTile);

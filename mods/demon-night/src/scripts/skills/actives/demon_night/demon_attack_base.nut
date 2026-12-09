@@ -7,6 +7,7 @@
 this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 	m = {
 		Pattern = "single",
+		Hits = 1,
 		DmgMin = 12,
 		DmgMax = 18,
 		Cost = 4,
@@ -105,9 +106,9 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 			return true;
 		}
 
-		this.attackEntity(_user, target, false);
-		if (pattern == "twin" && target != null && target.isAlive())
+		for (local h = 0; h < this.m.Hits; h++)
 		{
+			if (target == null || !target.isAlive()) break;
 			this.attackEntity(_user, target, false);
 		}
 		return true;
