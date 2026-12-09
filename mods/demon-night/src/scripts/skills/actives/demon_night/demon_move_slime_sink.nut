@@ -5,7 +5,7 @@ this.demon_move_slime_sink <- this.inherit("scripts/skills/actives/demon_night/d
 		Name = "Погружение в Слизь",
 		Description = "Погружение в Слизь: перемещение демона (approx: no underground turn).",
 		Mode = "free",
-		MinRange = 2,
+		MinRange = 1,
 		MaxRange = 5,
 		Cost = 4,
 		Cooldown = 3,

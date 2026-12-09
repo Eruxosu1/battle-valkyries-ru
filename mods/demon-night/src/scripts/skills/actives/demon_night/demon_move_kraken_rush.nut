@@ -5,7 +5,7 @@ this.demon_move_kraken_rush <- this.inherit("scripts/skills/actives/demon_night/
 		Name = "Рывок Кракена",
 		Description = "Рывок Кракена: перемещение демона (exact: straight line, no knockback).",
 		Mode = "line",
-		MinRange = 3,
+		MinRange = 1,
 		MaxRange = 6,
 		Cost = 4,
 		Cooldown = 3,
