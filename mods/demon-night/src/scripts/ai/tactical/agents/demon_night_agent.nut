@@ -60,7 +60,7 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 		// Ranged engagement (moves the demon to a firing position) uses our skill list instead of the vanilla one.
 		local engage = this.new("scripts/ai/tactical/behaviors/ai_engage_ranged");
 		engage.m.PossibleSkills.clear();
-		engage.m.PossibleSkills.push("bv_demon_night.active.far_shot");
+		if (!::BVDemonNight.Config.UseProfileSkills) engage.m.PossibleSkills.push("bv_demon_night.active.far_shot");
 		this.addBehavior(engage);
 
 		// The ranged attack itself.
@@ -71,7 +71,7 @@ this.demon_night_agent <- this.inherit("scripts/ai/tactical/agent", {
 		{
 			foreach (b in this.m.Behaviors)
 			{
-				if (b.m.ID == this.Const.AI.Behavior.ID.AttackDefault)
+				if (b.m.ID == this.Const.AI.Behavior.ID.AttackDefault && !::BVDemonNight.Config.UseProfileSkills)
 				{
 					b.m.PossibleSkills.extend([ "bv_demon_night.attack.claw", "bv_demon_night.attack.gale", "bv_demon_night.attack.feed" ]);
 				}

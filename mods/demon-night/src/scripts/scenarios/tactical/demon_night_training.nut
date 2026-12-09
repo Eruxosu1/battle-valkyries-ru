@@ -57,10 +57,15 @@ this.demon_night_training <- this.inherit("scripts/scenarios/tactical/scenario_t
 		}
 
 		// Demons: the number comes from the config (DemonTrainingCount). Undead faction, like the attacks.
-		local count = ::BVDemonNight.Config.DemonTrainingCount;
+		// A chosen demon type (training menu) fills the whole enemy side; the mixed pack leaves it random.
+		local spec = ::BVDemonNight.TrainingSpec;
+		local count = spec != null ? ::BVDemonNight.Config.TrainingSelectedCount : ::BVDemonNight.Config.DemonTrainingCount;
+		if (spec != null) ::logInfo("[Demon Night][Training] chosen demon: family=" + spec.Family + " clan=" + spec.Clan + " stage=" + spec.Stage + " x" + count);
 		for (local i = 0; i < count; i++)
 		{
+			if (spec != null) ::BVDemonNight.Spawn.Spec = { Family = spec.Family, Clan = spec.Clan, Stage = spec.Stage };
 			entity = this.spawnEntity("scripts/entity/tactical/enemies/demon_night/demon_ordinary", 12, 24, 4, 20);
+			::BVDemonNight.Spawn.Spec = null;
 			if (entity != null) entity.setFaction(::Const.Faction.Undead);
 		}
 	}

@@ -1,5 +1,6 @@
 // Load order matters: config -> utilities -> systems -> settings -> hooks.
 ::include("bv-demon-night/config/demon_night_config.nut");
+::include("bv-demon-night/config/demon_sprites.nut");
 ::include("bv-demon-night/systems/ai_registry.nut");
 ::include("bv-demon-night/systems/util.nut");
 ::include("bv-demon-night/systems/fx.nut");
@@ -14,6 +15,8 @@
 ::include("bv-demon-night/systems/demon_registry.nut");
 ::include("bv-demon-night/systems/awakening.nut");
 ::include("bv-demon-night/systems/evolution.nut");
+::include("bv-demon-night/systems/demon_loadout.nut");
+::include("bv-demon-night/systems/demon_sprites.nut");
 ::include("bv-demon-night/systems/demon_stats.nut");
 ::include("bv-demon-night/systems/movement_recon.nut");
 ::include("bv-demon-night/systems/movement_pack.nut");

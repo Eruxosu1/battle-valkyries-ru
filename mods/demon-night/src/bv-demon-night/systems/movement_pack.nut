@@ -10,6 +10,25 @@
 		return "scripts/skills/actives/demon_night/demon_move_" + _id;
 	},
 
+	// Movement pool of the demon's family (registry Families[..].Move): all of the family's movement skills.
+	function grantFamily( _actor )
+	{
+		_actor.m.rawset("MoveSkills", []);
+		local f = ::BVDemonNight.Registry.Families[_actor.m.Profile.Family];
+		foreach (id in f.Move)
+		{
+			local short = id.slice(id.find("move.") + 5);
+			try
+			{
+				local s = ::new(this.classOf(short));
+				_actor.getSkills().add(s);
+				_actor.m.MoveSkills.push(s);
+			}
+			catch (e) { ::logWarning("[Demon Night][MovePack] family move " + id + " failed: " + e); }
+		}
+		::logInfo("[Demon Night][MovePack] " + _actor.getName() + " family " + _actor.m.Profile.Family + " moves=" + _actor.m.MoveSkills.len());
+	},
+
 	function grant( _actor )
 	{
 		if (!::BVDemonNight.Config.TestMovePack) return false;

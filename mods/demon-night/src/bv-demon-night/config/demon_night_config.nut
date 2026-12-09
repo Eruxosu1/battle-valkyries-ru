@@ -152,5 +152,12 @@
 	SignatureWeaponIDPrefixes = [ "mod_battle_valkyries.weapon.", "mod_battle_valkyries.item.grail_" ],
 	// Valkyrie skill IDs that count as lethal (filled from the [o] diagnostics in the damage meter log).
 	ValkyrieSkillIDs = [],
-	FlagPrefix = "mod_bv_demon_night."
+	FlagPrefix = "mod_bv_demon_night.",
+	// --- Profiles, skills and sprites (TZ 9/10) ---
+	UseProfileSkills = true,          // true: skills come from the demon profile (family + clan + stage); false: the old test skills
+	DemonClanChance = 40,             // percent of demons spawned outside the test battles that are clan demons (the rest are wild)
+	TrainingSelectedCount = 4,        // demons placed when a specific demon is chosen in the training menu
+	UseDemonSprites = true,           // use the portraits listed in config/demon_sprites.nut (falls back to the zombie knight art)
+	DemonSpriteScale = 1.0,           // size of the demon bust sprite (tune after the first look in game)
+	DemonSpriteOffsetY = 0            // vertical shift of the bust sprite, pixels
 };

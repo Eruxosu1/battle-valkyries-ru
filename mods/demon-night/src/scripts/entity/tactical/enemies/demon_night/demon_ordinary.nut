@@ -52,18 +52,40 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		local zombieHP = p.Hitpoints;   // the inherited zombie knight hit points, before the demon override
 		p.Hitpoints = hp;
 		this.m.Hitpoints = hp;
-		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
-		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
-		// Profile (stage 1): family and stage only; no skill is granted from it yet (test grants stay as they are).
+		// Profile (TZ 9): the spec of the demon comes from the spawner (training menu) or is rolled (wild or clan, stage I).
+		local spec = null;
+		local useProfile = ::BVDemonNight.Config.UseProfileSkills;
 		try
 		{
-			this.m.Profile <- ::BVDemonNight.Registry.profile("carnivore", null, "I");
-			::logInfo("[Demon Night][Profile] " + this.m.Profile.FamilyName + " stage " + this.m.Profile.Stage);
+			spec = ::BVDemonNight.Spawn.take();
+			if (spec == null) spec = useProfile ? ::BVDemonNight.Loadout.randomSpec() : { Family = "carnivore", Clan = null, Stage = "I" };
+			this.m.Profile <- ::BVDemonNight.Registry.profile(spec.Family, spec.Clan, spec.Stage);
+			::logInfo("[Demon Night][Profile] " + this.m.Profile.FamilyName + (spec.Clan != null ? (" clan " + spec.Clan) : " wild") + " stage " + this.m.Profile.Stage);
 		}
 		catch (e) { ::BVDemonNight.warn("profile failed: " + e); }
+		// Ocular demons fight at range (TZ 2); the others are melee with the occasional long attack.
+		if (useProfile && this.m.Profile != null && this.m.Profile.Family == "ocular") this.getFlags().set("BVDemonRanged", true);
+		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
+		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
 		// Clan marker (awakening applies to clan demons only). Wild demons (no clan) keep no marker.
 		if (this.m.Profile != null && this.m.Profile.Clan != null) this.getFlags().set("BVDemonClan", this.m.Profile.Clan);
 		this.m.CurrentProperties = clone p;
+		// A demon requested at stage II or III (training battle) starts awakened / evolved, with the stage stat bonuses.
+		try
+		{
+			if (this.m.Profile != null && this.m.Profile.Stage != "I" && this.m.Profile.Clan != null)
+			{
+				this.getFlags().set("BVDemonAwakened", true);
+				this.getFlags().set("BVDemonAwakenRound", 0);
+				::BVDemonNight.Awaken.scaleStats(this, ::BVDemonNight.Config.AwakenStatMult);
+				if (this.m.Profile.Stage == "III")
+				{
+					this.getFlags().set("BVDemonEvolved", true);
+					::BVDemonNight.Awaken.scaleStats(this, ::BVDemonNight.Config.EvolveStatMult);
+				}
+			}
+		}
+		catch (e) { ::BVDemonNight.warn("preset stage failed: " + e); }
 		try
 		{
 			local oldXP = this.m.XP;
@@ -100,24 +122,33 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		{
 			::logWarning("[Demon Night][Skills] could not remove vanilla skills: " + e);
 		}
-		// Demon melee skills (pack 1): every ordinary demon has the three.
-		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_claw_skill"));
-		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_gale_skill"));
-		this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_feed_skill"));
-		if (!::BVDemonNight.MovePack.grant(this))
+		if (useProfile && this.m.Profile != null)
 		{
-			this.m.MoveSkills <- [];
-			local ss = this.new("scripts/skills/actives/demon_night/demon_move_shadow_step");
-			this.getSkills().add(ss);
-			this.m.MoveSkills.push(ss);
+			// Skills of the profile: family attacks + clan abilities at the demon's stage, the family movement pool.
+			::BVDemonNight.Loadout.sync(this);
+			::BVDemonNight.MovePack.grantFamily(this);
 		}
-		// A share of the ordinary demons carries the far shot (stage 3).
-		if (::Math.rand(1, 100) <= ::BVDemonNight.Config.DemonRangedChance)
+		else
 		{
-			this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_far_shot_skill"));
-			this.getFlags().set("BVDemonRanged", true);
-			::logInfo("[Demon Night][Ranged] far shot granted to " + this.getName());
+			// Old test grants (UseProfileSkills = false).
+			this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_claw_skill"));
+			this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_gale_skill"));
+			this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_melee_feed_skill"));
+			if (!::BVDemonNight.MovePack.grant(this))
+			{
+				this.m.MoveSkills <- [];
+				local ss = this.new("scripts/skills/actives/demon_night/demon_move_shadow_step");
+				this.getSkills().add(ss);
+				this.m.MoveSkills.push(ss);
+			}
+			if (::Math.rand(1, 100) <= ::BVDemonNight.Config.DemonRangedChance)
+			{
+				this.getSkills().add(this.new("scripts/skills/actives/demon_night/demon_far_shot_skill"));
+				this.getFlags().set("BVDemonRanged", true);
+				::logInfo("[Demon Night][Ranged] far shot granted to " + this.getName());
+			}
 		}
+		try { ::BVDemonNight.Sprites.apply(this); } catch (e) { ::BVDemonNight.warn("sprite failed: " + e); }
 		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
 		this.assignDemonAgent();
 	}
@@ -140,6 +171,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 				agent.m.Properties.BehaviorMult[::Const.AI.Behavior.ID.EngageMelee] = 0.25;
 			}
 			this.setAIAgent(agent);
+			if (::BVDemonNight.Config.UseProfileSkills) { try { ::BVDemonNight.Loadout.syncAI(this); } catch (e) { ::logWarning("[Demon Night][Loadout] AI sync failed: " + e); } }
 			::logInfo("[Demon Night][AI] demon agent assigned to " + this.getID() + " ranged=" + (this.getFlags().get("BVDemonRanged") == true));
 		}
 		catch (e)
@@ -161,6 +193,13 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		local d = this.zombie_knight.getDefense(a, b, c);
 		try { if (::BVDemonNight.DamageCap.exhausted(this)) return d + 1000; } catch (e) {}
 		return d;
+	}
+
+	// A demon drawn as a portrait bust has no injury layers of the zombie knight art.
+	function onUpdateInjuryLayer()
+	{
+		if (("DemonSpriteSet" in this.m) && this.m.DemonSpriteSet) return;
+		try { this.zombie_knight.onUpdateInjuryLayer(); } catch (e) {}
 	}
 
 	// Demons do not carry weapons. The parent would hand out a random weapon set.

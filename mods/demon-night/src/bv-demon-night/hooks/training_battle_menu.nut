@@ -1,14 +1,66 @@
-// Adds the Demon Night training battle to the "Выбор сценария" list (id 50) and launches it.
-// Wraps the Legends main-menu hook: the original list and switch are kept, our entry is appended.
+// Adds the Demon Night training battles to the "Выбор сценария" list and launches them.
+//   50        - the old mixed pack (random demons);
+//   51..55    - one wild demon of a family (Плотоядные, Они, Гротескные, Окоморфы, Флориды);
+//   101..115  - clan 01..15, stage I (обычный);
+//   201..215  - clan 01..15, stage II (пробуждённый);
+//   301..315  - clan 01..15, stage III (эволюционный).
+// The chosen demon is stored in ::BVDemonNight.TrainingSpec and read by the training scenario.
+// Wraps the Legends main-menu hook: the original list and switch are kept, our entries are appended.
+::BVDemonNight.TrainingMenu <- {
+	WildFamilies = [ "carnivore", "oni", "grotesque", "ocular", "florid" ],
+
+	// Spec of a menu id, or null for ids that are not ours. 50 gives { Mixed = true }.
+	function specOf( _id )
+	{
+		if (_id == 50) return { Mixed = true };
+		if (_id >= 51 && _id <= 55) return { Family = this.WildFamilies[_id - 51], Clan = null, Stage = "I" };
+		local base = (_id / 100) * 100;
+		local n = _id - base;
+		if (n >= 1 && n <= 15 && (base == 100 || base == 200 || base == 300))
+		{
+			local clan = n < 10 ? ("0" + n) : ("" + n);
+			if (!(clan in ::BVDemonNight.Registry.Clans)) return null;
+			return { Family = ::BVDemonNight.Registry.Clans[clan].Family, Clan = clan, Stage = base == 100 ? "I" : (base == 200 ? "II" : "III") };
+		}
+		return null;
+	},
+
+	function entries()
+	{
+		local R = ::BVDemonNight.Registry;
+		local list = [];
+		list.push({ id = 50, name = "Тренировка демонов: смешанный отряд", description = "[p=c]Тестовый бой: отряд против случайных демонов Demon Night.[/p]" });
+		for (local i = 0; i < 5; i++)
+		{
+			local fam = this.WildFamilies[i];
+			list.push({ id = 51 + i, name = "Дикий демон: " + R.Families[fam].Name, description = "[p=c]Тестовый бой против диких демонов семейства «" + R.Families[fam].Name + "» (навыки семьи, уровень I).[/p]" });
+		}
+		local stages = [ [ 100, "обычный (I)" ], [ 200, "пробуждённый (II)" ], [ 300, "эволюционный (III)" ] ];
+		foreach (st in stages)
+		{
+			for (local n = 1; n <= 15; n++)
+			{
+				local clan = n < 10 ? ("0" + n) : ("" + n);
+				if (!(clan in R.Clans)) continue;
+				list.push({ id = st[0] + n, name = "Клан " + clan + " " + R.Clans[clan].Name + " - " + st[1], description = "[p=c]Тестовый бой против демонов клана " + clan + " «" + R.Clans[clan].Name + "», " + st[1] + ". Семья: " + R.Families[R.Clans[clan].Family].Name + ".[/p]" });
+			}
+		}
+		return list;
+	}
+};
+::BVDemonNight.TrainingSpec <- null;
+
 ::mods_hookExactClass("states/main_menu_state", function(o) {
 	local origSibling = o.onSiblingAdded;
 	o.onSiblingAdded = function ( _stateName )
 	{
-		if (_stateName == "TacticalState" && this.m.SelectedScenarioID == 50)
+		local spec = (_stateName == "TacticalState") ? ::BVDemonNight.TrainingMenu.specOf(this.m.SelectedScenarioID) : null;
+		if (spec != null)
 		{
 			local tacticalState = this.RootState.get(_stateName);
 			if (tacticalState != null)
 			{
+				::BVDemonNight.TrainingSpec = ("Mixed" in spec) ? null : spec;
 				tacticalState.setScenario(this.new("scripts/scenarios/tactical/demon_night_training"));
 			}
 			return;
@@ -22,11 +74,7 @@
 		local result = origList.call(this);
 		if (::BVDemonNight.Config.TrainingBattleEnabled)
 		{
-			result.push({
-				id = 50,
-				name = "Тренировка демонов (Demon Night)",
-				description = "[p=c]Тестовый бой: отряд против демонов Demon Night. Проверка навыков демонов и тактики.[/p]"
-			});
+			foreach (e in ::BVDemonNight.TrainingMenu.entries()) result.push(e);
 		}
 		return result;
 	};
