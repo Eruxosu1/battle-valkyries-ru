@@ -8,6 +8,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 	m = {
 		Pattern = "single",
 		Hits = 1,
+		Reach = 2,
 		DmgMin = 12,
 		DmgMax = 18,
 		Cost = 4,
@@ -89,6 +90,42 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 			_user.setTile(land);
 		}
 
+		// Evolved patterns (stage III, TZ 4): a straight line from the user through the target (trajectory), or an area
+		// around the target (zone). Every enemy found is struck once per hit.
+		if (pattern == "line")
+		{
+			local dir = _user.getTile().getDirectionTo(_targetTile);
+			local t = _user.getTile();
+			local hit = 0;
+			for (local k = 0; k < this.m.Reach; k++)
+			{
+				if (!t.hasNextTile(dir)) break;
+				t = t.getNextTile(dir);
+				if (!t.IsOccupiedByActor) continue;
+				local e = t.getEntity();
+				if (e == null || e.isAlliedWith(_user) || !e.isAlive()) continue;
+				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e, false); }
+				hit++;
+			}
+			::logInfo("[Demon Night][Attack] " + this.getName() + " line hits " + hit);
+			return true;
+		}
+		if (pattern == "zone")
+		{
+			local hit = 0;
+			local tiles = [ _targetTile ];
+			for (local dir = 0; dir < 6; dir++) { if (_targetTile.hasNextTile(dir)) tiles.push(_targetTile.getNextTile(dir)); }
+			foreach (t in tiles)
+			{
+				if (!t.IsOccupiedByActor) continue;
+				local e = t.getEntity();
+				if (e == null || e.isAlliedWith(_user) || !e.isAlive()) continue;
+				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e, false); }
+				hit++;
+			}
+			::logInfo("[Demon Night][Attack] " + this.getName() + " zone hits " + hit);
+			return true;
+		}
 		if (pattern == "whirl")
 		{
 			local hit = 0;

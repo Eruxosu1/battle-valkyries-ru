@@ -12,6 +12,7 @@
 			Attacks = [ "Когтистый разрез", "Разрывающий укус", "Рассечение двумя когтями", "Хищный прыжок", "Раздирающий вихрь" ],
 			AttackIds = [ "bv_demon_night.attack.carnivore.claw_cut", "bv_demon_night.attack.carnivore.bite", "bv_demon_night.attack.carnivore.twin_claw", "bv_demon_night.attack.carnivore.pounce", "bv_demon_night.attack.carnivore.whirl" ],
 			AttackIdsII = [ "bv_demon_night.attack.carnivore.claw_cut_ii", "bv_demon_night.attack.carnivore.bite_ii", "bv_demon_night.attack.carnivore.twin_claw_ii", "bv_demon_night.attack.carnivore.pounce_ii", "bv_demon_night.attack.carnivore.whirl_ii" ],
+			AttackIdsIII = [ "bv_demon_night.attack.carnivore.claw_cut_iii", "bv_demon_night.attack.carnivore.bite_iii", "bv_demon_night.attack.carnivore.twin_claw_iii", "bv_demon_night.attack.carnivore.pounce_iii", "bv_demon_night.attack.carnivore.whirl_iii" ],
 			RangedAttack = "Кровавый сгусток"
 		},
 		oni = {
