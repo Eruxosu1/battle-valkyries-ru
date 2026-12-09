@@ -29,6 +29,7 @@
 			Move = [ "bv_demon_night.move.slime_sink", "bv_demon_night.move.kraken_rush", "bv_demon_night.move.pull_thread" ],
 			Attacks = [ "Щупальцевый удар", "Многорукий разрыв", "Органический захват", "Веер конечностей", "Выстрел наростом" ],
 			AttackIds = [ "bv_demon_night.attack.grotesque.tentacle_strike", "bv_demon_night.attack.grotesque.multi_rend", "bv_demon_night.attack.grotesque.organic_grip", "bv_demon_night.attack.grotesque.limb_fan", "bv_demon_night.attack.grotesque.growth_shot" ],
+			AttackIdsII = [ "bv_demon_night.attack.grotesque.tentacle_strike_ii", "bv_demon_night.attack.grotesque.multi_rend_ii", "bv_demon_night.attack.grotesque.organic_grip_ii", "bv_demon_night.attack.grotesque.limb_fan_ii", "bv_demon_night.attack.grotesque.growth_shot_ii" ],
 			RangedAttack = "Выстрел наростом"
 		},
 		ocular = {
@@ -55,7 +56,7 @@
 		"03" = { Name = "Багровый рогатый", Family = "oni", Abilities = [ "Кровавые когти", "Багровый разлом крови" ], AbilityIds = [ "bv_demon_night.clan.03.bloody_claws", "bv_demon_night.clan.03.crimson_split" ], AbilityIdsII = [ "bv_demon_night.clan.03.bloody_claws_ii", "bv_demon_night.clan.03.crimson_split_ii" ] },
 		"04" = { Name = "Пепельный рогач", Family = "oni", Abilities = [ "Пепельный скачок", "Рассечение" ], AbilityIds = [ "bv_demon_night.clan.04.ash_leap", "bv_demon_night.clan.04.slash" ], AbilityIdsII = [ "bv_demon_night.clan.04.ash_leap_ii", "bv_demon_night.clan.04.slash_ii" ] },
 		"05" = { Name = "Пурпурный Они", Family = "oni", Abilities = [ "Демонический захват", "Пурпурная волна" ], AbilityIds = [ "bv_demon_night.clan.05.demonic_grasp", "bv_demon_night.clan.05.purple_wave" ], AbilityIdsII = [ "bv_demon_night.clan.05.demonic_grasp_ii", "bv_demon_night.clan.05.purple_wave_ii" ] },
-		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ], AbilityIds = [ "bv_demon_night.clan.06.tentacle_grip", "bv_demon_night.clan.06.many_arms" ] },
+		"06" = { Name = "Оливковый гротеск", Family = "grotesque", Abilities = [ "Щупальцевый захват", "Многорукий удар" ], AbilityIds = [ "bv_demon_night.clan.06.tentacle_grip", "bv_demon_night.clan.06.many_arms" ], AbilityIdsII = [ "bv_demon_night.clan.06.tentacle_grip_ii", "bv_demon_night.clan.06.many_arms_ii" ] },
 		"07" = { Name = "Сумрачный Они", Family = "carnivore", Abilities = [ "Теневая поступь", "Удар из сумрака" ], AbilityIds = [ "bv_demon_night.clan.07.shadow_walk", "bv_demon_night.clan.07.shadow_strike" ], AbilityIdsII = [ "bv_demon_night.clan.07.shadow_walk_ii", "bv_demon_night.clan.07.shadow_strike_ii" ] },
 		"08" = { Name = "Многоглазый мутант", Family = "ocular", Abilities = [ "Всевидящая метка", "Глазной выстрел" ], AbilityIds = [ "bv_demon_night.clan.08.all_seeing_mark", "bv_demon_night.clan.08.eye_shot" ] },
 		"09" = { Name = "Кровожадный многозубый", Family = "carnivore", Abilities = [ "Мясорубка", "Разрывающий укус ужаса" ], AbilityIds = [ "bv_demon_night.clan.09.meat_grinder", "bv_demon_night.clan.09.rending_bite" ], AbilityIdsII = [ "bv_demon_night.clan.09.meat_grinder_ii", "bv_demon_night.clan.09.rending_bite_ii" ] },
