@@ -5,14 +5,12 @@
 //   - no other evolved demon this battle (limit 1 for the whole demon side).
 // On its turn, when the conditions hold, the demon enters a cocoon: it does not act or move that turn.
 // On its next turn the cocoon breaks and the demon is in stage III.
-// Absorption = a fighter killed by a feeding skill: "Пожирающий Укус" (test skill) or clan 11's "Пожирающий бросок".
-// Kills and absorptions are counted in the damage hook. Cocoon blocks actions by zeroing AP and the move pool.
+// Kills are counted in the damage hook. Absorptions are counted by the absorption skill (demon_absorb_skill.nut). Cocoon blocks actions by zeroing AP and the move pool.
 ::BVDemonNight.Evolve <- {
 	Battle = 0,
 	Limit = 1,
 	Needs = 3,
 	RoundsAfterAwaken = 4,
-	AbsorbSkills = [ "bv_demon_night.attack.feed", "bv_demon_night.clan.11.devouring_hurl" ],
 
 	function reset()
 	{
@@ -32,12 +30,7 @@
 		_attacker.m.Victims[key] <- true;
 		local f = _attacker.getFlags();
 		f.set("BVKills", f.get("BVKills") + 1);
-		local sid = (_skill != null) ? _skill.getID() : null;
-		if (sid != null && this.AbsorbSkills.find(sid) != null)
-		{
-			f.set("BVAbsorbs", f.get("BVAbsorbs") + 1);
-		}
-		::logInfo("[Demon Night][Evolve] " + _attacker.getName() + " kills " + _victim.getName() + " (kills " + f.get("BVKills") + ", absorbs " + f.get("BVAbsorbs") + ")");
+		::logInfo("[Demon Night][Evolve] " + _attacker.getName() + " kills " + _victim.getName() + " (kills " + f.get("BVKills") + ")");
 	},
 
 	function eligible( _actor )

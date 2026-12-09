@@ -35,8 +35,17 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 	function onAnySkillUsed( skill, target, p )
 	{
 		if (skill != this) return;
-		p.DamageRegularMin = this.m.DmgMin;
-		p.DamageRegularMax = this.m.DmgMax;
+		// Stage multiplier (placeholder until stage II/III versions exist): I x1.0, II x1.25, III x1.5.
+		local mult = 1.0;
+		try
+		{
+			local st = this.getContainer().getActor().m.Profile.Stage;
+			if (st == "II") mult = 1.25;
+			if (st == "III") mult = 1.5;
+		}
+		catch (e) {}
+		p.DamageRegularMin = this.m.DmgMin * mult;
+		p.DamageRegularMax = this.m.DmgMax * mult;
 		p.DamageArmorMult = 1.0;
 	},
 
