@@ -1,3 +1,13 @@
+// A flag that was never set reads as false in Squirrel; arithmetic and ordering on it raise an error.
+// Num() returns the number stored under the key, or 0. Defined here because evolution, absorption and the damage
+// cap all read counters through it (the helper was lost in an earlier change, so every evolution turn raised
+// "the index 'Num' does not exist" and the evolution state never advanced).
+::BVDemonNight.Num <- function ( _actor, _key )
+{
+	local v = _actor.getFlags().get(_key);
+	return (typeof v == "integer" || typeof v == "float") ? v : 0;
+};
+
 // Demon evolution (TZ 5). Conditions, all required:
 //   - the demon has awakened (stage II);
 //   - 4 full rounds have passed since the awakening;
