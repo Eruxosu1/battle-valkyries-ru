@@ -49,6 +49,41 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		return ("Profile" in this.m) ? this.m.Profile : null;
 	}
 
+	// Demons use only their own skills: remove the vanilla attack and active skills (and the zombie bite by name),
+	// whatever their ID. Our skills keep the "bv_demon_night." prefix. Runs at creation and at each combat start,
+	// because some vanilla skills are granted later (the bite was still present after the first pass).
+	function stripVanillaSkills()
+	{
+		try
+		{
+			local removed = 0;
+			foreach (ref in this.getSkills().query(0x7FFFFFFF, true))
+			{
+				local sk = ref;
+				local id = sk.getID();
+				if (typeof id == "string" && id.find("bv_demon_night.") == 0) continue;
+				local attack = false;
+				try { attack = sk.isActive() || sk.m.IsAttack || sk.getName() == "Укус восставшего"; } catch (e) {}
+				if (!attack) continue;
+				::logInfo("[Demon Night][Skills] remove vanilla: " + id + " (" + sk.getName() + ")");
+				this.getSkills().remove(sk);
+				removed++;
+			}
+			::logInfo("[Demon Night][Skills] vanilla skills removed: " + removed);
+		}
+		catch (e)
+		{
+			::logWarning("[Demon Night][Skills] could not remove vanilla skills: " + e);
+		}
+	}
+
+	// Re-check at combat start: vanilla skills granted after creation are removed too.
+	function onCombatStart()
+	{
+		try { this.zombie_knight.onCombatStart(); } catch (e) {}
+		this.stripVanillaSkills();
+	}
+
 	function onInit()
 	{
 		this.zombie_knight.onInit();
@@ -106,28 +141,8 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		if (!("Statistics" in this)) this.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		if (!("Statistics" in this.m)) this.m.rawset("Statistics", { Kills = 0, Hits = 0, Damage = 0 });
 		// Movement skill (stage 3, first one implemented): every ordinary demon has Shadow Step for now.
-		// Demons use only their own skills: remove the vanilla active skills the base class gave them.
-		// Source: skill_container.nut (queryActives, remove). Our skills all have IDs starting with "bv_demon_night.".
-		try
-		{
-			local removed = 0;
-			// queryActives() skips hidden skills, and the vanilla bite is hidden: query everything, including hidden.
-			foreach (ref in this.getSkills().query(0x7FFFFFFF, true))
-			{
-				local sk = ref;
-				if (!sk.isActive()) continue;
-				local id = sk.getID();
-				if (typeof id == "string" && id.find("bv_demon_night.") == 0) continue;
-				::logInfo("[Demon Night][Skills] remove vanilla: " + id);
-				this.getSkills().remove(sk);
-				removed++;
-			}
-			::logInfo("[Demon Night][Skills] vanilla active skills removed: " + removed);
-		}
-		catch (e)
-		{
-			::logWarning("[Demon Night][Skills] could not remove vanilla skills: " + e);
-		}
+		// Demons use only their own skills (see stripVanillaSkills).
+		this.stripVanillaSkills();
 		if (useProfile && this.profileOrNull() != null)
 		{
 			// Skills of the profile: family attacks + clan abilities at the demon's stage, the family movement pool.
