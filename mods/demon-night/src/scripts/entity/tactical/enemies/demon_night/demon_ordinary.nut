@@ -43,6 +43,12 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		catch (e) { ::BVDemonNight.warn("corpse removal failed: " + e); }
 	}
 
+	// A missing key throws in Squirrel: the profile is read only through this guarded accessor.
+	function profileOrNull()
+	{
+		return ("Profile" in this.m) ? this.m.Profile : null;
+	}
+
 	function onInit()
 	{
 		this.zombie_knight.onInit();
@@ -60,25 +66,25 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 			spec = ::BVDemonNight.Spawn.take();
 			if (spec == null) spec = useProfile ? ::BVDemonNight.Loadout.randomSpec() : { Family = "carnivore", Clan = null, Stage = "I" };
 			this.m.Profile <- ::BVDemonNight.Registry.profile(spec.Family, spec.Clan, spec.Stage);
-			::logInfo("[Demon Night][Profile] " + this.m.Profile.FamilyName + (spec.Clan != null ? (" clan " + spec.Clan) : " wild") + " stage " + this.m.Profile.Stage);
+			::logInfo("[Demon Night][Profile] " + this.profileOrNull().FamilyName + (spec.Clan != null ? (" clan " + spec.Clan) : " wild") + " stage " + this.profileOrNull().Stage);
 		}
 		catch (e) { ::BVDemonNight.warn("profile failed: " + e); }
 		// Ocular demons fight at range (TZ 2); the others are melee with the occasional long attack.
-		if (useProfile && this.m.Profile != null && this.m.Profile.Family == "ocular") this.getFlags().set("BVDemonRanged", true);
+		if (useProfile && this.profileOrNull() != null && this.profileOrNull().Family == "ocular") this.getFlags().set("BVDemonRanged", true);
 		// Combat stats from the company (systems/demon_stats.nut). Hit points stay on their own logic.
 		try { ::BVDemonNight.Stats.apply(this, p, this.getFlags().get("BVDemonRanged") == true); } catch (e) { ::BVDemonNight.warn("stats apply failed: " + e); }
 		// Clan marker (awakening applies to clan demons only). Wild demons (no clan) keep no marker.
-		if (this.m.Profile != null && this.m.Profile.Clan != null) this.getFlags().set("BVDemonClan", this.m.Profile.Clan);
+		if (this.profileOrNull() != null && this.profileOrNull().Clan != null) this.getFlags().set("BVDemonClan", this.profileOrNull().Clan);
 		this.m.CurrentProperties = clone p;
 		// A demon requested at stage II or III (training battle) starts awakened / evolved, with the stage stat bonuses.
 		try
 		{
-			if (this.m.Profile != null && this.m.Profile.Stage != "I" && this.m.Profile.Clan != null)
+			if (this.profileOrNull() != null && this.profileOrNull().Stage != "I" && this.profileOrNull().Clan != null)
 			{
 				this.getFlags().set("BVDemonAwakened", true);
 				this.getFlags().set("BVDemonAwakenRound", 0);
 				::BVDemonNight.Awaken.scaleStats(this, ::BVDemonNight.Config.AwakenStatMult);
-				if (this.m.Profile.Stage == "III")
+				if (this.profileOrNull().Stage == "III")
 				{
 					this.getFlags().set("BVDemonEvolved", true);
 					::BVDemonNight.Awaken.scaleStats(this, ::BVDemonNight.Config.EvolveStatMult);
@@ -122,7 +128,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		{
 			::logWarning("[Demon Night][Skills] could not remove vanilla skills: " + e);
 		}
-		if (useProfile && this.m.Profile != null)
+		if (useProfile && this.profileOrNull() != null)
 		{
 			// Skills of the profile: family attacks + clan abilities at the demon's stage, the family movement pool.
 			::BVDemonNight.Loadout.sync(this);

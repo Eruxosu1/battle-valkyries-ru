@@ -8,7 +8,7 @@ this.demon_family_carnivore_whirl <- this.inherit("scripts/skills/actives/demon_
 		DmgMin = 10,
 		DmgMax = 14,
 		Cost = 5,
-		Fatigue = demon_family_carnivore_whirl0,
+		Fatigue = 12,
 		MinRange = 1,
 		MaxRange = 1
 	}

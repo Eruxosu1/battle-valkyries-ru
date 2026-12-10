@@ -50,8 +50,8 @@ this.demon_absorb_skill <- this.inherit("scripts/skills/skill", {
 		_user.setTile(_targetTile);
 		_targetTile.Properties.remove("Corpse");
 		local f = _user.getFlags();
-		f.set("BVAbsorbs", f.get("BVAbsorbs") + 1);
-		::logInfo("[Demon Night][Absorb] " + _user.getName() + " eats a corpse at " + _targetTile.Coords.X + "," + _targetTile.Coords.Y + " (absorbs " + f.get("BVAbsorbs") + ")");
+		f.set("BVAbsorbs", ::BVDemonNight.Num(_user, "BVAbsorbs") + 1);
+		::logInfo("[Demon Night][Absorb] " + _user.getName() + " eats a corpse at " + _targetTile.Coords.X + "," + _targetTile.Coords.Y + " (absorbs " + ::BVDemonNight.Num(_user, "BVAbsorbs") + ")");
 		return true;
 	}
 });

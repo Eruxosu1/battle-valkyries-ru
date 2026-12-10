@@ -29,8 +29,8 @@
 		if (key in _attacker.m.Victims) return;
 		_attacker.m.Victims[key] <- true;
 		local f = _attacker.getFlags();
-		f.set("BVKills", f.get("BVKills") + 1);
-		::logInfo("[Demon Night][Evolve] " + _attacker.getName() + " kills " + _victim.getName() + " (kills " + f.get("BVKills") + ")");
+		f.set("BVKills", ::BVDemonNight.Num(_attacker, "BVKills") + 1);
+		::logInfo("[Demon Night][Evolve] " + _attacker.getName() + " kills " + _victim.getName() + " (kills " + ::BVDemonNight.Num(_attacker, "BVKills") + ")");
 	},
 
 	function eligible( _actor )
@@ -38,9 +38,9 @@
 		local f = _actor.getFlags();
 		if (f.get("BVDemonAwakened") != true) return false;
 		if (f.get("BVDemonEvolved") == true) return false;
-		if (f.get("BVKills") < this.Needs) return false;
-		if (f.get("BVAbsorbs") < this.Needs) return false;
-		if (::Time.getRound() - f.get("BVDemonAwakenRound") < this.RoundsAfterAwaken) return false;
+		if (::BVDemonNight.Num(_actor, "BVKills") < this.Needs) return false;
+		if (::BVDemonNight.Num(_actor, "BVAbsorbs") < this.Needs) return false;
+		if (::Time.getRound() - ::BVDemonNight.Num(_actor, "BVDemonAwakenRound") < this.RoundsAfterAwaken) return false;
 		if (this.Battle >= this.Limit) return false;
 		return true;
 	},
@@ -54,7 +54,7 @@
 		local r = ::Time.getRound();
 
 		// The cocoon breaks on the next turn: the demon is evolved.
-		if (f.get("BVCocoonRound") != null && f.get("BVCocoonRound") < r)
+		if (::BVDemonNight.Num(_actor, "BVCocoonRound") > 0 && ::BVDemonNight.Num(_actor, "BVCocoonRound") < r)
 		{
 			f.set("BVCocoonRound", null);
 			f.set("BVDemonEvolved", true);
@@ -66,7 +66,7 @@
 			return;
 		}
 
-		if (f.get("BVCocoonRound") == r) return;   // already in the cocoon this round: blocked
+		if (::BVDemonNight.Num(_actor, "BVCocoonRound") == r) return;   // already in the cocoon this round: blocked
 		if (!this.eligible(_actor)) return;
 
 		// Enter the cocoon: no action and no movement this turn.

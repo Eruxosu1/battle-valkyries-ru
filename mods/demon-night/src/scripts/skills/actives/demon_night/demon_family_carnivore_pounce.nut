@@ -8,7 +8,7 @@ this.demon_family_carnivore_pounce <- this.inherit("scripts/skills/actives/demon
 		DmgMin = 14,
 		DmgMax = 20,
 		Cost = 5,
-		Fatigue = demon_family_carnivore_pounce0,
+		Fatigue = 12,
 		MinRange = 2,
 		MaxRange = 3
 	}

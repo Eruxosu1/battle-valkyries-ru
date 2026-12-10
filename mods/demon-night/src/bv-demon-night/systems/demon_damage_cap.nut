@@ -22,7 +22,7 @@
 		local f = _actor.getFlags();
 		if (f.get("BVDemonCapRound") != ::Time.getRound()) return false;
 		local cap = (this.shareOf(_actor) * _actor.getHitpointsMax()).tointeger();
-		return f.get("BVDemonCapLoss") >= cap;
+		return ::BVDemonNight.Num(_actor, "BVDemonCapLoss") >= cap;
 	},
 
 	function apply( _actor, _hpBefore )

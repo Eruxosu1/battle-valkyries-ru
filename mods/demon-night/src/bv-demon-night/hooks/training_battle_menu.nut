@@ -14,13 +14,13 @@
 	{
 		if (_id == 50) return { Mixed = true };
 		if (_id >= 51 && _id <= 55) return { Family = this.WildFamilies[_id - 51], Clan = null, Stage = "I" };
-		local base = (_id / 100) * 100;
-		local n = _id - base;
-		if (n >= 1 && n <= 15 && (base == 100 || base == 200 || base == 300))
+		local baseVal = (_id / 100) * 100;
+		local n = _id - baseVal;
+		if (n >= 1 && n <= 15 && (baseVal == 100 || baseVal == 200 || baseVal == 300))
 		{
 			local clan = n < 10 ? ("0" + n) : ("" + n);
 			if (!(clan in ::BVDemonNight.Registry.Clans)) return null;
-			return { Family = ::BVDemonNight.Registry.Clans[clan].Family, Clan = clan, Stage = base == 100 ? "I" : (base == 200 ? "II" : "III") };
+			return { Family = ::BVDemonNight.Registry.Clans[clan].Family, Clan = clan, Stage = baseVal == 100 ? "I" : (baseVal == 200 ? "II" : "III") };
 		}
 		return null;
 	},
