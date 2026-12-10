@@ -105,7 +105,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 				if (!t.IsOccupiedByActor) continue;
 				local e = t.getEntity();
 				if (e == null || e.isAlliedWith(_user) || !e.isAlive()) continue;
-				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e, false); }
+				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e); }
 				hit++;
 			}
 			::logInfo("[Demon Night][Attack] " + this.getName() + " line hits " + hit);
@@ -121,7 +121,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 				if (!t.IsOccupiedByActor) continue;
 				local e = t.getEntity();
 				if (e == null || e.isAlliedWith(_user) || !e.isAlive()) continue;
-				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e, false); }
+				for (local h = 0; h < this.m.Hits; h++) { if (!e.isAlive()) break; this.attackEntity(_user, e); }
 				hit++;
 			}
 			::logInfo("[Demon Night][Attack] " + this.getName() + " zone hits " + hit);
@@ -137,7 +137,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 				if (!t.IsOccupiedByActor) continue;
 				local e = t.getEntity();
 				if (e == null || e.isAlliedWith(_user)) continue;
-				this.attackEntity(_user, e, false);
+				this.attackEntity(_user, e);
 				hit++;
 			}
 			::logInfo("[Demon Night][Attack] " + this.getName() + " whirl hits " + hit);
@@ -147,7 +147,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 		for (local h = 0; h < this.m.Hits; h++)
 		{
 			if (target == null || !target.isAlive()) break;
-			this.attackEntity(_user, target, false);
+			this.attackEntity(_user, target);
 		}
 		return true;
 	}
