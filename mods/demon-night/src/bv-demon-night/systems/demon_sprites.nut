@@ -46,6 +46,8 @@
 			local body = _actor.getSprite("body");
 			body.setBrush(name);
 			body.Visible = true;
+			// Facing: the bust is drawn toward the side set in the config (vanilla zombie bodies are flipped; demons were facing the wrong way).
+			try { body.setHorizontalFlipping(::BVDemonNight.Config.DemonSpriteFlip); } catch (e) {}
 			try { body.Scale = ::BVDemonNight.Config.DemonSpriteScale; } catch (e) {}
 			try { body.Offset.Y = ::BVDemonNight.Config.DemonSpriteOffsetY; } catch (e) {}
 			foreach (n in this.Hide)
