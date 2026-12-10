@@ -14,6 +14,7 @@ this.demon_move_vanish_strike <- this.inherit("scripts/skills/actives/demon_nigh
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.vanish_strike";
 		this.m.Name = "Исчезновение и Удар";

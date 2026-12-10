@@ -14,6 +14,7 @@ this.demon_move_wind_echo <- this.inherit("scripts/skills/actives/demon_night/de
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.wind_echo";
 		this.m.Name = "Эхо Ветра";

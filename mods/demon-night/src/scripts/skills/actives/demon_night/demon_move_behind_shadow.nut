@@ -14,6 +14,7 @@ this.demon_move_behind_shadow <- this.inherit("scripts/skills/actives/demon_nigh
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.behind_shadow";
 		this.m.Name = "Тень за Спиной";

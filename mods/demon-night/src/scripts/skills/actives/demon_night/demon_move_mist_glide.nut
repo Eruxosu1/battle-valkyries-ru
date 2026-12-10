@@ -14,6 +14,7 @@ this.demon_move_mist_glide <- this.inherit("scripts/skills/actives/demon_night/d
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.mist_glide";
 		this.m.Name = "Скольжение Тумана";

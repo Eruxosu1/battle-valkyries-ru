@@ -15,6 +15,7 @@
 ::include("bv-demon-night/systems/demon_registry.nut");
 ::include("bv-demon-night/systems/awakening.nut");
 ::include("bv-demon-night/systems/evolution.nut");
+::include("bv-demon-night/systems/opaque_skills.nut");
 ::include("bv-demon-night/systems/demon_loadout.nut");
 ::include("bv-demon-night/systems/demon_sprites.nut");
 ::include("bv-demon-night/systems/demon_stats.nut");

@@ -11,6 +11,7 @@ this.demon_absorb_skill <- this.inherit("scripts/skills/skill", {
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.absorb.corpse";
 		this.m.Name = "Поглощение";
 		this.m.Description = "Встать на клетку мёртвого бойца и съесть его тело. Один труп — одно поглощение.";

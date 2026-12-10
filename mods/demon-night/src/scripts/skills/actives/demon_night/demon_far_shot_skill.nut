@@ -8,6 +8,7 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.active.far_shot";
 		this.m.Name = "Далёкий выстрел";
 		this.m.Description = "Демон бьёт по бойцу с расстояния до 12 клеток. Первые ходы боя ждёт, чтобы отряд разделился.";

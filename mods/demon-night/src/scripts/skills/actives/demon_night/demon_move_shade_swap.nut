@@ -14,6 +14,7 @@ this.demon_move_shade_swap <- this.inherit("scripts/skills/actives/demon_night/d
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.shade_swap";
 		this.m.Name = "Обмен Тени";

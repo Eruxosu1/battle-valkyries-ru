@@ -14,6 +14,7 @@ this.demon_move_pull_thread <- this.inherit("scripts/skills/actives/demon_night/
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.pull_thread";
 		this.m.Name = "Нить Притяжения";

@@ -4,6 +4,7 @@ this.demon_melee_gale_skill <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.attack.gale";
 		this.m.Name = "Разрубающий Вихрь";
 		this.m.Description = "Удар по дуге: поражает цель и соседнюю клетку рядом с ней.";

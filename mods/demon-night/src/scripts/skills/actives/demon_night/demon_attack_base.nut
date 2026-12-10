@@ -19,6 +19,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.Type = this.Const.SkillType.Active;
 		this.m.IsSerialized = false;
 		this.m.IsActive = true;

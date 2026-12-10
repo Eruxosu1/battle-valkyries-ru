@@ -4,6 +4,7 @@ this.demon_melee_feed_skill <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.attack.feed";
 		this.m.Name = "Пожирающий Укус";
 		this.m.Description = "Укус, который восстанавливает демону часть здоровья.";

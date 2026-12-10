@@ -14,6 +14,7 @@ this.demon_move_night_crossing <- this.inherit("scripts/skills/actives/demon_nig
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.night_crossing";
 		this.m.Name = "Перекрёсток Ночи";

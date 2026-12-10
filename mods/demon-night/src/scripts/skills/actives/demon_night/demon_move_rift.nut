@@ -14,6 +14,7 @@ this.demon_move_rift <- this.inherit("scripts/skills/actives/demon_night/demon_m
 
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.demon_move_base.create();
 		this.m.ID = "bv_demon_night.move.rift";
 		this.m.Name = "Раскол Пространства";

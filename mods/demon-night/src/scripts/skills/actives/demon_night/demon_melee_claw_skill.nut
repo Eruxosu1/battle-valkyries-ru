@@ -4,6 +4,7 @@ this.demon_melee_claw_skill <- this.inherit("scripts/skills/skill", {
 	m = {},
 	function create()
 	{
+		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.attack.claw";
 		this.m.Name = "Коготь Рассекающий Луну";
 		this.m.Description = "Два быстрых удара когтями по одной цели.";
