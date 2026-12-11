@@ -103,6 +103,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(ROOT, "build", "demon_sprites"))
     ap.add_argument("--max-size", type=int, default=256)
     ap.add_argument("--keep-bg", action="store_true")
+    ap.add_argument("--mirror", action="store_true", help="flip every picture left-right, so a demon drawn facing right faces left (towards the company)")
     ap.add_argument("--nut", default=DEFAULT_NUT)
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--write-nut", action="store_true", help="also write the sprite manifest (normally tools/build_demon_brush.py does it after the brush exists)")
@@ -150,6 +151,8 @@ def main():
         else:
             img, changed = remove_white_bg(img)
         img = trim(img)
+        if a.mirror:
+            img = img.transpose(Image.FLIP_LEFT_RIGHT)
         if max(img.size) > a.max_size:
             s = a.max_size / float(max(img.size))
             img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
