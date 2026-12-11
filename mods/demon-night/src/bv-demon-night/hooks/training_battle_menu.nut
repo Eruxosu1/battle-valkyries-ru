@@ -58,7 +58,7 @@
 		try { selId = this.m.SelectedScenarioID; } catch (e) { selId = "?"; }
 		::logInfo("[Demon Night][Menu] sibling " + _stateName + " selected=" + selId);
 		local spec = (_stateName == "TacticalState") ? ::BVDemonNight.TrainingMenu.specOf(this.m.SelectedScenarioID) : null;
-		if (_stateName == "TacticalState") ::logInfo("[Demon Night][Menu] spec for " + selId + " = " + (spec == null ? "null" : ("Clan" in spec ? "clan " + spec.Clan : "wild")));
+		if (_stateName == "TacticalState") ::logInfo("[Demon Night][Menu] spec for " + selId + " = " + (spec == null ? "null" : (spec.Clan != null ? "clan " + spec.Clan : "wild")));
 		if (spec != null)
 		{
 			local tacticalState = this.RootState.get(_stateName);
