@@ -159,6 +159,6 @@
 	TrainingSelectedCount = 4,        // demons placed when a specific demon is chosen in the training menu
 	UseDemonSprites = true,           // use the portraits listed in config/demon_sprites.nut (falls back to the zombie knight art)
 	DemonSpriteScale = 1.0,           // size of the demon bust sprite (tune after the first look in game)
-	DemonSpriteOffsetY = 0            // vertical shift of the bust sprite, pixels
+	DemonSpriteOffsetY = 25           // vertical shift of the bust, pixels: raised so the feet stay above the tile (tune: +/-)
 	DemonSpriteFlip = true,           // mirror the demon bust horizontally so it faces the player side (flip if it still looks away)
 };
