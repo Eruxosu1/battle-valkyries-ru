@@ -1,9 +1,9 @@
 // Adds the Demon Night training battles to the "Выбор сценария" list and launches them.
 //   50        - the old mixed pack (random demons);
 //   51..55    - one wild demon of a family (Плотоядные, Они, Гротескные, Окоморфы, Флориды);
-//   101..115  - clan 01..15, stage I (обычный);
-//   201..215  - clan 01..15, stage II (пробуждённый);
-//   301..315  - clan 01..15, stage III (эволюционный).
+//   56..70    - clan 01..15, stage I (обычный);
+//   71..85    - clan 01..15, stage II (пробуждённый);
+//   86..99    - clan 01..14, stage III (эволюционный).
 // The chosen demon is stored in ::BVDemonNight.TrainingSpec and read by the training scenario.
 // Wraps the Legends main-menu hook: the original list and switch are kept, our entries are appended.
 ::BVDemonNight.TrainingMenu <- {
@@ -14,13 +14,16 @@
 	{
 		if (_id == 50) return { Mixed = true };
 		if (_id >= 51 && _id <= 55) return { Family = this.WildFamilies[_id - 51], Clan = null, Stage = "I" };
-		local baseVal = (_id / 100) * 100;
-		local n = _id - baseVal;
-		if (n >= 1 && n <= 15 && (baseVal == 100 || baseVal == 200 || baseVal == 300))
+		// Clan entries live in 56..99 (the range the game already accepts for our menu entries): stage I = 56..70,
+		// stage II = 71..85, stage III = 86..99 (clans 01..14; clan 15 has no stage III entry).
+		local idx = _id - 56;
+		if (idx >= 0 && idx < 44)
 		{
+			local stageIdx = idx / 15;
+			local n = (idx % 15) + 1;
 			local clan = n < 10 ? ("0" + n) : ("" + n);
 			if (!(clan in ::BVDemonNight.Registry.Clans)) return null;
-			return { Family = ::BVDemonNight.Registry.Clans[clan].Family, Clan = clan, Stage = baseVal == 100 ? "I" : (baseVal == 200 ? "II" : "III") };
+			return { Family = ::BVDemonNight.Registry.Clans[clan].Family, Clan = clan, Stage = stageIdx == 0 ? "I" : (stageIdx == 1 ? "II" : "III") };
 		}
 		return null;
 	},
@@ -35,14 +38,15 @@
 			local fam = this.WildFamilies[i];
 			list.push({ id = 51 + i, name = "Дикий демон: " + R.Families[fam].Name, description = "[p=c]Тестовый бой против диких демонов семейства «" + R.Families[fam].Name + "» (навыки семьи, уровень I).[/p]" });
 		}
-		local stages = [ [ 100, "обычный (I)" ], [ 200, "пробуждённый (II)" ], [ 300, "эволюционный (III)" ] ];
+		local stages = [ [ 0, "обычный (I)" ], [ 15, "пробуждённый (II)" ], [ 30, "эволюционный (III)" ] ];
 		foreach (st in stages)
 		{
 			for (local n = 1; n <= 15; n++)
 			{
 				local clan = n < 10 ? ("0" + n) : ("" + n);
 				if (!(clan in R.Clans)) continue;
-				list.push({ id = st[0] + n, name = "Клан " + clan + " " + R.Clans[clan].Name + " - " + st[1], description = "[p=c]Тестовый бой против демонов клана " + clan + " «" + R.Clans[clan].Name + "», " + st[1] + ". Семья: " + R.Families[R.Clans[clan].Family].Name + ".[/p]" });
+				if (st[0] + n - 1 + 56 > 99) continue;
+				list.push({ id = 56 + st[0] + (n - 1), name = "Клан " + clan + " " + R.Clans[clan].Name + " - " + st[1], description = "[p=c]Тестовый бой против демонов клана " + clan + " «" + R.Clans[clan].Name + "», " + st[1] + ". Семья: " + R.Families[R.Clans[clan].Family].Name + ".[/p]" });
 			}
 		}
 		return list;
