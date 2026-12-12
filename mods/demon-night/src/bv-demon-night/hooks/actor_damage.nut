@@ -45,6 +45,7 @@
 	q.onTurnStart = @(__original) function()
 	{
 		local r = __original();
+		try { if (this.getFlags().get("BVDemon") == true) ::BVDemonNight.NoRiseSweep(); } catch (e) {}
 		try
 		{
 			if (this.getHitpoints() <= 0 && this.isAlive())
