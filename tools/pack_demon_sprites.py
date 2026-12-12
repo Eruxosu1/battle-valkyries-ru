@@ -99,7 +99,7 @@ def trim(img):
 
 def bust_mask(img):
     """Keep the head and shoulders; drop the bottom 18% outside an ellipse, so the bust ends in a rounded edge."""
-    from PIL import ImageDraw
+    from PIL import Image, ImageDraw
     img = img.convert("RGBA")
     w, h = img.size
     mask = Image.new("L", (w, h), 0)
