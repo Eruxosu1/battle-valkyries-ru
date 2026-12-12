@@ -52,9 +52,12 @@
 		local e = ::BVDemonNight.SkillAssets.lookup(_id);
 		if (e == null || e.Icon == "") { ::logInfo("[Demon Night][Popup] no icon for " + _id); return; }
 		if (_user == null) return;
+		// The popup takes a sprite name from the icon brush (entity_dn_icons), not a file path: dn_icon_<file stem>.
+		local stem = e.Icon.slice(e.Icon.find("demon_night/") + 12);
+		local sprite = "dn_icon_" + stem.slice(0, stem.len() - 4);
 		local S = ::Const.Tactical.Settings;
-		::Tactical.spawnIconEffect(e.Icon, _user.getTile(), S.SkillIconOffsetX, S.SkillIconOffsetY, S.SkillIconScale, S.SkillIconFadeInDuration, S.SkillIconStayDuration, S.SkillIconFadeOutDuration, S.SkillIconMovement);
-		::logInfo("[Demon Night][Popup] shown " + e.Icon + " for " + _id);
+		::Tactical.spawnIconEffect(sprite, _user.getTile(), S.SkillIconOffsetX, S.SkillIconOffsetY, S.SkillIconScale, S.SkillIconFadeInDuration, S.SkillIconStayDuration, S.SkillIconFadeOutDuration, S.SkillIconMovement);
+		::logInfo("[Demon Night][Popup] shown " + sprite + " for " + _id);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Popup] skipped " + _id + ": " + ex); }
 };

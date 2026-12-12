@@ -19,10 +19,12 @@ def main():
     ap.add_argument("--src", required=True)
     ap.add_argument("--mod-src", required=True)
     ap.add_argument("--bbrusher", default=DEFAULT_EXE)
+    ap.add_argument("--pattern", default="fx_*.png", help="which PNG files to pack (icons: dn_icon_*.png)")
+    ap.add_argument("--brush-name", default="entity_dn_effects", help="brush name (entity_dn_effects for effects, entity_dn_icons for skill icons)")
     ap.add_argument("--scale", type=float, default=1.0, help="resize every effect before packing (0.5 = half size, 128 px)")
     a = ap.parse_args()
 
-    files = sorted(glob.glob(os.path.join(a.src, "fx_*.png")))
+    files = sorted(glob.glob(os.path.join(a.src, a.pattern)))
     if not files:
         sys.exit("no fx_*.png files in %s" % a.src)
     tmp = tempfile.mkdtemp(prefix="dn_effects_")
@@ -37,7 +39,7 @@ def main():
             im = im.resize((w, h), Image.LANCZOS)
         im.save(os.path.join(tmp, name + ".png"))
         sprites.append((name, w, h))
-    lines = ['<brush name="gfx/entity_dn_effects.png" version="17">']
+    lines = ['<brush name="gfx/%s.png" version="17">' % a.brush_name]
     for name, w, h in sprites:
         lines.append('  <sprite id="%s" offsetY="0" ic="FFFFFFFF" width="%d" height="%d" img="%s.png" />' % (name, w, h, name))
     lines.append("</brush>")
@@ -45,7 +47,7 @@ def main():
         f.write("\n".join(lines) + "\n")
     brush_dir = os.path.join(a.mod_src, "brushes")
     os.makedirs(brush_dir, exist_ok=True)
-    brush = os.path.join(brush_dir, "entity_dn_effects.brush")
+    brush = os.path.join(brush_dir, a.brush_name + ".brush")
     cmd = [a.bbrusher, "pack", brush, tmp]
     print("> " + " ".join(cmd))
     code = subprocess.call(cmd)
