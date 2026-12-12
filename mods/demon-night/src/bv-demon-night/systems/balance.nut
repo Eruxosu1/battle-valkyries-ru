@@ -81,10 +81,12 @@
 {
 	local s = this.snapshot();
 	local clan = _demon.getFlags().get("BVDemonClan") != null;
-	local rollMin = clan ? this.ClanRollMin : this.WildRollMin;
+	// Without valkyries the brothers' average x 0.45 is the whole base, with a 20% roll (36..45 for a 100 party).
+	local noValk = s.Valkyries == 0;
+	local rollMin = noValk ? 0.80 : (clan ? this.ClanRollMin : this.WildRollMin);
 	if (!("BalanceRoll" in _demon.m) || _demon.m.BalanceRoll <= 0.0)
 		_demon.m.BalanceRoll <- rollMin + (1.0 - rollMin) * (::Math.rand(0, 1000) / 1000.0);
-	local baseMul = clan ? this.ClanBase : this.WildBase;
+	local baseMul = noValk ? 1.0 : (clan ? this.ClanBase : this.WildBase);
 	return s.Attack * baseMul * _demon.m.BalanceRoll + s.HighBonus;
 };
 
