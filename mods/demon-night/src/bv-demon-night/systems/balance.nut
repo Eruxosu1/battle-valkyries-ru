@@ -1,5 +1,5 @@
 // Demon damage balance (stage 5). A demon's hit scales with the party it meets, not with a fixed table:
-//   A  = average weapon damage of the valkyries on the field (the weapon of each valkyrie is its main-hand item);
+//   A  = average weapon damage of EVERY fighting unit of the party on the field (main-hand weapon of each);
 //   each demon rolls its own base: A * U(0.70, 1.00) (so a 120 party gives 84..120 for the demon);
 //   + 2.5% of the weapon damage of EVERY valkyrie of level 12+ on the field, added after the roll.
 // The skill's own numbers are scaled by Power / RefAttack (RefAttack = 15), so a skill whose DmgMin is 15 hits for
@@ -49,10 +49,12 @@
 		foreach (a in ::Tactical.Entities.getInstancesOfFaction(::Const.Faction.Player))
 		{
 			if (!a.isAlive()) continue;
-			if (!this.isValkyrie(a)) continue;
-			valk++;
+			// A = average weapon damage of EVERY fighting unit of the party on the field (valkyries and brothers).
 			local w = this.weaponAvg(a);
 			if (w > 0.0) { sumW += w; n++; }
+			if (!this.isValkyrie(a)) continue;
+			valk++;
+			// The +2.5% bonus is only for valkyries of level 12 and higher.
 			local lv = 1;
 			try { lv = a.getLevel(); } catch (e) {}
 			if (lv >= this.HighLevel) { high += this.Bonus * w; nHigh++; }
