@@ -13,6 +13,7 @@
 			try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
 			try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
 			try { ::BVDemonNight.NoRiseMark(this, _attacker); } catch (e) {}
+		try { ::BVDemonNight.Passive.onHit(this, _attacker, _skill); } catch (e) {}
 			return r0;
 		}
 		::BVDemonNight.Probe.runTactical(this);
@@ -35,6 +36,7 @@
 		try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
 		try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
 		try { ::BVDemonNight.NoRiseMark(this, _attacker); } catch (e) {}
+		try { ::BVDemonNight.Passive.onHit(this, _attacker, _skill); } catch (e) {}
 		return result;
 	};
 });
@@ -46,6 +48,7 @@
 	{
 		local r = __original();
 		try { if (this.getFlags().get("BVDemon") == true) ::BVDemonNight.NoRiseSweep(); } catch (e) {}
+		try { ::BVDemonNight.Passive.onTurnStart(this); } catch (e) {}
 		try
 		{
 			if (this.getHitpoints() <= 0 && this.isAlive())

@@ -40,6 +40,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 		if (skill != this) return;
 		// Stage multiplier (placeholder until stage II/III versions exist): I x1.0, II x1.25, III x1.5.
 		local mult = 1.0;
+		try { mult *= ::BVDemonNight.Passive.meleeMult(this.getContainer().getActor(), this); } catch (e) {}
 		try
 		{
 			local st = this.getContainer().getActor().m.Profile.Stage;
