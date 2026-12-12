@@ -29,6 +29,18 @@
 // made the particles repeat on the same tile, so the speed is 1.0 (no change) until a verified way is found.
 ::BVDemonNight.SkillAssets.EffectSpeed <- 1.0;
 
+::BVDemonNight.SkillAssets.stages <- function ()
+{
+	local c0 = ::createColor("ffffff00");
+	local c1 = ::createColor("ffffffff");
+	local z = ::createVec(0, 0);
+	return [
+		{ LifeTimeMin = 0.04, LifeTimeMax = 0.04, ColorMin = c0, ColorMax = c0, ScaleMin = 0.55, ScaleMax = 0.55, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0, DirectionMin = z, DirectionMax = z, SpawnOffsetMin = z, SpawnOffsetMax = z },
+		{ LifeTimeMin = 0.16, LifeTimeMax = 0.16, ColorMin = c1, ColorMax = c1, ScaleMin = 0.65, ScaleMax = 0.65, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 },
+		{ LifeTimeMin = 0.16, LifeTimeMax = 0.16, ColorMin = c0, ColorMax = c0, ScaleMin = 0.70, ScaleMax = 0.70, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 }
+	];
+};
+
 ::BVDemonNight.SkillAssets.effect <- function ( _id, _tile )
 {
 	try
@@ -40,7 +52,9 @@
 		// One sprite per call (quantity 1): the vanilla quantity spawned a cloud of copies of the effect.
 		// Short one-shot pattern used by the Valkyries dash trail (quantity 1, lifetime 1, spawn rate 600): the effect
 		// appears and fades quickly instead of lingering as the vanilla dust template does.
-		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, 1, 600, tpl.Stages);
+		// Stages copied from the Valkyries Hu Tao dash trail (three stages, about 0.36 s in total, scale 0.55 -> 0.70).
+		local st = ::BVDemonNight.SkillAssets.stages();
+		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, 1, 600, st, ::createVec(0, 8));
 		::logInfo("[Demon Night][Effect] " + e.Effect + " at " + _tile.Coords.X + "," + _tile.Coords.Y);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Effect] skipped " + _id + ": " + ex); }
