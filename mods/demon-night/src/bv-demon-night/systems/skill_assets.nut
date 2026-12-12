@@ -30,7 +30,7 @@
 ::BVDemonNight.SkillAssets.EffectSpeed <- 1.0;
 
 // Life multiplier for the effect stages: 1.5 = 50% slower than the Valkyries Hu Tao timing (about 0.55 s in total).
-::BVDemonNight.SkillAssets.EffectLifeMult <- 2.5;
+::BVDemonNight.SkillAssets.EffectLifeMult <- 3.25;
 // Drift of the effect (diagonal, top-left to bottom-right like a blade cut). Direction and speed are tunable.
 ::BVDemonNight.SkillAssets.EffectDrift <- ::createVec(0.7, -0.7);
 ::BVDemonNight.SkillAssets.EffectSpeedPx <- 30;
