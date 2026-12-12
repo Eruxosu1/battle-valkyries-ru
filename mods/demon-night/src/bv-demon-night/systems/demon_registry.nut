@@ -10,7 +10,7 @@
 			Clans = [ "01", "07", "09" ],
 			Move = [ "bv_demon_night.move.shadow_step", "bv_demon_night.move.moon_leap", "bv_demon_night.move.vanish_strike" ],
 			Attacks = [ "Когтистый разрез", "Разрывающий укус", "Рассечение двумя когтями", "Хищный прыжок", "Раздирающий вихрь" ],
-			AttackIds = [ "bv_demon_night.attack.carnivore.claw_cut", "bv_demon_night.attack.carnivore.bite", "bv_demon_night.attack.carnivore.twin_claw", "bv_demon_night.attack.carnivore.pounce", "bv_demon_night.attack.carnivore.whirl" ],
+			AttackIds = [ "bv_demon_night.attack.carnivore.blood_clot", "bv_demon_night.attack.carnivore.claw_cut", "bv_demon_night.attack.carnivore.bite", "bv_demon_night.attack.carnivore.twin_claw", "bv_demon_night.attack.carnivore.pounce", "bv_demon_night.attack.carnivore.whirl" ],
 			AttackIdsII = [ "bv_demon_night.attack.carnivore.claw_cut_ii", "bv_demon_night.attack.carnivore.bite_ii", "bv_demon_night.attack.carnivore.twin_claw_ii", "bv_demon_night.attack.carnivore.pounce_ii", "bv_demon_night.attack.carnivore.whirl_ii" ],
 			AttackIdsIII = [ "bv_demon_night.attack.carnivore.claw_cut_iii", "bv_demon_night.attack.carnivore.bite_iii", "bv_demon_night.attack.carnivore.twin_claw_iii", "bv_demon_night.attack.carnivore.pounce_iii", "bv_demon_night.attack.carnivore.whirl_iii" ],
 			RangedAttack = "Кровавый сгусток"
@@ -20,7 +20,7 @@
 			Clans = [ "02", "03", "04", "05" ],
 			Move = [ "bv_demon_night.move.double_step", "bv_demon_night.move.wind_echo", "bv_demon_night.move.frost_stride" ],
 			Attacks = [ "Сокрушающий кулак", "Таран рогами", "Багровый разлом", "Размашистый удар", "Удар с прыжка" ],
-			AttackIds = [ "bv_demon_night.attack.oni.crushing_fist", "bv_demon_night.attack.oni.horn_ram", "bv_demon_night.attack.oni.crimson_rift", "bv_demon_night.attack.oni.wide_swing", "bv_demon_night.attack.oni.jump_strike" ],
+			AttackIds = [ "bv_demon_night.attack.oni.crimson_blow", "bv_demon_night.attack.oni.crushing_fist", "bv_demon_night.attack.oni.horn_ram", "bv_demon_night.attack.oni.crimson_rift", "bv_demon_night.attack.oni.wide_swing", "bv_demon_night.attack.oni.jump_strike" ],
 			AttackIdsII = [ "bv_demon_night.attack.oni.crushing_fist_ii", "bv_demon_night.attack.oni.horn_ram_ii", "bv_demon_night.attack.oni.crimson_rift_ii", "bv_demon_night.attack.oni.wide_swing_ii", "bv_demon_night.attack.oni.jump_strike_ii" ],
 			AttackIdsIII = [ "bv_demon_night.attack.oni.crimson_rift_iii", "bv_demon_night.attack.oni.crushing_fist_iii", "bv_demon_night.attack.oni.horn_ram_iii", "bv_demon_night.attack.oni.jump_strike_iii", "bv_demon_night.attack.oni.wide_swing_iii" ],
 			RangedAttack = "Багровый удар"

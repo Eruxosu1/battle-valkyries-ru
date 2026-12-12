@@ -6,6 +6,8 @@
 
 ::BVDemonNight.NoRiseMark <- function ( _victim, _attacker )
 {
+	// Install the resurrect guard lazily: Tactical.Entities.resurrect did not exist at battle start (install failed).
+	if (!::BVDemonNight.NoRise.rawin("Installed")) ::BVDemonNight.NoRiseInstall();
 	try
 	{
 		if (_attacker == null || _victim == null) return;
@@ -22,7 +24,9 @@
 	try
 	{
 		if (!("Entities" in ::Tactical)) return;
+		if (!("resurrect" in ::Tactical.Entities)) return;
 		local orig = ::Tactical.Entities.resurrect;
+		::BVDemonNight.NoRise.Installed <- true;
 		::Tactical.Entities.resurrect = function ( _corpse )
 		{
 			try
