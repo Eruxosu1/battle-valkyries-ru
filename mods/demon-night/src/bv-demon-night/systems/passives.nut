@@ -2,8 +2,13 @@
 //   Кровавый инстинкт (carnivore): a landed melee hit gives a charge (max 3, 4 at III); the next melee attack uses the
 //     charges: +5% / +7% / +8% damage per charge; charges are spent on that hit; all lost after 2 demon turns without damage.
 //   Живая ткань (florid): at the start of the demon's turn it regenerates 2% / 3% / 4% of max HP (not in a cocoon).
-// Not yet implemented (need the vanilla hit-info: damage type and reduction): Демоническая плоть (oni), Нестабильная
-// анатомия (grotesque), Всевидящее восприятие (ocular). The fire rule for Живая ткань needs the damage type too.
+//   Демоническая плоть (oni): incoming damage -8% / -12% / -16% (applied to the raw damage before the vanilla hit, so
+//     all hits are treated as physical; the damage type is not separated in this build). Stun resistance: not yet.
+//   Нестабильная анатомия (grotesque): each hit taken adds a mutation charge (max 3, 4 at III); each charge -3/-4/-5%
+//     raw damage; kept for the battle, lost at death.
+//   Всевидящее восприятие (ocular): ranged defence +5 / +8 / +12 (see demon_ordinary getDefense). Crit chance and the
+//     once-per-round dodge: not yet (need the vanilla crit path).
+// Not yet: the fire rule for Живая ткань (needs the damage type).
 ::BVDemonNight.Passive <- {};
 
 ::BVDemonNight.Passive.level <- function ( _actor )
@@ -92,4 +97,57 @@
 		}
 	}
 	catch (e) { ::logInfo("[Demon Night][Passive] turn start skipped: " + e); }
+};
+
+// Before the vanilla hit: reduce the raw damage of a demon that carries a damage-reduction passive.
+::BVDemonNight.Passive.beforeHit <- function ( _victim, _attacker, _skill, _hitInfo )
+{
+	try
+	{
+		if (_victim == null || _hitInfo == null) return;
+		if (_victim.getFlags().get("BVDemon") != true) return;
+		local fam = this.family(_victim);
+		local lv = this.level(_victim);
+		local pct = 0.0;
+		if (fam == "oni") pct = lv == 3 ? 0.16 : (lv == 2 ? 0.12 : 0.08);
+		if (fam == "grotesque") pct = this.mutationCharges(_victim) * (lv == 3 ? 0.05 : (lv == 2 ? 0.04 : 0.03));
+		if (pct > 0.0) _hitInfo.DamageRegular = _hitInfo.DamageRegular * (1.0 - pct);
+	}
+	catch (e) { ::logInfo("[Demon Night][Passive] before hit skipped: " + e); }
+};
+
+::BVDemonNight.Passive.mutationCharges <- function ( _actor )
+{
+	return ::BVDemonNight.Num(_actor, "BVMutCharges");
+};
+
+// After the vanilla hit: a grotesque demon that took damage gains a mutation charge (up to its maximum).
+::BVDemonNight.Passive.afterHit <- function ( _victim, _attacker, _hpBefore )
+{
+	try
+	{
+		if (_victim == null || _victim.getFlags().get("BVDemon") != true) return;
+		if (this.family(_victim) != "grotesque") return;
+		if (_victim.getHitpoints() >= _hpBefore) return;
+		local maxC = this.level(_victim) == 3 ? 4 : 3;
+		local now = this.Math.min(maxC, this.mutationCharges(_victim) + 1);
+		_victim.getFlags().set("BVMutCharges", now);
+		::logInfo("[Demon Night][Passive] Нестабильная анатомия: " + _victim.getName() + " mutation " + now + "/" + maxC);
+		::BVDemonNight.PassiveAssets.popup("demon_passive_family_grotesque_unstable_anatomy", _victim);
+	}
+	catch (e) { ::logInfo("[Demon Night][Passive] after hit skipped: " + e); }
+};
+
+// Ranged defence bonus of the ocular passive (added by the demon's getDefense for ranged attacks).
+::BVDemonNight.Passive.rangedDefenseBonus <- function ( _victim, _skill )
+{
+	try
+	{
+		if (_victim == null || _skill == null) return 0;
+		if (this.family(_victim) != "ocular") return 0;
+		if (_skill.m.MaxRange < 2) return 0;
+		local lv = this.level(_victim);
+		return lv == 3 ? 12 : (lv == 2 ? 8 : 5);
+	}
+	catch (e) { return 0; }
 };

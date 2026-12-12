@@ -212,6 +212,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		local b = vargv.len() > 1 ? vargv[1] : null;
 		local c = vargv.len() > 2 ? vargv[2] : null;
 		local d = this.zombie_knight.getDefense(a, b, c);
+		try { d += ::BVDemonNight.Passive.rangedDefenseBonus(this, b); } catch (e) {}
 		try { if (::BVDemonNight.DamageCap.exhausted(this)) return d + 1000; } catch (e) {}
 		return d;
 	}
