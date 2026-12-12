@@ -97,12 +97,28 @@ def trim(img):
     return img.crop(box) if box else img
 
 
+def bust_mask(img):
+    """Keep the head and shoulders; drop the bottom 18% outside an ellipse, so the bust ends in a rounded edge."""
+    from PIL import ImageDraw
+    img = img.convert("RGBA")
+    w, h = img.size
+    mask = Image.new("L", (w, h), 0)
+    d = ImageDraw.Draw(mask)
+    top = int(h * 0.82)
+    d.rectangle([0, 0, w, top], fill=255)
+    d.ellipse([0, top - int(h * 0.18), w, h + int(h * 0.18)], fill=255)
+    out = img.copy()
+    alpha = out.getchannel("A")
+    out.putalpha(Image.composite(alpha, Image.new("L", (w, h), 0), mask))
+    return out
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--src", required=True)
     ap.add_argument("--out", default=os.path.join(ROOT, "build", "demon_sprites"))
     ap.add_argument("--max-size", type=int, default=256)
     ap.add_argument("--keep-bg", action="store_true")
+    ap.add_argument("--bust-mask", action="store_true", help="cut the bottom of each bust by an ellipse, like the Valkyries busts, so the sprite sinks into the tile evenly")
     ap.add_argument("--mirror", action="store_true", help="flip every picture left-right, so a demon drawn facing right faces left (towards the company)")
     ap.add_argument("--nut", default=DEFAULT_NUT)
     ap.add_argument("--dry-run", action="store_true")
@@ -151,6 +167,8 @@ def main():
         else:
             img, changed = remove_white_bg(img)
         img = trim(img)
+        if a.bust_mask:
+            img = bust_mask(img)
         if a.mirror:
             img = img.transpose(Image.FLIP_LEFT_RIGHT)
         if max(img.size) > a.max_size:

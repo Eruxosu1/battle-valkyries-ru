@@ -29,15 +29,19 @@
 // made the particles repeat on the same tile, so the speed is 1.0 (no change) until a verified way is found.
 ::BVDemonNight.SkillAssets.EffectSpeed <- 1.0;
 
+// Life multiplier for the effect stages: 1.5 = 50% slower than the Valkyries Hu Tao timing (about 0.55 s in total).
+::BVDemonNight.SkillAssets.EffectLifeMult <- 1.5;
+
 ::BVDemonNight.SkillAssets.stages <- function ()
 {
+	local k = ::BVDemonNight.SkillAssets.EffectLifeMult;
 	local c0 = ::createColor("ffffff00");
 	local c1 = ::createColor("ffffffff");
 	local z = ::createVec(0, 0);
 	return [
-		{ LifeTimeMin = 0.04, LifeTimeMax = 0.04, ColorMin = c0, ColorMax = c0, ScaleMin = 0.55, ScaleMax = 0.55, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0, DirectionMin = z, DirectionMax = z, SpawnOffsetMin = z, SpawnOffsetMax = z },
-		{ LifeTimeMin = 0.16, LifeTimeMax = 0.16, ColorMin = c1, ColorMax = c1, ScaleMin = 0.65, ScaleMax = 0.65, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 },
-		{ LifeTimeMin = 0.16, LifeTimeMax = 0.16, ColorMin = c0, ColorMax = c0, ScaleMin = 0.70, ScaleMax = 0.70, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 }
+		{ LifeTimeMin = 0.04 * k, LifeTimeMax = 0.04 * k, ColorMin = c0, ColorMax = c0, ScaleMin = 0.55, ScaleMax = 0.55, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0, DirectionMin = z, DirectionMax = z, SpawnOffsetMin = z, SpawnOffsetMax = z },
+		{ LifeTimeMin = 0.16 * k, LifeTimeMax = 0.16 * k, ColorMin = c1, ColorMax = c1, ScaleMin = 0.65, ScaleMax = 0.65, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 },
+		{ LifeTimeMin = 0.16 * k, LifeTimeMax = 0.16 * k, ColorMin = c0, ColorMax = c0, ScaleMin = 0.70, ScaleMax = 0.70, RotationMin = 0, RotationMax = 0, VelocityMin = 0, VelocityMax = 0 }
 	];
 };
 
