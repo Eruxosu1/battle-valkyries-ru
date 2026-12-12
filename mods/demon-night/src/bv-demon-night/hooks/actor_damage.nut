@@ -50,14 +50,23 @@
 	q.onTurnStart = @(__original) function()
 	{
 		local r = __original();
-		try { if (this.getFlags().get("BVDemon") == true) ::BVDemonNight.NoRiseSweep(); } catch (e) {}
+		try { ::BVDemonNight.NoRiseSweep(); } catch (e) {}
 		try { ::BVDemonNight.Passive.onTurnStart(this); } catch (e) {}
 		try
 		{
 			if (this.getHitpoints() <= 0 && this.isAlive())
 			{
-				::logInfo("[Demon Night][Death] turn-start kill: " + this.getName() + " hp=" + this.getHitpoints());
-				this.kill(null, null, this.Const.FatalityType.None);
+				::logInfo("[Demon Night][Death] turn-start kill (deferred): " + this.getName() + " hp=" + this.getHitpoints());
+				// Deferred one virtual tick: killing inside the turn-start call re-entered the turn sequence (a freeze).
+				::Time.scheduleEvent(::TimeUnit.Virtual, 1, function ( _u )
+				{
+					try
+					{
+						if (_u.isAlive() && _u.getHitpoints() <= 0) _u.kill(null, null, ::Const.FatalityType.None);
+						::BVDemonNight.NoRiseSweep();
+					}
+					catch (e) {}
+				}, this);
 			}
 		}
 		catch (e) { ::BVDemonNight.warn("turn-start kill error: " + e); }
