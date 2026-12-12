@@ -170,6 +170,7 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 			}
 		}
 		try { ::BVDemonNight.Sprites.apply(this); } catch (e) { ::BVDemonNight.warn("sprite failed: " + e); }
+		try { ::BVDemonNight.Auras.apply(this); } catch (e) {}
 		::logInfo("[Demon Night][Demon] onInit hp config=" + hp + " set=" + this.m.Hitpoints);
 		this.assignDemonAgent();
 	}

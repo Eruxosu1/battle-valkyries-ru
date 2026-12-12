@@ -24,6 +24,8 @@
 ::include("bv-demon-night/systems/passive_assets.nut");
 ::include("bv-demon-night/systems/passives.nut");
 ::include("bv-demon-night/systems/balance.nut");
+::include("bv-demon-night/config/aura_assets.nut");
+::include("bv-demon-night/systems/auras.nut");
 ::include("bv-demon-night/hooks/bleed_kill.nut");
 ::include("bv-demon-night/systems/demon_loadout.nut");
 ::include("bv-demon-night/systems/demon_sprites.nut");
