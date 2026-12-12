@@ -73,4 +73,6 @@
 	["bv_demon_night.move.slime_sink"] = { Icon = "ui/skills/demon_night/demon_move_slime_sink.png", IconDisabled = "ui/skills/demon_night/demon_move_slime_sink_sw.png", Effect = "fx_demon_move_slime_sink" },
 	["bv_demon_night.move.vanish_strike"] = { Icon = "ui/skills/demon_night/demon_move_vanish_strike.png", IconDisabled = "ui/skills/demon_night/demon_move_vanish_strike_sw.png", Effect = "fx_demon_move_vanish_strike" },
 	["bv_demon_night.move.wind_echo"] = { Icon = "ui/skills/demon_night/demon_move_wind_echo.png", IconDisabled = "ui/skills/demon_night/demon_move_wind_echo_sw.png", Effect = "fx_demon_move_wind_echo" },
+	["bv_demon_night.attack.carnivore.blood_clot"] = { Icon = "ui/skills/demon_night/demon_family_carnivore_blood_clot.png", IconDisabled = "ui/skills/demon_night/demon_family_carnivore_blood_clot_sw.png", Effect = "fx_demon_family_carnivore_blood_clot" },
+	["bv_demon_night.attack.oni.crimson_blow"] = { Icon = "ui/skills/demon_night/demon_family_oni_crimson_blow.png", IconDisabled = "ui/skills/demon_night/demon_family_oni_crimson_blow_sw.png", Effect = "fx_demon_family_oni_crimson_blow" },
 };
