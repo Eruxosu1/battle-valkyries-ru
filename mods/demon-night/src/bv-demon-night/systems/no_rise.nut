@@ -23,7 +23,7 @@
 	{
 		if (!("Entities" in ::Tactical)) return;
 		local orig = ::Tactical.Entities.resurrect;
-		::Tactical.Entities.resurrect <- function ( _corpse )
+		::Tactical.Entities.resurrect = function ( _corpse )
 		{
 			try
 			{

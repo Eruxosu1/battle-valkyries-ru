@@ -4,7 +4,8 @@
 // vanilla (getSprite, setBrush, Visible, Scale, Offset) are made, every one inside try/catch.
 ::BVDemonNight.Sprites <- {
 	// Layers of the zombie knight that would be drawn on top of or beside a portrait bust.
-	Hide = [ "head", "hair", "beard", "beard_top", "injury", "injury_body", "armor", "armor_upgrade_front", "armor_upgrade_back", "helmet", "helmet_damage", "body_blood", "accessory", "accessory_special", "surcoat", "tattoo_body", "tattoo_head", "shaft", "quiver", "miniboss" ],
+	Hide = [ "head", "hair", "beard", "beard_top", "injury", "injury_body", "armor", "armor_upgrade_front", "armor_upgrade_back", "helmet", "helmet_damage", "body_blood", "accessory", "accessory_special", "surcoat", "tattoo_body", "tattoo_head", "shaft", "quiver", "miniboss" ]
+	// The stand (socket: the Valkyries-style round base) is NOT hidden, so the demon sits on it like a figure on a base.,
 
 	function keyOf( _p, _stage )
 	{
