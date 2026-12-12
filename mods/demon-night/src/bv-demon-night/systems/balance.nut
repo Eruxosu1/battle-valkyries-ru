@@ -12,7 +12,12 @@
 	RollMin = 0.70,
 	RollMax = 1.00,
 	HighLevel = 12,
-	Bonus = 0.025,
+	Bonus = 0.015,         // 1.5% of each high-level valkyrie weapon damage
+	WildBase = 0.75,       // wild demons: average minus 25%, roll 70-100 %
+	WildRollMin = 0.70,
+	ClanBase = 0.85,       // clan demons: average minus 15%, roll 80-100 %
+	ClanRollMin = 0.80,
+	NoValkyrieFactor = 0.45,
 	FallbackAttack = 100.0
 };
 
@@ -63,8 +68,9 @@
 		}
 	}
 	catch (e) { ::logInfo("[Demon Night][Balance] party read failed: " + e); }
-	// No valkyries on the field: the brothers' average weapon damage, minus 30%.
-	local attack = valk > 0 && n > 0 ? sumW / n : (n > 0 ? 0.7 * sumW / n : this.FallbackAttack);
+	// Valkyries on the field: the average weapon damage of every unit. Without valkyries: the brothers' average x 0.45.
+	local attack = n > 0 ? sumW / n : this.FallbackAttack;
+	if (valk == 0 && n > 0) attack = this.NoValkyrieFactor * attack;
 	this.Cache = { Attack = attack, HighBonus = high, Valkyries = valk, HighLevel = nHigh };
 	::logInfo("[Demon Night][Balance] party: valkyries " + valk + ", high level " + nHigh + ", attack A " + attack + ", high bonus +" + high);
 	return this.Cache;
@@ -74,9 +80,12 @@
 ::BVDemonNight.Balance.powerOf <- function ( _demon )
 {
 	local s = this.snapshot();
+	local clan = _demon.getFlags().get("BVDemonClan") != null;
+	local rollMin = clan ? this.ClanRollMin : this.WildRollMin;
 	if (!("BalanceRoll" in _demon.m) || _demon.m.BalanceRoll <= 0.0)
-		_demon.m.BalanceRoll <- this.RollMin + (this.RollMax - this.RollMin) * (::Math.rand(0, 1000) / 1000.0);
-	return s.Attack * _demon.m.BalanceRoll + s.HighBonus;
+		_demon.m.BalanceRoll <- rollMin + (1.0 - rollMin) * (::Math.rand(0, 1000) / 1000.0);
+	local baseMul = clan ? this.ClanBase : this.WildBase;
+	return s.Attack * baseMul * _demon.m.BalanceRoll + s.HighBonus;
 };
 
 ::BVDemonNight.Balance.factor <- function ( _demon )

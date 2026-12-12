@@ -247,7 +247,10 @@
 		{
 			local day = ::World.getTime().Days;
 			local vk = bv.Region.countValkyries();
-			local b = bv.Plan.build(_plan, day, vk);
+			local others = 0;
+			try { others = ::World.getPlayerRoster().getSize() - vk; } catch (e) {}
+			if (others < 0) others = 0;
+			local b = bv.Plan.build(_plan, day, vk, others);
 			::logInfo("[Demon Night][Plan] day=" + day + " valkyries=" + vk + " squad=" + b.squad + " ordinaryHP=" + b.ordinaryHP + " shadows=" + b.shadows + " doubleUpper=" + b.doubleUpper + " ringTiles=" + b.ring.len());
 		}
 		catch (e) { bv.warn("plan build failed: " + e); }
@@ -257,7 +260,10 @@
 		{
 			local day2 = ::World.getTime().Days;
 			local vk2 = bv.Region.countValkyries();
-			local b2 = bv.Plan.build(_plan, day2, vk2);
+			local others2 = 0;
+			try { others2 = ::World.getPlayerRoster().getSize() - vk2; } catch (e) {}
+			if (others2 < 0) others2 = 0;
+			local b2 = bv.Plan.build(_plan, day2, vk2, others2);
 			bv.Demon.spawnAttack(b2.squad, day2);
 			return;
 		}

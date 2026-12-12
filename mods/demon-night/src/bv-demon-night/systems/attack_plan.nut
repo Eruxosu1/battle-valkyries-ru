@@ -46,12 +46,21 @@
 	},
 
 	// Ordinary squad size grows with the company, capped. VERIFY against play.
-	function squadSize( _valkyries )
+	// Demon count per encounter (design): wild 1.1 per valkyrie + 0.25 per other brother; clan 0.8 + 0.15.
+	// Rounded like arithmetic with the threshold at .55 (3.5 -> 3, 3.6 -> 4): floor(x + 0.45).
+	function demonCount( _valkyries, _brothers, _clan )
 	{
-		local n = 4 + _valkyries;
-		if (n < 4) n = 4;
-		if (n > 14) n = 14;
+		local rv = _clan ? 0.8 : 1.1;
+		local rb = _clan ? 0.15 : 0.25;
+		local x = _valkyries * rv + _brothers * rb;
+		local n = ::Math.floor(x + 0.45).tointeger();
+		if (n < 1) n = 1;
 		return n;
+	},
+
+	function squadSize( _valkyries, _brothers = 0, _clan = false )
+	{
+		return this.demonCount(_valkyries, _brothers, _clan);
 	},
 
 	// Shadow valkyries: 2 per player valkyrie, capped.
@@ -128,9 +137,9 @@
 	},
 
 	// Full plan for one attack (used for the log now, for spawning in milestone 2b).
-	function build( _plan, _day, _valkyries )
+	function build( _plan, _day, _valkyries, _brothers = 0 )
 	{
-		local squad = this.squadSize(_valkyries);
+		local squad = this.squadSize(_valkyries, _brothers, false);
 		return {
 			squad = squad,
 			ordinaryHP = this.ordinaryHP(_day),
