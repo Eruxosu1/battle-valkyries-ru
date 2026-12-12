@@ -2,7 +2,7 @@
 // resurrectable corpse (33% in an undead world, 2-3 rounds later). The demon hit hook records the name of each
 // brother a demon hit (so deaths later from bleeding are covered too); the resurrect wrapper (installed at battle start) skips those corpses.
 // Unverified in game: that the corpse object carries the same Name as the actor.
-::BVDemonNight.NoRise <- { Names = {} };
+::BVDemonNight.NoRise <- { Names = {}, Tiles = {} };
 
 ::BVDemonNight.NoRiseMark <- function ( _victim, _attacker )
 {
@@ -13,8 +13,22 @@
 		if (_attacker == null || _victim == null) return;
 		if (_attacker.getFlags().get("BVDemon") != true) return;
 		if (_victim.getFlags().get("BVDemon") == true) return;
-		::BVDemonNight.NoRise.Names[_victim.getName()] <- true;
-		::logInfo("[Demon Night][NoRise] marked " + _victim.getName() + " (hit by a demon)");
+		local n = _victim.getName();
+		::BVDemonNight.NoRise.Names[n] <- true;
+		// Remember the tile while the brother is alive, so his corpse can be found after death.
+		if (_victim.isAlive() && _victim.getTile() != null) ::BVDemonNight.NoRise.Tiles[n] <- _victim.getTile();
+		// Undead raise corpses directly (ai_raise_undead.nut reads Properties.get("Corpse").IsResurrectable),
+		// so the flag on the corpse is what stops it. Set it as soon as the brother is dead.
+		if (!_victim.isAlive() && ::BVDemonNight.NoRise.Tiles.rawin(n))
+		{
+			local t = ::BVDemonNight.NoRise.Tiles[n];
+			if (t != null && t.Properties.has("Corpse"))
+			{
+				t.Properties.get("Corpse").IsResurrectable = false;
+				::logInfo("[Demon Night][NoRise] corpse of " + n + " set not resurrectable");
+			}
+		}
+		::logInfo("[Demon Night][NoRise] marked " + n + " (hit by a demon)");
 	}
 	catch (e) { ::logInfo("[Demon Night][NoRise] mark skipped: " + e); }
 };
