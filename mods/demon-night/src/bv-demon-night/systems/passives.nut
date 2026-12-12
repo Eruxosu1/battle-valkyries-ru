@@ -6,8 +6,9 @@
 //     all hits are treated as physical; the damage type is not separated in this build). Stun resistance: not yet.
 //   Нестабильная анатомия (grotesque): each hit taken adds a mutation charge (max 3, 4 at III); each charge -3/-4/-5%
 //     raw damage; kept for the battle, lost at death.
-//   Всевидящее восприятие (ocular): ranged defence +5 / +8 / +12 (see demon_ordinary getDefense). Crit chance and the
-//     once-per-round dodge: not yet (need the vanilla crit path).
+//   Всевидящее восприятие (ocular): ranged defence +5 / +8 / +12 (see demon_ordinary getDefense); a ranged head crit on
+//     the demon is turned into a body hit with 5 / 10 / 15% chance (BodyPart -> Body, BodyDamageMult -> 1.0). The
+//     once-per-round dodge is not done.
 // Not yet: the fire rule for Живая ткань (needs the damage type).
 ::BVDemonNight.Passive <- {};
 
@@ -112,6 +113,20 @@
 		if (fam == "oni") pct = lv == 3 ? 0.16 : (lv == 2 ? 0.12 : 0.08);
 		if (fam == "grotesque") pct = this.mutationCharges(_victim) * (lv == 3 ? 0.05 : (lv == 2 ? 0.04 : 0.03));
 		if (pct > 0.0) _hitInfo.DamageRegular = _hitInfo.DamageRegular * (1.0 - pct);
+
+		// Всевидящее восприятие: a ranged hit that would be a head crit can be turned into a body hit.
+		// skill.nut sets hitInfo.BodyDamageMult = DamageAgainstMult[bodyPart] (the crit bonus); onDamageReceived multiplies
+		// the damage by it. Setting the body part to Body and the multiplier to 1.0 removes the head crit.
+		if (fam == "ocular" && _skill != null && _skill.m.MaxRange >= 2 && _hitInfo.BodyPart == this.Const.BodyPart.Head)
+		{
+			local red = lv == 3 ? 15 : (lv == 2 ? 10 : 5);
+			if (this.Math.rand(1, 100) <= red)
+			{
+				_hitInfo.BodyPart = this.Const.BodyPart.Body;
+				_hitInfo.BodyDamageMult = 1.0;
+				::logInfo("[Demon Night][Passive] Всевидящее восприятие: head crit turned into a body hit on " + _victim.getName());
+			}
+		}
 	}
 	catch (e) { ::logInfo("[Demon Night][Passive] before hit skipped: " + e); }
 };
