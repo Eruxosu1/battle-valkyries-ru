@@ -38,7 +38,9 @@
 		if (_tile == null || e.Effect == "") return;
 		local tpl = ::Const.Tactical.DustParticles[0];
 		// One sprite per call (quantity 1): the vanilla quantity spawned a cloud of copies of the effect.
-		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, tpl.LifeTimeQuantity, tpl.SpawnRate, tpl.Stages);
+		// Short one-shot pattern used by the Valkyries dash trail (quantity 1, lifetime 1, spawn rate 600): the effect
+		// appears and fades quickly instead of lingering as the vanilla dust template does.
+		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, 1, 600, tpl.Stages);
 		::logInfo("[Demon Night][Effect] " + e.Effect + " at " + _tile.Coords.X + "," + _tile.Coords.Y);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Effect] skipped " + _id + ": " + ex); }
