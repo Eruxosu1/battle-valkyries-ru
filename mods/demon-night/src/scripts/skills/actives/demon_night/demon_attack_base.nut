@@ -38,16 +38,11 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 	function onAnySkillUsed( skill, target, p )
 	{
 		if (skill != this) return;
-		// Stage multiplier (placeholder until stage II/III versions exist): I x1.0, II x1.25, III x1.5.
+		// Party balance (systems/balance.nut): the damage follows the valkyries on the field. The stage multipliers
+		// of the earlier placeholder are gone: stage II and III have their own numbers.
 		local mult = 1.0;
+		try { mult = ::BVDemonNight.Balance.factor(this.getContainer().getActor()); } catch (e) {}
 		try { mult *= ::BVDemonNight.Passive.meleeMult(this.getContainer().getActor(), this); } catch (e) {}
-		try
-		{
-			local st = this.getContainer().getActor().m.Profile.Stage;
-			if (st == "II") mult = 1.25;
-			if (st == "III") mult = 1.5;
-		}
-		catch (e) {}
 		p.DamageRegularMin = this.m.DmgMin * mult;
 		p.DamageRegularMax = this.m.DmgMax * mult;
 		p.DamageArmorMult = 1.0;
