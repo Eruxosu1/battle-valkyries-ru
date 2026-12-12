@@ -17,6 +17,7 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		::BVDemonNight.OpaqueSkills.register(this.m.ID);
+		try { this.m.Icon = ::BVDemonNight.SkillAssets.iconOf(this.m.ID); this.m.IconDisabled = ::BVDemonNight.SkillAssets.iconDisabledOf(this.m.ID); } catch (e) {}
 		this.m.Type = this.Const.SkillType.Active;
 		this.m.IsSerialized = false;
 		this.m.IsActive = true;
@@ -98,8 +99,10 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		if (pool < this.m.ActionPointCost) return false;
 		this.spendMovePool(_user, this.m.ActionPointCost);
 		::BVDemonNight.Fx.moveStart(this.m.ID, origin);
+		::BVDemonNight.SkillAssets.effect(this.m.ID, origin);
 		_user.setTile(_targetTile);
 		::BVDemonNight.Fx.moveEnd(this.m.ID, _targetTile);
+		::BVDemonNight.SkillAssets.effect(this.m.ID, _targetTile);
 		this.m.LastRound = ::Time.getRound();
 		if (this.m.Once) this.m.UsedThisBattle = true;
 		::logInfo("[Demon Night][Move] " + _user.getName() + " " + this.getName() + " " + origin.Coords.X + "," + origin.Coords.Y + " -> " + _targetTile.Coords.X + "," + _targetTile.Coords.Y + " AP " + ap + " -> " + _user.getActionPoints());

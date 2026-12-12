@@ -8,6 +8,7 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 
 	function create()
 	{
+		try { this.m.Icon = ::BVDemonNight.SkillAssets.iconOf(this.m.ID); this.m.IconDisabled = ::BVDemonNight.SkillAssets.iconDisabledOf(this.m.ID); } catch (e) {}
 		::BVDemonNight.OpaqueSkills.register(this.m.ID);
 		this.m.ID = "bv_demon_night.active.far_shot";
 		this.m.Name = "Далёкий выстрел";
@@ -61,6 +62,7 @@ this.demon_far_shot_skill <- this.inherit("scripts/skills/skill", {
 
 	function onUse(_user, _targetTile)
 	{
+		try { ::BVDemonNight.SkillAssets.effect(this.m.ID, _targetTile); } catch (e) {}
 		if (!this.onVerifyTarget(_user.getTile(), _targetTile)) return false;
 		local target = _targetTile.getEntity();
 		::logInfo("[Demon Night][Far shot] " + _user.getName() + " -> " + target.getName() + " dist=" + _user.getTile().getDistanceTo(_targetTile));
