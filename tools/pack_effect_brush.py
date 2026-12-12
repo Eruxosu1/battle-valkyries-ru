@@ -19,6 +19,7 @@ def main():
     ap.add_argument("--src", required=True)
     ap.add_argument("--mod-src", required=True)
     ap.add_argument("--bbrusher", default=DEFAULT_EXE)
+    ap.add_argument("--scale", type=float, default=1.0, help="resize every effect before packing (0.5 = half size, 128 px)")
     a = ap.parse_args()
 
     files = sorted(glob.glob(os.path.join(a.src, "fx_*.png")))
@@ -31,8 +32,11 @@ def main():
         im = Image.open(p).convert("RGBA")
         if im.size != (256, 256):
             sys.exit("%s is %s, expected 256x256" % (p, im.size))
+        w = h = max(1, round(256 * a.scale))
+        if (w, h) != (256, 256):
+            im = im.resize((w, h), Image.LANCZOS)
         im.save(os.path.join(tmp, name + ".png"))
-        sprites.append((name, 256, 256))
+        sprites.append((name, w, h))
     lines = ['<brush name="gfx/entity_dn_effects.png" version="17">']
     for name, w, h in sprites:
         lines.append('  <sprite id="%s" offsetY="0" ic="FFFFFFFF" width="%d" height="%d" img="%s.png" />' % (name, w, h, name))

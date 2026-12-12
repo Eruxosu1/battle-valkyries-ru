@@ -37,7 +37,8 @@
 		if (e == null) { ::logInfo("[Demon Night][Effect] no asset for " + _id); return; }
 		if (_tile == null || e.Effect == "") return;
 		local tpl = ::Const.Tactical.DustParticles[0];
-		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, tpl.Quantity, tpl.LifeTimeQuantity, tpl.SpawnRate, tpl.Stages);
+		// One sprite per call (quantity 1): the vanilla quantity spawned a cloud of copies of the effect.
+		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, tpl.LifeTimeQuantity, tpl.SpawnRate, tpl.Stages);
 		::logInfo("[Demon Night][Effect] " + e.Effect + " at " + _tile.Coords.X + "," + _tile.Coords.Y);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Effect] skipped " + _id + ": " + ex); }
@@ -53,6 +54,7 @@
 		if (_user == null) return;
 		local S = ::Const.Tactical.Settings;
 		::Tactical.spawnIconEffect(e.Icon, _user.getTile(), S.SkillIconOffsetX, S.SkillIconOffsetY, S.SkillIconScale, S.SkillIconFadeInDuration, S.SkillIconStayDuration, S.SkillIconFadeOutDuration, S.SkillIconMovement);
+		::logInfo("[Demon Night][Popup] shown " + e.Icon + " for " + _id);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Popup] skipped " + _id + ": " + ex); }
 };
