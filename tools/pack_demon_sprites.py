@@ -107,6 +107,9 @@ def bust_mask(img):
     top = int(h * 0.82)
     d.rectangle([0, 0, w, top], fill=255)
     d.ellipse([0, top - int(h * 0.18), w, h + int(h * 0.18)], fill=255)
+    # Soft edge: blur the cut so it has no hard line (the sharp cut looked uneven next to the Valkyries busts).
+    from PIL import ImageFilter
+    mask = mask.filter(ImageFilter.GaussianBlur(max(2, w // 40)))
     out = img.copy()
     alpha = out.getchannel("A")
     out.putalpha(Image.composite(alpha, Image.new("L", (w, h), 0), mask))
