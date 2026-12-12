@@ -11,7 +11,7 @@
 		{
 			local body = _user.getSprite("body");
 			if (body == null) return;
-			local dir = _targetTile.getPos().X > _user.getPos().X ? 1 : -1;
+			local dir = _targetTile.Coords.X > _user.getTile().Coords.X ? 1 : -1;
 			local d = this.Dist * dir;
 			this.schedule(body, d, 1);
 			this.schedule(body, d / 2, 2);

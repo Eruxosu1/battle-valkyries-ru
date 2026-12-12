@@ -25,14 +25,33 @@
 	return (e != null && e.IconDisabled != "") ? e.IconDisabled : "";
 };
 
+// Effect speed: the effect lives EffectSpeed times shorter (2.0 = twice as fast). Tune after the first test.
+::BVDemonNight.SkillAssets.EffectSpeed <- 2.0;
+
 ::BVDemonNight.SkillAssets.effect <- function ( _id, _tile )
 {
 	try
 	{
 		local e = ::BVDemonNight.SkillAssets.lookup(_id);
-		if (e == null || _tile == null || e.Effect == "") return;
+		if (e == null) { ::logInfo("[Demon Night][Effect] no asset for " + _id); return; }
+		if (_tile == null || e.Effect == "") return;
 		local tpl = ::Const.Tactical.DustParticles[0];
-		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, 1, tpl.SpawnRate, tpl.Stages);
+		local life = 1.0 / ::BVDemonNight.SkillAssets.EffectSpeed;
+		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, life, tpl.SpawnRate, tpl.Stages);
+		::logInfo("[Demon Night][Effect] " + e.Effect + " at " + _tile.Coords.X + "," + _tile.Coords.Y);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Effect] skipped " + _id + ": " + ex); }
+};
+
+// Skill icon above the user at the start of a skill (same call and settings as the vanilla morale icons).
+::BVDemonNight.SkillAssets.popup <- function ( _id, _user )
+{
+	try
+	{
+		local e = ::BVDemonNight.SkillAssets.lookup(_id);
+		if (e == null || e.Icon == "" || _user == null) return;
+		local S = ::Const.Tactical.Settings;
+		::Tactical.spawnIconEffect(e.Icon, _user.getTile(), S.SkillIconOffsetX, S.SkillIconOffsetY, S.SkillIconScale, S.SkillIconFadeInDuration, S.SkillIconStayDuration, S.SkillIconFadeOutDuration, S.SkillIconMovement);
+	}
+	catch (ex) { ::logInfo("[Demon Night][Popup] skipped " + _id + ": " + ex); }
 };

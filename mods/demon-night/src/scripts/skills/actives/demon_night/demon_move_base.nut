@@ -98,8 +98,7 @@ this.demon_move_base <- this.inherit("scripts/skills/skill", {
 		local pool = this.movePool(_user);
 		if (pool < this.m.ActionPointCost) return false;
 		this.spendMovePool(_user, this.m.ActionPointCost);
-		::BVDemonNight.Fx.moveStart(this.m.ID, origin);
-		try { ::BVDemonNight.SkillAssets.effect(this.m.ID, origin); } catch (e) {}
+		try { ::BVDemonNight.SkillAssets.popup(this.m.ID, _user); } catch (e) {}
 		_user.setTile(_targetTile);
 		::BVDemonNight.Fx.moveEnd(this.m.ID, _targetTile);
 		try { ::BVDemonNight.SkillAssets.effect(this.m.ID, _targetTile); } catch (e) {}
