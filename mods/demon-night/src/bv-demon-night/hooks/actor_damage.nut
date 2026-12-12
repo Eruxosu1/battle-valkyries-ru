@@ -12,6 +12,7 @@
 			try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 			try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
 			try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
+			try { ::BVDemonNight.NoRiseMark(this, _attacker); } catch (e) {}
 			return r0;
 		}
 		::BVDemonNight.Probe.runTactical(this);
@@ -33,6 +34,7 @@
 		try { ::BVDemonNight.Knockback.onHit(this, _attacker); } catch (e) { ::BVDemonNight.warn("knockback error: " + e); }
 		try { ::BVDemonNight.Awaken.check(this); } catch (e) { ::BVDemonNight.warn("awaken error: " + e); }
 		try { ::BVDemonNight.Evolve.countKill(_attacker, this, _skill); } catch (e) { ::BVDemonNight.warn("kill count error: " + e); }
+		try { ::BVDemonNight.NoRiseMark(this, _attacker); } catch (e) {}
 		return result;
 	};
 });
@@ -52,6 +54,16 @@
 			}
 		}
 		catch (e) { ::BVDemonNight.warn("turn-start kill error: " + e); }
+		return r;
+	};
+});
+
+// Install the resurrect guard once the tactical state is up (Tactical.Entities exists only in battle).
+::BVDemonNight.MH.hook("scripts/states/tactical_state", function(q) {
+	q.onInit = @(__original) function()
+	{
+		local r = __original();
+		try { ::BVDemonNight.NoRiseInstall(); } catch (e) {}
 		return r;
 	};
 });

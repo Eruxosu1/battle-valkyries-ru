@@ -19,6 +19,7 @@
 ::include("bv-demon-night/systems/anim.nut");
 ::include("bv-demon-night/config/skill_assets.nut");
 ::include("bv-demon-night/systems/skill_assets.nut");
+::include("bv-demon-night/systems/no_rise.nut");
 ::include("bv-demon-night/systems/demon_loadout.nut");
 ::include("bv-demon-night/systems/demon_sprites.nut");
 ::include("bv-demon-night/systems/demon_stats.nut");
