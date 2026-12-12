@@ -30,10 +30,10 @@ def main():
     for p in files:
         name = os.path.basename(p)[:-4]
         im = Image.open(p).convert("RGBA")
-        if im.size != (256, 256):
-            sys.exit("%s is %s, expected 256x256" % (p, im.size))
-        w = h = max(1, round(256 * a.scale))
-        if (w, h) != (256, 256):
+        if im.width != im.height:
+            sys.exit("%s is %s: effects must be square" % (p, im.size))
+        w = h = max(1, round(im.width * a.scale))
+        if (w, h) != im.size:
             im = im.resize((w, h), Image.LANCZOS)
         im.save(os.path.join(tmp, name + ".png"))
         sprites.append((name, w, h))
