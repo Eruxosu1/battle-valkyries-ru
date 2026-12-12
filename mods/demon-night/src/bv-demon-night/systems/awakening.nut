@@ -55,6 +55,10 @@
 		_actor.getFlags().set("BVDemonAwakened", true);
 		_actor.getFlags().set("BVDemonAwakenRound", ::Time.getRound());
 		try { _actor.m.Profile.Stage = "II"; } catch (e) {}
+		// Awakening visual (TZ 5): the transformation burst on the demon's tile. The action in progress is interrupted:
+		// the demon loses its remaining action points for this turn.
+		try { ::BVDemonNight.Fx.burst(_actor.getTile(), "LightningParticles", 1.5, 0, false); } catch (e) {}
+		try { _actor.setActionPoints(0); } catch (e) {}
 		this.scaleStats(_actor, ::BVDemonNight.Config.AwakenStatMult);
 		::BVDemonNight.Loadout.restage(_actor);
 		::logInfo("[Demon Night][Awaken] " + _label + " check passed: " + _actor.getName() + " awakened (" + this.Battle + "/" + this.Limit + ")");
