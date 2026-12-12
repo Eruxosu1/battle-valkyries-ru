@@ -15,7 +15,7 @@
 		DebugForceNight = 0          // >0: next nightfall behaves as night N and always attacks
 	},
 	// Ordinary demons: fixed HP cap, no HP inflation. Escalation comes from smarter AI, squads and evolution.
-	OrdinaryHPMax = 1500,
+	OrdinaryHPMax = 1100,
 	HPVariance = 0.15,                // start hit points: planned value +-15% per demon
 	AwakenStatMult = 1.10,            // awakening: all stats except hit points
 	EvolveStatMult = 1.15,            // evolution: all stats except hit points, on top of the awakening
@@ -55,7 +55,7 @@
 	DemonCustomAgent = true,          // true: demons use scripts/ai/tactical/agents/demon_night_agent; false: vanilla zombie_knight agent
 	DemonRangedIdealRange = 8,       // tiles the AI keeps from its target (hooks/demon_ranged_ai.nut)
 	// Per-round damage cap, share of max HP lost in one round (systems/demon_damage_cap.nut).
-	DemonRoundCap = { Ordinary = 0.35, Lower = 0.16, Upper = 0.11, Muzan = 0.07 },
+	DemonRoundCap = { Wild = 0.40, Ordinary = 0.33, Awakened = 0.25, Lower = 0.25, Upper = 0.20, Muzan = 0.15 },
 	// Early ranged fire and the ineffectiveness test (TACTICS.md section 13). Not implemented yet.
 	RangedIneffectiveShare = 0.15,    // ranged damage in the first 3-4 rounds below 15% of total enemy HP => melee supports
 	RangedEarlyRounds = 4,            // rounds over which the ineffectiveness test is taken

@@ -12,6 +12,11 @@
 		if (kind == "lower") return c.Lower;
 		if (kind == "upper") return c.Upper;
 		if (kind == "muzan") return c.Muzan;
+		if (kind == "ordinary")
+		{
+			if (_actor.getFlags().get("BVDemonClan") == null) return c.Wild;
+			if (_actor.getFlags().get("BVDemonAwakened") == true) return c.Awakened;
+		}
 		return c.Ordinary;
 	},
 

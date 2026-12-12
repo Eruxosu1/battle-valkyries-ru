@@ -33,8 +33,10 @@
 	{
 		local item = _a.getItems().getItemAtSlot(::Const.ItemSlot.Mainhand);
 		if (item == null || !("m" in item)) return 0.0;
-		if (!item.m.rawin("DamageMin") || !item.m.rawin("DamageMax")) return 0.0;
-		return (item.m.DamageMin + item.m.DamageMax) * 0.5;
+		// Battle Brothers weapons carry RegularDamageMin/Max (the weapon refs show RegularDamageMax).
+		if (item.m.rawin("RegularDamageMin") && item.m.rawin("RegularDamageMax")) return (item.m.RegularDamageMin + item.m.RegularDamageMax) * 0.5;
+		if (item.m.rawin("RegularDamageMax")) return item.m.RegularDamageMax * 0.75;
+		return 0.0;
 	}
 	catch (e) { return 0.0; }
 };
@@ -61,7 +63,8 @@
 		}
 	}
 	catch (e) { ::logInfo("[Demon Night][Balance] party read failed: " + e); }
-	local attack = n > 0 ? sumW / n : this.FallbackAttack;
+	// No valkyries on the field: the brothers' average weapon damage, minus 30%.
+	local attack = valk > 0 && n > 0 ? sumW / n : (n > 0 ? 0.7 * sumW / n : this.FallbackAttack);
 	this.Cache = { Attack = attack, HighBonus = high, Valkyries = valk, HighLevel = nHigh };
 	::logInfo("[Demon Night][Balance] party: valkyries " + valk + ", high level " + nHigh + ", attack A " + attack + ", high bonus +" + high);
 	return this.Cache;

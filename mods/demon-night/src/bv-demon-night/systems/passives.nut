@@ -12,6 +12,20 @@
 // Not yet: the fire rule for Живая ткань (needs the damage type).
 ::BVDemonNight.Passive <- {};
 
+// A passive popup is shown one virtual tick later, outside the damage hook (a popup spawned inside the hit crashed
+// the game natively when the unit died in the same hit). Skipped if the unit is no longer alive.
+::BVDemonNight.Passive.showLater <- function ( _id, _actor )
+{
+	try
+	{
+		::Time.scheduleEvent(::TimeUnit.Virtual, 1, function ( _u )
+		{
+			try { if (_u.isAlive()) ::BVDemonNight.PassiveAssets.popup(_id, _u); } catch (e) {}
+		}, _actor);
+	}
+	catch (e) {}
+};
+
 ::BVDemonNight.Passive.level <- function ( _actor )
 {
 	local p = _actor.m.rawin("Profile") ? _actor.m.Profile : null;
@@ -64,7 +78,7 @@
 		local now = this.Math.min(maxC, kept + 1);
 		_attacker.getFlags().set("BVBloodCharges", now);
 		::logInfo("[Demon Night][Passive] Кровавый инстинкт: " + _attacker.getName() + " charges " + now + "/" + maxC);
-		::BVDemonNight.PassiveAssets.popup("demon_passive_family_carnivore_blood_instinct", _attacker);
+		::BVDemonNight.Passive.showLater("demon_passive_family_carnivore_blood_instinct", _attacker);
 	}
 	catch (e) { ::logInfo("[Demon Night][Passive] hit skipped: " + e); }
 };
@@ -148,7 +162,7 @@
 		local now = this.Math.min(maxC, this.mutationCharges(_victim) + 1);
 		_victim.getFlags().set("BVMutCharges", now);
 		::logInfo("[Demon Night][Passive] Нестабильная анатомия: " + _victim.getName() + " mutation " + now + "/" + maxC);
-		::BVDemonNight.PassiveAssets.popup("demon_passive_family_grotesque_unstable_anatomy", _victim);
+		::BVDemonNight.Passive.showLater("demon_passive_family_grotesque_unstable_anatomy", _victim);
 	}
 	catch (e) { ::logInfo("[Demon Night][Passive] after hit skipped: " + e); }
 };

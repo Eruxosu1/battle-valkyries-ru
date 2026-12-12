@@ -214,7 +214,19 @@ this.demon_ordinary <- this.inherit("scripts/entity/tactical/enemies/zombie_knig
 		local c = vargv.len() > 2 ? vargv[2] : null;
 		local d = this.zombie_knight.getDefense(a, b, c);
 		try { d += ::BVDemonNight.Passive.rangedDefenseBonus(this, b); } catch (e) {}
-		try { if (::BVDemonNight.DamageCap.exhausted(this)) return d + 1000; } catch (e) {}
+		// Round cap reached: the hit chance becomes 5% + max(0, attacker skill - this defence). The engine's hit
+		// chance is attacker skill - defence, so the returned defence is min(defence, attacker skill) - 5.
+		try
+		{
+			if (::BVDemonNight.DamageCap.exhausted(this))
+			{
+				local skillA = 0;
+				if (c != null) skillA = (b != null && b.m.IsRanged) ? c.RangedSkill : c.MeleeSkill;
+				if (skillA > 0) return this.Math.min(d, skillA) - 5;
+				return d + 1000;
+			}
+		}
+		catch (e) {}
 		return d;
 	}
 
