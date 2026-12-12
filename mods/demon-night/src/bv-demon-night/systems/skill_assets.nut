@@ -25,8 +25,9 @@
 	return (e != null && e.IconDisabled != "") ? e.IconDisabled : "";
 };
 
-// Effect speed: the effect lives EffectSpeed times shorter (2.0 = twice as fast). Tune after the first test.
-::BVDemonNight.SkillAssets.EffectSpeed <- 2.0;
+// Effect lifetime. The vanilla template values are used (quantity and lifetime from DustParticles). Faster effects
+// made the particles repeat on the same tile, so the speed is 1.0 (no change) until a verified way is found.
+::BVDemonNight.SkillAssets.EffectSpeed <- 1.0;
 
 ::BVDemonNight.SkillAssets.effect <- function ( _id, _tile )
 {
@@ -36,8 +37,7 @@
 		if (e == null) { ::logInfo("[Demon Night][Effect] no asset for " + _id); return; }
 		if (_tile == null || e.Effect == "") return;
 		local tpl = ::Const.Tactical.DustParticles[0];
-		local life = 1.0 / ::BVDemonNight.SkillAssets.EffectSpeed;
-		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, 1, life, tpl.SpawnRate, tpl.Stages);
+		::Tactical.spawnParticleEffect(false, [ e.Effect ], _tile, 0, tpl.Quantity, tpl.LifeTimeQuantity, tpl.SpawnRate, tpl.Stages);
 		::logInfo("[Demon Night][Effect] " + e.Effect + " at " + _tile.Coords.X + "," + _tile.Coords.Y);
 	}
 	catch (ex) { ::logInfo("[Demon Night][Effect] skipped " + _id + ": " + ex); }
@@ -49,7 +49,8 @@
 	try
 	{
 		local e = ::BVDemonNight.SkillAssets.lookup(_id);
-		if (e == null || e.Icon == "" || _user == null) return;
+		if (e == null || e.Icon == "") { ::logInfo("[Demon Night][Popup] no icon for " + _id); return; }
+		if (_user == null) return;
 		local S = ::Const.Tactical.Settings;
 		::Tactical.spawnIconEffect(e.Icon, _user.getTile(), S.SkillIconOffsetX, S.SkillIconOffsetY, S.SkillIconScale, S.SkillIconFadeInDuration, S.SkillIconStayDuration, S.SkillIconFadeOutDuration, S.SkillIconMovement);
 	}

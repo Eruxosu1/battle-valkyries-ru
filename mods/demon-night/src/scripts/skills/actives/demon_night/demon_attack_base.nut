@@ -83,6 +83,7 @@ this.demon_attack_base <- this.inherit("scripts/skills/skill", {
 		if (!this.onVerifyTarget(_user.getTile(), _targetTile)) return false;
 		try { ::BVDemonNight.SkillAssets.popup(this.m.ID, _user); } catch (e) {}
 		try { ::BVDemonNight.Anim.lunge(_user, _targetTile); } catch (e) {}
+		try { ::BVDemonNight.SkillAssets.effect(this.m.ID, _targetTile); } catch (e) {}
 		local target = _targetTile.getEntity();
 		local pattern = this.m.Pattern;
 

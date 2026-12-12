@@ -36,3 +36,22 @@
 		return result;
 	};
 });
+
+// Bleeding and other damage over time do not pass the hit hook: a unit at 0 HP or less that is still alive at the
+// start of its turn is finished here with the vanilla kill(), so no brother stays standing after death.
+::BVDemonNight.MH.hook("scripts/entity/tactical/actor", function(q) {
+	q.onTurnStart = @(__original) function()
+	{
+		local r = __original();
+		try
+		{
+			if (this.getHitpoints() <= 0 && this.isAlive())
+			{
+				::logInfo("[Demon Night][Death] turn-start kill: " + this.getName() + " hp=" + this.getHitpoints());
+				this.kill(null, null, this.Const.FatalityType.None);
+			}
+		}
+		catch (e) { ::BVDemonNight.warn("turn-start kill error: " + e); }
+		return r;
+	};
+});
