@@ -1,6 +1,6 @@
 // Brothers killed by demons must not rise as zombies. Vanilla human.nut schedules Tactical.Entities.resurrect for a
 // resurrectable corpse (33% in an undead world, 2-3 rounds later). The demon hit hook records the name of each
-// brother a demon killed; the resurrect wrapper (installed at battle start) skips those corpses.
+// brother a demon hit (so deaths later from bleeding are covered too); the resurrect wrapper (installed at battle start) skips those corpses.
 // Unverified in game: that the corpse object carries the same Name as the actor.
 ::BVDemonNight.NoRise <- { Names = {} };
 
@@ -11,9 +11,8 @@
 		if (_attacker == null || _victim == null) return;
 		if (_attacker.getFlags().get("BVDemon") != true) return;
 		if (_victim.getFlags().get("BVDemon") == true) return;
-		if (_victim.isAlive()) return;
 		::BVDemonNight.NoRise.Names[_victim.getName()] <- true;
-		::logInfo("[Demon Night][NoRise] marked " + _victim.getName() + " (killed by a demon)");
+		::logInfo("[Demon Night][NoRise] marked " + _victim.getName() + " (hit by a demon)");
 	}
 	catch (e) { ::logInfo("[Demon Night][NoRise] mark skipped: " + e); }
 };
