@@ -50,7 +50,6 @@
 	q.onTurnStart = @(__original) function()
 	{
 		local r = __original();
-		try { ::BVDemonNight.NoRiseSweep(); } catch (e) {}
 		try { ::BVDemonNight.Passive.onTurnStart(this); } catch (e) {}
 		try
 		{
@@ -63,7 +62,6 @@
 					try
 					{
 						if (_u.isAlive() && _u.getHitpoints() <= 0) _u.kill(null, null, ::Const.FatalityType.None);
-						::BVDemonNight.NoRiseSweep();
 					}
 					catch (e) {}
 				}, this);

@@ -140,6 +140,7 @@
 	function build( _plan, _day, _valkyries, _brothers = 0 )
 	{
 		local squad = this.squadSize(_valkyries, _brothers, false);
+		::logInfo("[Demon Night][Plan] valkyries=" + _valkyries + " others=" + _brothers + " squad=" + squad + " (roster-based; check against the battle roster)");
 		return {
 			squad = squad,
 			ordinaryHP = this.ordinaryHP(_day),

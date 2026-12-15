@@ -59,23 +59,7 @@
 	catch (e) { ::logInfo("[Demon Night][NoRise] install failed: " + e); }
 };
 
-// Sweep: at the start of every demon turn, flag as not resurrectable the corpse of every brother a demon has hit
-// (their tiles were recorded while alive). Covers corpses that appeared after the hit hook returned, such as a
-// brother who died from bleeding or whose corpse was created a moment later.
-::BVDemonNight.NoRiseSweep <- function ()
-{
-	try
-	{
-		foreach (n, t in ::BVDemonNight.NoRise.Tiles)
-		{
-			if (t == null || !t.Properties.has("Corpse")) continue;
-			local c = t.Properties.get("Corpse");
-			if (c.IsResurrectable)
-			{
-				c.IsResurrectable = false;
-				::logInfo("[Demon Night][NoRise] sweep: corpse of " + n + " set not resurrectable");
-			}
-		}
-	}
-	catch (e) { ::logInfo("[Demon Night][NoRise] sweep skipped: " + e); }
-};
+// Sweep: removed from the turn hooks. It read corpse properties of tiles that were already gone and crashed the
+// game natively (no_rise.nut:71 in the turn-sequence stack). The flag is now set only in NoRiseMark, while the
+// brother is still on the tile.
+::BVDemonNight.NoRiseSweep <- function () {};
