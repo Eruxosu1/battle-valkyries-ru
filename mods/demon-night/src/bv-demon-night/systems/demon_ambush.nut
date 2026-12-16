@@ -52,8 +52,30 @@
 		::logInfo("[Demon Night][Ambush] demon party in battle id=" + this.PartyID + " squad=" + this.Pending);
 	},
 
+	// The squad follows the brothers the player actually fielded (the roster on the field at combat start), not the
+	// whole company: the count is taken here, from the player units on the tactical map.
+	function recountFromDeployed()
+	{
+		try
+		{
+			local valk = 0, others = 0;
+			foreach (a in ::Tactical.Entities.getInstancesOfFaction(::Const.Faction.Player))
+			{
+				if (!a.isAlive()) continue;
+				if (::BVDemonNight.Balance.isValkyrie(a)) valk++; else others++;
+			}
+			if (valk + others > 0)
+			{
+				this.Pending = ::BVDemonNight.Plan.demonCount(valk, others, false);
+				::logInfo("[Demon Night][Ambush] deployed valkyries=" + valk + " others=" + others + " -> squad=" + this.Pending);
+			}
+		}
+		catch (e) { ::logInfo("[Demon Night][Ambush] recount skipped: " + e); }
+	},
+
 	function onPlayerCombatStart()
 	{
+		if (!this.Armed) this.recountFromDeployed();
 		if (this.Armed || this.Pending <= 0) return;
 		local c = ::BVDemonNight.Config;
 		this.Armed = true;
